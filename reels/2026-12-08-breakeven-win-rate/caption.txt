@@ -1,0 +1,20 @@
+70% trades jeet ke bhi loss? Haan, ho sakta hai! 📉
+
+Risk ₹100, reward ₹30 per trade:
+70 jeet × ₹30 = ₹2,100
+30 haar × ₹100 = ₹3,000
+Net = −₹900
+
+Break-even win rate = 1 ÷ (1 + R), R = reward ÷ risk
+R=1 → 50% | R=2 → 33.3% | R=3 → 25% | R=0.3 → 76.9%
+
+Entry se pehle R:R dekho, win rate baad mein. (Example sirf math samjhane ke liye hai, fees/slippage ignore kiye gaye hain.)
+
+Tum aam taur par kitna R:R lete ho? Comment karo 👇
+Save karo, trader dost ko bhejo.
+
+Source: standard expectancy arithmetic (own calculation); trend reference: @jainagpal.in reel, Dec 7 2026 (original script)
+Sirf education ke liye, financial advice nahi.
+Follow @traders_station____
+
+#Trading #RiskReward #StockMarketIndia #TradingPsychology #TradersStation
