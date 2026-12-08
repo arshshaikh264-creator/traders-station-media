@@ -1,0 +1,44 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Anton;src:url(fonts/Anton-Regular.ttf)}
+@font-face{font-family:Poppins;font-weight:700;src:url(fonts/Poppins-Bold.ttf)}
+@font-face{font-family:Poppins;font-weight:500;src:url(fonts/Poppins-Medium.ttf)}
+html,body{margin:0;background:#070d18;overflow:hidden}canvas{display:block}
+#hud{position:fixed;inset:0;pointer-events:none;font-family:Poppins,sans-serif}
+#logo{position:absolute;right:40px;top:56px;width:170px}
+#chip{position:absolute;left:40px;right:230px;top:78px;text-align:left}
+#chip span{display:inline-block;background:#ffc933;color:#06101c;font:700 28px Poppins;padding:8px 22px;border-radius:40px;letter-spacing:1px}
+#dots{position:absolute;left:40px;top:160px;height:40px}
+#cap{display:none;position:absolute;left:40px;right:40px;bottom:520px;text-align:center;font:700 74px/1.12 Poppins,sans-serif;color:#fff;text-shadow:0 4px 18px rgba(0,0,0,.65)}
+#cap .r{color:#ff4d6d}#cap .g{color:#2ee6c0}#cap .y{color:#ffc933}#cap .b{color:#5b8cff}
+#pill{position:absolute;left:0;right:0;bottom:430px;text-align:center}
+#pill span{display:inline-block;background:rgba(22,32,54,.9);color:#cfd8ee;font:500 30px Poppins;padding:8px 26px;border-radius:30px;border:2px solid #243252}
+#disc{position:absolute;left:0;right:0;bottom:352px;text-align:center;font:500 26px Poppins;color:#7d8aa8}
+</style></head><body>
+<div id="hud"><img id="logo" src="logo_t.png"><div id="chip"></div><div id="cap"></div><div id="pill"><span>@traders_station____</span></div><div id="disc">__DISC__</div></div>
+<script type="module">
+import * as THREE from "./node_modules/three/build/three.module.js";
+import { make } from "./scenes.js";
+const T = await (await fetch("timeline.json")).json(); 
+
+await Promise.all(["400 10px Anton","700 10px Poppins","500 10px Poppins"].map(f=>document.fonts.load(f)));
+const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+renderer.setPixelRatio(1); renderer.setSize(T.width, T.height); document.body.prepend(renderer.domElement);
+renderer.domElement.style.position="fixed"; renderer.domElement.style.left=0; renderer.domElement.style.top=0;
+const SC = make(THREE, T);
+const META = __META__;
+const built = {};
+const sceneAt = (t) => T.scenes.find((s) => t >= s.start && t < s.end) ?? T.scenes[T.scenes.length - 1];
+const cap = document.getElementById("cap"), chip = document.getElementById("chip"), dots = document.getElementById("dots");
+const fmt = (s) => s.replace(/\[([rgyb])\]/g, '<span class="$1">').replace(/\[\/\]/g, "</span>");
+let lastCap = null, lastMeta = null;
+window.renderFrame = (frame) => {
+  const t = frame / T.fps, s = sceneAt(t);
+  if (!built[s.id]) built[s.id] = SC[s.id](s);
+  const b = built[s.id]; const lt = t - s.start;
+  b.upd(t, lt, lt / (s.end - s.start));
+  renderer.render(b.scene, b.camera);
+  if (lastMeta !== s.id) { lastMeta = s.id; chip.innerHTML = `<span>${META[s.id][0]}</span>`; }
+};
+window.READY = true;
+</script></body></html>
