@@ -40,7 +40,7 @@
     const r2 = circle(340, C.teal, 0.15, 3); A(r2, 0, 330, -0.1, "fade", 0.01, { z: -15, live: (o, lt) => o.scale.setScalar(1 + 0.05 * Math.sin(lt * 2 + 1)) });
     const dash = plane(cvs(900, 900, (g, w, h) => { g.strokeStyle = "rgba(255,201,51,.35)"; g.lineWidth = 5; g.setLineDash([30, 40]); g.beginPath(); g.arc(w / 2, h / 2, 430, 0, TAU); g.stroke(); }), 900, 900);
     A(dash, 0, 330, -0.1, "fade", 0.01, { z: -14, live: (o, lt) => { o.rotation.z = -lt * 0.25; } });
-    A(plane(cvs(1000, 1180, (g, w, h) => { g.strokeStyle = "#2ee6c0"; g.lineWidth = 7; g.lineCap = "round"; const L2 = 60, m = 12; [[m, m, 1, 1], [w - m, m, -1, 1], [m, h - m, 1, -1], [w - m, h - m, -1, -1]].forEach(([x, y, a, b]) => { g.beginPath(); g.moveTo(x + a * L2, y); g.lineTo(x, y); g.lineTo(x, y + b * L2); g.stroke(); }); }), 1000, 1180), 0, 260, -0.1, "fade", 0.01, { z: 5 });
+    // (no frame/border: user rule 10 Dec 2026)
     if (!cover) {
       A(rect(1080, 5, C.teal, 0.25), 0, 0, -0.1, "fade", 0.01, { z: 4, live: (o, lt) => { o.position.y = 840 - ((lt * 220) % 1150); } });
       A(rect(900, 26, C.gry), 0, 700, -0.1, "fade", 0.01, { z: 4 });

@@ -20,7 +20,7 @@
   const tape = (label, w = 1300) => plane(cvs(w, 130, (g, W, H) => { g.fillStyle = "#ff4d6d"; g.fillRect(0, 15, W, 100); g.fillStyle = "#06101c"; g.fillRect(0, 15, W, 8); g.fillRect(0, 107, W, 8); g.font = "400 70px Anton, Poppins"; g.textBaseline = "middle"; g.fillStyle = "#fff"; for (let x = -100; x < W; x += label.length * 44 + 80) g.fillText(label, x, H / 2 + 4); }), w, 130);
   // location tile (no borders drawn): rounded block with name + optional pin
   const tileL = (name, col, w = 360, h = 200) => plane(cvs(w + 12, h + 12, (g, W, H) => { g.fillStyle = "#000"; rr(g, 12, 12, w, h, 26); g.fill(); g.fillStyle = hex(col); rr(g, 0, 0, w, h, 26); g.fill(); g.lineWidth = 7; g.strokeStyle = "#06101c"; g.stroke(); g.fillStyle = "rgba(255,255,255,.12)"; for (let y = 14; y < h; y += 22) for (let x = 14 + (y / 22 % 2) * 11; x < w; x += 22) { g.beginPath(); g.arc(x, y, 3, 0, TAU); g.fill(); } g.font = `400 ${Math.min(54, w / name.length * 1.5)}px Anton, Poppins`; g.textAlign = "center"; g.textBaseline = "middle"; g.fillStyle = "#fff3d6"; g.fillText(name, w / 2, h / 2 + 4); }), w + 12, h + 12);
-  const pin = (label, col = 0xff4d6d) => plane(cvs(260, 150, (g, w, h) => { g.fillStyle = hex(col); g.beginPath(); g.arc(40, 50, 26, Math.PI, 0); g.lineTo(40, 100); g.closePath(); g.fill(); g.fillStyle = "#fff"; g.beginPath(); g.arc(40, 50, 10, 0, TAU); g.fill(); g.font = "700 32px Poppins"; g.textBaseline = "middle"; g.lineWidth = 6; g.strokeStyle = "#06101c"; g.strokeText(label, 80, 52); g.fillStyle = "#fff3d6"; g.fillText(label, 80, 52); }), 260, 150);
+  const pin = (label, col = 0xff4d6d) => plane(cvs(Math.ceil(110 + label.length * 21), 150, (g, w, h) => { g.fillStyle = hex(col); g.beginPath(); g.arc(40, 50, 26, Math.PI, 0); g.lineTo(40, 100); g.closePath(); g.fill(); g.fillStyle = "#fff"; g.beginPath(); g.arc(40, 50, 10, 0, TAU); g.fill(); g.font = "700 32px Poppins"; g.textBaseline = "middle"; g.lineWidth = 6; g.strokeStyle = "#06101c"; g.strokeText(label, 80, 52); g.fillStyle = "#fff3d6"; g.fillText(label, 80, 52); }), Math.ceil(110 + label.length * 21), 150);
   const shield = (s, col = 0x2ee6c0) => plane(cvs(s, s, (g, w, h) => { g.fillStyle = hex(col); g.beginPath(); g.moveTo(w / 2, h * 0.08); g.lineTo(w * 0.88, h * 0.22); g.quadraticCurveTo(w * 0.86, h * 0.72, w / 2, h * 0.94); g.quadraticCurveTo(w * 0.14, h * 0.72, w * 0.12, h * 0.22); g.closePath(); g.fill(); g.lineWidth = 6; g.strokeStyle = "#06101c"; g.stroke(); }), s, s);
   const blast = (s) => plane(cvs(s, s, (g, w, h) => { const pts = 14; g.fillStyle = "#ff9a3c"; g.beginPath(); for (let i = 0; i < pts * 2; i++) { const a = (i / (pts * 2)) * TAU, r = i % 2 ? w * 0.26 : w * 0.46; g.lineTo(w / 2 + Math.cos(a) * r, h / 2 + Math.sin(a) * r); } g.closePath(); g.fill(); g.lineWidth = 6; g.strokeStyle = "#06101c"; g.stroke(); g.fillStyle = "#ffc933"; g.beginPath(); g.arc(w / 2, h / 2, w * 0.2, 0, TAU); g.fill(); }), s, s);
   const mine = (s) => plane(cvs(s, s * 0.7, (g, w, h) => { g.fillStyle = "#3a2a1a"; g.beginPath(); g.moveTo(0, h); g.lineTo(w * 0.3, h * 0.25); g.lineTo(w * 0.7, h * 0.25); g.lineTo(w, h); g.fill(); g.fillStyle = "#06101c"; g.beginPath(); g.arc(w / 2, h, w * 0.18, Math.PI, 0); g.fill(); g.fillStyle = "#ffc933"; g.fillRect(w * 0.08, h * 0.7, w * 0.2, h * 0.16); g.fillStyle = "#93a0be"; g.beginPath(); g.arc(w * 0.12, h * 0.9, 10, 0, TAU); g.arc(w * 0.24, h * 0.9, 10, 0, TAU); g.fill(); }), s, s * 0.7);
@@ -35,8 +35,6 @@
     A(plane(cvs(1080, 1920, (g, w, h) => { for (let y = 0; y < h; y += 18) for (let x = (y / 18 % 2) * 9; x < w; x += 18) { const d = Math.hypot(x - w / 2, y - h * 0.45) / (w * 0.9); g.fillStyle = `rgba(255,243,214,${0.05 * (1 - Math.min(1, d))})`; g.beginPath(); g.arc(x, y, 3.2 * (1 - Math.min(0.9, d)), 0, TAU); g.fill(); } }), 1080, 1920), 0, 170, -0.1, "fade", 0.01, { z: -25 });
     // speed lines (comic) radiating faintly
     A(plane(cvs(1080, 1300, (g, w, h) => { g.strokeStyle = "rgba(255,201,51,.06)"; g.lineWidth = 6; for (let i = 0; i < 40; i++) { const a = (i / 40) * TAU; g.beginPath(); g.moveTo(w / 2 + Math.cos(a) * 200, h / 2 + Math.sin(a) * 200); g.lineTo(w / 2 + Math.cos(a) * 900, h / 2 + Math.sin(a) * 900); g.stroke(); } }), 1080, 1300), 0, 280, -0.1, "fade", 0.01, { z: -24, live: (o, lt) => { o.rotation.z = lt * 0.02; } });
-    // comic panel frame (inside safe zone)
-    A(plane(cvs(1010, 1170, (g, w, h) => { g.lineWidth = 10; g.strokeStyle = "rgba(255,243,214,.85)"; g.strokeRect(10, 10, w - 20, h - 20); g.lineWidth = 4; g.strokeStyle = "rgba(255,201,51,.5)"; g.strokeRect(26, 26, w - 52, h - 52); }), 1010, 1170), 0, 255, -0.1, "fade", 0.01, { z: 5 });
     if (!cover) {
       A(rect(880, 22, C.gry), 0, 690, -0.1, "fade", 0.01, { z: 6 });
       const fill = rect(1, 22, C.ylw);
@@ -51,95 +49,107 @@
   };
 
   SC.main = (s) => { const S = stage(C.org); const A = (o, x, y, ...r) => S.add(o, x, y + 180, ...r); styleComic(S, L);
-    // 0 STAKES: the viral post
+    const VAP = mkView(59.5, 78.5, 23.2, 38.8, 960, 820), VALL = mkView(59, 98, 6, 38.5, 980, 860);
+    const MX = 0, MY = 40;
+    // 0 STAKES: the X post being typed
     let [s0, o0] = seg(0);
-    A(capbox("VIRAL POST", 34, 0xff4d6d, 0xffffff), 0, 400, -0.2, "pop", 0.3, { out: o0 });
-    A(post(["Pakistan agle 24-48 ghante", "mein India pe airstrike", "kar sakta hai!"], 720), 0, 150, -0.2, "pop", 0.35, { out: o0 });
-    A(counter(520, 140, 100, C.red, "", ":00:00"), 0, -140, 1.4, "pop", 0.35, { out: o0, live: (o, lt) => { const v = Math.max(0, 48 - Math.floor((lt - 1.4) * 3)); o.userData.set(v, v); } });
-    A(capbox("SACH YA AFWAAH?", 34, 0xffc933), 0, -300, 3.6, "pop", 0.3, { out: o0 });
-    // 1 shares explode
+    A(capbox("X PE BREAKING", 34, 0xff4d6d, 0xffffff), 0, 410, -0.2, "pop", 0.3, { out: o0 });
+    A(xCompose(["Pakistan agle 24-48 ghante mein", "India pe airstrike kar", "sakta hai!"], 780), 0, 200, -0.2, "pop", 0.3, { out: o0, live: typing(-0.2, 22) });
+    A(keyboard(780), 0, -90, -0.1, "rise", 0.3, { out: o0 });
+    A(counter(560, 130, 92, C.red, "", ":00:00"), 0, -300, 1.6, "pop", 0.3, { out: o0, live: (o, lt) => { const v = Math.max(0, 48 - Math.floor((lt - 1.6) * 3)); o.userData.set(v, v); } });
+    // 1 shares explode: network from the X post
     let [s1, o1] = seg(1);
-    A(post(["Pakistan agle 24-48 ghante", "mein India pe airstrike..."], 560), 0, 260, s1, "fade", 0.01, { out: o1 });
-    A(counter(1000, 200, 120, C.ylw, "", " SHARES"), 0, 10, s1 + 0.2, "pop", 0.3, { out: o1, live: count(s1 + 0.2, 1.8, 18400) });
-    for (let k = 0; k < 8; k++) { const a = k / 8 * TAU; A(dot(14, C.red), Math.cos(a) * 330, -60 + Math.sin(a) * 200, s1 + 0.4 + k * 0.1, "pop", 0.2, { out: o1 }); }
-    A(txa("(example count)", 28, C.dim, { w: 400 }), 0, -290, s1 + 0.6, "fade", 0.2, { out: o1 });
+    A(shareNet(), 0, 160, s1, "fade", 0.1, { out: o1, live: (o, lt) => { const v = Math.floor((lt - s1) * 14); o.userData.set(v, v); } });
+    A(counter(900, 170, 110, C.ylw, "", " SHARES"), 0, -250, s1 + 0.3, "pop", 0.3, { out: o1, live: count(s1 + 0.3, 1.8, 18400) });
+    A(txa("(example count)", 28, C.dim, { w: 400 }), 0, -350, s1 + 0.6, "fade", 0.2, { out: o1 });
     // 2 jets, siren, BREAKING
     let [s2, o2] = seg(2);
     A(jet(300), -500, 300, s2, "fade", 0.01, { out: o2, live: (o, lt) => { o.position.x = -500 + (lt - s2) * 420; } });
-    A(jet(220), -620, 180 + 140, s2 + 0.3, "fade", 0.01, { out: o2, live: (o, lt) => { o.position.x = -620 + (lt - s2) * 460; } });
+    A(jet(220), -620, 320, s2 + 0.3, "fade", 0.01, { out: o2, live: (o, lt) => { o.position.x = -620 + (lt - s2) * 460; } });
     A(siren(220), 0, 40, s2 + 1.0, "pop", 0.3, { out: o2, live: blink });
     A(tape("BREAKING"), 0, -170, s2 + 1.8, "slide", 0.35, { out: o2, fromX: 900, live: (o) => { o.rotation.z = -0.08; } });
-    // 3 same line, same fear: copies cascade
+    // 3 same line, same fear: X posts copied account to account
     let [s3, o3] = seg(3);
-    for (let k = 0; k < 4; k++) A(post(["24-48 ghante...", "India pe airstrike..."], 480), -150 + k * 100, 300 - k * 130, s3 + k * 0.45, "pop", 0.3, { out: o3, z: k });
+    for (let k = 0; k < 4; k++) A(xPost(["Pakistan agle 24-48 ghante...", "India pe airstrike..."], 500, k), -150 + k * 100, 310 - k * 130, s3 + k * 0.45, "pop", 0.3, { out: o3, z: k });
     A(capbox("WAHI LINE · WAHI DAR", 34, 0xff4d6d, 0xffffff), 0, -330, s3 + 2.2, "pop", 0.3, { out: o3 });
     // 4 BIG QUESTION
     let [s4, o4] = seg(4);
     A(ttl("LEKIN ASAL MEIN", 100, CREAM), 0, 330, s4, "pop", 0.3, { out: o4 });
     A(ttl("HO KYA RAHA HAI?", 110, C.ylw), 0, 180, s4 + 0.3, "pop", 0.3, { out: o4 });
     A(ttl("?", 300, C.ylw, 400), 0, -120, s4 + 0.7, "pop", 0.35, { out: o4, live: pulse });
-    // 5 8 Dec night 3:30
+    // 5 8 Dec night 3:30 (over the map)
     let [s5, o5] = seg(5);
-    A(capbox("8 DECEMBER · RAAT", 36, 0xffc933), 0, 400, s5, "pop", 0.3, { out: o5 });
-    A(moon(200), -230, 170, s5 + 0.3, "pop", 0.35, { out: o5 });
-    A(clock(280, "3:30"), 170, 120, s5 + 0.8, "pop", 0.4, { out: o5 });
-    A(txa("(lagbhag)", 30, C.dim, { w: 300 }), 170, -60, s5 + 1.2, "fade", 0.2, { out: o5 });
-    // 6 Pakistan strikes Zaranj, Afghanistan
+    A(dimmed(mapPlane(VAP, { AFG: "#4a5160", PAK: "#1f6b3a" }), 0.5), MX, MY, s5, "fade", 0.4, { out: o5, z: -5 });
+    A(capbox("8 DECEMBER · RAAT", 36, 0xffc933), 0, 410, s5, "pop", 0.3, { out: o5 });
+    A(moon(180), -260, 230, s5 + 0.3, "pop", 0.35, { out: o5 });
+    A(clock(260, "3:30"), 200, 160, s5 + 0.8, "pop", 0.4, { out: o5 });
+    A(txa("(lagbhag)", 30, C.dim, { w: 300 }), 200, -10, s5 + 1.2, "fade", 0.2, { out: o5 });
+    // 6 Pakistan strikes Zaranj, Afghanistan (map + flags)
     let [s6, o6] = seg(6);
-    A(tileL("AFGHANISTAN", 0x147a73, 520, 230), 0, 250, s6, "pop", 0.35, { out: o6 });
-    A(tileL("PAKISTAN", 0x5a3a7a, 420, 200), 120, -110, s6 + 0.3, "pop", 0.35, { out: o6 });
-    A(pin("ZARANJ"), 10, 90, s6 + 0.9, "pop", 0.3, { out: o6, z: 3, live: pulse });
-    A(arrow(260, C.red, 16), -40, 40, s6 + 1.5, "fade", 0.2, { out: o6, z: 3, live: (o) => { o.rotation.z = 2.2; } });
-    A(blast(100), -90, 118, s6 + 2.3, "pop", 0.3, { out: o6, z: 4 });
-    A(capbox("PAKISTAN KI AIRSTRIKE", 32, 0xff4d6d, 0xffffff), 0, -330, s6 + 2.6, "pop", 0.3, { out: o6 });
+    A(mapPlane(VAP, { AFG: "#4a5160", PAK: "#1f6b3a" }), MX, MY, s6, "fade", 0.01, { out: o6, z: -5 });
+    { const [ax, ay] = at(VAP, MX, MY, 65.2, 34.6), [px, py] = at(VAP, MX, MY, 69.5, 28.4), [zx, zy] = at(VAP, MX, MY, 61.86, 30.96);
+      A(nameTag("AFG", "AFGHANISTAN", 100), ax - 60, ay, s6 + 0.1, "pop", 0.3, { out: o6, z: 3 });
+      A(nameTag("PAK", "PAKISTAN", 80), px - 20, py, s6 + 0.3, "pop", 0.3, { out: o6, z: 3 });
+      A(pin("ZARANJ"), zx + 115, zy + 10, s6 + 0.9, "pop", 0.3, { out: o6, z: 4, live: pulse });
+      const dx = zx - (px - 60), dy = zy - py; const ar = arrow(Math.hypot(dx, dy) - 60, C.red, 14); A(ar, (px - 60 + zx) / 2, (py + zy) / 2, s6 + 1.4, "fade", 0.2, { out: o6, z: 3, live: (o) => { o.rotation.z = Math.atan2(dy, dx); } });
+      A(blast(110), zx, zy, s6 + 2.2, "pop", 0.3, { out: o6, z: 5 }); }
+    A(capbox("PAKISTAN KI AIRSTRIKE", 32, 0xff4d6d, 0xffffff), 0, -360, s6 + 2.5, "pop", 0.3, { out: o6 });
     // 7 3 guards killed (Afghan officials)
     let [s7, o7] = seg(7);
-    A(capbox("AFGHAN OFFICIALS KE MUTAABIK", 30, 0xfff3d6), 0, 400, s7, "pop", 0.3, { out: o7 });
-    [-200, 0, 200].forEach((x, k) => A(shield(170, C.dim), x, 160, s7 + 0.4 + k * 0.3, "pop", 0.3, { out: o7 }));
-    A(ttl("3 GUARDS MAARE GAYE", 90, C.red), 0, -80, s7 + 1.5, "pop", 0.35, { out: o7 });
-    // 8 Pakistan says: attacks, attackers hiding in Afghanistan
+    A(dimmed(mapPlane(VAP, { AFG: "#4a5160" }), 0.45), MX, MY, s7, "fade", 0.01, { out: o7, z: -5 });
+    A(flagAFG(170), 0, 360, s7, "pop", 0.3, { out: o7 });
+    A(capbox("AFGHAN OFFICIALS KE MUTAABIK", 30, 0xfff3d6), 0, 240, s7 + 0.2, "pop", 0.3, { out: o7 });
+    [-200, 0, 200].forEach((x, k) => A(shield(160, C.dim), x, 70, s7 + 0.5 + k * 0.3, "pop", 0.3, { out: o7 }));
+    A(ttl("3 GUARDS MAARE GAYE", 90, C.red), 0, -150, s7 + 1.6, "pop", 0.35, { out: o7 });
+    // 8 Pakistan says: attacks on it, attackers hiding in Afghanistan
     let [s8, o8] = seg(8);
-    A(capbox("PAKISTAN KA KEHNA", 34, 0xffc933), 0, 400, s8, "pop", 0.3, { out: o8 });
-    A(tileL("PAKISTAN", 0x5a3a7a, 400, 190), -220, 180, s8 + 0.3, "pop", 0.35, { out: o8 });
-    [[-300, 230], [-160, 140], [-260, 120]].forEach(([x, y], k) => A(blast(80), x, y, s8 + 0.9 + k * 0.4, "pop", 0.25, { out: o8, z: 3 }));
-    A(tileL("AFGHANISTAN", 0x147a73, 420, 190), 230, -60, s8 + 2.4, "pop", 0.35, { out: o8 });
-    A(capbox("\"HAMLAVAR WAHAN CHHUPE HAIN\"", 28, 0xff4d6d, 0xffffff), 0, -300, s8 + 3.4, "pop", 0.3, { out: o8 });
+    A(mapPlane(VAP, { AFG: "#4a5160", PAK: "#1f6b3a" }, "PAK"), MX, MY, s8, "fade", 0.01, { out: o8, z: -5 });
+    A(capbox("PAKISTAN KA KEHNA", 34, 0xffc933), 0, 410, s8, "pop", 0.3, { out: o8 });
+    { const pts = [[66.9, 30.2], [71.5, 33.9], [69.3, 31.6], [64.5, 27.4]]; pts.forEach(([lo, la], k) => { const [x, y] = at(VAP, MX, MY, lo, la); A(blast(80), x, y, s8 + 0.6 + k * 0.4, "pop", 0.25, { out: o8, z: 3 }); });
+      const [px, py] = at(VAP, MX, MY, 70.5, 28.0), [ax, ay] = at(VAP, MX, MY, 66.0, 34.2);
+      A(nameTag("PAK", "PAKISTAN", 70), px - 30, py - 20, s8 + 0.2, "pop", 0.3, { out: o8, z: 4 });
+      A(nameTag("AFG", "AFGHANISTAN", 100), ax - 60, ay, s8 + 2.4, "pop", 0.3, { out: o8, z: 4 }); }
+    A(capbox("\"HAMLAVAR WAHAN CHHUPE HAIN\"", 28, 0xff4d6d, 0xffffff), 0, -360, s8 + 3.2, "pop", 0.3, { out: o8 });
     // 9 Afghanistan retaliates, tension up
     let [s9, o9] = seg(9);
-    A(tileL("PAKISTAN", 0x5a3a7a, 360, 180), -260, 220, s9, "pop", 0.3, { out: o9 });
-    A(tileL("AFGHANISTAN", 0x147a73, 360, 180), 260, 220, s9 + 0.2, "pop", 0.3, { out: o9 });
-    A(blast(130), 0, 220, s9 + 0.8, "pop", 0.3, { out: o9, z: 3, live: shake });
-    A(rect(700, 34, C.gry), 0, 0, s9 + 1.4, "fade", 0.2, { out: o9 });
-    const tb = rect(1, 34, C.red); A(tb, -350, 0, s9 + 1.5, "fade", 0.1, { out: o9, z: 2, live: (o, lt) => { const len = Math.max(1, 700 * 0.85 * eo((lt - s9 - 1.5) / 1.5)); o.scale.x = len; o.position.x = -350 + len / 2; } });
-    A(capbox("TENSION ↑ · JAWAABI HAMLA", 30, 0xff4d6d, 0xffffff), 0, -170, s9 + 2.2, "pop", 0.3, { out: o9 });
-    // 10 mine attack in Balochistan
+    A(mapPlane(VAP, { AFG: "#4a5160", PAK: "#1f6b3a" }), MX, MY, s9, "fade", 0.01, { out: o9, z: -5 });
+    { const [ax, ay] = at(VAP, MX, MY, 65.2, 33.6), [px, py] = at(VAP, MX, MY, 66.5, 28.3);
+      A(flagAFG(130), ax - 70, ay + 40, s9 + 0.1, "pop", 0.3, { out: o9, z: 3 }); A(flagPAK(130), px + 140, py - 30, s9 + 0.3, "pop", 0.3, { out: o9, z: 3 });
+      A(blast(120), (ax + px) / 2 + 30, (ay + py) / 2, s9 + 0.8, "pop", 0.3, { out: o9, z: 4, live: shake }); }
+    A(rect(700, 34, C.gry), 0, -250, s9 + 1.4, "fade", 0.2, { out: o9 });
+    const tb = rect(1, 34, C.red); A(tb, -350, -250, s9 + 1.5, "fade", 0.1, { out: o9, z: 2, live: (o, lt) => { const len = Math.max(1, 700 * 0.85 * eo((lt - s9 - 1.5) / 1.5)); o.scale.x = len; o.position.x = -350 + len / 2; } });
+    A(capbox("TENSION ↑ · JAWAABI HAMLA", 30, 0xff4d6d, 0xffffff), 0, -360, s9 + 2.2, "pop", 0.3, { out: o9 });
+    // 10 mine attack in Balochistan (Reko Diq, Chagai)
     let [s10, o10] = seg(10);
-    A(capbox("KUCH DIN PEHLE · BALOCHISTAN", 30, 0xffc933), 0, 400, s10, "pop", 0.3, { out: o10 });
-    A(mine(420), 0, 120, s10 + 0.3, "rise", 0.4, { out: o10 });
-    A(blast(200), 80, 160, s10 + 1.4, "pop", 0.3, { out: o10, z: 2, live: shake });
-    A(capbox("MINE PE HAMLA", 36, 0xff4d6d, 0xffffff), 0, -200, s10 + 1.9, "pop", 0.3, { out: o10 });
-    // 11 Pakistan blames India
+    A(mapPlane(VAP, { PAK: "#1f6b3a", AFG: "#2a3142" }), MX, MY, s10, "fade", 0.01, { out: o10, z: -5 });
+    A(capbox("KUCH DIN PEHLE · BALOCHISTAN", 30, 0xffc933), 0, 410, s10, "pop", 0.3, { out: o10 });
+    { const [rx, ry] = at(VAP, MX, MY, 62.06, 29.13); A(pin("REKO DIQ MINE", 0xffc933), rx + 180, ry + 10, s10 + 0.4, "pop", 0.3, { out: o10, z: 4 }); A(mine(200), rx + 120, ry - 120, s10 + 0.8, "rise", 0.35, { out: o10, z: 3 }); A(blast(110), rx, ry, s10 + 1.4, "pop", 0.3, { out: o10, z: 5, live: shake }); }
+    A(capbox("MINE PE HAMLA", 36, 0xff4d6d, 0xffffff), 0, -360, s10 + 1.9, "pop", 0.3, { out: o10 });
+    // 11 Pakistan blames India (wide map)
     let [s11, o11] = seg(11);
-    A(tileL("PAKISTAN", 0x5a3a7a, 360, 180), -250, 240, s11, "pop", 0.3, { out: o11 });
-    A(tileL("INDIA", 0xb5651d, 360, 180), 250, -40, s11 + 0.3, "pop", 0.3, { out: o11 });
-    A(arrow(240, C.red, 16), 0, 100, s11 + 0.9, "fade", 0.2, { out: o11, live: (o) => { o.rotation.z = -0.85; } });
-    A(stampC("ILZAAM", C.red, 70, -0.1), -150, -230, s11 + 1.5, "pop", 0.3, { out: o11 });
+    A(mapPlane(VALL, { PAK: "#1f6b3a", IND: "#c26a1a", AFG: "#2a3142" }), MX, MY, s11, "fade", 0.3, { out: o11, z: -5 });
+    { const [px, py] = at(VALL, MX, MY, 67.5, 29.5), [ix, iy] = at(VALL, MX, MY, 78.5, 22.5);
+      A(nameTag("PAK", "PAKISTAN", 70), px - 60, py + 70, s11 + 0.2, "pop", 0.3, { out: o11, z: 4 });
+      A(nameTag("IND", "INDIA", 80), ix - 10, iy, s11 + 0.4, "pop", 0.3, { out: o11, z: 4 });
+      const dx = ix - px, dy = iy - py; A(arrow(Math.hypot(dx, dy) - 120, C.red, 16), (px + ix) / 2, (py + iy) / 2, s11 + 0.9, "fade", 0.2, { out: o11, z: 4, live: (o) => { o.rotation.z = Math.atan2(dy, dx); } }); }
+    A(stampC("ILZAAM", C.red, 70, -0.1), 0, -340, s11 + 1.5, "pop", 0.3, { out: o11 });
     // 12 India rejects
     let [s12, o12] = seg(12);
-    A(tileL("INDIA", 0xb5651d, 420, 200), 0, 230, s12, "pop", 0.3, { out: o12 });
-    A(capbox("INDIA NE SAAF KAHA", 34, 0xfff3d6), 0, 30, s12 + 0.5, "pop", 0.3, { out: o12 });
-    A(stampC("BEBUNIYAAD", C.teal, 80, -0.08), 0, -190, s12 + 1.2, "pop", 0.35, { out: o12 });
+    A(dimmed(mapPlane(VALL, { IND: "#c26a1a" }, "IND"), 0.6), MX, MY, s12, "fade", 0.01, { out: o12, z: -5 });
+    A(flagIND(200), 0, 360, s12, "pop", 0.3, { out: o12 });
+    A(capbox("INDIA NE SAAF KAHA", 34, 0xfff3d6), 0, 210, s12 + 0.4, "pop", 0.3, { out: o12 });
+    A(stampC("BEBUNIYAAD", C.teal, 80, -0.08), 0, -40, s12 + 1.1, "pop", 0.35, { out: o12 });
     // 13 story spun from one allegation
     let [s13, o13] = seg(13);
     A(ttl("BAS...", 130, C.ylw, 600), 0, 360, s13, "pop", 0.3, { out: o13 });
     A(stampC("ILZAAM", C.red, 50, -0.1), -230, 120, s13 + 0.6, "pop", 0.3, { out: o13 });
     A(arrow(150, C.ylw, 14), 0, 120, s13 + 1.0, "slide", 0.3, { out: o13, fromX: -100 });
-    A(post(["KAHANI", "taiyaar..."], 380, true), 230, 120, s13 + 1.4, "pop", 0.3, { out: o13 });
-    // 14 "next target India?" (scifi crosshair)
+    A(xPost(["NAYI KAHANI", "taiyaar..."], 380, 1), 230, 120, s13 + 1.4, "pop", 0.3, { out: o13 });
+    // 14 "next target India?" (scifi crosshair over India map)
     let [s14, o14] = seg(14);
-    A(tileL("INDIA", 0xb5651d, 460, 240), 0, 140, s14, "pop", 0.3, { out: o14 });
-    A(crosshair(380), 0, 140, s14 + 0.2, "pop", 0.3, { out: o14, z: 3, live: (o, lt) => { o.rotation.z = lt * 1.5; } });
-    A(ttl("\"AGLA NISHANA INDIA?\"", 80, C.red), 0, -150, s14 + 0.7, "pop", 0.3, { out: o14, live: shake });
+    A(mapPlane(VALL, { IND: "#c26a1a" }, "IND"), MX, MY, s14, "fade", 0.01, { out: o14, z: -5 });
+    { const [ix, iy] = at(VALL, MX, MY, 78.5, 22.5); A(crosshair(360), ix, iy, s14 + 0.2, "pop", 0.3, { out: o14, z: 3, live: (o, lt) => { o.rotation.z = lt * 1.5; } }); A(flagIND(110), ix + 230, iy + 150, s14 + 0.4, "pop", 0.3, { out: o14, z: 3 }); }
+    A(ttl("\"AGLA NISHANA INDIA?\"", 80, C.red), 0, -360, s14 + 0.7, "pop", 0.3, { out: o14, live: shake });
     // 15 fact: no official statement
     let [s15, o15] = seg(15);
     A(ttl("FACT CHECK", 110, C.teal), 0, 400, s15, "pop", 0.3, { out: o15 });
@@ -193,10 +203,13 @@
     return S; };
 
   SC.cover = (s) => { const S = stage(C.org); const A = (o, x, y, ...r) => S.add(o, x, y + 180, ...r); styleComic(S, L, true);
-    A(capbox("VIRAL CLAIM", 38, 0xff4d6d, 0xffffff), 0, 410, 0, "fade", 0.01);
+    const VALL = mkView(59, 98, 6, 38.5, 980, 860);
+    A(dimmed(mapPlane(VALL, { PAK: "#1f6b3a", IND: "#c26a1a", AFG: "#4a5160" }), 0.5), 0, 40, 0, "fade", 0.01, { z: -5 });
+    A(capbox("X PE VIRAL", 38, 0xff4d6d, 0xffffff), 0, 410, 0, "fade", 0.01);
     A(ttl("INDIA PE AIRSTRIKE", 100, CREAM), 0, 280, 0, "fade", 0.01);
     A(ttl("24-48 GHANTE MEIN?", 100, C.ylw), 0, 150, 0, "fade", 0.01);
     A(stampC("FACT CHECK", C.teal, 100, -0.1), 0, -60, 0, "fade", 0.01);
+    A(flagPAK(120), -330, -250, 0, "fade", 0.01); A(flagIND(120), 330, -250, 0, "fade", 0.01);
     A(capbox("ASLI SACH KYA HAI?", 40, 0xffc933), 0, -260, 0, "fade", 0.01);
     return S; };
   return SC;

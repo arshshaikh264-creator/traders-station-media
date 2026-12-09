@@ -18,7 +18,7 @@
     const r2 = circle(330, C.teal, 0.22, 3); A(r2, 0, 330, 0, "fade", 0.01, { z: -15, live: (o, lt) => o.scale.setScalar(1 + 0.05 * Math.sin(lt * 2 + 1)) });
     const dash = plane(cvs(900, 900, (g, w, h) => { g.strokeStyle = "rgba(255,201,51,.5)"; g.lineWidth = 6; g.setLineDash([30, 40]); g.beginPath(); g.arc(w / 2, h / 2, 430, 0, TAU); g.stroke(); }), 900, 900);
     A(dash, 0, 330, 0, "fade", 0.01, { z: -14, live: (o, lt) => { o.rotation.z = -lt * 0.25; } });
-    A(plane(cvs(1040, 1280, (g, w, h) => { g.strokeStyle = "#2ee6c0"; g.lineWidth = 8; g.lineCap = "round"; const L2 = 70, m = 14; [[m, m, 1, 1], [w - m, m, -1, 1], [m, h - m, 1, -1], [w - m, h - m, -1, -1]].forEach(([x, y, a, b]) => { g.beginPath(); g.moveTo(x + a * L2, y); g.lineTo(x, y); g.lineTo(x, y + b * L2); g.stroke(); }); }), 1040, 1280), 0, 290, 0, "fade", 0.01, { z: 5 });
+    // (no frame/border: user rule 10 Dec 2026)
     if (!cover) {
       A(rect(1080, 6, C.teal, 0.3), 0, 0, 0, "fade", 0.01, { z: 4, live: (o, lt) => { o.position.y = 900 - ((lt * 220) % 1250); } });
       const tag = dyn(520, 70, (g, w, h) => { g.font = "700 30px Poppins"; g.textAlign = "left"; g.textBaseline = "middle"; g.fillStyle = "#2ee6c0"; g.fillText("● LIVE · FED WATCH", 6, h / 2); });
