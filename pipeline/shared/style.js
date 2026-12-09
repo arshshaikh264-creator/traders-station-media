@@ -29,8 +29,6 @@
   const styleMicroSafe = (S, L, cover) => { const A = S.add; const acc = C.ylw;
     A(plane(cvs(1080, 1500, (g, w, h) => { g.strokeStyle = "rgba(91,140,255,.14)"; g.lineWidth = 2; for (let x = 0; x <= w; x += 60) { g.beginPath(); g.moveTo(x, 0); g.lineTo(x, h); g.stroke(); } for (let y = 0; y <= h; y += 60) { g.beginPath(); g.moveTo(0, y); g.lineTo(w, y); g.stroke(); } }), 1080, 1500), 0, 250, 0, "fade", 0.01, { z: -20 });
     const fr = (w, h, x, y) => A(rect(w, h, acc, 0.95), x, y, 0, "fade", 0.01, { z: 5 });
-    fr(1000, 8, 0, 850); fr(1000, 8, 0, -250); fr(8, 1100, -500, 300); fr(8, 1100, 500, 300);
-    [[-500, 850], [500, 850], [-500, -250], [500, -250]].forEach(([x, y]) => A(rect(30, 30, C.red), x, y, 0, "fade", 0.01, { z: 6 }));
     if (!cover) {
       A(rect(900, 26, C.gry), 0, 700, 0, "fade", 0.01, { z: 4 });
       const fill = rect(1, 26, C.teal);
