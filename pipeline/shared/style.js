@@ -25,3 +25,18 @@
       A(tag, -250, 880, 0, "fade", 0.01, { z: 5, live: (o, lt) => { o.userData.set("a"); o.visible = Math.floor(lt * 1.5) % 2 === 0 || true; } });
     }
   };
+  // Safe-zone version of the microgame layer: all UI inside screen y 285-1490 / x 40-1040 (world y = 1130 - screen y). Timer at y~425, level text ~470.
+  const styleMicroSafe = (S, L, cover) => { const A = S.add; const acc = C.ylw;
+    A(plane(cvs(1080, 1500, (g, w, h) => { g.strokeStyle = "rgba(91,140,255,.14)"; g.lineWidth = 2; for (let x = 0; x <= w; x += 60) { g.beginPath(); g.moveTo(x, 0); g.lineTo(x, h); g.stroke(); } for (let y = 0; y <= h; y += 60) { g.beginPath(); g.moveTo(0, y); g.lineTo(w, y); g.stroke(); } }), 1080, 1500), 0, 250, 0, "fade", 0.01, { z: -20 });
+    const fr = (w, h, x, y) => A(rect(w, h, acc, 0.95), x, y, 0, "fade", 0.01, { z: 5 });
+    fr(1000, 8, 0, 850); fr(1000, 8, 0, -250); fr(8, 1100, -500, 300); fr(8, 1100, 500, 300);
+    [[-500, 850], [500, 850], [-500, -250], [500, -250]].forEach(([x, y]) => A(rect(30, 30, C.red), x, y, 0, "fade", 0.01, { z: 6 }));
+    if (!cover) {
+      A(rect(900, 26, C.gry), 0, 700, 0, "fade", 0.01, { z: 4 });
+      const fill = rect(1, 26, C.teal);
+      A(fill, -450, 700, 0, "fade", 0.01, { z: 5, live: (o, lt) => { let i = 0; for (let k = 0; k < L.length; k++) if (lt >= L[k][0]) i = k; const d = Math.max(0.5, L[i][1] - L[i][0]); const p = clamp((lt - L[i][0]) / d); const len = Math.max(1, 900 * (1 - p)); o.scale.x = len; o.position.x = -450 + len / 2; o.material.color.setHex(p > 0.75 ? C.red : p > 0.5 ? C.org : C.teal); } });
+      const lv = dyn(420, 80, (g, w, h, n) => { g.font = "700 38px Poppins"; g.textAlign = "left"; g.textBaseline = "middle"; g.fillStyle = "#ffc933"; g.fillText("LEVEL " + n + "/" + L.length, 6, h / 2); });
+      A(lv, -240, 650, 0, "fade", 0.01, { z: 5, live: (o, lt) => { let i = 0; for (let k = 0; k < L.length; k++) if (lt >= L[k][0]) i = k; o.userData.set(i, i + 1); } });
+    }
+    A(plane(cvs(1080, 1920, (g, w, h) => { g.fillStyle = "rgba(0,0,0,.07)"; for (let y = 0; y < h; y += 6) g.fillRect(0, y, w, 2); }), 1080, 1920), 0, 170, 0, "fade", 0.01, { z: 100 });
+  };
