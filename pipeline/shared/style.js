@@ -38,3 +38,15 @@
     }
     A(plane(cvs(1080, 1920, (g, w, h) => { g.fillStyle = "rgba(0,0,0,.07)"; for (let y = 0; y < h; y += 6) g.fillRect(0, y, w, 2); }), 1080, 1920), 0, 170, 0, "fade", 0.01, { z: 100 });
   };
+
+  // Midcentury-toon layer (flat atomic-age shapes, cream/mustard/teal blocks) + safe-zone microgame UI. No frame box.
+  const styleMid = (S, L, cover) => { const A = S.add;
+    const sb = (r, n, col, op) => plane(cvs(r * 2 + 20, r * 2 + 20, (g, w, h) => { g.fillStyle = hex(col); g.globalAlpha = op; g.beginPath(); for (let i = 0; i < n * 2; i++) { const a = (i / (n * 2)) * TAU, rr_ = i % 2 ? r * 0.45 : r; g.lineTo(w / 2 + Math.cos(a) * rr_, h / 2 + Math.sin(a) * rr_); } g.closePath(); g.fill(); }), r * 2 + 20, r * 2 + 20);
+    const bm = (col, op) => plane(cvs(600, 300, (g) => { g.fillStyle = hex(col); g.globalAlpha = op; g.beginPath(); g.moveTo(20, 40); g.quadraticCurveTo(300, 330, 580, 40); g.quadraticCurveTo(300, 150, 20, 40); g.fill(); }), 600, 300);
+    A(circle(300, 0xffc933, 0.07), -420, 700, 0, "fade", 0.01, { z: -30 });
+    A(circle(220, 0x2ee6c0, 0.07), 440, -300, 0, "fade", 0.01, { z: -30 });
+    A(bm(0x2ee6c0, 0.1), 300, 560, 0, "fade", 0.01, { z: -29, live: (o, lt) => { o.rotation.z = 0.1 + 0.03 * Math.sin(lt); } });
+    A(sb(130, 8, 0xff9a3c, 0.09), -400, -200, 0, "fade", 0.01, { z: -29, live: (o, lt) => { o.rotation.z = lt * 0.15; } });
+    A(sb(90, 6, 0xffc933, 0.1), 420, 260, 0, "fade", 0.01, { z: -29, live: (o, lt) => { o.rotation.z = -lt * 0.2; } });
+    styleMicroSafe(S, L, cover);
+  };
