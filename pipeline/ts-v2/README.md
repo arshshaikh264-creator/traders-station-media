@@ -10,4 +10,4 @@ Reels from this workflow are in `reels/` with the suffix `-v2` (for topics anoth
 
 ## Per-reel source (`reels/reelN/`)
 Each reel's own creative source: `web/scenes.js` (+ kit/core snapshot used for that reel), map data `geo*.json`, images, `build_tl.py` (captions/timeline), `audio/synthN.py` (music bed + house SFX cues), `audio/cuts.json` (voice trims), `post_captions.md`, and the final voice-over per version as `audio/voiceA–D.mp3`.
-Fonts are not included (Google Fonts, see brand.md); third-party reference videos are never stored here.
+Fonts are not included (Google Fonts, see brand.md). Third-party photos used inside reels 4–9 (news/press images) are NOT stored here; they are kept only in the local working folder. Third-party reference videos are never stored here.
