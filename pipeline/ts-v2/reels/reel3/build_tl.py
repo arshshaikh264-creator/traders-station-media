@@ -1,0 +1,15 @@
+import json,subprocess
+def dur(f): return float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',f]))
+BODY=[(0.1,"Ye hai Mysuru ke ek *FAKE TRADING APP*"),(2.4,"ki kahani"),(3.2,"*54 saal* ke ek Mysuru resident"),(5.5,"Savings thi, aur share market"),(7.2,"seekhne ka *SHAUK*"),(8.5,"Ek din ek *WHATSAPP GROUP* mein add"),(11.1,"Admin bola: hum aapko"),(12.5,"*TRADING* sikhayenge"),(13.9,"Offer aur bada..."),(15.2,"Aap *QIB* yaani"),(16.6,"Qualified Institutional Buyer"),(19.4,"*INDIA* aur *US* market mein trade"),(22.0,"Phir entry hui *MEERA* ki"),(23.8,"company ki representative"),(25.5,"Ek *APP* download karwaya"),(27.4,"Naam ek asli global firm se *CHURAYA*"),(30.4,"Paisa *RTGS* se"),(31.8,"alag-alag bank accounts mein"),(33.6,"App mein dikhta: *TOP-UP CAPITAL*"),(35.8,"Aur profit? *HAR DIN BADA*"),(38.6,"*20 DECEMBER* tak"),(40.0,"*₹1.77 CRORE* transfer"),(42.7,"Aur *31 DECEMBER* ko app ne dikhaya"),(45.3,"Portfolio value lagbhag"),(47.3,"*₹15.5 CRORE!*"),(48.9,"Kareeb *9 GUNA*"),(50.6,"Unhone *WITHDRAW* dabaya"),(51.8,"Jawab: pehle *CAPITAL GAINS TAX* bharo"),(54.3,"Wo bhi *PRIVATE* bank account mein"),(57.1,"Tab samajh aaya..."),(58.0,"*₹15.5 CRORE* kabhi the hi nahi"),(60.7,"Screen pe sirf *NUMBERS* the"),(62.4,"Aur wo *AKELE NAHI* hain"),(63.5,"Mumbai, Hyderabad, Chandigarh"),(65.4,"Same *WHATSAPP SCRIPT*"),(67.1,"crore-crore ke case"),(68.2,"Mysuru *POLICE* ki warning"),(69.9,"Fake ads, bade brands ke *NAAM CHURAKAR*"),(74.0,"Seekh simple hai"),(75.3,"*3 RED FLAGS*"),(76.6,"1. Tips *PERSONAL WHATSAPP* pe"),(79.0,"2. App *SEBI-REGISTERED* broker ka nahi"),(82.0,"3. Paisa nikaalne se pehle *TAX / FEE*"),(85.4,"Ek bhi dikhe, *WAHIN RUKO*"),(87.0,"Broker ka *SEBI REGISTRATION* check karo"),(89.4,"Fraud ho toh turant *1930*"),(92.8,"Ye video us *DOST* ko bhejo"),(94.6,"jo WhatsApp tips pe trade karta hai"),(96.5,"*FOLLOW* karo Traders Station")]
+HOOK={'A':[(0.1,"Unke phone pe *₹15.5 CRORE* ka portfolio"),(1.9,"chamak raha tha..."),(3.8,"Asal mein unke"),(5.1,"*₹1.77 CRORE* doob chuke the")],
+ 'B':[(0,"Ek *WHATSAPP GROUP*"),(1.4,"Ek *TRADING APP*"),(2.9,"Aur ek 54 saal ke aadmi ke"),(5.1,"*₹1.77 CRORE*..."),(8.2,"*GAYAB*")],
+ 'C':[(0.2,"*PROFIT* nikaalne gaye"),(1.5,"toh app ne kaha:"),(2.7,"pehle *TAX* bharo"),(4.5,"Yahin se kahani *PALAT* gayi")]}
+bd=dur('audio/body.wav')
+for v in 'ABC':
+    hd=dur(f'audio/hook{v}.wav'); bs=round(hd+0.35,2); D=round(bs+bd+1.2,2); es=round(bs+92.7,2)
+    subprocess.run(['ffmpeg','-y','-v','error','-i',f'audio/hook{v}.wav','-i','audio/body.wav','-filter_complex',
+      f'[0]aresample=48000,aformat=channel_layouts=mono[a];[1]aresample=48000,aformat=channel_layouts=mono,adelay={int(bs*1000)}[b];[a][b]amix=inputs=2:normalize=0,apad,atrim=0:{D}[o]','-map','[o]',f'audio/voice{v}.wav'],check=True)
+    caps=[(s,t) for s,t in HOOK[v]]+[(bs+s,t) for s,t in BODY]
+    C=[{'s':round(s,2),'e':round(caps[i+1][0] if i+1<len(caps) else D-0.5,2),'t':t} for i,(s,t) in enumerate(caps)]
+    json.dump({'v':v,'fps':30,'width':1080,'height':1920,'duration':D,'bs':bs,'es':es,'captions':C},open(f'web/tl_{v}.json','w'),indent=1)
+    print(v,hd,bs,D)

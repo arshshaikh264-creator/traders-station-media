@@ -1,0 +1,35 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:IT;font-weight:100 900;src:url(fonts/IT-900.woff2) format("woff2")}
+@font-face{font-family:A;src:url(fonts/Anton.ttf)}
+html,body{margin:0;background:#000;overflow:hidden}canvas{display:block}
+</style></head><body><canvas id="c" width="1080" height="1920"></canvas>
+<script type="module">
+import * as K from "./core.js";
+const V = new URLSearchParams(location.search).get("v") || "A";
+const TL = await (await fetch(`tl_${V}.json`)).json();
+const GEO = await (await fetch("geo8.json")).json();
+await Promise.all(["500 40px IT", "600 40px IT", "700 40px IT", "800 40px IT", "900 40px IT", "40px A"].map(f => document.fonts.load(f)));
+const logo = new Image(); logo.src = "logo.png"; await logo.decode();
+const cv = document.getElementById("c"); const x = cv.getContext("2d"); K.setCtx(x);
+window.VER = V;
+const ld = src => new Promise((r, j) => { const i = new Image(); i.onload = () => r(i); i.onerror = j; i.src = src; });
+const IMG = {}; for (const n of ["sonia","book","indira","hc","sanjay","jailed","void","procl"]) IMG[n] = await ld(`img/${n}.jpg`);
+IMG.seq = [];
+const KIT = (await import(`./kit${V}.js`)).default;
+const S = (await import(`./scenes.js`)).default; const SECS = S.sections(TL);
+S.init({ GEO, TL, SECS, KIT, IMG });
+window.TL = TL;
+window.renderFrame = (f) => {
+  const t = f / TL.fps; x.setTransform(1, 0, 0, 1, 0, 0); x.globalAlpha = 1;
+  x.fillStyle = K.COL.bg; x.fillRect(0, 0, K.W, K.H);
+  const sec = SECS.find(s => t >= s.a && t < s.b) || SECS[SECS.length - 1];
+  S.draw(t, sec);
+  if (!S.ownHead || !S.ownHead(sec)) K.headline(t, sec, TL, S.HEADS || {});
+  S.over && S.over(t, sec);
+  K.chrome(t, TL.duration, logo, sec.idx, (S.labels && S.labels[sec.n]) || sec.label || S.hookLabel, S.total || 10);
+  K.captions(t, TL.captions, S.accent || K.COL.g);
+  S.post && S.post(t, sec);
+};
+window.READY = true;
+</script></body></html>

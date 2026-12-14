@@ -7,3 +7,7 @@ Four versions per reel: A map explainer (feed), B sci-fi toon, C HD-2D, D midcen
 - `brand/brand.md`: the standing rules (voice, safe zone, SFX kit, music by mood, font pairs).
 
 Reels from this workflow are in `reels/` with the suffix `-v2` (for topics another workflow also covered) or their own slug.
+
+## Per-reel source (`reels/reelN/`)
+Each reel's own creative source: `web/scenes.js` (+ kit/core snapshot used for that reel), map data `geo*.json`, images, `build_tl.py` (captions/timeline), `audio/synthN.py` (music bed + house SFX cues), `audio/cuts.json` (voice trims), `post_captions.md`, and the final voice-over per version as `audio/voiceA–D.mp3`.
+Fonts are not included (Google Fonts, see brand.md); third-party reference videos are never stored here.
