@@ -1,0 +1,83 @@
+# Traders Station: standing brand rules
+- Logo: brand/logo.png (neon green T + candlesticks on black, tagline "Learn & Earn")
+- Handle: @traders_station____
+- Theme: dark/black background, neon green #39FF14-ish accents, red/green candles
+- Voice: Speko, provider google-tts, model gemini-3.8-flash-tts, energetic delivery
+- Every video: same length + line order as the reference, original script (Stakes > Big Question > Head Fake > Re-hook)
+- SFX + motion graphics + background music
+- Maps with country flags when countries are mentioned
+- NO borders, frames, safe-zone boxes or squares around the content
+- AI label ON, post as Trial Reel (only after user approves the final cut)
+
+## Added 12 Dec 2026 (user feedback)
+- SAFE ZONE (1080x1920): keep all text and graphics inside top 220 px / bottom 450 px / sides 35 px, i.e. x 35–1045, y 220–1470. Never draw the safe-zone guide itself.
+- Do NOT put "AI-generated voice" (or any AI text) on screen. AI disclosure = Instagram's AI label toggle only.
+- Voice pacing: natural speed, never speed up the voice. If it runs long, trim words (or let the video run longer) rather than speeding up.
+
+## Competitors (added 13 Dec 2026)
+- @dhruvbatra.ai (Dhruv Batra): main competitor. Use for competitor analysis: hooks, formats, posting cadence, top reels, and gaps Traders Station can own.
+
+## Reel workflow v2 (added 13 Dec 2026, applies from reel 5 onward)
+- 4 versions per reference, each with its own verbal + on-screen text hook AND its own look:
+  - A: Map explainer with a comic look (paper-sticker cutouts, halftone, ink outlines, camera moves over a dark map)
+  - B: Sci-fi toon (neon space, starfield, thick cartoon outlines, cyan/magenta glow, hologram cards)
+  - C: HD-2D (pixel-art city diorama, nearest-neighbour pixels, depth-of-field blur, bloom, light shafts)
+  - D: Midcentury toon main look (1950s flat shapes, atomic starbursts, boomerangs, limited teal/mustard/coral palette, paper grain) + Microgame accent (quick "do this!" prompts, countdown timer bar, bouncy instructions)
+- All four keep the Swiss-motion type grid (headline + word-by-word captions) and Traders Station chrome.
+- A1 hook A/B test: 3 versions go out as Trial Reels, 1 version goes on the main feed. User picks which.
+- A2 avoid restrictions: when the user uploads, they pinch-to-zoom out slightly and add a frame in the Instagram app before posting (done by the user in-app; the videos themselves stay border-free).
+- Use images from the reference reel, but NEVER include the reference creator's face or body: check every extracted frame and clip.
+- Scripting: Stakes > Big Question > Head Fake > Re-hook (loop after loop). Same length and line order as the reference.
+
+## House SFX setup (added 13 Dec 2026, applies to every video from reel 10 onward)
+Source: the user's reference reel https://www.instagram.com/reel/DgwzmMAuJ8y/ (a sound-design guide). Clean copies live in brand/sfx/ (load with brand/sfx/house_sfx.py; listen to brand/sfx/house_sfx_demo.wav).
+- Unexpected moments, shock reveals, big numbers: **Vine Boom** (vine_boom.wav)
+- Pop-ups (cards, tags, stickers, highlighted captions): **Click** or **Quick Whoosh** (click.wav / quick_whoosh.wav)
+- The hook (first beat): **Deep Whoosh** (deep_whoosh.wav)
+- Building hype before a reveal: **Riser** (riser.wav), ending exactly on the reveal
+- Transitions between scenes/beats: **Camera Shutter** (camera_shutter.wav)
+- Engagement (quiz answers, polls, check/cross marks): **Right** / **Wrong** (right.wav / wrong.wav)
+- Library sounds: vidIQ SFX library (boom-vine-01, click-mouse-release-01, whoosh-elastic-projectile-thwip-01, whoosh-med-low-01, ding-text-message-chime-01, fun-wrong-buzzer-01). Riser and camera shutter are synthesized in-house.
+- Background music stays separate: the procedural per-version bed, or a track the user sends for that reel.
+
+### SFX additions (added 13 Dec 2026 from reel https://www.instagram.com/reel/Dg22NDcPXTH/, a "7 sound effects viral editors use" guide). They join the house kit and apply wherever the moment comes up:
+| Moment | Sound | File |
+|---|---|---|
+| Zoom in / zoom out (map zoom, camera push, punch-in on a chart) | **Swish Whoosh** | swish_zoom.wav |
+| An element lands on screen | **Mouse Click** (same as the house click) | click.wav |
+| Text being typed on screen (typewriter captions, search bar, headline typing in) | **Keyboard Typing**, trimmed to the typing length | keyboard_typing.wav |
+| Clean transition | **Camera Shutter** (same as house) | camera_shutter.wav |
+| Building suspense | **Riser** (same as house), ending on the payoff | riser.wav |
+| Money, earnings, profit, price, ₹/$ amounts, P&L | **Cash Register** | cash_register.wav |
+| Revealing something (answer, chart, name, result) | **Magic Reveal** | magic_reveal.wav |
+Rules when two setups overlap: shocking or unexpected reveals and huge numbers keep **Vine Boom**; neutral or positive reveals use **Magic Reveal**. A big money number can take both, with the cash register first and the boom under it. Don't stack more than 2 SFX on one beat, and leave at least ~0.4 s between pop-up clicks.
+Sources: vidIQ library whoosh-air-swish-compact-01 and fun-cha-ching-01. Keyboard typing is synthesized in-house. Magic reveal is an in-house chime/shimmer over boom-dramatic-reveal-01.
+
+## Music-by-mood setup (added 13 Dec 2026, applies from reel 10 onward)
+Source: the user's reference reel https://www.instagram.com/reel/DdXP2FTOhfj/ (a "which songs for which video" guide). Short mood references live in brand/setup2/ref_*.mp3.
+| Video type | Songs |
+|---|---|
+| Informational (explainers, news breakdowns: most Traders Station reels) | New Computers – Girlfriends · Not Like Us – Kendrick Lamar · Blade Runner 2049 (soundtrack) |
+| Challenge (quiz / guess / test-yourself, e.g. version D) | Summer – Antonio Vivaldi · As Time Flies – Ty's Music · Feeling Blue – Caleb A. |
+| Motivational (trader mindset, discipline, comeback stories) | Flashing Lights – Kanye West · I Wanna Be Yours – Arctic Monkeys · Experience – Ludovico Einaudi |
+| Deep (serious / emotional: war, border, history, loss) | comet – Frank Saint · Ylang Ylang – FKJ · Dimensions – Arcade Fire |
+How to apply it:
+- These are commercial, copyrighted songs, so they are NOT baked into the file. Add the song in the Instagram app from its audio library when posting; that is the licensed route and avoids muting.
+- For every reel, deliver: (1) the full mix (voice + SFX + soft in-house bed) and (2) a "_nomusic" export (voice + house SFX only) for adding the recommended song in-app, at about 10–15% volume under the voice.
+- Each reel's post_captions.md names the mood and the recommended song for each version (A/B/C usually take the reel's own mood; D quiz takes Challenge).
+- If the user sends a specific track for a reel, that track wins (as in reel 9).
+
+## Font-pair setup (added 13 Dec 2026 from reel https://www.instagram.com/reel/DeVKbIFOOy0/, applies from reel 10 onward)
+The reel shows 4 "use this with this" pairs: a bold display face for the big word, plus a contrasting accent face (script or serif) in yellow. The originals are paid fonts, so we use the closest free (Google Fonts, OFL) matches. Files are in brand/fonts/kit/: copy them into web/fonts/ and include kit/fonts.css. The preview is brand/fonts/font_pairs_card.png.
+| Version | Pair in the reel | Our fonts (CSS family) | Use |
+|---|---|---|---|
+| A map explainer | Druk Wide + Helvetica | Archivo 900, stretch 125% (DRUK) + Inter 400/700 (HELV) | DRUK for headlines, numbers, map labels; HELV for captions |
+| B sci-fi toon | Modern + Constane | Unbounded 800 (MODERN) + Mrs Saint Delafield (CONSTANE) | MODERN for headlines and captions; CONSTANE for one accent word |
+| C HD-2D | Optitimes + Sloop | Cormorant Garamond 500 (OPTI) + Pinyon Script (SLOOP) | OPTI for headlines; SLOOP for the accent word; captions in OPTI 600 |
+| D midcentury quiz | Vanguard + Athelas | Barlow Condensed ExtraBold Italic (VANG) + Crimson Pro 400 (ATHE) | VANG for the question, options and score; ATHE for the setup line and captions |
+Rules:
+- The signature move is the lockup: the big display word, with the accent word overlapping its lower edge in yellow (#f5c518), offset to the right.
+- Use it for hooks, headline reveals and the end card. No more than one lockup per beat.
+- Script faces (CONSTANE, SLOOP) are only for 1–2 accent words. Never use them for captions, numbers or flag/map labels, which have to stay readable at a glance.
+- Captions keep the `*word*` yellow highlight in each version's caption font.
+- Swiss-motion behaviour (snap-in, grid alignment, tight tracking on display faces) stays. Only the faces change. Inter Tight + Anton are retired for new reels.
