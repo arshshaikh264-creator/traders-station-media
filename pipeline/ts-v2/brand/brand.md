@@ -63,7 +63,7 @@ Source: the user's reference reel https://www.instagram.com/reel/DdXP2FTOhfj/ (a
 | Deep (serious / emotional: war, border, history, loss) | comet – Frank Saint · Ylang Ylang – FKJ · Dimensions – Arcade Fire |
 How to apply it:
 - These are commercial, copyrighted songs, so they are NOT baked into the file. Add the song in the Instagram app from its audio library when posting; that is the licensed route and avoids muting.
-- For every reel, deliver: (1) the full mix (voice + SFX + soft in-house bed) and (2) a "_nomusic" export (voice + house SFX only) for adding the recommended song in-app, at about 10–15% volume under the voice.
+- For every reel, deliver ONLY the 4 full-mix videos (A, B, C, D: voice + SFX + soft in-house bed). No "_nomusic" exports (user request, 14 Dec 2026: "dont need 8 video"). The recommended song is optional: add it in-app and lower the original audio if needed.
 - Each reel's post_captions.md names the mood and the recommended song for each version (A/B/C usually take the reel's own mood; D quiz takes Challenge).
 - If the user sends a specific track for a reel, that track wins (as in reel 9).
 
