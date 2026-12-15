@@ -8,13 +8,20 @@ _Last updated: 15 Dec 2026._
 ## Who / what
 - Instagram account: **@traders_station____** ("Traders Station · Learn & Earn"), Hindi/Hinglish trading and personal-finance reels.
 - Workflow: the user sends a reference reel link, and Claude makes an **original** Traders Station version of it (own script, own visuals, facts checked).
-- **Never post to @arshad_76__.** Post nothing without the user's explicit approval of that exact post.
+- **Personal account (since 15 Dec 2026): @arshad_76__**, the user's own account for personal branding.
+  - Theme: **founder journey** (building Traders Station, trader community, creator life), **faceless, AI voice** (same Speko voice).
+  - Films for it show **@arshad_76__** on screen (avatar monogram "A"), not the Traders Station logo/handle.
+  - Keep the two apart: Traders Station explainers go on @traders_station____; personal-brand films go on @arshad_76__.
+  - (Old rule "never post to @arshad_76__" is lifted for personal-brand content only.)
+- Post nothing, on either account, without the user's explicit approval of that exact post.
 
 ## Standing rules (short version; brand.md wins if they differ)
 - **Versions:** only **A, B and C** per reel, since 15 Dec 2026 ("do not generate D").
   - A = map explainer → main feed.
   - B = sci-fi toon → Trial Reel.
   - C = HD-2D → Trial Reel.
+  - This A–C rule is for Traders Station reels. For @arshad_76__ the user names the looks per film
+    (reel 24: six looks A–F = comic-history, midcentury toon, sci-fi toon, rubber-hose, 80s cel anime, manga panels).
 - **Deliverables:** only the full-mix videos, no "_nomusic" copies. Plus a `post_captions.md` per reel.
 - **Length and order:** same length and line order as the reference. Never speed up the voice; cut words instead.
 - **Script:** Stakes → Big Question → Head Fake → Re-hook. Facts must be verified; flag anything unconfirmed.
@@ -56,10 +63,12 @@ _Last updated: 15 Dec 2026._
 | 21 | 1,024-number "Baltimore stockbroker" scam | A–C | evergreen |
 | 22 | 1 Jan 2027 bank rules (SMS ≤₹500, fraud comp ₹25k, no forced insurance) | A–C | post before 1 Jan |
 | 23 | FD vs tax and inflation | A–C | evergreen |
+| 24 | **@arshad_76__**: "trader community" call (share setups, like, feedback; comment IN / DM) | A–F | personal account; 24 s; source `pipeline/ts-v2/reels/reel24/` (new self-contained renderer `web/film.js`) |
 
 Each reel folder's `post_captions.md` has the captions, hashtags, fact base and mood song.
 
 ## Open items
-- **Nothing from reels 17–23 has been posted yet.** Posting needs the user's explicit OK per post.
+- **Nothing from reels 17–24 has been posted yet.** Posting needs the user's explicit OK per post.
+- Reel 24 is for @arshad_76__ (suggested: A on the feed, B–F as Trial Reels). Song per version is in its post_captions.md.
 - **Unanswered question to the user:** should git history be rewritten to purge removed news photos? That needs a force-push, so don't do it without a yes.
 - **"Zoomed trial versions" (`-v3-` folders):** these appeared in the repo from another session; they weren't made by the reel 17–23 session.

@@ -86,3 +86,9 @@ Rules:
 ## Versions change (added 15 Dec 2026, user: "from now on only generate A B AND C , do not generate D")
 - From reel 19 onward make ONLY 3 versions per reference: A (map explainer, feed), B (sci-fi toon, trial), C (HD-2D, trial). No D (midcentury toon / quiz) version.
 - Deliver only the 3 full-mix videos. post_captions.md has A, B, C only.
+
+## Personal account (added 15 Dec 2026, user: "I will start posting on my personal account for personal branding")
+- Account: @arshad_76__. Theme: founder journey (building Traders Station, the trader community, creator life). Faceless, AI voice (same Speko voice and settings as Traders Station).
+- On-screen chrome for these films: "A" monogram avatar + @arshad_76__ (no Traders Station logo or handle). Everything else from this file still applies (safe zone, no borders, no AI text on screen, AI label ON, house SFX, soft in-house bed, song by mood named in post_captions, Hinglish captions).
+- Looks: whatever the user names per film (reel 24 = six looks A–F). The A–C rule above is for Traders Station reels.
+- Same approval rule: nothing is posted without the user's OK on that exact post.

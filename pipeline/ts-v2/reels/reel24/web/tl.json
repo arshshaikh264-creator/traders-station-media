@@ -1,0 +1,115 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "duration": 24.0,
+ "sections": [
+  {
+   "a": 0.0,
+   "b": 2.4,
+   "title": "TRADER SUPPORT"
+  },
+  {
+   "a": 2.4,
+   "b": 5.3,
+   "title": "WHERE WE SHARE TRADE SETUPS"
+  },
+  {
+   "a": 5.3,
+   "b": 9.1,
+   "title": "LIKE, SHARE AND SUPPORT"
+  },
+  {
+   "a": 9.1,
+   "b": 11.5,
+   "title": "HELPING EACH OTHER GROW ❤️"
+  },
+  {
+   "a": 11.5,
+   "b": 14.6,
+   "title": "Genuine support"
+  },
+  {
+   "a": 14.6,
+   "b": 20.15,
+   "title": "Let's build a community together"
+  },
+  {
+   "a": 20.15,
+   "b": 24.0,
+   "title": "INTERESTED?|LET'S BUILD THIS TRADER COMMUNITY TOGETHER!"
+  }
+ ],
+ "captions": [
+  {
+   "s": 0.0,
+   "e": 1.1,
+   "t": "Kyun na hum *chhote traders*"
+  },
+  {
+   "s": 1.1,
+   "e": 2.4,
+   "t": "milkar ek *GROUP* create karte hain"
+  },
+  {
+   "s": 2.4,
+   "e": 4.2,
+   "t": "jahan hum apne *TRADE SETUPS* share karenge"
+  },
+  {
+   "s": 4.2,
+   "e": 6.5,
+   "t": "setups pe ek dusre ko *LIKE* karenge"
+  },
+  {
+   "s": 6.5,
+   "e": 8.2,
+   "t": "ek dusre ke setup pe *FEEDBACK* denge"
+  },
+  {
+   "s": 8.2,
+   "e": 9.1,
+   "t": "*COMMENT* karenge"
+  },
+  {
+   "s": 9.1,
+   "e": 11.5,
+   "t": "totally ek dusre ko *GROW* karne mein help karenge"
+  },
+  {
+   "s": 11.5,
+   "e": 13.2,
+   "t": "No *competition*, no *jealousy*"
+  },
+  {
+   "s": 13.2,
+   "e": 14.6,
+   "t": "just *genuine support*"
+  },
+  {
+   "s": 14.6,
+   "e": 16.7,
+   "t": "Saath mein milkar ek aisi *COMMUNITY* banate hain"
+  },
+  {
+   "s": 16.7,
+   "e": 18.85,
+   "t": "jo ek dusre ko *GROW* karne mein bahut help karegi"
+  },
+  {
+   "s": 18.85,
+   "e": 20.15,
+   "t": "Because *growing together*"
+  },
+  {
+   "s": 20.15,
+   "e": 21.65,
+   "t": "is better than *growing alone*"
+  },
+  {
+   "s": 21.65,
+   "e": 24.0,
+   "t": "DM ME OR COMMENT *'IN'* BELOW! ❤️👏"
+  }
+ ]
+}
