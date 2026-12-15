@@ -81,3 +81,7 @@ Rules:
 - Script faces (CONSTANE, SLOOP) are only for 1–2 accent words. Never use them for captions, numbers or flag/map labels, which have to stay readable at a glance.
 - Captions keep the `*word*` yellow highlight in each version's caption font.
 - Swiss-motion behaviour (snap-in, grid alignment, tight tracking on display faces) stays. Only the faces change. Inter Tight + Anton are retired for new reels.
+
+## Versions change (added 15 Dec 2026, user: "from now on only generate A B AND C , do not generate D")
+- From reel 19 onward make ONLY 3 versions per reference: A (map explainer, feed), B (sci-fi toon, trial), C (HD-2D, trial). No D (midcentury toon / quiz) version.
+- Deliver only the 3 full-mix videos. post_captions.md has A, B, C only.
