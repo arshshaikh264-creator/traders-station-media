@@ -92,3 +92,29 @@ Rules:
 - On-screen chrome for these films: "A" monogram avatar + @arshad_76__ (no Traders Station logo or handle). Everything else from this file still applies (safe zone, no borders, no AI text on screen, AI label ON, house SFX, soft in-house bed, song by mood named in post_captions, Hinglish captions).
 - Looks: whatever the user names per film (reel 24 = six looks A–F). The A–C rule above is for Traders Station reels.
 - Same approval rule: nothing is posted without the user's OK on that exact post.
+
+## Hook bank (added 15 Dec 2026 from the user's reference reel https://www.instagram.com/reel/DfH6n1lu1E4/, "7 most viral hooks")
+User: "Use these hooks for next videos." Applies to both accounts (@traders_station____ and @arshad_76__) from reel 25 onward.
+The 7 hook formulas (as spoken in the reference, Hinglish):
+1. **Secret:** "Main ye batana toh nahi chahta tha, par…"
+2. **Hard-won:** "Maine ye sab bahut dhakke kha ke seekha hai."
+3. **Not taught:** "Ye baat shayad aapko school mein nahi sikhayi gayi hogi, par…"
+4. **Time shortcut:** "Mujhe ye samajhne mein 10 saal lag gaye, par main aapko ye 1 minute mein samjha dunga."
+5. **Almost quit:** "Main bas haar maanne wala tha, par tabhi maine ye try kar liya."
+6. **Contrarian:** "Ye baat aapki seekhi hui har cheez ki bilkul ulti hai."
+7. **Effort:** "Aap believe nahi karoge ki isme kitni mehnat lagi hai."
+The reference's CTA: "Abhi comment karo aur link seedha aapke DM mein aa jayega" (comment a keyword, get the link by DM).
+
+How to use them:
+- Every new reel opens with one of these 7 formulas, adapted to the topic (the verbal hook AND the on-screen hook text). Each version (A/B/C…) gets a DIFFERENT formula, so the trial reels A/B-test the hooks.
+- Record in post_captions.md which formula number each version used, so hook performance can be compared later.
+- Keep every claim true: don't use #2, #4, #5 or #7 as personal-experience claims ("10 saal", "dhakke kha ke", "haar maanne wala tha") on @traders_station____ unless they're framed generally; on @arshad_76__ use them only if they're true for the user (ask if unsure). #1, #3 and #6 are safe for explainers.
+- Trading-ready examples:
+  1. "Main ye batana toh nahi chahta tha, par zyada tar traders stop-loss galat jagah lagate hain."
+  2. "Maine ye sab bahut loss kha ke seekha hai: position size kaise decide karte hain."
+  3. "Ye baat aapko school mein nahi sikhayi gayi: FD pe asli return kitna hota hai."
+  4. "Jo samajhne mein logon ko saalon lagte hain, wo main aapko 1 minute mein samjha dunga: option premium kaise girta hai."
+  5. "Main trading chhodne wala tha, par tabhi maine journal likhna shuru kiya."
+  6. "Ye baat aapki seekhi hui har cheez ki ulti hai: zyada trades = kam profit."
+  7. "Aap believe nahi karoge, is ek chart ke peeche kitni research hai."
+- Keyword CTA option for the end card: "Comment '<WORD>' karo, details DM mein bhej dunga" (only if the user will actually send something by DM).
