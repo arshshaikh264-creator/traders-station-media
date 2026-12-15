@@ -89,12 +89,14 @@ Rules:
 
 ## Personal account (added 15 Dec 2026, user: "I will start posting on my personal account for personal branding")
 - Account: @arshad_76__. Theme: founder journey (building Traders Station, the trader community, creator life). Faceless, AI voice (same Speko voice and settings as Traders Station).
-- On-screen chrome for these films: "A" monogram avatar + @arshad_76__ (no Traders Station logo or handle). Everything else from this file still applies (safe zone, no borders, no AI text on screen, AI label ON, house SFX, soft in-house bed, song by mood named in post_captions, Hinglish captions).
+- On-screen chrome for these films: "A" monogram avatar + @arshad_76__ (no Traders Station logo or handle). Production rules from this file still apply (safe zone, no borders, no AI text on screen, AI label ON, house SFX, soft in-house bed, song by mood named in post_captions, Hinglish captions).
+- Content rules ONLY for @arshad_76__: the "Hook bank" and "Share-first strategy" sections below. Traders Station reels keep their own workflow (Stakes > Big Question > Head Fake > Re-hook, versions A–C) and do not use them.
+- The two accounts are separate: rules the user gives for one account are not applied to the other unless the user says so.
 - Looks: whatever the user names per film (reel 24 = six looks A–F). The A–C rule above is for Traders Station reels.
 - Same approval rule: nothing is posted without the user's OK on that exact post.
 
 ## Hook bank (added 15 Dec 2026 from the user's reference reel https://www.instagram.com/reel/DfH6n1lu1E4/, "7 most viral hooks")
-User: "Use these hooks for next videos." Applies to both accounts (@traders_station____ and @arshad_76__) from reel 25 onward.
+User: "Use these hooks for next videos." **Applies ONLY to the personal account @arshad_76__.** Do NOT apply to @traders_station____ (user, 15 Dec 2026: "Dont apply anything to Traders Station account. This is different account").
 The 7 hook formulas (as spoken in the reference, Hinglish):
 1. **Secret:** "Main ye batana toh nahi chahta tha, par…"
 2. **Hard-won:** "Maine ye sab bahut dhakke kha ke seekha hai."
@@ -108,7 +110,7 @@ The reference's CTA: "Abhi comment karo aur link seedha aapke DM mein aa jayega"
 How to use them:
 - Every new reel opens with one of these 7 formulas, adapted to the topic (the verbal hook AND the on-screen hook text). Each version (A/B/C…) gets a DIFFERENT formula, so the trial reels A/B-test the hooks.
 - Record in post_captions.md which formula number each version used, so hook performance can be compared later.
-- Keep every claim true: don't use #2, #4, #5 or #7 as personal-experience claims ("10 saal", "dhakke kha ke", "haar maanne wala tha") on @traders_station____ unless they're framed generally; on @arshad_76__ use them only if they're true for the user (ask if unsure). #1, #3 and #6 are safe for explainers.
+- Keep every claim true: #2, #4, #5 and #7 are personal-experience claims ("10 saal", "dhakke kha ke", "haar maanne wala tha"); use them only if they're true for the user (ask if unsure). #1, #3 and #6 are always safe.
 - Trading-ready examples:
   1. "Main ye batana toh nahi chahta tha, par zyada tar traders stop-loss galat jagah lagate hain."
   2. "Maine ye sab bahut loss kha ke seekha hai: position size kaise decide karte hain."
@@ -120,7 +122,7 @@ How to use them:
 - Keyword CTA option for the end card: "Comment '<WORD>' karo, details DM mein bhej dunga" (only if the user will actually send something by DM).
 
 ## Share-first strategy (added 15 Dec 2026 from the user's reference reel https://www.instagram.com/reel/DfZlgCCB3Hw/)
-User: "Follow this strategy from next videos." Applies to both accounts from reel 25 onward.
+User: "Follow this strategy from next videos." **Applies ONLY to the personal account @arshad_76__.** Do NOT apply to @traders_station____.
 The idea (from the reel): don't make content for likes and comments. Make it so the viewer SENDS it to someone else, and the
 reason people send things is that it makes THEM look smart: "dekh, tujhe ye bhi nahi pata tha" (sending it as a friendly dig).
 Ask for every reel: "how does this make my viewer feel smart, so they forward it?" Shares are what take an account from 0 to 100 fast.
