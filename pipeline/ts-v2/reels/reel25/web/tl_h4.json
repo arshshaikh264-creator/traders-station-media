@@ -1,0 +1,199 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "duration": 33.8,
+ "sections": [
+  {
+   "a": 0.0,
+   "b": 6.300000000000001,
+   "title": "Saalon ka lesson, 1 line mein ⏱️"
+  },
+  {
+   "a": 6.300000000000001,
+   "b": 8.142167,
+   "title": "Trader group ban raha hai!"
+  },
+  {
+   "a": 8.142167,
+   "b": 12.142,
+   "title": "Pichli video ka promise"
+  },
+  {
+   "a": 12.142,
+   "b": 13.392,
+   "title": "Ab ye ho raha hai! 🎉"
+  },
+  {
+   "a": 13.392,
+   "b": 14.492,
+   "title": "Rules simple hain"
+  },
+  {
+   "a": 14.492,
+   "b": 15.792,
+   "title": "Sirf genuine traders ✅"
+  },
+  {
+   "a": 15.792,
+   "b": 17.992,
+   "title": "No randoms · No tips sellers"
+  },
+  {
+   "a": 17.992,
+   "b": 19.292,
+   "title": "Seats limited!"
+  },
+  {
+   "a": 19.292,
+   "b": 24.142,
+   "title": "Setups · Feedback · Grow"
+  },
+  {
+   "a": 24.142,
+   "b": 27.492,
+   "title": "Follow + comment 'IN'"
+  },
+  {
+   "a": 27.492,
+   "b": 28.992,
+   "title": "Link seedha DM mein! 📩"
+  },
+  {
+   "a": 28.992,
+   "b": 33.8,
+   "title": "Ye us dost ko bhejo 📤"
+  }
+ ],
+ "captions": [
+  {
+   "s": 0,
+   "e": 2.0,
+   "spoken": 1.92,
+   "t": "Mujhe ye samajhne mein *saalon* lag gaye,"
+  },
+  {
+   "s": 2.0,
+   "e": 4.1,
+   "spoken": 4.02,
+   "t": "par main aapko *ek line* mein samjha dunga:"
+  },
+  {
+   "s": 4.1,
+   "e": 5.6,
+   "spoken": 5.52,
+   "t": "*akele* trade mat karo."
+  },
+  {
+   "s": 5.6,
+   "e": 6.4,
+   "spoken": 6.32,
+   "t": "Isliye…"
+  },
+  {
+   "s": 6.4,
+   "e": 8.242,
+   "spoken": 8.162,
+   "t": "traders ka *GROUP* ban raha hai!"
+  },
+  {
+   "s": 8.242,
+   "e": 9.642,
+   "spoken": 9.562,
+   "t": "Pichli video mein maine bola tha,"
+  },
+  {
+   "s": 9.642,
+   "e": 12.142,
+   "spoken": 12.062,
+   "t": "chhote traders milkar ek *COMMUNITY* banayenge."
+  },
+  {
+   "s": 12.142,
+   "e": 13.442,
+   "spoken": 13.362,
+   "t": "Toh ab ye *ho raha hai!*"
+  },
+  {
+   "s": 13.442,
+   "e": 14.542,
+   "spoken": 14.462,
+   "t": "Is baar rules *simple* hain."
+  },
+  {
+   "s": 14.542,
+   "e": 15.842,
+   "spoken": 15.762,
+   "t": "Sirf *genuine* traders."
+  },
+  {
+   "s": 15.842,
+   "e": 16.842,
+   "spoken": 16.762,
+   "t": "No *random* accounts."
+  },
+  {
+   "s": 16.842,
+   "e": 18.042,
+   "spoken": 17.962000000000003,
+   "t": "No *tips* bechne wale."
+  },
+  {
+   "s": 18.042,
+   "e": 19.342,
+   "spoken": 19.262,
+   "t": "Aur seats *limited* hain."
+  },
+  {
+   "s": 19.342,
+   "e": 21.142,
+   "spoken": 21.062,
+   "t": "Yahan hum *setups* share karenge,"
+  },
+  {
+   "s": 21.142,
+   "e": 22.542,
+   "spoken": 22.462000000000003,
+   "t": "ek dusre ko *feedback* denge,"
+  },
+  {
+   "s": 22.542,
+   "e": 24.242,
+   "spoken": 24.162000000000003,
+   "t": "aur saath mein *grow* karenge."
+  },
+  {
+   "s": 24.242,
+   "e": 25.142,
+   "spoken": 25.062,
+   "t": "Join karna hai?"
+  },
+  {
+   "s": 25.142,
+   "e": 27.542,
+   "spoken": 27.462000000000003,
+   "t": "*Follow* karo, aur comment karo *IN*."
+  },
+  {
+   "s": 27.542,
+   "e": 29.042,
+   "spoken": 28.962000000000003,
+   "t": "Link seedha aapke *DM* mein."
+  },
+  {
+   "s": 29.042,
+   "e": 30.942,
+   "spoken": 30.862000000000002,
+   "t": "Aur ye video us *trader dost* ko bhejo,"
+  },
+  {
+   "s": 30.942,
+   "e": 33.8,
+   "spoken": 32.366833,
+   "t": "jo abhi bhi *akele* trade kar raha hai."
+  }
+ ],
+ "hook": 4,
+ "off": 3.842,
+ "hookLen": 7.942167
+}

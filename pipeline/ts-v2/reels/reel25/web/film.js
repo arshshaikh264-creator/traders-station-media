@@ -76,6 +76,7 @@ const POSE = {
   up: { R: [[.55, -.15], [.6, -.82]], L: [[.22, .55], [.3, 1.05]], fin: "Rup" },
   send: { R: [[.6, -.2], [1.05, -.7]], L: [[.22, .55], [.3, 1.05]] },
   sad: { R: [[.12, .6], [.16, 1.1]], L: [[.12, .6], [.16, 1.1]] },
+  type: { R: [[.42, .55], [.12, .62]], L: [[.42, .55], [.12, .62]] },
 };
 function poseAt(list, t) { // list: [[time, pose, face], ...] -> {from, to, k, face}
   let i = 0; while (i + 1 < list.length && t >= list[i + 1][0]) i++;
@@ -202,8 +203,47 @@ function chart(X, Y, w, h, p, lp) { const lo = 30, hi = 62, yv = v => Y + h - (v
 
 // ---------------- scenes ----------------
 const GY = 1205;
+function bulb(cx, cy, s, p) { pop(cx, cy, p, () => { x.save(); x.strokeStyle = "#F59E0B"; x.lineWidth = s * .09; x.lineCap = "round"; for (let i = 0; i < 8; i++) { const a = -Math.PI / 2 + (i - 3.5) * .38; x.beginPath(); x.moveTo(cx + Math.cos(a) * s * 1.25, cy + Math.sin(a) * s * 1.25); x.lineTo(cx + Math.cos(a) * s * 1.6, cy + Math.sin(a) * s * 1.6); x.stroke(); } x.restore();
+  shape(circ(cx, cy, s), "#FDE047", { lw: 4, sd: 5 }); shape(rr(cx - s * .45, cy + s * .82, s * .9, s * .5, s * .12), "#94A3B8", { lw: 4, sd: 0 }); }); }
+function chalk(lines, X, Y, w, h) { shape(rr(X - 16, Y - 16, w + 32, h + 32, 18), "#8B5A2B", { sd: 10 }); x.fillStyle = "#24533D"; x.fill(rr(X, Y, w, h, 8)); lines.forEach(([str, yy, a, col]) => T(str, X + w / 2, Y + yy, 50, col || "rgba(255,255,255,.92)", { f: "Inter", w: 700, al: "center", a })); }
+// hook bank #2-#7 opening scenes (t runs 0 .. g)
+const HOOK = {
+  2: (t) => { const akele = t >= 2.2, idea = t >= 3.0;
+    pop(540, 760, P(t, 0), () => { card(200, 630, 680, 260); T("MERA P&L 📉", 235, 685, 32, INK(), { f: "Inter", w: 700 }); for (let i = 0; i < 9; i++) { const q = P(t, .2 + i * .12, .2); if (q <= 0) continue; const y0 = 715 + i * 15, hh = 30 + (i % 3) * 8; x.fillStyle = "#DC2626"; x.fillRect(250 + i * 66, y0, 34, hh * eo(q)); x.fillRect(265 + i * 66, y0 - 10, 4, hh + 20); } });
+    if (akele && !idea) { x.save(); x.fillStyle = "rgba(10,10,20,.45)"; x.beginPath(); x.rect(0, 0, W, H); x.ellipse(540, 1010, 240, 330, 0, 0, Math.PI * 2, true); x.fill("evenodd"); x.restore(); }
+    if (idea) bulb(700, 930, 46, P(t, 3.0));
+    guy(540, GY, 100, poseAt([[0, "sad", "sad"], [3.0, "up", "smile"]], t), t); },
+  3: (t) => { const w2 = t >= 2.5;
+    pop(540, 780, P(t, 0), () => chalk([["TRADING =", 90, 1], [w2 ? "" : "SOLO GAME", 175, eo(P(t, .4, .5))], [w2 ? "TEAM GAME ✅" : "", 175, eo(P(t, 4.4, .5)), "#FDE68A"]], 230, 640, 620, 240));
+    if (w2) { x.save(); x.strokeStyle = "rgba(255,255,255,.9)"; x.lineWidth = 8; x.lineCap = "round"; const k = eo(P(t, 2.5, .4)); if (t < 4.4) { x.beginPath(); x.moveTo(370, 800); x.lineTo(370 + 340 * k, 800); x.stroke(); T("SOLO GAME", 540, 815, 50, "rgba(255,255,255,.5)", { f: "Inter", w: 700, al: "center" }); } x.restore(); }
+    guy(540, GY, 100, poseAt([[0, "shrug", "smile"], [2.5, "point", "wink"], [4.4, "up", "grin"]], t), t); },
+  4: (t) => { const PG = ["Loss 📉", "Seekha 📚", "Phir loss 📉", "Phir seekha 📚"];
+    if (t < 2.0) pop(540, 790, P(t, 0), () => { card(330, 640, 420, 300, { head: "SAAL…", hsz: 40, headCol: "#EF4444" }); const k = Math.floor(t * 2.4) % 4; T(PG[k], 540, 840, 56, INK(), { f: "Inter", w: 700, al: "center" });
+      const fl = (t * 2.4) % 1; if (fl < .5) { x.save(); x.globalAlpha = 1 - fl * 2; x.fillStyle = "#fff"; x.fill(rr(330, 714 + 220 * fl * 2, 420, 220 * (1 - fl * 2), 20)); x.restore(); } });
+    else if (t < 4.1) pop(540, 780, P(t, 2.0), () => { shape(circ(540, 790, 135), "#fff", { sd: 10 }); shape(rr(510, 625, 60, 34, 10), "#94A3B8"); x.strokeStyle = "#EF4444"; x.lineWidth = 14; x.lineCap = "round"; x.beginPath(); x.arc(540, 790, 105, -Math.PI / 2, -Math.PI / 2 + Math.PI * 2 * eo(P(t, 2.1, 1.6))); x.stroke(); T("1 LINE", 540, 808, 52, INK(), { f: "Luckiest", al: "center" }); });
+    else stamp("AKELE TRADE MAT KARO", 540, 780, 60, P(t, 4.1, .25), -.08);
+    guy(540, GY, 100, poseAt([[0, "shrug", "sad"], [2.0, "up", "wink"], [4.1, "point", "grin"]], t), t); },
+  5: (t) => { const idea = t >= 1.8;
+    if (!idea) { const st = { from: "sad", pose: "sad", k: 1, face: "sad" }; const hx = 540 + .62 * 100, hy = GY - .4 * 100; x.save(); x.strokeStyle = "#8B5A2B"; x.lineWidth = 10; x.beginPath(); x.moveTo(hx, hy + 30); x.lineTo(hx, hy - 190); x.stroke();
+      const wv = Math.sin(t * 6) * 8; const f = new Path2D(); f.moveTo(hx, hy - 190); f.quadraticCurveTo(hx + 60, hy - 200 + wv, hx + 130, hy - 185); f.lineTo(hx + 130, hy - 105); f.quadraticCurveTo(hx + 60, hy - 120 + wv, hx, hy - 110); f.closePath(); shape(f, "#fff", { lw: 4, sd: 4 }); x.restore();
+      T("I GIVE UP 🏳️", 540, 720, 60, V === "A" ? "#6B7280" : "#fff", { f: "Luckiest", al: "center", a: eo(P(t, .2, .4)), stroke: V === "A" ? null : INK(), sw: 10 }); guy(540, GY, 100, st, t); return; }
+    bulb(540, 720, 62, P(t, 1.8)); if (t >= 3.4) bubble("Akele kyun ladna? 🤔", 610, 860, 36, P(t, 3.4), { fill: "#FFF7AE" });
+    guy(540, GY, 100, poseAt([[1.8, "up", "shock"], [3.4, "point", "smile"]], t), t); },
+  6: (t) => { const fp = P(t, 4.6, .4), back2 = fp >= .5, sx = Math.abs(Math.cos(Math.PI * fp));
+    x.save(); x.translate(540, 0); x.scale(Math.max(.02, sx), 1); x.translate(-540, 0);
+    pop(540, 780, P(t, 0), () => { if (!back2) { card(240, 630, 600, 300, { head: "SABNE SIKHAYA", hsz: 34, headCol: V === "A" ? "#FEE2E2" : "#EF4444" }); T("COMPETITION 🥊", 540, 800, 58, INK(), { f: "Luckiest", al: "center" }); mini(420, 865, 34, 0); mini(660, 865, 34, 2); T("⚡", 520, 880, 44, INK()); }
+      else { card(240, 630, 600, 300, { head: "ASLI GAME", hsz: 34, headCol: V === "A" ? "#DCFCE7" : "#16A34A" }); T("COMMUNITY 🤝", 540, 800, 58, INK(), { f: "Luckiest", al: "center" }); for (let i = 0; i < 4; i++) mini(390 + i * 100, 870, 34, i); } });
+    x.restore(); if (!back2) bigX(540, 780, 120, P(t, 3.4, .35)); else badge(800, 660, 34, true, P(t, 5.0));
+    guy(540, GY, 92, poseAt([[0, "shrug", "smile"], [2.2, "shrug", "shock"], [3.4, "cool", "cool"], [5.0, "cheer", "grin"]], t), t); },
+  7: (t) => { const fin = t >= 3.8; const items = ["📋 Rules", "📊 Setup format", "🤝 Trader group"];
+    pop(540, 760, P(t, 0), () => { card(290, 630, 500, 260, { head: "TO-DO", hsz: 38, headCol: V === "A" ? "#FEF3C7" : "#F59E0B" }); items.forEach((it, i) => { const q = P(t, .4 + i * .7, .3); if (q <= 0) return; T(it, 330, 760 + i * 52, 36, INK(), { f: "Inter", w: 700, a: eo(q) }); badge(745, 748 + i * 52, 18, true, P(t, .7 + i * .7)); }); });
+    if (fin) confetti(t, 3.85, 540, 900, 40, 500);
+    guy(540, GY, 92, fin ? poseAt([[3.8, "cheer", "grin"]], t) : poseAt([[0, "type", "sad"]], t), t);
+    if (!fin) { for (let i = 0; i < 2; i++) { const k = (t * 1.6 + i * .5) % 1; x.save(); x.globalAlpha = 1 - k; x.fillStyle = "#7CC4F5"; x.beginPath(); x.ellipse(600 + i * 40, 945 + k * 60, 9, 14, 0, 0, 7); x.fill(); x.restore(); }
+      shape(rr(360, 1135, 360, 30, 10), "#8B5A2B", { sd: 6 }); shape(poly([[455, 1135], [625, 1135], [605, 1068], [475, 1068]]), "#CBD5E1", { lw: 4, sd: 0 }); T("A", 540, 1116, 34, INK(), { f: "Luckiest", al: "center" }); } },
+};
 const SC = [
-  (t) => { // 0 hook: "Main ye abhi batana nahi chahta tha, par…"
+  (t) => { if (TL.hook > 1) return HOOK[TL.hook](t); // 0 hook: "Main ye abhi batana nahi chahta tha, par…"
     const st = poseAt([[0, "shh", "shh"], [1.45, "shrug", "grin"]], t);
     if (V === "B") { for (const sd of [-1, 1]) { const on = Math.floor(t * 6) % 2 === (sd > 0 ? 1 : 0); pop(540 + sd * 400, 700, P(t, .1), () => { shape(rr(540 + sd * 400 - 42, 690, 84, 50, 10), "#334155"); shape(ell(540 + sd * 400, 690, 40, 46), on ? (sd > 0 ? "#EF4444" : "#3B82F6") : "#94A3B8"); }); }
       pop(540, 790, P(t, .05, .4), () => { shape(burstP(540, 790, 210, 165, 14, t * .4), "#FFD60A", { sd: 10 }); const big = t >= 1.45; T(big ? "BADI" : "SHHH…", 540, big ? 780 : 812, big ? 92 : 84, "#E11D2E", { f: "Luckiest", al: "center", stroke: "#fff", sw: 10 }); if (big) T("KHABAR!", 540, 868, 80, "#E11D2E", { f: "Luckiest", al: "center", stroke: "#fff", sw: 10 }); }, Math.sin(t * 3) * .04);

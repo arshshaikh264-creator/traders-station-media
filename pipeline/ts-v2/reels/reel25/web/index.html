@@ -6,7 +6,7 @@ const FONTS = { Bangers: "Bangers", SpecialElite: "SpecialElite", Oswald: "Oswal
   MrsSaint: "MrsSaint", Luckiest: "Luckiest", Russo: "Russo", Yellowtail: "Yellowtail", DelaGothic: "DelaGothic", Inter: "Inter" };
 for (const [fam, file] of Object.entries(FONTS)) { const ff = new FontFace(fam, `url(fonts/${file}.woff2)`); await ff.load(); document.fonts.add(ff); }
 await document.fonts.load("40px 'Noto Color Emoji'", "❤️👏🔥");
-const TL = await (await fetch("tl.json")).json();
+const TL = await (await fetch(new URLSearchParams(location.search).get("tl") || "tl.json")).json();
 const F = await import("./film.js");
 const cv = document.getElementById("c"); const x = cv.getContext("2d");
 F.init(x, V, TL);

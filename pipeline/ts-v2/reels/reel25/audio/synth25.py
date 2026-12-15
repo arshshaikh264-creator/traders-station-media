@@ -1,7 +1,7 @@
 # Reel 25: procedural music bed (one per look) + house SFX cues, synthesized in-house (no third-party audio).
-# usage: python3 synth25.py V   (run from the reel folder) -> audio/music_V.wav, audio/sfx_V.wav
+# usage: python3 synth25.py V [web/tl_hN.json OUTNAME]   (run from the reel folder) -> audio/music_V.wav, audio/sfx_V.wav
 import numpy as np, json, wave, sys
-V = sys.argv[1]; TL = json.load(open('web/tl.json')); SR = 48000; DUR = TL['duration']; N = int(SR * DUR); rng = np.random.default_rng(25)
+V = sys.argv[1]; TLF = sys.argv[2] if len(sys.argv) > 2 else 'web/tl.json'; TL = json.load(open(TLF)); OUT = sys.argv[3] if len(sys.argv) > 3 else V; HOOK = TL.get('hook', 1); OFF = TL.get('off', 0.); SR = 48000; DUR = TL['duration']; N = int(SR * DUR); rng = np.random.default_rng(25)
 def write(p, a):
     a = np.clip(a, -1, 1); st = np.stack([a, a], 1)
     with wave.open(p, 'wb') as w: w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes((st * 32767).astype('<i2').tobytes())
@@ -78,28 +78,35 @@ for b in range(int(DUR / beat) + 1):
         for k in range(2): add(mus, lead(ch[[0, 2, 1, 2][(b * 2 + k) % 4]] * (1 if LOOK != 'C' else 2)), t0 + k * beat / 2, 1)
         if b % 4 == 0: add(mus, pad(ch, 4 * beat), t0, 1.2)
 fo = np.ones(N); a = int((DUR - 2.2) * SR); fo[a:] = np.linspace(1, 0, N - a) ** 1.5; mus *= fo; fi = int(.25 * SR); mus[:fi] *= np.linspace(0, 1, fi)
-write(f'audio/music_{V}.wav', norm(mus))
+write(f'audio/music_{OUT}.wav', norm(mus))
 
 # ---------- SFX cues (times follow the voice and the scene choreography) ----------
 sfx = np.zeros(N); S = lambda n, t, g=1.: add(sfx, HS[n], t, g)
 def riser_to(t_end, d=1.2, g=.6): s = HS['riser'][-int(d * SR):]; add(sfx, s, t_end - len(s) / SR, g)
 S('deep_whoosh', 0, .9); S('pop', .3, .5)
 for a in [s['a'] for s in TL['sections'][1:]]: S('quick_whoosh' if V == 'A' else 'swish_zoom', a - .05, .5)
-riser_to(1.45, 1.0, .45); S('vine_boom', 1.45, .6)                                                    # "par..." -> reveal
-for i in range(9): S('pop', 2.65 + i * .08, .35)                                                       # seats pop in
-S('magic_reveal', 3.0, .45)
-S('pop', 4.35, .6); S('pop', 4.7, .5); S('pop', 5.8, .45); S('pop', 5.95, .45); S('pop', 6.1, .45); S('magic_reveal', 7.25, .5)   # reel card, community
-S('magic_reveal', 8.3, .7); S('right', 8.4, .4)                                                       # ho raha hai!
-S('deep_whoosh', 9.5, .5); S('keyboard_typing', 9.95, .4)                                              # rules board drops
-for i in range(3): S('right', 10.95 + i * .18, .4)                                                    # genuine traders ticks
-S('wrong', 12.25, .5); S('wrong', 13.3, .5)                                                           # no randoms / no tips
-S('vine_boom', 14.55, .6); S('camera_shutter', 14.55, .6)                                             # LIMITED stamp
-S('swish_zoom', 15.5, .4); S('click', 16.2, .4); S('click', 16.45, .4); S('click', 16.7, .4)           # chart + lines
-S('pop', 17.35, .55); S('pop', 17.75, .55)                                                             # feedback bubbles
-riser_to(18.7, 1.2, .5); S('magic_reveal', 18.7, .6)                                                   # grow
-S('click', 21.5, .8); S('right', 21.55, .45)                                                           # follow
-S('keyboard_typing', 22.85, .6); S('click', 23.4, .7); S('pop', 23.45, .5)                             # IN + send
-S('pop', 23.9, .6); S('right', 24.15, .4)                                                              # DM link + badge
-S('quick_whoosh', 25.7, .7); S('pop', 26.7, .6); S('magic_reveal', 26.75, .55)                         # paper plane to the friend
-S('pop', 28.35, .7); S('pop', 28.6, .6)                                                                # end card
-write(f'audio/sfx_{V}.wav', norm(sfx)); print(V, 'ok')
+G = TL['sections'][1]['a']
+if HOOK == 1: riser_to(1.45, 1.0, .45); S('vine_boom', 1.45, .6)                                       # "par..." -> reveal
+elif HOOK == 2: [S('click', .3 + i * .12, .3) for i in range(9)]; S('wrong', 1.4, .45); S('deep_whoosh', 2.2, .6); S('magic_reveal', 3.0, .55)
+elif HOOK == 3: S('keyboard_typing', .4, .4); S('quick_whoosh', 2.5, .5); S('wrong', 2.6, .4); S('keyboard_typing', 4.4, .4); S('right', 4.9, .45)
+elif HOOK == 4: [S('click', i / 2.4, .35) for i in range(5)]; S('pop', 2.0, .6); S('riser', 2.3, .25); S('vine_boom', 4.1, .6); S('camera_shutter', 4.1, .5)
+elif HOOK == 5: S('wrong', .3, .35); S('magic_reveal', 1.8, .6); S('pop', 3.4, .6)
+elif HOOK == 6: S('vine_boom', 2.2, .45); S('wrong', 3.4, .55); S('swish_zoom', 4.6, .6); S('right', 5.0, .5); S('magic_reveal', 5.0, .5)
+elif HOOK == 7: S('keyboard_typing', .2, .45); S('keyboard_typing', 1.0, .45); [S('right', .7 + i * .7, .4) for i in range(3)]; riser_to(3.8, 1.0, .45); S('magic_reveal', 3.8, .6)
+for i in range(9): S('pop', G + .35 + i * .08, .35)                                                   # seats pop in
+S('magic_reveal', G + .6, .45)
+S('pop', 4.35 + OFF, .6); S('pop', 4.7 + OFF, .5); S('pop', 5.8 + OFF, .45); S('pop', 5.95 + OFF, .45); S('pop', 6.1 + OFF, .45); S('magic_reveal', 7.25 + OFF, .5)   # reel card, community
+S('magic_reveal', 8.3 + OFF, .7); S('right', 8.4 + OFF, .4)                                                       # ho raha hai!
+S('deep_whoosh', 9.5 + OFF, .5); S('keyboard_typing', 9.95 + OFF, .4)                                              # rules board drops
+for i in range(3): S('right', 10.95 + OFF + i * .18, .4)                                                    # genuine traders ticks
+S('wrong', 12.25 + OFF, .5); S('wrong', 13.3 + OFF, .5)                                                           # no randoms / no tips
+S('vine_boom', 14.55 + OFF, .6); S('camera_shutter', 14.55 + OFF, .6)                                             # LIMITED stamp
+S('swish_zoom', 15.5 + OFF, .4); S('click', 16.2 + OFF, .4); S('click', 16.45 + OFF, .4); S('click', 16.7 + OFF, .4)           # chart + lines
+S('pop', 17.35 + OFF, .55); S('pop', 17.75 + OFF, .55)                                                             # feedback bubbles
+riser_to(18.7 + OFF, 1.2, .5); S('magic_reveal', 18.7 + OFF, .6)                                                   # grow
+S('click', 21.5 + OFF, .8); S('right', 21.55 + OFF, .45)                                                           # follow
+S('keyboard_typing', 22.85 + OFF, .6); S('click', 23.4 + OFF, .7); S('pop', 23.45 + OFF, .5)                             # IN + send
+S('pop', 23.9 + OFF, .6); S('right', 24.15 + OFF, .4)                                                              # DM link + badge
+S('quick_whoosh', 25.7 + OFF, .7); S('pop', 26.7 + OFF, .6); S('magic_reveal', 26.75 + OFF, .55)                         # paper plane to the friend
+S('pop', 28.35 + OFF, .7); S('pop', 28.6 + OFF, .6)                                                                # end card
+write(f'audio/sfx_{OUT}.wav', norm(sfx)); print(OUT, 'ok')

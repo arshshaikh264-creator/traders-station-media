@@ -67,7 +67,7 @@ _Last updated: 15 Dec 2026._
 | 22 | 1 Jan 2027 bank rules (SMS ≤₹500, fraud comp ₹25k, no forced insurance) | A–C | post before 1 Jan |
 | 23 | FD vs tax and inflation | A–C | evergreen |
 | 24 | **@arshad_76__**: "trader community" call (share setups, like, feedback; comment IN / DM) | A–F | personal account; 24 s; source `pipeline/ts-v2/reels/reel24/` (new self-contained renderer `web/film.js`) |
-| 25 | **@arshad_76__**: "trader group ban raha hai" follow-up (rules: genuine traders, no randoms, no tips sellers, seats limited; follow + comment IN, link in DM; send to a trader dost) | A–B | personal; 30 s; hook bank #1 + share-first; looks from refs Dg4I6ksuBSE (doodle on grid paper) and an uploaded clip (cartoon mascot on sunbursts); source `pipeline/ts-v2/reels/reel25/`; NOT posted yet |
+| 25 | **@arshad_76__**: "trader group ban raha hai" follow-up (rules: genuine traders, no randoms, no tips sellers, seats limited; follow + comment IN, link in DM; send to a trader dost) | A–B | personal; 30 s; hook bank #1 + share-first; looks from refs Dg4I6ksuBSE (doodle on grid paper) and an uploaded clip (cartoon mascot on sunbursts); source `pipeline/ts-v2/reels/reel25/`; plus one version per hook bank formula #2–#7 (`reels/2026-12-15-group-open-hook{n}/`, looks alternate B/A); NOT posted yet |
 
 Each reel folder's `post_captions.md` has the captions, hashtags, fact base and mood song.
 
