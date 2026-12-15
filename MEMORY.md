@@ -16,6 +16,9 @@ _Last updated: 15 Dec 2026._
   - **The accounts are separate.** Rules the user gives for @arshad_76__ are NOT applied to Traders Station (user, 15 Dec 2026: "Dont apply anything to Traders Station account. This is different account").
   - @arshad_76__-only content rules (details in brand.md): **Hook bank** (7 hook formulas from reel DfH6n1lu1E4; a different one per version, logged in post_captions.md; personal claims only if true)
     and **Share-first strategy** (from reel DfZlgCCB3Hw: one send-worthy insight that makes the viewer feel smart, a screenshot-able share moment, a share CTA "ye us dost ko bhejo jo…"; rank trial reels by shares first).
+  - **Six-pack per topic (from 15 Dec 2026, @arshad_76__ only):** every new topic = 6 versions, each with a DIFFERENT hook (6 of the 7 hook-bank formulas)
+    AND a DIFFERENT style (A comic-history, B midcentury-toon, C sci-fi-toon, D rubber-hose, E cel-anime-80s, F manga-panels), each with its own clearly
+    audible in-house background music bed (≈0.32 in the mix). Details: brand.md → "Six-pack per topic".
 - Post nothing, on either account, without the user's explicit approval of that exact post.
 
 ## Standing rules (short version; brand.md wins if they differ)

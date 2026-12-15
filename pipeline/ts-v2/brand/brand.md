@@ -140,3 +140,13 @@ How to apply it to every reel:
 5. **Hooks:** combine with the hook bank. Formulas #3 (not taught in school) and #6 (opposite of what you learned) fit share-first best.
 6. **Measure shares:** when reviewing trial reels, rank versions by shares (and sends per reach) first, then saves, then views; likes/comments last.
 7. post_captions.md for every reel states the send-worthy insight, the share moment (timestamp), and the share CTA used.
+
+## Six-pack per topic (added 15 Dec 2026, user: "From now on, Topic 1: 6 different hooks use 6 different style that I shared u, with also background music")
+**Applies ONLY to the personal account @arshad_76__.** Traders Station keeps its own A–C workflow.
+- Every new topic = **6 versions**. Each version has a **different hook** (6 of the 7 hook-bank formulas, picked to fit the topic) AND a **different style**:
+  A comic-history · B midcentury-toon · C sci-fi-toon · D rubber-hose · E cel-anime-80s · F manga-panels (the six looks of reel 24; renderer `pipeline/ts-v2/reels/reel24/web/film.js`).
+- Same body script, share moment and CTA across the six; only the hook (voice + opening scene + caption first line) and the look change.
+- **Background music in every version, clearly audible**: an in-house bed per look (its own tempo and instruments), ducked under the voice but not buried
+  (bed at about 0.32 in the mix, up from 0.20). Copyrighted mood songs are still only added in the Instagram app, never baked in or pushed.
+- Log in post_captions.md which hook went with which style; rank the six trials by shares first.
+- Personal-claim hooks (#2, #4, #5, #7) only if true for the user (ask if unsure).
