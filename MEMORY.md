@@ -33,6 +33,8 @@ _Last updated: 15 Dec 2026._
   - No "AI" text on screen. Use Instagram's AI-label toggle instead (always ON).
   - Show a map with flags whenever a country is mentioned.
 - **Hooks (from 15 Dec 2026):** open every new reel with one of the 7 hook formulas in brand.md → "Hook bank" (from reel DfH6n1lu1E4); a different formula per version, logged in post_captions.md. Keep claims true for the account.
+- **Share-first (from 15 Dec 2026):** build every reel to be SENT, not liked: one send-worthy insight that makes the viewer feel smart,
+  one screenshot-able "share moment", and a share CTA ("ye us dost ko bhejo jo…"). Rank trial reels by shares first. Details: brand.md → "Share-first strategy" (from reel DfZlgCCB3Hw).
 - **Every reel gets:** house SFX kit, motion graphics, and a soft in-house background music bed (−14 LUFS).
 - **Mood songs:** Informational / Challenge / Motivational / Deep. The table is in brand.md (from reels DdXP2FTOhfj and DdcQ6xhOOQ5).
   - These are copyrighted, so they are never baked into the file and never pushed to this public repo.

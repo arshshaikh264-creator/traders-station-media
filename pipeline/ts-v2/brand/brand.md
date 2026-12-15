@@ -118,3 +118,23 @@ How to use them:
   6. "Ye baat aapki seekhi hui har cheez ki ulti hai: zyada trades = kam profit."
   7. "Aap believe nahi karoge, is ek chart ke peeche kitni research hai."
 - Keyword CTA option for the end card: "Comment '<WORD>' karo, details DM mein bhej dunga" (only if the user will actually send something by DM).
+
+## Share-first strategy (added 15 Dec 2026 from the user's reference reel https://www.instagram.com/reel/DfZlgCCB3Hw/)
+User: "Follow this strategy from next videos." Applies to both accounts from reel 25 onward.
+The idea (from the reel): don't make content for likes and comments. Make it so the viewer SENDS it to someone else, and the
+reason people send things is that it makes THEM look smart: "dekh, tujhe ye bhi nahi pata tha" (sending it as a friendly dig).
+Ask for every reel: "how does this make my viewer feel smart, so they forward it?" Shares are what take an account from 0 to 100 fast.
+
+How to apply it to every reel:
+1. **Pick a "send-worthy" insight:** one specific, surprising, checkable fact or rule most people get wrong
+   (e.g. "FD ka asli return 4.9% hai, 7% nahi", "SL ko average karna = account khatam"). Not a vague motivational line.
+2. **Make the viewer the smart one:** the viewer learns it in seconds and can now correct a friend. Talk about "zyada tar log / tumhara dost" getting it wrong,
+   never about the viewer being dumb. (Friendly teasing only; never shame a group, a person or a real creator.)
+3. **One "share moment" on screen:** a single frame that works alone as a screenshot/forward (the number, the rule, the before/after),
+   with a House SFX reveal (magic_reveal or vine_boom).
+4. **Share CTA instead of "like/comment":** the end card and the caption ask for a send, e.g.
+   "Ye us dost ko bhejo jo abhi bhi ___ karta hai" / "Us trader ko tag karo jo SL nahi lagata" / "Send this to your trading buddy 📤".
+   A comment-keyword CTA (from the hook bank) is still fine for community/lead posts like reel 24.
+5. **Hooks:** combine with the hook bank. Formulas #3 (not taught in school) and #6 (opposite of what you learned) fit share-first best.
+6. **Measure shares:** when reviewing trial reels, rank versions by shares (and sends per reach) first, then saves, then views; likes/comments last.
+7. post_captions.md for every reel states the send-worthy insight, the share moment (timestamp), and the share CTA used.
