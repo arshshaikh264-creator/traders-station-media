@@ -68,7 +68,11 @@ _Last updated: 15 Dec 2026._
 Each reel folder's `post_captions.md` has the captions, hashtags, fact base and mood song.
 
 ## Open items
-- **Nothing from reels 17–24 has been posted yet.** Posting needs the user's explicit OK per post.
-- Reel 24 is for @arshad_76__ (suggested: A on the feed, B–F as Trial Reels). Song per version is in its post_captions.md.
+- **Nothing from reels 17–23 has been posted yet.** Posting needs the user's explicit OK per post.
+- **Reel 24 POSTED 15 Dec 2026 on @arshad_76__**, all six as Trial Reels (manual graduation, AI label ON, slight zoom-out baked in, 0.94–0.95 with blurred edges), via vidIQ:
+  A https://www.instagram.com/reel/Dg-btbOv4wd/ · B https://www.instagram.com/reel/Dg-bzeoh1fY/ · C https://www.instagram.com/reel/Dg-bzFeTtSV/ ·
+  D https://www.instagram.com/reel/Dg-b5klzWGf/ · E https://www.instagram.com/reel/Dg-b0CcBilD/ · F https://www.instagram.com/reel/Dg-b0tuCW6Y/
+  No song added (in-house bed only). Next: compare trial stats, share the winner to followers in the app, reply to "IN" comments/DMs.
+- Posting route: vidIQ `vidiq_instagram_publish_reel` (account id 29437730042558335 = @arshad_76__). If it fails with "access expired" (Meta code 190), reconnect with `vidiq_social_account_connect` and retry.
 - **Unanswered question to the user:** should git history be rewritten to purge removed news photos? That needs a force-push, so don't do it without a yes.
 - **"Zoomed trial versions" (`-v3-` folders):** these appeared in the repo from another session; they weren't made by the reel 17–23 session.
