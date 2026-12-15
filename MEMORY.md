@@ -67,7 +67,7 @@ _Last updated: 15 Dec 2026._
 | 22 | 1 Jan 2027 bank rules (SMS ≤₹500, fraud comp ₹25k, no forced insurance) | A–C | post before 1 Jan |
 | 23 | FD vs tax and inflation | A–C | evergreen |
 | 24 | **@arshad_76__**: "trader community" call (share setups, like, feedback; comment IN / DM) | A–F | personal account; 24 s; source `pipeline/ts-v2/reels/reel24/` (new self-contained renderer `web/film.js`) |
-| 25 | **@arshad_76__**: "trader group ban raha hai" follow-up (rules: genuine traders, no randoms, no tips sellers, seats limited; follow + comment IN, link in DM; send to a trader dost) | A–B | personal; 30 s; hook bank #1 + share-first; looks from refs Dg4I6ksuBSE (doodle on grid paper) and an uploaded clip (cartoon mascot on sunbursts); source `pipeline/ts-v2/reels/reel25/`; plus one version per hook bank formula #2–#7 (`reels/2026-12-15-group-open-hook{n}/`, looks alternate B/A); NOT posted yet |
+| 25 | **@arshad_76__**: "trader group ban raha hai" follow-up (rules: genuine traders, no randoms, no tips sellers, seats limited; follow + comment IN, link in DM; send to a trader dost) | A–B | personal; 30 s; hook bank #1 + share-first; looks from refs Dg4I6ksuBSE (doodle on grid paper) and an uploaded clip (cartoon mascot on sunbursts); source `pipeline/ts-v2/reels/reel25/`; plus one version per hook bank formula #2–#7 (`reels/2026-12-15-group-open-hook{n}/`, looks alternate B/A); all 8 POSTED |
 
 Each reel folder's `post_captions.md` has the captions, hashtags, fact base and mood song.
 
@@ -77,6 +77,11 @@ Each reel folder's `post_captions.md` has the captions, hashtags, fact base and 
   A https://www.instagram.com/reel/Dg-btbOv4wd/ · B https://www.instagram.com/reel/Dg-bzeoh1fY/ · C https://www.instagram.com/reel/Dg-bzFeTtSV/ ·
   D https://www.instagram.com/reel/Dg-b5klzWGf/ · E https://www.instagram.com/reel/Dg-b0CcBilD/ · F https://www.instagram.com/reel/Dg-b0tuCW6Y/
   No song added (in-house bed only). Next: compare trial stats, share the winner to followers in the app, reply to "IN" comments/DMs.
+- **Reel 25 POSTED 15 Dec 2026 on @arshad_76__**, all 8 as Trial Reels (manual graduation, AI label ON, slight zoom-out baked in), via vidIQ. Rank by shares first (share-first rule):
+  hook #1 A https://www.instagram.com/reel/Dg-imNFB6cO/ · hook #1 B https://www.instagram.com/reel/Dg-isSEsAy-/ · #2 https://www.instagram.com/reel/Dg-inVwod42/ ·
+  #3 https://www.instagram.com/reel/Dg-iqUJyVR8/ · #4 https://www.instagram.com/reel/Dg-ioKChe3u/ · #5 https://www.instagram.com/reel/Dg-io8OoNDl/ ·
+  #6 https://www.instagram.com/reel/Dg-ipNqoVI9/ · #7 https://www.instagram.com/reel/Dg-ipnGBg_D/
+  - The user approved posting all hook variants (incl. the personal-claim hooks #2, #4, #5, #7).
 - Posting route: vidIQ `vidiq_instagram_publish_reel` (account id 29437730042558335 = @arshad_76__). If it fails with "access expired" (Meta code 190), reconnect with `vidiq_social_account_connect` and retry.
 - **Unanswered question to the user:** should git history be rewritten to purge removed news photos? That needs a force-push, so don't do it without a yes.
 - **"Zoomed trial versions" (`-v3-` folders):** these appeared in the repo from another session; they weren't made by the reel 17–23 session.
