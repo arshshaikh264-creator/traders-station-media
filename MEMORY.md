@@ -57,6 +57,10 @@ _Last updated: 15 Dec 2026._
 5. `audio/synthN.py V`: procedural music bed + house SFX.
 6. `tools/run_reel.sh N`: render A–C (Playwright frame-by-frame, 30 fps, 1080×1920) and mix at −14 LUFS.
 7. `tools/push_reel.sh N slug "title"`: export to `reels/`, commit, push.
+   - Traders Station source now exports to `pipeline/ts-v2/reels/ts-reelN/` (the plain `reelN/` numbers 24/25 are the @arshad_76__ session's).
+8. **List reels shortcut:** `tools/listreel.py N [tl|scenes|synth|all]` builds everything from one `reelN/spec.py` (TITLE, BEATS, HEADS, HOOKH, HOOK, BODY0, HOOKE, BODYE, TURN, Q, RISERS). Element kinds: icon, num, lab, tag, stamp, burst, flag, mark, bar, card, follow.
+   - Speko TTS caps a clip at about 150 s; split longer bodies and concatenate.
+   - Stock data: the Dhan MCP historical tool works without login (search → securityId → daily candles).
 
 ## Reels made (all in `reels/`)
 | # | Topic | Versions | Notes |
@@ -71,6 +75,14 @@ _Last updated: 15 Dec 2026._
 | 23 | FD vs tax and inflation | A–C | evergreen |
 | 24 | **@arshad_76__**: "trader community" call (share setups, like, feedback; comment IN / DM) | A–F | personal account; 24 s; source `pipeline/ts-v2/reels/reel24/` (new self-contained renderer `web/film.js`) |
 | 25 | **@arshad_76__**: "trader group ban raha hai" follow-up (rules: genuine traders, no randoms, no tips sellers, seats limited; follow + comment IN, link in DM; send to a trader dost) | A–B | personal; 30 s; hook bank #1 + share-first; looks from refs Dg4I6ksuBSE (doodle on grid paper) and an uploaded clip (cartoon mascot on sunbursts); source `pipeline/ts-v2/reels/reel25/`; plus one version per hook bank formula #2–#7 (`reels/2026-12-15-group-open-hook{n}/`, looks alternate B/A); all 8 POSTED |
+
+| TS 24 | India–US deal: 50% → 17% tariff, India vs Bangladesh/Vietnam (Dg-WcB6z39I) | A–C | `ts-reel24` |
+| TS 25 | 5 free sarkari job/internship websites (Dg-YzYETWsn) | A–C | evergreen |
+| TS 26 | 5 govt business schemes: Mudra, PMEGP, Stand-Up, SVANidhi, Jan Samarth (Dg-I6QeBNWs) | A–C | evergreen |
+| TS 27 | 7 money rules: 50-30-20, EF, 72, 20-4-10, 100, 4%, double loss (Dg-NKRppo5L) | A–C | evergreen |
+| TS 28 | 3 SIP mistakes: regular plan, expense ratio only, one fund (Dg90U1_hTVd) | A–C | evergreen |
+| TS 29 | 10 mutual fund types (Dg9Y3XrhBiW) | A–C | evergreen |
+| TS 30 | 5 stocks near breakout, prices at 14 Dec 2026 close (Dg-bwMxRfnx) | A–C | post fast, levels go stale |
 
 Each reel folder's `post_captions.md` has the captions, hashtags, fact base and mood song.
 
