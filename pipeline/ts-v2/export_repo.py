@@ -4,7 +4,7 @@ import sys, os, re, shutil, subprocess, datetime
 TS='/home/user/traders_station'; REPO='/home/user/traders-station-media/reels'
 r, slug = sys.argv[1], sys.argv[2]
 d=f'{TS}/reel{r}'; md=open(f'{d}/post_captions.md').read()
-for v in 'ABCD':
+for v in 'ABC':
     src=f'{d}/out/traders_station_reel{r}_{v}.mp4'
     if not os.path.exists(src): continue
     date=datetime.date.fromtimestamp(os.path.getmtime(src)).isoformat()

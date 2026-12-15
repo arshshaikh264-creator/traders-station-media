@@ -1,0 +1,65 @@
+# Traders Station: memory / handoff for a new chat
+
+Paste this file's link into a new chat and say "read this first". The full rules are in
+[`pipeline/ts-v2/brand/brand.md`](pipeline/ts-v2/brand/brand.md): read that next.
+
+_Last updated: 15 Dec 2026._
+
+## Who / what
+- Instagram account: **@traders_station____** ("Traders Station · Learn & Earn"), Hindi/Hinglish trading and personal-finance reels.
+- Workflow: the user sends a reference reel link, and Claude makes an **original** Traders Station version of it (own script, own visuals, facts checked).
+- **Never post to @arshad_76__.** Post nothing without the user's explicit approval of that exact post.
+
+## Standing rules (short version; brand.md wins if they differ)
+- **Versions:** only **A, B and C** per reel, since 15 Dec 2026 ("do not generate D").
+  - A = map explainer → main feed.
+  - B = sci-fi toon → Trial Reel.
+  - C = HD-2D → Trial Reel.
+- **Deliverables:** only the full-mix videos, no "_nomusic" copies. Plus a `post_captions.md` per reel.
+- **Length and order:** same length and line order as the reference. Never speed up the voice; cut words instead.
+- **Script:** Stakes → Big Question → Head Fake → Re-hook. Facts must be verified; flag anything unconfirmed.
+- **Voice:** Speko TTS `google-tts:gemini-3.8-flash-tts`, language hi-IN, energetic, natural pace.
+- **Look:**
+  - Dark theme, logo, @traders_station____ handle.
+  - No borders, frames or "safe-zone" boxes.
+  - Keep content inside y≈700–1200 (captions sit around y 1290).
+  - No "AI" text on screen. Use Instagram's AI-label toggle instead (always ON).
+  - Show a map with flags whenever a country is mentioned.
+- **Every reel gets:** house SFX kit, motion graphics, and a soft in-house background music bed (−14 LUFS).
+- **Mood songs:** Informational / Challenge / Motivational / Deep. The table is in brand.md (from reels DdXP2FTOhfj and DdcQ6xhOOQ5).
+  - These are copyrighted, so they are never baked into the file and never pushed to this public repo.
+  - Name the song in post_captions; the user adds it in the Instagram app.
+- **GitHub:** every creation is saved in this repo (`reels/<date>-<slug>-<v>/`, sources in `pipeline/ts-v2/reels/reelN/`).
+- **Privacy:** never put the user's personal details (e.g. email) in the repo or in requests to outside services.
+
+## Pipeline (code in `pipeline/ts-v2/`)
+1. `tools/newreel.sh N`: clone the template into reelN.
+   - Canvas 2D scenes in `web/scenes.js`; geo map JSON; kits kitA/B/C.
+2. **Voice:** Speko synthesize the body plus hooks A–C, then `tools/grab_tts.py` to fetch them.
+   - Transcribe with word timestamps to get caption timing.
+   - Optional cuts: `cut.py` → `audio/cuts.json`.
+3. `build_tl.py`: captions (BODY0 + HOOK per version) → `web/tl_V.json`.
+4. Write `web/scenes.js` (BEATS, heads, draw per beat).
+   - Check with `stills.sh V`, which makes the contact sheet `stills/sheetV.jpg`.
+5. `audio/synthN.py V`: procedural music bed + house SFX.
+6. `tools/run_reel.sh N`: render A–C (Playwright frame-by-frame, 30 fps, 1080×1920) and mix at −14 LUFS.
+7. `tools/push_reel.sh N slug "title"`: export to `reels/`, commit, push.
+
+## Reels made (all in `reels/`)
+| # | Topic | Versions | Notes |
+|---|---|---|---|
+| 10–16 | Stanford AI paper, Atomberg IPO, vada pav, 10 profitable cos, loan/repo, sasta share, 21 Dec | A–D | |
+| 17 | Strait of Hormuz attack on Indian crew (14 Dec 2026) | A–D | news |
+| 18 | India–US interim trade deal signed in Miami | A–D | news |
+| 19 | OYO (PRISM) IPO, 7 terms | A–C | bidding closed 15 Dec; listing 18 Dec |
+| 20 | 7 insurance types + PMSBY (₹20/yr, ₹2 lakh, age 18–70) | A–C | evergreen |
+| 21 | 1,024-number "Baltimore stockbroker" scam | A–C | evergreen |
+| 22 | 1 Jan 2027 bank rules (SMS ≤₹500, fraud comp ₹25k, no forced insurance) | A–C | post before 1 Jan |
+| 23 | FD vs tax and inflation | A–C | evergreen |
+
+Each reel folder's `post_captions.md` has the captions, hashtags, fact base and mood song.
+
+## Open items
+- **Nothing from reels 17–23 has been posted yet.** Posting needs the user's explicit OK per post.
+- **Unanswered question to the user:** should git history be rewritten to purge removed news photos? That needs a force-push, so don't do it without a yes.
+- **"Zoomed trial versions" (`-v3-` folders):** these appeared in the repo from another session; they weren't made by the reel 17–23 session.

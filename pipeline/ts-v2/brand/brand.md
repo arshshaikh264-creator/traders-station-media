@@ -63,9 +63,10 @@ Source: the user's reference reel https://www.instagram.com/reel/DdXP2FTOhfj/ (a
 | Deep (serious / emotional: war, border, history, loss) | comet – Frank Saint · Ylang Ylang – FKJ · Dimensions – Arcade Fire |
 How to apply it:
 - These are commercial, copyrighted songs, so they are NOT baked into the file. Add the song in the Instagram app from its audio library when posting; that is the licensed route and avoids muting.
-- For every reel, deliver ONLY the 4 full-mix videos (A, B, C, D: voice + SFX + soft in-house bed). No "_nomusic" exports (user request, 14 Dec 2026: "dont need 8 video"). The recommended song is optional: add it in-app and lower the original audio if needed.
+- For every reel, deliver ONLY the full-mix videos (A, B, C since 15 Dec 2026: voice + SFX + soft in-house bed). No "_nomusic" exports (user request, 14 Dec 2026: "dont need 8 video"). The recommended song is optional: add it in-app and lower the original audio if needed.
 - Each reel's post_captions.md names the mood and the recommended song for each version (A/B/C usually take the reel's own mood; D quiz takes Challenge).
 - If the user sends a specific track for a reel, that track wins (as in reel 9).
+- 15 Dec 2026: the user sent https://www.instagram.com/reel/DdcQ6xhOOQ5/ ("Save this Sounds for Coming Videos for background music"). Same 4-mood guide, same 12 songs as above, so the table stands. Saved locally in brand/music/DdcQ6xhOOQ5/ (ref.mp4, bgm.mp3 = full reel audio, clips/<mood>_<song>.mp3 = one ~2 s clip per song, under the reel's voice-over). Copyrighted audio: keep it local, never push it to the public GitHub repo. For coming videos: name the matching song for every version in post_captions.md and add it in-app (licensed) when posting; keep the in-house soft bed in the file.
 
 ## Font-pair setup (added 13 Dec 2026 from reel https://www.instagram.com/reel/DeVKbIFOOy0/, applies from reel 10 onward)
 The reel shows 4 "use this with this" pairs: a bold display face for the big word, plus a contrasting accent face (script or serif) in yellow. The originals are paid fonts, so we use the closest free (Google Fonts, OFL) matches. Files are in brand/fonts/kit/: copy them into web/fonts/ and include kit/fonts.css. The preview is brand/fonts/font_pairs_card.png.
