@@ -1,0 +1,187 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "duration": 35.5,
+ "hook": 5,
+ "off": 4.618,
+ "sections": [
+  {
+   "a": 0.0,
+   "b": 4.618,
+   "title": "Haar maanne wala tha…"
+  },
+  {
+   "a": 4.618,
+   "b": 10.218,
+   "title": "SASTA KHAREEDO, MEHNGA BECHO"
+  },
+  {
+   "a": 10.218,
+   "b": 12.818,
+   "title": "SHARE = COMPANY KA HISSA"
+  },
+  {
+   "a": 12.818,
+   "b": 17.818,
+   "title": "MARKET KE 4 TYPE"
+  },
+  {
+   "a": 17.818,
+   "b": 24.868,
+   "title": "CHART = CANDLES 🕯️"
+  },
+  {
+   "a": 24.868,
+   "b": 28.718,
+   "title": "SKILL HAI, JUA NAHI"
+  },
+  {
+   "a": 28.718,
+   "b": 30.668,
+   "title": "PEHLE SEEKHO, PHIR PAISA"
+  },
+  {
+   "a": 30.668,
+   "b": 35.5,
+   "title": "SAVE KARO 🔖|DOST KO BHEJO 📤"
+  }
+ ],
+ "captions": [
+  {
+   "s": 0,
+   "e": 1.75,
+   "t": "Main bas *haar* maanne wala tha,"
+  },
+  {
+   "s": 1.75,
+   "e": 3.05,
+   "t": "par tabhi maine trading"
+  },
+  {
+   "s": 3.05,
+   "e": 4.618,
+   "t": "*zero* se dobara seekhi."
+  },
+  {
+   "s": 4.618,
+   "e": 6.268,
+   "t": "Trading ka *formula* simple hai:"
+  },
+  {
+   "s": 6.268,
+   "e": 7.168,
+   "t": "*sasta* khareedo,"
+  },
+  {
+   "s": 7.168,
+   "e": 8.168,
+   "t": "*mehnga* becho."
+  },
+  {
+   "s": 8.168,
+   "e": 9.068,
+   "t": "Beech ka farak,"
+  },
+  {
+   "s": 9.068,
+   "e": 10.368,
+   "t": "wahi aapka *PROFIT.*"
+  },
+  {
+   "s": 10.368,
+   "e": 11.568,
+   "t": "*Share* matlab, kisi *company* ka"
+  },
+  {
+   "s": 11.568,
+   "e": 12.968,
+   "t": "ek chhota sa *hissa.*"
+  },
+  {
+   "s": 12.968,
+   "e": 14.868,
+   "t": "Market ke *chaar* bade type hain:"
+  },
+  {
+   "s": 14.868,
+   "e": 16.268,
+   "t": "*Equity,* *F&O,*"
+  },
+  {
+   "s": 16.268,
+   "e": 17.968,
+   "t": "*Commodity* aur *Crypto.*"
+  },
+  {
+   "s": 17.968,
+   "e": 18.868,
+   "t": "Har cheez ka price"
+  },
+  {
+   "s": 18.868,
+   "e": 19.768,
+   "t": "*chart* pe dikhta hai,"
+  },
+  {
+   "s": 19.768,
+   "e": 21.668,
+   "t": "aur chart bante hain *candles* se."
+  },
+  {
+   "s": 21.668,
+   "e": 23.468,
+   "t": "*Green* candle, price upar."
+  },
+  {
+   "s": 23.468,
+   "e": 24.918,
+   "t": "*Red* candle, price neeche."
+  },
+  {
+   "s": 24.918,
+   "e": 26.268,
+   "t": "Aur sabse *zaroori* baat:"
+  },
+  {
+   "s": 26.268,
+   "e": 27.568,
+   "t": "trading *gambling* nahi,"
+  },
+  {
+   "s": 27.568,
+   "e": 28.768,
+   "t": "ek *SKILL* hai."
+  },
+  {
+   "s": 28.768,
+   "e": 29.568,
+   "t": "Pehle *seekho,*"
+  },
+  {
+   "s": 29.568,
+   "e": 30.768,
+   "t": "phir *paisa* lagao."
+  },
+  {
+   "s": 30.768,
+   "e": 31.768,
+   "t": "Ye reel *SAVE* karo"
+  },
+  {
+   "s": 31.768,
+   "e": 32.868,
+   "t": "aur us *dost* ko *bhejo*"
+  },
+  {
+   "s": 32.868,
+   "e": 33.368,
+   "t": "jo trading *shuru*"
+  },
+  {
+   "s": 33.368,
+   "e": 35.5,
+   "t": "karna chahta hai 📤"
+  }
+ ]
+}
