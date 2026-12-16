@@ -437,3 +437,26 @@ export function frame(f) {
   // fades
   if (t < .25) { x.fillStyle = `rgba(0,0,0,${1 - t / .25})`; x.fillRect(0, 0, W, H); }
 }
+
+// ---------- cover (key info kept inside the centre 1080x1350 so the 4:5 / 3:4 grid crops keep it) ----------
+export function cover() {
+  FR = 0; x.setTransform(SS, 0, 0, SS, 0, 0); x.clearRect(0, 0, W, H);
+  mapBG(0, 0, .8);
+  // the 30-day route across the board, faint, with landmarks
+  x.save(); x.globalAlpha = .2; x.translate(40, -20); overview(0, 1, 0); x.restore();
+  x.fillStyle = "rgba(18,24,33,.55)"; x.fillRect(0, 0, W, H);
+  // title block
+  label("TRADING SERIES", 540, 380, 40, WHITE, INK, 1, { rot: -.02 });
+  card(540, 590, 760, 300, YEL, 1, { rot: -.035, r: 30, edge: 16, draw: () => {
+    T("DAY 1", 0, 40, 150, INK, { f: HD, al: "center" }); T("OF 30", 0, 112, 46, INK, { f: HD, al: "center", a: .85 }); } });
+  card(540, 850, 820, 150, PAPER, 1, { rot: .025, edge: 14, draw: () => {
+    T("TRADING,", 0, -6, 58, INK, { f: HD, al: "center" }); T("BILKUL ZERO SE", 0, 52, 46, RED, { f: HD, al: "center" }); } });
+  // the formula teaser stickers
+  label("₹100 → ₹110", 300, 1050, 40, WHITE, GRN, 1, { rot: -.06 });
+  label("+₹10 PROFIT", 770, 1060, 40, GRN, WHITE, 1, { rot: .05 });
+  candle(870, 1250, 1500, 1300, 1440, 70, GRN, 1); candle(975, 1280, 1520, 1340, 1470, 70, RED, 1);
+  flag(150, 1560, YEL, "DAY 1", 1, { h: 260, w: 180, fh: 84, ts: 34 });
+  host(560, 1720, 1.1, 1.3, { point: .9, talk: 0 });
+  buddy(745, 1720, 1.1, 1.3, { look: -1 });
+  T("@arshad_76__", 540, 1820, 34, "rgba(255,253,247,.9)", { f: BT, al: "center" });
+}
