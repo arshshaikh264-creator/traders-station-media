@@ -108,7 +108,7 @@ Each reel folder's `post_captions.md` has the captions, hashtags, fact base and 
 - Next: Topic 2 six-pack from ref DhABYJ_saSn = "4 cheezein seekho, isi order mein" (Price Action, Fundamentals, Risk Mgmt, Psychology #4 sabse zaroori). No fake links.
 
 ## Reel 27 (16 Dec 2026): six-pack topic 2 "4 cheezein, isi order mein", @arshad_76__, POSTED as Trial Reels (MANUAL graduation, AI label on)
-- A https://www.instagram.com/reel/DhANuiNBoPV/ · B https://www.instagram.com/reel/DhANvNCu6aK/ · C (was still processing at time of writing, check Instagram) · D https://www.instagram.com/reel/DhAN1bDNcEc/ · E https://www.instagram.com/reel/DhAN1r6BbTJ/ · F https://www.instagram.com/reel/DhAN2SbTX7D/
+- A https://www.instagram.com/reel/DhANuiNBoPV/ · B https://www.instagram.com/reel/DhANvNCu6aK/ · C https://www.instagram.com/reel/DhAN7uRC6Us/ · D https://www.instagram.com/reel/DhAN1bDNcEc/ · E https://www.instagram.com/reel/DhAN1r6BbTJ/ · F https://www.instagram.com/reel/DhAN2SbTX7D/
 - Posted all 6 at once on the user's choice, though vidIQ warned this crowds the account (12 reels in one day). Watch reach; next time offer spacing.
 - From ref DhABYJ_saSn, own words, no links. Same look/hook mapping as reel 26 (A#1 … F#6). Files: reels/2026-12-16-four-order-{a..f}/, pipeline/ts-v2/reels/reel27/.
 
