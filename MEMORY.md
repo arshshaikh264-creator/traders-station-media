@@ -119,3 +119,25 @@ Each reel folder's `post_captions.md` has the captions, hashtags, fact base and 
   - in-house music bed 0.32 with sidechain, SFX 0.42, loudnorm -14 LUFS; zoom-out filter on posting.
 - Copy pipeline/ts-v2/reels/reel27/ as the starting template.
 - If the user later sends a specific reference for "this theme", that reference overrides this rule.
+
+## STANDING RULE v2 (16 Dec 2026, user), replaces the A–F style list above for @arshad_76__
+Every topic still gets 6 hooks, but the looks now come in pairs:
+| Hooks | Look | Visuals | Fonts |
+|---|---|---|---|
+| A & B | Map Explainer (Comic) | dark map or board, paper-sticker cutouts, halftone, ink outlines, camera moves, flags on maps | Archivo Black (Wide) + Inter |
+| C & D | Sci-Fi Toon | neon space, starfield, purple grid, thick cartoon outlines, cyan/magenta glow, hologram cards | Unbounded + Mrs Saint Delafield |
+| E & F | HD-2D | pixel-art city diorama, sharp pixels, depth-of-field blur, bloom, light shafts | Cormorant Garamond + Pinyon Script |
+
+Export spec, every video:
+- 1080x1920 (9:16), 30 fps;
+- H.264 High profile, yuv420p, CRF 18 (`-c:v libx264 -profile:v high -pix_fmt yuv420p -crf 18`);
+- AAC 48 kHz stereo 192k (`-c:a aac -ar 48000 -ac 2 -b:a 192k`);
+- loudnorm I=-14 TP=-1.
+
+Note: the user said "about 2 Mbps". CRF 18 sets quality, not bitrate, so the real bitrate depends on the scene. Keep CRF 18 and report the actual bitrate.
+
+Keep from before: the Speko voice, word captions, in-house music bed 0.32 plus SFX, the zoom-out on posting, Trial Reel posting, and no "AI" text on screen.
+
+Build notes:
+- Map Explainer and HD-2D are new looks for the film.js renderer. Sci-Fi Toon is close to the old C look; restyle it to the spec.
+- Get fonts from Google Fonts (fonts.gstatic.com is allowed).
