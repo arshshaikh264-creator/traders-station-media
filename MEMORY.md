@@ -148,7 +148,7 @@ Build notes:
 - Host: original chibi "Trade with Arshad" character (user's DP look); companion green candle buddy. Never copy the reference creator's "Trade with Gopal" mascot.
 - End card: user's DP (from the vidIQ account avatar; Instagram CDN host allowed in env) + handle + Follow.
 - Each reel ends by teasing the next day's topic. Template: pipeline/ts-v2/reels/reel28/.
-- Day 1 (reel 28): reels/2026-12-16-day01-trading-zero/, RENDERED, NOT POSTED. It promises Day 2 = "trader kitne type ke hote hain".
+- Day 1 (reel 28): reels/2026-12-16-day01-trading-zero/, RENDERED, POSTED MANUALLY by the user on the main feed (16 Dec 2026). Next in the series: Day 2. It promises Day 2 = "trader kitne type ke hote hain".
 - vidIQ credits ran out on 16 Dec (profile lookups fail); posting tools are free.
 
 ## Reel 30/31 (16 Dec 2026): "Trader group join" (@arshad_76__), from ref DhAGSGFBPVq (script copied word for word, "creator" -> "trader", user asked for a full copy)
