@@ -101,6 +101,8 @@ Each reel folder's `post_captions.md` has the captions, hashtags, fact base and 
 - **Unanswered question to the user:** should git history be rewritten to purge removed news photos? That needs a force-push, so don't do it without a yes.
 - **"Zoomed trial versions" (`-v3-` folders):** these appeared in the repo from another session; they weren't made by the reel 17–23 session.
 
-## Reel 26 (16 Dec 2026): six-pack topic 1 "Trading from zero", @arshad_76__, RENDERED, NOT POSTED
+## Reel 26 (16 Dec 2026): six-pack topic 1 "Trading from zero", @arshad_76__, ALL 6 POSTED as Trial Reels (MANUAL, AI label on)
 - From the user's refs DhABYJ_saSn + Dg_vHuMPGE7 (original script, own words). A #1 comic-history, B #2 midcentury, C #3 sci-fi, D #4 rubber-hose, E #5 anime, F #6 manga. Bed 0.32.
 - Files: reels/2026-12-16-trading-zero-{a..f}/, pipeline/ts-v2/reels/reel26/. Hooks #2/#4/#5 are personal claims: confirm true before posting.
+- Links: A https://www.instagram.com/reel/DhALRc6hC14/ · B https://www.instagram.com/reel/DhALSX7wbbK/ · C https://www.instagram.com/reel/DhALSM5haYW/ · D https://www.instagram.com/reel/DhALSyVpVHQ/ · E https://www.instagram.com/reel/DhALS-cB9N2/ · F https://www.instagram.com/reel/DhALUFaKa4Z/
+- Next: Topic 2 six-pack from ref DhABYJ_saSn = "4 cheezein seekho, isi order mein" (Price Action, Fundamentals, Risk Mgmt, Psychology #4 sabse zaroori). No fake links.
