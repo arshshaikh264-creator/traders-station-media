@@ -1,0 +1,13 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>html,body{margin:0;background:#000;overflow:hidden}canvas{display:block}</style></head><body><canvas id="c" width="2160" height="3840"></canvas>
+<script type="module">
+const FONTS = { ArchivoWide: "ArchivoBlackWide", InterBlack: "InterBlack", InterBold: "InterBold", InterMed: "InterMed", UnboundedBlack: "UnboundedBlack", UnboundedSemi: "UnboundedSemi", Delafield: "Delafield", Cormorant: "Cormorant", Pinyon: "Pinyon" };
+for (const [fam, file] of Object.entries(FONTS)) { const ff = new FontFace(fam, `url(fonts/${file}.woff2)`); await ff.load(); document.fonts.add(ff); }
+await document.fonts.load("40px 'Noto Color Emoji'", "👋💪🤲🙌☝️👉👍👌🫶❤️💜✨🤫🏫🔄🧗🔥🔗✅✌️");
+const V = new URLSearchParams(location.search).get("v") || "A";
+const TL = await (await fetch(`tl_${V}.json`)).json();
+const dp = new Image(); dp.src = "dp.jpg"; await dp.decode();
+const F = await import("./film.js");
+const x = document.getElementById("c").getContext("2d");
+F.init(x, TL, dp); window.renderFrame = f => F.frame(f); window.READY = true;
+</script></body></html>
