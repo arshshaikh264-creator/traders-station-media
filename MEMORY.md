@@ -141,3 +141,12 @@ Keep from before: the Speko voice, word captions, in-house music bed 0.32 plus S
 Build notes:
 - Map Explainer and HD-2D are new looks for the film.js renderer. Sci-Fi Toon is close to the old C look; restyle it to the spec.
 - Get fonts from Google Fonts (fonts.gstatic.com is allowed).
+
+## SERIES: Day 1→30 trading series (@arshad_76__ MAIN FEED, started 16 Dec 2026)
+- One reel per day, single version (not the six-pack), main feed (not Trial).
+- Look: Map Explainer (Comic) + Archivo Black Wide + Inter, as the user asked. The 30-day route map is the series motif.
+- Host: original chibi "Trade with Arshad" character (user's DP look); companion green candle buddy. Never copy the reference creator's "Trade with Gopal" mascot.
+- End card: user's DP (from the vidIQ account avatar; Instagram CDN host allowed in env) + handle + Follow.
+- Each reel ends by teasing the next day's topic. Template: pipeline/ts-v2/reels/reel28/.
+- Day 1 (reel 28): reels/2026-12-16-day01-trading-zero/, RENDERED, NOT POSTED. It promises Day 2 = "trader kitne type ke hote hain".
+- vidIQ credits ran out on 16 Dec (profile lookups fail); posting tools are free.
