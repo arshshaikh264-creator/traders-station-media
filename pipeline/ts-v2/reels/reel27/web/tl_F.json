@@ -1,0 +1,197 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "duration": 43.4,
+ "hook": 6,
+ "off": 6.736,
+ "sections": [
+  {
+   "a": 0.0,
+   "b": 6.736,
+   "title": "Sab ulta hai! 🔄"
+  },
+  {
+   "a": 6.736,
+   "b": 10.486,
+   "title": "4 CHEEZEIN, ISI ORDER MEIN"
+  },
+  {
+   "a": 10.486,
+   "b": 15.736,
+   "title": "#1 PRICE ACTION 📊"
+  },
+  {
+   "a": 15.736,
+   "b": 21.486,
+   "title": "#2 FUNDAMENTAL ANALYSIS 📰"
+  },
+  {
+   "a": 21.486,
+   "b": 27.236,
+   "title": "#3 RISK MANAGEMENT 🛡️"
+  },
+  {
+   "a": 27.236,
+   "b": 34.336,
+   "title": "#4 SABSE ZAROORI: PSYCHOLOGY 🧠"
+  },
+  {
+   "a": 34.336,
+   "b": 38.086,
+   "title": "FOUNDATION STRONG 💪"
+  },
+  {
+   "a": 38.086,
+   "b": 43.4,
+   "title": "SAVE KARO 🔖|COMMENT: KAUNSA NUMBER? 💬"
+  }
+ ],
+ "captions": [
+  {
+   "s": 0,
+   "e": 1.35,
+   "t": "Ye baat aapki seekhi hui"
+  },
+  {
+   "s": 1.35,
+   "e": 3.4,
+   "t": "har cheez ki *bilkul ulti* hai:"
+  },
+  {
+   "s": 3.4,
+   "e": 5.4,
+   "t": "trading mein sabse zaroori cheez"
+  },
+  {
+   "s": 5.4,
+   "e": 6.736,
+   "t": "*chart* nahi hai."
+  },
+  {
+   "s": 6.736,
+   "e": 7.836,
+   "t": "Trading *seekhni* hai?"
+  },
+  {
+   "s": 7.836,
+   "e": 9.136,
+   "t": "Toh ye *chaar* cheezein,"
+  },
+  {
+   "s": 9.136,
+   "e": 10.586,
+   "t": "isi *ORDER* mein seekho."
+  },
+  {
+   "s": 10.586,
+   "e": 12.486,
+   "t": "Number 1: *Price Action.*"
+  },
+  {
+   "s": 12.486,
+   "e": 13.686,
+   "t": "*Chart* padhna seekho:"
+  },
+  {
+   "s": 13.686,
+   "e": 15.786,
+   "t": "*trend,* *support,* *resistance.*"
+  },
+  {
+   "s": 15.786,
+   "e": 16.586,
+   "t": "Number 2:"
+  },
+  {
+   "s": 16.586,
+   "e": 18.186,
+   "t": "*Fundamental Analysis.*"
+  },
+  {
+   "s": 18.186,
+   "e": 19.086,
+   "t": "*News* aur *data* se"
+  },
+  {
+   "s": 19.086,
+   "e": 21.586,
+   "t": "market kyun hilta hai, ye samjho."
+  },
+  {
+   "s": 21.586,
+   "e": 23.386,
+   "t": "Number 3: *Risk Management.*"
+  },
+  {
+   "s": 23.386,
+   "e": 24.886,
+   "t": "Har trade pe *stop loss,*"
+  },
+  {
+   "s": 24.886,
+   "e": 26.586,
+   "t": "aur ek trade mein *poora paisa*"
+  },
+  {
+   "s": 26.586,
+   "e": 27.286,
+   "t": "kabhi *nahi.*"
+  },
+  {
+   "s": 27.286,
+   "e": 27.986,
+   "t": "Aur number 4,"
+  },
+  {
+   "s": 27.986,
+   "e": 29.086,
+   "t": "*sabse zaroori:*"
+  },
+  {
+   "s": 29.086,
+   "e": 30.786,
+   "t": "*Trading Psychology.*"
+  },
+  {
+   "s": 30.786,
+   "e": 32.586,
+   "t": "Loss ke baad *revenge trade* nahi,"
+  },
+  {
+   "s": 32.586,
+   "e": 34.386,
+   "t": "greed mein *over trading* nahi."
+  },
+  {
+   "s": 34.386,
+   "e": 35.986,
+   "t": "Ye chaar cheezein seekh li,"
+  },
+  {
+   "s": 35.986,
+   "e": 38.186,
+   "t": "toh aapki *foundation* strong ho jayegi."
+  },
+  {
+   "s": 38.186,
+   "e": 39.086,
+   "t": "Ise *SAVE* karo"
+  },
+  {
+   "s": 39.086,
+   "e": 40.086,
+   "t": "aur comment mein likho:"
+  },
+  {
+   "s": 40.086,
+   "e": 41.386,
+   "t": "aapke liye sabse *mushkil* number"
+  },
+  {
+   "s": 41.386,
+   "e": 43.4,
+   "t": "kaunsa hai? 💬"
+  }
+ ]
+}
