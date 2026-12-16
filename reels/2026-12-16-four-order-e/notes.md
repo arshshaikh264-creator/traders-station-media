@@ -1,3 +1,3 @@
 # Reel 27 E · six-pack topic 2 "4 cheezein, isi order mein" (@arshad_76__)
-Look: cel-anime-80s · Hook bank #5 · NOT posted yet (needs the user's OK).
+Look: cel-anime-80s · Hook bank #5 · POSTED as Trial Reel 16 Dec 2026 (see MEMORY.md for link).
 Caption: pipeline/ts-v2/reels/reel27/post_captions.md
