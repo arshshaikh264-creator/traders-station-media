@@ -156,13 +156,36 @@
     "2026-12-15-trader-community-c",
     "2026-12-15-trader-community-d",
     "2026-12-15-trader-community-e",
-    "2026-12-15-trader-community-f"
+    "2026-12-15-trader-community-f",
+    "2026-12-16-day01-trading-zero",
+    "2026-12-16-trading-zero-a",
+    "2026-12-16-trading-zero-b",
+    "2026-12-16-trading-zero-c",
+    "2026-12-16-trading-zero-d",
+    "2026-12-16-trading-zero-e",
+    "2026-12-16-trading-zero-f",
+    "2026-12-16-four-order-a",
+    "2026-12-16-four-order-b",
+    "2026-12-16-four-order-c",
+    "2026-12-16-four-order-d",
+    "2026-12-16-four-order-e",
+    "2026-12-16-four-order-f"
   ],
   "hold": {
     "2026-12-03-direct-vs-regular": "publish result unclear on 16 Dec (API error); check Instagram, then move to posted or remove from hold",
     "2026-12-08-direct-vs-regular": "publish result unclear on 16 Dec 12:0x slot (Windsor 'unexpected error'); Windsor data cache ~3 h old so could not confirm; check Instagram, then move to posted or remove from hold",
     "2026-12-16-trader-community-call-a": "publish result unclear on 16 Dec 15:0x IST slot (Windsor 'unexpected error'); Windsor data cache ~6 h old so could not confirm; check Instagram, then move to posted or remove from hold",
     "2026-12-16-trader-group-rules-a": "publish result unclear on 16 Dec 18:0x IST slot (Windsor 'unexpected error'); Windsor data does not list Trial Reels posted minutes earlier, so could not confirm; check Instagram, then move to posted or remove from hold",
-    "2026-12-16-trader-group-3-steps-a": "publish result unclear on 16 Dec 21:0x IST slot (Windsor 'unexpected error'); fresh Windsor read right after (showed 3-steps-b/c) did not list it, so could not confirm; check Instagram, then move to posted or remove from hold"
+    "2026-12-16-trader-group-3-steps-a": "publish result unclear on 16 Dec 21:0x IST slot (Windsor 'unexpected error'); fresh Windsor read right after (showed 3-steps-b/c) did not list it, so could not confirm; check Instagram, then move to posted or remove from hold",
+    "2026-12-16-groups-full-new-groups-a": "notes say post only if both groups really are full (bio join link, team approves); needs the user's confirmation that the groups are full",
+    "2026-12-16-groups-full-new-groups-b": "notes say post only if both groups really are full (bio join link, team approves); needs the user's confirmation that the groups are full",
+    "2026-12-16-groups-full-new-groups-c": "notes say post only if both groups really are full (bio join link, team approves); needs the user's confirmation that the groups are full",
+    "2026-12-16-trader-group-single": "notes: full copy of reference DhAGSGFBPVq script (says 'both groups are full'); reel 33 notes say TS can't claim that unless true; needs the user's OK",
+    "2026-12-16-trader-group-a": "no caption or notes; likely the same 'groups full' DhAGSGFBPVq copy as trader-group-single; needs the user's OK and a caption",
+    "2026-12-16-trader-group-b": "no caption or notes; likely the same 'groups full' DhAGSGFBPVq copy as trader-group-single; needs the user's OK and a caption",
+    "2026-12-16-trader-group-c": "no caption or notes; likely the same 'groups full' DhAGSGFBPVq copy as trader-group-single; needs the user's OK and a caption",
+    "2026-12-16-trader-group-d": "no caption or notes; likely the same 'groups full' DhAGSGFBPVq copy as trader-group-single; needs the user's OK and a caption",
+    "2026-12-16-trader-group-e": "no caption or notes; likely the same 'groups full' DhAGSGFBPVq copy as trader-group-single; needs the user's OK and a caption",
+    "2026-12-16-trader-group-f": "no caption or notes; likely the same 'groups full' DhAGSGFBPVq copy as trader-group-single; needs the user's OK and a caption"
   }
 }
