@@ -460,3 +460,15 @@ export function cover() {
   buddy(745, 1720, 1.1, 1.3, { look: -1 });
   T("@arshad_76__", 540, 1820, 34, "rgba(255,253,247,.9)", { f: BT, al: "center" });
 }
+
+// ---------- story-highlight cover: one simple icon centred, everything inside the circle crop ----------
+export function highlight() {
+  FR = 0; x.setTransform(SS, 0, 0, SS, 0, 0); x.clearRect(0, 0, W, H);
+  mapBG(0, 0, .8); x.fillStyle = "rgba(18,24,33,.35)"; x.fillRect(0, 0, W, H);
+  const cx = 540, cy = 960, R0 = 400;
+  sticker(circ(cx, cy, R0), YEL, { edge: 22, bb: [cx - R0, cy - R0, 2 * R0, 2 * R0] });
+  x.save(); x.lineCap = "round"; x.setLineDash([2, 40]); x.lineWidth = 22; x.strokeStyle = INK; x.beginPath(); x.moveTo(cx - 250, cy + 200); x.bezierCurveTo(cx - 120, cy + 270, cx - 170, cy + 120, cx - 60, cy + 175); x.stroke(); x.restore();
+  x.fillStyle = INK; x.fill(circ(cx - 250, cy + 200, 26));
+  flag(cx - 40, cy + 185, RED, "30", 1, { h: 400, w: 280, fh: 175, ts: 120, tc: WHITE, knob: WHITE });
+  T("DIN", cx + 100, cy + 140, 64, INK, { f: HD, al: "center" });
+}
