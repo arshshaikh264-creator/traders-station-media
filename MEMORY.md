@@ -155,4 +155,7 @@ Build notes:
 - Single Map Explainer version: reels/2026-12-16-trader-group-single/ (Trial draft with 0.95 zoom ready, awaiting approval).
 - Six-pack (STANDING RULE v2): A #1 / B #7 Map Explainer, C #3 / D #6 Sci-Fi Toon, E #2 / F #5 HD-2D. reels/2026-12-16-trader-group-{a..f}/, pipeline/ts-v2/reels/reel31/ (themed renderer: map/sci/hd2d in film_main.js).
 - User rule (16 Dec): ALWAYS apply the slight zoom-out (0.95, blurred edges) to every Trial Reel upload ("so insta never flagged it"). mix.sh writes out/zoom/ copies.
-- NOT posted yet.
+- POSTED 16 Dec 2026 as Trial Reels (MANUAL, AI label ON, 0.95 zoom-out), all 7 at once on the user's choice:
+  single https://www.instagram.com/reel/DhA7Ixmun7K/ · A https://www.instagram.com/reel/DhA7Qr1BPaP/ · B https://www.instagram.com/reel/DhA7LoYO602/ ·
+  C https://www.instagram.com/reel/DhA7L_kAEZM/ · D https://www.instagram.com/reel/DhA7OORygca/ · E https://www.instagram.com/reel/DhA7SkAz2uW/ · F https://www.instagram.com/reel/DhA7NSuAkJe/
+  Rank by shares first.
