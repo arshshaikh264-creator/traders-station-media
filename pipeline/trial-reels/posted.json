@@ -159,6 +159,7 @@
  "hold": {
   "2026-12-03-direct-vs-regular": "publish result unclear on 16 Dec (API error); check Instagram, then move to posted or remove from hold",
   "2026-12-08-direct-vs-regular": "publish result unclear on 16 Dec 12:0x slot (Windsor 'unexpected error'); Windsor data cache ~3 h old so could not confirm; check Instagram, then move to posted or remove from hold",
-  "2026-12-16-trader-community-call-a": "publish result unclear on 16 Dec 15:0x IST slot (Windsor 'unexpected error'); Windsor data cache ~6 h old so could not confirm; check Instagram, then move to posted or remove from hold"
+  "2026-12-16-trader-community-call-a": "publish result unclear on 16 Dec 15:0x IST slot (Windsor 'unexpected error'); Windsor data cache ~6 h old so could not confirm; check Instagram, then move to posted or remove from hold",
+  "2026-12-16-trader-group-rules-a": "publish result unclear on 16 Dec 18:0x IST slot (Windsor 'unexpected error'); Windsor data does not list Trial Reels posted minutes earlier, so could not confirm; check Instagram, then move to posted or remove from hold"
  }
 }
