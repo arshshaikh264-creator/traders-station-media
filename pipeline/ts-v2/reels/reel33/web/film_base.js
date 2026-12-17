@@ -20,7 +20,7 @@ const rr = (X, Y, w, h, r) => { const p = new Path2D(); p.roundRect(X, Y, w, h, 
 const poly = pts => { const p = new Path2D(); pts.forEach(([a, b], i) => i ? p.lineTo(a, b) : p.moveTo(a, b)); p.closePath(); return p; };
 
 // ---------- text ----------
-let FSC = 1, STK = null, EMC = "#FFD23F", SCR = null;
+let FSC = 1, STK = null, EMC = "#FFD23F", SCR = null, CMB = null; // CMB = colour combo {bg, fg, edge}: red+white, black+white, yellow #FFF800+black
 function setF(sz, f) { if (f === HD) sz *= FSC; x.font = `${sz}px ${f}, 'Noto Color Emoji'`; }
 function tw(s, sz, f, ls = 0) { x.save(); setF(sz, f); x.letterSpacing = (ls * sz).toFixed(1) + "px"; const m = x.measureText(s).width; x.restore(); return m; }
 function T(s, X, Y, sz, col, o = {}) {
@@ -126,13 +126,13 @@ function captions(t) {
   const y0 = 395 - (L.length - 1) * lh / 2; const intro = eo(P(t, c.s, .18));
   L.forEach((line, li) => { const lw = line.reduce((a, w) => a + w.w, 0) + sp * (line.length - 1); let X = 540 - lw / 2; const Y = y0 + li * lh + (1 - intro) * 14;
     for (const w of line) { const on = idx / n <= k + .02; idx++;
-      if (w.hi) { const p = on ? 1 : 0; x.save(); x.globalAlpha *= intro; x.fillStyle = on ? EMC : "rgba(255,255,255,.12)"; x.translate(X + w.w / 2, Y - sz * .34); x.rotate(-.015); x.fill(rr(-w.w / 2, -sz * .62, w.w, sz * 1.18, 10)); if (on) { x.lineWidth = 3.5; x.strokeStyle = INK; x.stroke(rr(-w.w / 2, -sz * .62, w.w, sz * 1.18, 10)); } x.restore();
-        T(w.s, X + w.w / 2, Y, sz, on ? INK : "rgba(255,253,247,.45)", { f: BD, al: "center", a: intro }); }
+      if (w.hi) { const p = on ? 1 : 0; x.save(); x.globalAlpha *= intro; x.fillStyle = on ? (CMB ? CMB.bg : EMC) : "rgba(255,255,255,.12)"; x.translate(X + w.w / 2, Y - sz * .34); x.rotate(-.015); x.fill(rr(-w.w / 2, -sz * .62, w.w, sz * 1.18, 10)); if (on) { x.lineWidth = 3.5; x.strokeStyle = CMB ? CMB.edge : INK; x.stroke(rr(-w.w / 2, -sz * .62, w.w, sz * 1.18, 10)); } x.restore();
+        T(w.s, X + w.w / 2, Y, sz, on ? (CMB ? CMB.fg : INK) : "rgba(255,253,247,.45)", { f: BD, al: "center", a: intro }); }
       else T(w.s, X, Y, sz, on ? WHITE : "rgba(255,253,247,.38)", { f: BD, a: intro, stroke: on ? "rgba(0,0,0,.55)" : null, sw: 8 });
       X += w.w + sp; } });
 }
 function sectionTag(t) { const s = TL.sections.find(s => t >= s.a && t < s.b); if (!s) return; const p = eo(P(t, s.a, .35)); x.save(); x.globalAlpha *= p; x.translate(-30 * (1 - p), 0);
-  x.fillStyle = EMC; x.fill(rr(60, 236, 12, 40, 3)); if (SCR) T(s.title.toLowerCase().replace(/(^|\s)\S/g, m => m.toUpperCase()), 86, 272, 44, "rgba(255,253,247,.95)", { f: SCR }); else T(s.title, 86, 266, 26, "rgba(255,253,247,.9)", { f: HD, ls: .06 }); x.restore(); }
+  x.fillStyle = CMB ? (CMB.bg === "#0A0A0A" ? "#FFFFFF" : CMB.bg) : EMC; x.fill(rr(60, 236, 12, 40, 3)); if (SCR) T(s.title.toLowerCase().replace(/(^|\s)\S/g, m => m.toUpperCase()), 86, 272, 44, "rgba(255,253,247,.95)", { f: SCR }); else T(s.title, 86, 266, 26, "rgba(255,253,247,.9)", { f: HD, ls: .06 }); x.restore(); }
 function slot(cx, cy, p) { if (p <= 0) return; const k = back(p); x.save(); x.translate(cx, cy); x.scale(k, k);
   sticker(rr(-150, -170, 300, 340, 26), "#7B2CBF", { bb: [-150, -170, 300, 340] }); sticker(rr(-120, -100, 240, 110, 12), WHITE, { edge: 6, sd: 0, shade: false });
   const spin = t0 => ["7", "₹", "7"]; ["7", "7", "7"].forEach((s, i) => T(s, -80 + i * 80, -22, 70, RED, { f: HD, al: "center" }));

@@ -150,3 +150,13 @@ How to apply it to every reel:
   (bed at about 0.32 in the mix, up from 0.20). Copyrighted mood songs are still only added in the Instagram app, never baked in or pushed.
 - Log in post_captions.md which hook went with which style; rank the six trials by shares first.
 - Personal-claim hooks (#2, #4, #5, #7) only if true for the user (ask if unsure).
+
+## Colour combo rule (@arshad_76__, from 17 Dec 2026; user: "Use this Colour Layout For next Creations")
+Ref: instagram.com/reel/DhCAJssBzLS ("The Color Test": same title, only the colour changed, 3x views; the eye goes to the highest contrast).
+Only 3 combos for covers, hook cards, caption highlight pills and title cards:
+- RED + WHITE: bg #E10600, text #FFFFFF, edge #FFFFFF
+- BLACK + WHITE: bg #0A0A0A, text #FFFFFF, edge #FFFFFF
+- YELLOW + BLACK: bg #FFF800 (this exact yellow), text #0A0A0A, edge #0A0A0A
+Six-pack mapping (each combo on two different looks, so colour is tested apart from look):
+A red · B yellow · C black · D red · E yellow · F black. Flat solid cards (no gradient/glow) for these elements; the rest of each look stays as is.
+Template: pipeline/ts-v2/reels/reel33/web (tl_V.json "combo": red|black|yellow -> CMB in film_main.js). Preview: pipeline/ts-v2/brand/colour_combos_preview.jpg

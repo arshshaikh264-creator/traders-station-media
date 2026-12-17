@@ -169,6 +169,10 @@ Build notes:
   A https://www.instagram.com/reel/DhCTNjVB-Q_/ · B https://www.instagram.com/reel/DhCTONmqz06/ · C https://www.instagram.com/reel/DhCTO5hIMFc/ ·
   D https://www.instagram.com/reel/DhCTOp3ho7E/ · E https://www.instagram.com/reel/DhCTU0pgQoM/ · F https://www.instagram.com/reel/DhCTPZJhOyc/  Rank by shares first.
 
+## STANDING RULE: colour combos (@arshad_76__, 17 Dec 2026)
+- Covers, hook cards, caption highlights use ONLY red+white, black+white, yellow #FFF800+black. Six-pack: A red, B yellow, C black, D red, E yellow, F black.
+  Details in pipeline/ts-v2/brand/brand.md ("Colour combo rule"). Reel 33 (already posted) predates it; its code in reel33/ now has the combo switch for the next reels.
+
 ## Reel 30/31 (16 Dec 2026): "Trader group join" (@arshad_76__), from ref DhAGSGFBPVq (script copied word for word, "creator" -> "trader", user asked for a full copy)
 - Single Map Explainer version: reels/2026-12-16-trader-group-single/ (Trial draft with 0.95 zoom ready, awaiting approval).
 - Six-pack (STANDING RULE v2): A #1 / B #7 Map Explainer, C #3 / D #6 Sci-Fi Toon, E #2 / F #5 HD-2D. reels/2026-12-16-trader-group-{a..f}/, pipeline/ts-v2/reels/reel31/ (themed renderer: map/sci/hd2d in film_main.js).

@@ -99,23 +99,25 @@ function hookCard(t) {
   const L = HK.head, sz0 = TH === "sci" ? 66 : TH === "hd2d" ? 92 : 76, mw0 = Math.max(...L.map(([s]) => tw(s, sz0, HD))), sz = sz0 * Math.min(1, 760 / mw0), lh = sz * 1.32;
   const w = Math.max(...L.map(([s]) => tw(s, sz, HD))) + 140, h = L.length * lh + 170, k = back(p);
   x.save(); x.translate(540 - out * 1300, 880); x.rotate(-.025); x.scale(k, k);
-  if (TH === "map") sticker(rr(-w / 2, -h / 2, w, h, 28), PAPER, { bb: [-w / 2, -h / 2, w, h], edge: 16 });
+  if (CMB) { x.fillStyle = "rgba(0,0,0,.35)"; x.fill(rr(-w / 2 + 12, -h / 2 + 16, w, h, 22)); x.fillStyle = CMB.bg; x.fill(rr(-w / 2, -h / 2, w, h, 22)); x.lineWidth = 6; x.strokeStyle = CMB.edge; x.stroke(rr(-w / 2, -h / 2, w, h, 22)); }
+  else if (TH === "map") sticker(rr(-w / 2, -h / 2, w, h, 28), PAPER, { bb: [-w / 2, -h / 2, w, h], edge: 16 });
   else if (TH === "sci") { x.fillStyle = "rgba(14,6,46,.86)"; x.fill(rr(-w / 2, -h / 2, w, h, 26)); x.save(); x.clip(rr(-w / 2, -h / 2, w, h, 26)); x.globalAlpha = .5; x.fillStyle = SCAN; x.fillRect(-w / 2, -h / 2, w, h); x.restore();
     x.save(); x.shadowColor = CY; x.shadowBlur = 30; x.lineWidth = 7; x.strokeStyle = CY; x.stroke(rr(-w / 2, -h / 2, w, h, 26)); x.shadowColor = MG; x.lineWidth = 3; x.strokeStyle = MG; x.stroke(rr(-w / 2 + 14, -h / 2 + 14, w - 28, h - 28, 18)); x.restore(); }
   else { x.fillStyle = "rgba(0,0,0,.45)"; x.fill(rr(-w / 2 + 10, -h / 2 + 14, w, h, 14)); x.fillStyle = RPG; x.fill(rr(-w / 2, -h / 2, w, h, 14)); x.lineWidth = 7; x.strokeStyle = GOLD; x.stroke(rr(-w / 2, -h / 2, w, h, 14));
     x.lineWidth = 3; x.stroke(rr(-w / 2 + 14, -h / 2 + 14, w - 28, h - 28, 8)); for (const [a, b] of [[-1, -1], [1, -1], [-1, 1], [1, 1]]) { x.fillStyle = GOLD; x.fill(poly([[a * w / 2, b * h / 2 - 16], [a * w / 2 + 16, b * h / 2], [a * w / 2, b * h / 2 + 16], [a * w / 2 - 16, b * h / 2]])); } }
   const y0 = -h / 2 + 95 + lh * .5;
-  L.forEach(([s, c], i) => { const col = TH === "map" ? (c ? RED : INK) : TH === "sci" ? (c ? CY : "#F4F1FF") : (c ? "#FFC857" : CREAM);
-    const q = P(t, .25 + i * .18, .3); if (q <= 0) return; x.save(); x.globalAlpha *= q; x.translate(0, (1 - eo(q)) * 20); if (TH !== "map") { x.shadowColor = col; x.shadowBlur = TH === "sci" ? 18 : 10; } T(s, 0, y0 + i * lh, sz, col, { f: HD, al: "center" }); x.restore(); });
-  if (SCR) T("Trade with Arshad", w / 2 - 40, h / 2 - 22, 50, EMC, { f: SCR, al: "right", a: P(t, .9, .4) });
+  L.forEach(([s, c], i) => { const col = CMB ? CMB.fg : TH === "map" ? (c ? RED : INK) : TH === "sci" ? (c ? CY : "#F4F1FF") : (c ? "#FFC857" : CREAM);
+    const q = P(t, .25 + i * .18, .3); if (q <= 0) return; x.save(); x.globalAlpha *= q; x.translate(0, (1 - eo(q)) * 20); if (TH !== "map" && !CMB) { x.shadowColor = col; x.shadowBlur = TH === "sci" ? 18 : 10; } T(s, 0, y0 + i * lh, sz, col, { f: HD, al: "center" }); x.restore(); });
+  if (SCR) T("Trade with Arshad", w / 2 - 40, h / 2 - 22, 50, CMB ? CMB.fg : EMC, { f: SCR, al: "right", a: P(t, .9, .4) });
   // tag pill on the top edge
-  const tp = P(t, .2, .35); if (tp > 0) { if (TH === "map") label(HK.pill, -w / 2 + 230, -h / 2, 40, YEL, INK, tp, { rot: -.04 });
+  const tp = P(t, .2, .35); if (tp > 0) { if (CMB) label(HK.pill, -w / 2 + 230, -h / 2, 40, CMB.fg, CMB.bg, tp, { rot: -.04 }); else if (TH === "map") label(HK.pill, -w / 2 + 230, -h / 2, 40, YEL, INK, tp, { rot: -.04 });
     else { const pw = tw(HK.pill, 38, HD) + 60; x.save(); x.translate(-w / 2 + 40 + pw / 2, -h / 2); x.scale(back(tp), back(tp)); x.fillStyle = TH === "sci" ? "rgba(12,8,40,.95)" : RPG; x.fill(rr(-pw / 2, -32, pw, 64, TH === "sci" ? 32 : 8));
       x.lineWidth = 4; x.strokeStyle = TH === "sci" ? MG : GOLD; if (TH === "sci") { x.shadowColor = MG; x.shadowBlur = 18; } x.stroke(rr(-pw / 2, -32, pw, 64, TH === "sci" ? 32 : 8)); T(HK.pill, 0, 13, 38, TH === "sci" ? MG : "#FFC857", { f: HD, al: "center" }); x.restore(); } }
   x.restore();
 }
 function themeInit() {
   TH = TL.theme || "map"; OFF = TL.off || 0; HK = TL.hook || null;
+  const CB = { red: { bg: "#E10600", fg: "#FFFFFF", edge: "#FFFFFF" }, black: { bg: "#0A0A0A", fg: "#FFFFFF", edge: "#FFFFFF" }, yellow: { bg: "#FFF800", fg: "#0A0A0A", edge: "#0A0A0A" } }; CMB = CB[TL.combo] || null;
   if (TH === "sci") { HD = "UnboundedBlack"; FSC = .84; EMC = CY; SCR = "Delafield";
     const c = document.createElement("canvas"); c.width = 6; c.height = 8; const g = c.getContext("2d"); g.fillStyle = "rgba(46,232,255,1)"; g.fillRect(0, 0, 6, 2); SCAN = x.createPattern(c, "repeat");
     STK = { map: { "#FFFDF7": "#E6F8FF", "#F5ECD7": "#E6F8FF", "#C8935A": "#3B2A7E", "#7A5230": "#6A4BC4", "#2C3547": "#160A38", "#8B5A2B": "#5B3FA0", "#4A5568": "#3B2A7E", "#EFE6D2": "#24135C",
