@@ -169,6 +169,14 @@ Build notes:
   A https://www.instagram.com/reel/DhCTNjVB-Q_/ · B https://www.instagram.com/reel/DhCTONmqz06/ · C https://www.instagram.com/reel/DhCTO5hIMFc/ ·
   D https://www.instagram.com/reel/DhCTOp3ho7E/ · E https://www.instagram.com/reel/DhCTU0pgQoM/ · F https://www.instagram.com/reel/DhCTPZJhOyc/  Rank by shares first.
 
+## Day 2 of 30 · "Kaun sa trader?" (reel 35) · POSTED 17 Dec 2026 (@arshad_76__)
+Reference: DhC2m6aOi09 (script word for word, Gopal→Arshad). Code: pipeline/ts-v2/reels/reel35/ · covers: reels/2026-12-17-day02/covers/ · captions: reel35/captions_day02.md
+- MAIN FEED (Map Explainer, reference hook, red cover, normal Reel, AI label ON): https://www.instagram.com/reel/DhDRgPhB0VE/
+- TRIAL (zoom-out + cover first frame, MANUAL graduation, AI label ON):
+  A https://www.instagram.com/reel/DhDRuMWBgjU/ · B https://www.instagram.com/reel/DhDS8kVqUth/ · C https://www.instagram.com/reel/DhDYqwvTML5/
+  D https://www.instagram.com/reel/DhDYly2SyuK/ · E https://www.instagram.com/reel/DhDYobWiLcQ/ · F https://www.instagram.com/reel/DhDZX9yB0Ub/
+- Next: Day 3 = "candle ki poori bhasha".
+
 ## STANDING RULE: Day N posting set (@arshad_76__, 17 Dec 2026)
 User: "this will go to main feed and rest 6 will go to trail" + "in trail and main both use Proper cover Page and Caption, SEO hashtags and Keywords for more reach and Engagement".
 - Every series day = 7 posts: 1 MAIN FEED reel (Map Explainer, reference hook + script word for word, no hook card, normal Reel) + 6 TRIAL reels (v2 six-pack hooks/looks, zoom-out copies, MANUAL graduation).

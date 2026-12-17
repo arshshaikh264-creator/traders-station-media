@@ -1,7 +1,7 @@
 # Reel 35 (Day 2 six-pack): procedural music bed (one per look) + house SFX cues, synthesized in-house (no third-party audio).
 # usage: python3 synth27.py V   (run from the reel folder) -> audio/music_V.wav, audio/sfx_V.wav
 import numpy as np, json, wave, sys
-V = sys.argv[1]; TL = json.load(open(f'web/tl_{V}.json')); OFF = TL['off']; SR = 48000; DUR = TL['duration']; N = int(SR * DUR); rng = np.random.default_rng(24)
+VS = sys.argv[1]; TL = json.load(open(f'web/tl_{VS}.json')); V = 'A' if VS == 'M' else VS; OFF = TL['off']; SR = 48000; DUR = TL['duration']; N = int(SR * DUR); rng = np.random.default_rng(24)
 def write(p, a):
     a = np.clip(a, -1, 1); st = np.stack([a, a], 1)
     with wave.open(p, 'wb') as w: w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes((st * 32767).astype('<i2').tobytes())
@@ -78,11 +78,12 @@ for b in range(int(DUR / beat) + 1):
         for k in range(2): add(mus, lead(ch[[0, 2, 1, 2][(b * 2 + k) % 4]] * (1 if V != 'C' else 2)), t0 + k * beat / 2, 1)
         if b % 4 == 0: add(mus, pad(ch, 4 * beat), t0, 1.2)
 fo = np.ones(N); a = int((DUR - 2.2) * SR); fo[a:] = np.linspace(1, 0, N - a) ** 1.5; mus *= fo; fi = int(.25 * SR); mus[:fi] *= np.linspace(0, 1, fi)
-write(f'audio/music_{V}.wav', norm(mus))
+write(f'audio/music_{VS}.wav', norm(mus))
 
 # ---------- SFX cues (reel 28 choreography) ----------
 sfx = np.zeros(N); S = lambda n, t, g=1.: add(sfx, HS[n], t + OFF, g)
-add(sfx, HS['vine_boom'], 0.05, .55); add(sfx, HS['pop'], .3, .4); add(sfx, HS['riser'], OFF - 1.6, .35); add(sfx, HS['deep_whoosh'], OFF - .2, .6)
+if OFF > 0: add(sfx, HS['vine_boom'], 0.05, .55); add(sfx, HS['pop'], .3, .4); add(sfx, HS['riser'], OFF - 1.6, .35); add(sfx, HS['deep_whoosh'], OFF - .2, .6)
+else: add(sfx, HS['deep_whoosh'], 0.0, .4)
 MOVES = [6.9, 12.4, 18.6, 23.3, 27.3, 31.7, 36.0, 42.6, 51.3, 57.5, 63.5, 70.2, 74.0, 82.4, 87.2, 93.6, 96.7, 99.7, 102.6, 107.8, 112.4]
 for a in MOVES: S('quick_whoosh', a, .5)
 R = [.15, 1.2, 2.4, 3.8, 4.7, 7.3, 7.8, 8.6, 9.3, 10.2, 10.9, 12.9, 14.4, 16.5, 19.0, 20.0, 22.4, 23.6, 24.4, 26.7, 27.6, 28.5, 31.0, 32.0, 33.0, 35.6, 36.4, 37.4, 38.1, 39.2, 40.7, 41.8, 43.0, 44.2, 45.9, 47.4, 49.4, 50.4, 51.8, 53.7, 56.0, 58.0, 59.7, 60.9, 62.8, 64.0, 66.1, 67.5, 69.0, 70.7, 71.3, 71.8, 74.4, 75.5, 77.8, 78.6, 80.8, 82.8, 83.3, 84.8, 87.0, 87.6, 89.2, 91.1, 92.3, 95.3, 97.4, 98.6, 101.6, 103.0, 104.4, 105.0, 106.3, 108.2, 109.0, 110.1, 111.1, 111.6, 112.8, 113.4, 114.2]
@@ -91,4 +92,4 @@ S('camera_shutter', 9.3, .5); S('magic_reveal', 16.5, .45); [S('click', a, .5) f
 S('swish_zoom', 38.1, .45); S('magic_reveal', 71.0, .5); S('swish_zoom', 78.6, .5); S('wrong', 81.0, .5); S('vine_boom', 81.05, .45)
 S('wrong', 84.2, .45); S('right', 84.8, .5); S('click', 102.3, .6); S('right', 104.4, .45); S('wrong', 107.0, .45); S('magic_reveal', 109.0, .5)
 S('click', 114.8, .7); S('right', 115.0, .5)
-write(f'audio/sfx_{V}.wav', norm(sfx)); print('ok')
+write(f'audio/sfx_{VS}.wav', norm(sfx)); print('ok')
