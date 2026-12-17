@@ -162,6 +162,10 @@ Build notes:
   on the dark map board; one stall/sign per idea, camera tracks + zooms between stations. 88.8 s, -14.1 LUFS. reels/2026-12-17-day01-v2-street/, code pipeline/ts-v2/reels/reel32/.
   Script promises "is series mein hamara focus rahega gold". Status: RENDERED, NOT POSTED (main feed needs the user's OK).
 - vidIQ credits ran out on 16 Dec (profile lookups fail); posting tools are free.
+- Day 1 v2 SIX-PACK (reel 33, 17 Dec 2026): user asked "Generate it in Our 6 Different Hook And Style". Same body voice/script as reel 32 + hook line up front.
+  A #1 / B #7 Map Explainer, C #3 / D #6 Sci-Fi Toon, E #2 / F #5 HD-2D. reels/2026-12-17-day01-v2-{a..f}/, code pipeline/ts-v2/reels/reel33/
+  (themed street renderer + hook card; HD-2D gotcha: the pixel pass makes semi-transparent overlays solid, so skip dim washes in hd2d).
+  93-95 s, -14.2..-14.4 LUFS. Status: RENDERED, NOT POSTED (needs the user's OK; Trial uploads use the 0.95 zoom-out copy).
 
 ## Reel 30/31 (16 Dec 2026): "Trader group join" (@arshad_76__), from ref DhAGSGFBPVq (script copied word for word, "creator" -> "trader", user asked for a full copy)
 - Single Map Explainer version: reels/2026-12-16-trader-group-single/ (Trial draft with 0.95 zoom ready, awaiting approval).
