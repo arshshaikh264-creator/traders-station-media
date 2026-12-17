@@ -165,7 +165,9 @@ Build notes:
 - Day 1 v2 SIX-PACK (reel 33, 17 Dec 2026): user asked "Generate it in Our 6 Different Hook And Style". Same body voice/script as reel 32 + hook line up front.
   A #1 / B #7 Map Explainer, C #3 / D #6 Sci-Fi Toon, E #2 / F #5 HD-2D. reels/2026-12-17-day01-v2-{a..f}/, code pipeline/ts-v2/reels/reel33/
   (themed street renderer + hook card; HD-2D gotcha: the pixel pass makes semi-transparent overlays solid, so skip dim washes in hd2d).
-  93-95 s, -14.2..-14.4 LUFS. Status: RENDERED, NOT POSTED (needs the user's OK; Trial uploads use the 0.95 zoom-out copy).
+  93-95 s, -14.2..-14.4 LUFS. POSTED 17 Dec 2026 as Trial Reels (MANUAL graduation, AI label ON, 0.95 zoom-out) on the user's "post all in trail reel":
+  A https://www.instagram.com/reel/DhCTNjVB-Q_/ · B https://www.instagram.com/reel/DhCTONmqz06/ · C https://www.instagram.com/reel/DhCTO5hIMFc/ ·
+  D https://www.instagram.com/reel/DhCTOp3ho7E/ · E https://www.instagram.com/reel/DhCTU0pgQoM/ · F https://www.instagram.com/reel/DhCTPZJhOyc/  Rank by shares first.
 
 ## Reel 30/31 (16 Dec 2026): "Trader group join" (@arshad_76__), from ref DhAGSGFBPVq (script copied word for word, "creator" -> "trader", user asked for a full copy)
 - Single Map Explainer version: reels/2026-12-16-trader-group-single/ (Trial draft with 0.95 zoom ready, awaiting approval).
