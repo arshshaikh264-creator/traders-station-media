@@ -177,7 +177,13 @@
     "2026-12-16-four-order-d",
     "2026-12-16-four-order-e",
     "2026-12-16-four-order-f",
-    "2026-12-17-day01-v2-street"
+    "2026-12-17-day01-v2-street",
+    "2026-12-17-day01-v2-a",
+    "2026-12-17-day01-v2-b",
+    "2026-12-17-day01-v2-c",
+    "2026-12-17-day01-v2-d",
+    "2026-12-17-day01-v2-e",
+    "2026-12-17-day01-v2-f"
   ],
   "hold": {
     "2026-12-03-direct-vs-regular": "publish result unclear on 16 Dec (API error); check Instagram, then move to posted or remove from hold",
