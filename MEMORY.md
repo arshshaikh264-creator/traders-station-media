@@ -169,6 +169,12 @@ Build notes:
   A https://www.instagram.com/reel/DhCTNjVB-Q_/ · B https://www.instagram.com/reel/DhCTONmqz06/ · C https://www.instagram.com/reel/DhCTO5hIMFc/ ·
   D https://www.instagram.com/reel/DhCTOp3ho7E/ · E https://www.instagram.com/reel/DhCTU0pgQoM/ · F https://www.instagram.com/reel/DhCTPZJhOyc/  Rank by shares first.
 
+## STANDING RULE: Day N posting set (@arshad_76__, 17 Dec 2026)
+User: "this will go to main feed and rest 6 will go to trail" + "in trail and main both use Proper cover Page and Caption, SEO hashtags and Keywords for more reach and Engagement".
+- Every series day = 7 posts: 1 MAIN FEED reel (Map Explainer, reference hook + script word for word, no hook card, normal Reel) + 6 TRIAL reels (v2 six-pack hooks/looks, zoom-out copies, MANUAL graduation).
+- Every post gets its OWN cover in its look + colour combo (DAY N card + short hook headline, @arshad_76__). Instagram via vidIQ has no cover field, so the cover is baked in as the first 3 frames (0.1 s) of the video (pipeline: reel35/final.sh, covers.cjs, webc/cover()).
+- Every post gets its OWN SEO caption: keyword-rich first line (e.g. "Types of Traders explained in Hindi"), searchable terms (trading for beginners in Hindi, scalping vs intraday vs swing…), comment CTA, save + follow, disclaimer, 8 focused hashtags. Trial captions open with their hook line.
+
 ## STANDING RULE: colour combos (@arshad_76__, 17 Dec 2026)
 - Covers, hook cards, caption highlights use ONLY red+white, black+white, yellow #FFF800+black. Six-pack: A red, B yellow, C black, D red, E yellow, F black.
   Details in pipeline/ts-v2/brand/brand.md ("Colour combo rule"). Reel 33 (already posted) predates it; its code in reel33/ now has the combo switch for the next reels.
