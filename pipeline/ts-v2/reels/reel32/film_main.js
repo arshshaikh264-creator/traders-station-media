@@ -1,0 +1,438 @@
+
+// ===================== Reel 32 · Day 1 (v2) · "ride down the market street" =====================
+// Map Explainer (Comic): dark map board, paper-sticker street + stalls, halftone, flags. Host rides a red scooter
+// from stall to stall; the camera tracks, pans and zooms between stations (one idea per station).
+const RD = "#E23B3B";
+// ---------- camera ----------
+const MOVES = [ // [t0, t1, camX, zoom]
+  [6.3, 6.9, 1300, 1], [9.7, 10.2, 2500, 1], [12.5, 13.0, 3300, 1], [14.4, 14.9, 4100, 1], [17.1, 17.7, 5300, 1],
+  [24.2, 24.9, 7440, .55], [25.9, 26.5, 6460, 1], [28.8, 29.3, 7020, 1], [31.9, 32.4, 7580, 1], [35.1, 35.6, 8140, 1], [37.0, 37.9, 7440, .55],
+  [40.2, 40.8, 9600, 1], [43.9, 44.5, 10900, 1], [48.0, 48.6, 12100, 1.04], [53.8, 54.2, 12300, 1.04], [55.1, 55.6, 13400, 1], [58.2, 58.8, 14200, 1],
+  [64.8, 65.4, 15260, 1], [67.6, 68.1, 15860, 1], [70.2, 70.7, 16460, 1], [72.1, 72.6, 17060, 1],
+  [76.2, 76.8, 18500, 1], [79.6, 80.2, 19800, 1], [84.8, 85.4, 21100, 1]];
+function cam(t) {
+  let X = 0, Z = 1, lastEnd = 0, nxt = null;
+  for (const m of MOVES) { const [a, b, mx, mz] = m;
+    if (t >= b) { X = mx; Z = mz; lastEnd = b; continue; }
+    if (t > a) { const e = eio((t - a) / (b - a)); const kb0 = 1 + .045 * eio(cl((a - lastEnd) / 3.5)); X = lerp(X, mx, e); Z = lerp(Z * kb0, mz, e); return { X, Z, mv: Math.sin(Math.PI * (t - a) / (b - a)) }; }
+    nxt = m; break; }
+  const kb = 1 + .045 * eio(cl((t - lastEnd) / 3.5)); return { X, Z: Z * kb, mv: 0 };
+}
+const camV = t => Math.abs(cam(t + .03).X - cam(t - .03).X) / .06;
+
+// ---------- background: dark map board + a row of dim paper buildings (parallax) ----------
+function board(cx, z) {
+  x.fillStyle = MAPBG; x.fillRect(0, 0, W, H);
+  x.save(); const g = 150 * z, ox = ((-cx * .3 * z) % g + g) % g;
+  x.strokeStyle = "rgba(160,190,230,.07)"; x.lineWidth = 2; for (let X = ox - g; X < W + g; X += g) { x.beginPath(); x.moveTo(X, 0); x.lineTo(X, H); x.stroke(); }
+  for (let Y = 0; Y < H + g; Y += g) { x.beginPath(); x.moveTo(0, Y); x.lineTo(W, Y); x.stroke(); }
+  x.translate(540 - cx * .3 * z, 700); x.scale(z, z);
+  for (let i = -4; i < 40; i++) { const r0 = rngL(i + 40), bx = i * 760 + r0() * 300, byy = -400 + (r0() - .5) * 900, n = 16, pts = [];
+    for (let k = 0; k < n; k++) { const a = k / n * 7, rr0 = (240 + r0() * 240) * (.75 + r0() * .5); pts.push([bx + Math.cos(a) * rr0 * 1.3, byy + Math.sin(a) * rr0]); }
+    const lp = new Path2D(); pts.forEach(([a, b], k) => { const nx = pts[(k + 1) % n]; k ? lp.quadraticCurveTo(a, b, (a + nx[0]) / 2, (b + nx[1]) / 2) : lp.moveTo((a + nx[0]) / 2, (b + nx[1]) / 2); }); lp.closePath();
+    x.fillStyle = "#18202C"; x.fill(lp); x.save(); x.clip(lp); x.fillStyle = HTL; x.fillRect(bx - 900, byy - 900, 1800, 1800); x.restore();
+    x.save(); x.setLineDash([14, 14]); x.lineWidth = 3; x.strokeStyle = "rgba(160,190,230,.16)"; x.stroke(lp); x.restore(); }
+  x.restore();
+  x.save(); x.globalAlpha = .5; x.fillStyle = HTL; x.fillRect(0, 0, W, 600); x.restore();
+}
+function buildings(cx) { // in world space, drawn with parallax offset
+  x.save(); x.translate(cx * .42, 0);
+  const left = cx * .58 - 1400, right = cx * .58 + 1400;
+  for (let i = Math.floor(left / 300); i < right / 300; i++) { const r = rngL(i * 7 + 999); r(); const bw = 230 + r() * 80, bh = 330 + r() * 420, bx = i * 300 + r() * 40, base = 1405;
+    const col = ["#1C2638", "#212B3F", "#1A2434", "#232F44"][Math.floor(r() * 4)];
+    x.fillStyle = "rgba(0,0,0,.35)"; x.fillRect(bx + 10, base - bh + 10, bw, bh);
+    x.fillStyle = col; x.fillRect(bx, base - bh, bw, bh); x.lineWidth = 4; x.strokeStyle = "rgba(255,253,247,.10)"; x.strokeRect(bx, base - bh, bw, bh);
+    x.save(); x.beginPath(); x.rect(bx, base - bh, bw, bh); x.clip(); x.globalAlpha = .5; x.fillStyle = HTL; x.fillRect(bx, base - bh, bw, bh); x.restore();
+    const cols = 3, rows = Math.floor((bh - 90) / 90);
+    for (let rr0 = 0; rr0 < rows; rr0++) for (let c = 0; c < cols; c++) { const lit = r() < .22; x.fillStyle = lit ? "rgba(255,210,63,.55)" : "rgba(150,175,210,.10)";
+      x.fillRect(bx + 26 + c * (bw - 52) / cols, base - bh + 34 + rr0 * 90, (bw - 52) / cols - 22, 50); }
+    x.fillStyle = "rgba(0,0,0,.25)"; x.fillRect(bx - 6, base - bh - 14, bw + 12, 18); }
+  x.restore();
+}
+function street(cx, z) { // sidewalk, kerb, road, lane dashes in world space
+  const L = cx - 540 / z - 200, R = cx + 540 / z + 200;
+  x.fillStyle = "#3A4150"; x.fillRect(L, 1400, R - L, 80);                               // sidewalk
+  x.save(); x.beginPath(); x.rect(L, 1400, R - L, 80); x.clip(); x.strokeStyle = "rgba(0,0,0,.25)"; x.lineWidth = 4; for (let X = Math.floor(L / 140) * 140; X < R; X += 140) { x.beginPath(); x.moveTo(X, 1400); x.lineTo(X - 30, 1480); x.stroke(); } x.restore();
+  x.fillStyle = "rgba(255,253,247,.9)"; x.fillRect(L, 1394, R - L, 8);
+  for (let X = Math.floor(L / 120) * 120; X < R; X += 120) { x.fillStyle = (X / 120) % 2 === 0 ? YEL : INK; x.fillRect(X, 1480, 120, 34); }   // kerb stripes
+  x.fillStyle = INK; x.fillRect(L, 1476, R - L, 5); x.fillRect(L, 1512, R - L, 5);
+  x.fillStyle = "#262B35"; x.fillRect(L, 1515, R - L, 1200);                             // road
+  x.save(); x.globalAlpha = .45; x.fillStyle = HTL; x.fillRect(L, 1515, R - L, 1200); x.restore();
+  x.fillStyle = "rgba(255,253,247,.75)"; for (let X = Math.floor(L / 260) * 260; X < R; X += 260) x.fill(rr(X, 1760, 150, 16, 8));
+}
+
+// ---------- props ----------
+function milestone(cx, by, big, small, p, o = {}) { if (p <= 0) return; const k = back(p); x.save(); x.translate(cx, by); x.scale(k, k);
+  const w = o.w || 280, h = o.h || 380; const pth = new Path2D(); pth.moveTo(-w / 2, 0); pth.lineTo(-w / 2, -h + w / 2); pth.arc(0, -h + w / 2, w / 2, Math.PI, 0); pth.lineTo(w / 2, 0); pth.closePath();
+  sticker(pth, WHITE, { bb: [-w / 2, -h, w, h], edge: 12 });
+  x.save(); x.clip(pth); x.fillStyle = o.cap || YEL; x.fillRect(-w / 2, -h, w, w * .55); x.lineWidth = 5; x.strokeStyle = INK; x.beginPath(); x.moveTo(-w / 2, -h + w * .55); x.lineTo(w / 2, -h + w * .55); x.stroke(); x.restore();
+  x.lineWidth = 5; x.strokeStyle = INK; x.stroke(pth);
+  T(o.top || "DAY", 0, -h + w * .38, w * .2, INK, { f: HD, al: "center" });
+  T(big, 0, -h + w * .55 + w * .62, w * .62, INK, { f: HD, al: "center" });
+  if (small) T(small, 0, -36, w * .16, o.sc || RED, { f: HD, al: "center" });
+  x.restore(); }
+function bubble(cx, cy, w, h, txt, p, o = {}) { if (p <= 0) return; const k = back(p); x.save(); x.translate(cx, cy); x.scale(k, k);
+  const pth = new Path2D(); const n = 9; for (let i = 0; i < n; i++) { const a = i / n * Math.PI * 2; pth.moveTo(Math.cos(a) * w * .38 + w * .14, Math.sin(a) * h * .34); pth.ellipse(Math.cos(a) * w * .38, Math.sin(a) * h * .34, w * .17, h * .24, 0, 0, Math.PI * 2); }
+  pth.ellipse(0, 0, w * .42, h * .38, 0, 0, Math.PI * 2);
+  x.save(); x.translate(7, 9); x.fillStyle = "rgba(0,0,0,.4)"; x.fill(pth, "nonzero"); x.restore();
+  x.lineWidth = 22; x.strokeStyle = WHITE; x.stroke(pth); x.lineWidth = 5; x.strokeStyle = INK; x.stroke(pth); x.fillStyle = WHITE; x.fill(pth, "nonzero");
+  if (o.tail) for (const [a, b, r] of o.tail) { sticker(circ(a, b, r), WHITE, { edge: 6, sd: .5, shade: false, ink: 4 }); }
+  T(txt, 0, (o.ts || 52) * .36, o.ts || 52, o.tc || INK, { f: HD, al: "center" }); x.restore(); }
+function chalkboard(cx, cy, w, h, p, draw) { if (p <= 0) return; const k = back(p); x.save(); x.translate(cx, cy); x.scale(k, k);
+  for (const s of [-1, 1]) sticker(poly([[s * w * .3, h * .3], [s * w * .3 + s * 18, h * .3], [s * w * .38 + s * 18, h * .5 + 230], [s * w * .38, h * .5 + 230]]), "#8B5A2B", { edge: 7, sd: .5, shade: false });
+  sticker(rr(-w / 2 - 22, -h / 2 - 22, w + 44, h + 44, 16), "#8B5A2B", { bb: [-w / 2, -h / 2, w, h] });
+  x.fillStyle = "#1E3B2C"; x.fill(rr(-w / 2, -h / 2, w, h, 6)); x.save(); x.clip(rr(-w / 2, -h / 2, w, h, 6)); x.globalAlpha = .3; x.fillStyle = HTL; x.fillRect(-w / 2, -h / 2, w, h); x.restore();
+  x.lineWidth = 4; x.strokeStyle = INK; x.stroke(rr(-w / 2, -h / 2, w, h, 6)); if (draw) draw(); x.restore(); }
+function shop(cx, by, w, col, title, p, o = {}) { if (p <= 0) return; const k = back(p); x.save(); x.translate(cx, by); x.scale(k, k);
+  const ch = o.ch || 190, ph = o.ph || 250, top = -ch - ph;
+  sticker(rr(-w / 2 + 14, top + 30, w - 28, ph, 4), "#2C3547", { edge: 0, sd: 0, shade: false, ink: 4 });                       // back wall
+  x.save(); x.globalAlpha = .6; x.fillStyle = HTL; x.fillRect(-w / 2 + 14, top + 30, w - 28, ph); x.restore();
+  sticker(rr(-w / 2 + 8, top, 18, ph + 10, 5), "#7A5230", { edge: 6, sd: .4, shade: false }); sticker(rr(w / 2 - 26, top, 18, ph + 10, 5), "#7A5230", { edge: 6, sd: .4, shade: false });
+  if (o.inner) o.inner(w, ch, ph);
+  sticker(rr(-w / 2, -ch, w, ch, 8), o.counter || "#C8935A", { bb: [-w / 2, -ch, w, ch] });                                       // counter
+  x.fillStyle = "rgba(0,0,0,.16)"; for (let i = 0; i < 3; i++) x.fill(rr(-w / 2 + 10, -ch + 30 + i * 52, w - 20, 7, 3));
+  const aw = new Path2D(), n = Math.round(w / 70), sw = (w + 40) / n; aw.moveTo(-w / 2 - 30, top - 80); aw.lineTo(w / 2 + 30, top - 80); aw.lineTo(w / 2 + 20, top - 10);
+  for (let i = n - 1; i >= 0; i--) aw.arc(-w / 2 - 20 + i * sw + sw / 2, top - 10, sw / 2, 0, Math.PI); aw.closePath();
+  sticker(aw, col, { edge: 10, bb: [-w / 2 - 30, top - 80, w + 60, 90] });
+  x.save(); x.clip(aw); x.fillStyle = WHITE; for (let i = 0; i < n; i += 2) x.fillRect(-w / 2 - 20 + i * sw, top - 90, sw, 110); x.restore(); x.lineWidth = 5; x.strokeStyle = INK; x.stroke(aw);
+  if (title) { const sz = o.ts || 64, tw0 = tw(title, sz, HD) + 70; card(0, top - 150, Math.max(tw0, w * .72), sz * 1.6, WHITE, 1, { r: 14, edge: 10, shade: false, draw: () => T(title, 0, sz * .36, sz, col === YEL ? INK : col, { f: HD, al: "center" }) }); }
+  if (o.num) { const np = o.np ?? 1; if (np > 0) { const kk = back(np); x.save(); x.translate(0, top - 290); x.scale(kk, kk); sticker(circ(0, 0, 50), col, { edge: 9 }); T(String(o.num), 0, 24, 66, WHITE, { f: HD, al: "center", stroke: INK, sw: 8 }); x.restore(); } }
+  x.restore(); }
+function billboard(cx, by, w, h, p, draw) { if (p <= 0) return; const e = eo(p), k = back(p); x.save(); x.translate(cx, by);
+  for (const s of [-1, 1]) sticker(rr(s * w * .3 - 12, -260 * e, 24, 260 * e, 6), "#4A5568", { edge: 7, sd: .5, shade: false });
+  x.translate(0, -260 - h / 2); x.scale(k, k); sticker(rr(-w / 2 - 16, -h / 2 - 16, w + 32, h + 32, 12), "#2B3140", { bb: [-w / 2, -h / 2, w, h] });
+  x.fillStyle = WHITE; x.fill(rr(-w / 2, -h / 2, w, h, 6)); x.lineWidth = 4; x.strokeStyle = INK; x.stroke(rr(-w / 2, -h / 2, w, h, 6));
+  if (draw) { x.save(); x.beginPath(); x.rect(-w / 2, -h / 2, w, h); x.clip(); draw(w, h); x.restore(); } x.restore(); }
+function cube(cx, cy, s, col = "#9CC7EE") { const p = rr(cx - s / 2, cy - s / 2, s, s, 6); x.fillStyle = col; x.fill(p); x.lineWidth = 4; x.strokeStyle = INK; x.stroke(p);
+  x.fillStyle = "rgba(255,255,255,.55)"; x.fill(rr(cx - s / 2 + 6, cy - s / 2 + 6, s * .35, s * .18, 3)); }
+function cubes(cx, by, cols, rows, s, p) { if (p <= 0) return; for (let r = 0; r < rows; r++) for (let c = 0; c < cols - (r % 2 ? 1 : 0); c++) { const q = P(p, (r * cols + c) * .04, .3); if (q <= 0) continue;
+  cube(cx - (cols - 1) * s / 2 + c * s + (r % 2 ? s / 2 : 0), by - s / 2 - r * s + (1 - eo(q)) * -60, s - 4); } }
+function signpost(cx, by, txt, col, p, o = {}) { if (p <= 0) return; const k = back(p); x.save(); x.translate(cx, by); x.scale(k, k);
+  sticker(rr(-10, -(o.h || 330), 20, o.h || 330, 6), "#7A5230", { edge: 7, sd: .5, shade: false });
+  const sz = o.sz || 50, w = o.w || tw(txt, sz, HD) + 80, hh = sz * (o.lines ? 2.6 : 1.7);
+  card(0, -(o.h || 330), w, hh, o.fill || WHITE, 1, { rot: o.rot || 0, r: 12, draw: () => { if (o.lines) { T(o.lines[0], 0, -sz * .2, sz * .62, INK, { f: BT, al: "center" }); T(o.lines[1], 0, sz * .78, sz, col, { f: HD, al: "center" }); } else T(txt, 0, sz * .36, sz, col, { f: HD, al: "center" }); } });
+  if (o.num) { x.fillStyle = col; x.fill(circ(-w / 2 + 4, -(o.h || 330) - hh / 2, 36)); x.lineWidth = 5; x.strokeStyle = INK; x.stroke(circ(-w / 2 + 4, -(o.h || 330) - hh / 2, 36)); T(String(o.num), -w / 2 + 4, -(o.h || 330) - hh / 2 + 16, 44, INK, { f: HD, al: "center" }); }
+  x.restore(); }
+function strike(x1, y1, x2, y2, p, col = RED) { if (p <= 0) return; const e = eo(p); x.save(); x.lineCap = "round"; for (const [c, w] of [[WHITE, 22], [INK, 15], [col, 9]]) { x.strokeStyle = c; x.lineWidth = w; x.beginPath(); x.moveTo(x1, y1); x.lineTo(lerp(x1, x2, e), lerp(y1, y2, e)); x.stroke(); } x.restore(); }
+function die(cx, cy, s, rot, n) { x.save(); x.translate(cx, cy); x.rotate(rot); sticker(rr(-s / 2, -s / 2, s, s, s * .18), WHITE, { edge: 7, sd: .6, bb: [-s / 2, -s / 2, s, s] });
+  const d = s * .26, P5 = { 1: [[0, 0]], 3: [[-d, -d], [0, 0], [d, d]], 5: [[-d, -d], [d, d], [0, 0], [d, -d], [-d, d]], 6: [[-d, -d], [-d, 0], [-d, d], [d, -d], [d, 0], [d, d]] }[n];
+  x.fillStyle = INK; for (const [a, b] of P5) x.fill(circ(a, b, s * .085)); x.restore(); }
+function figure(cx, by, s, col, o = {}) { x.save(); x.translate(cx, by); x.scale(s, s);
+  const body = new Path2D(); body.roundRect(-34, -150, 68, 110, 26); body.moveTo(-26, -40); body.roundRect(-28, -44, 22, 44, 8); body.roundRect(6, -44, 22, 44, 8); body.moveTo(28, -200); body.arc(0, -195, 34, 0, 7);
+  if (o.dashed) { x.setLineDash([12, 10]); x.lineWidth = 6; x.strokeStyle = RED; x.stroke(body); x.setLineDash([]); }
+  else sticker(body, col, { edge: 7, sd: .5, bb: [-34, -230, 68, 230] });
+  x.restore(); }
+function spot(cx, topY, botY, w, a) { if (a <= 0) return; x.save(); x.globalCompositeOperation = "lighter"; const g = x.createLinearGradient(0, topY, 0, botY); g.addColorStop(0, `rgba(255,226,140,${.45 * a})`); g.addColorStop(1, `rgba(255,226,140,${.12 * a})`);
+  x.fillStyle = g; x.beginPath(); x.moveTo(cx - 40, topY); x.lineTo(cx + 40, topY); x.lineTo(cx + w / 2, botY); x.lineTo(cx - w / 2, botY); x.closePath(); x.fill();
+  x.fillStyle = `rgba(255,226,140,${.25 * a})`; x.beginPath(); x.ellipse(cx, botY, w / 2, 40, 0, 0, 7); x.fill(); x.restore(); }
+
+// ---------- host: chibi Arshad in a "TRADE WITH ARSHAD" hoodie on a red kick-scooter ----------
+function rider(X, Y, s, t, o = {}) {
+  const ride = o.ride || 0, parts = []; const add = (p, f, ink = 4.5) => parts.push([p, f, ink]);
+  const SK = "#D69C74", SKD = "#B97E58", HAIR = "#17110D", HD0 = "#F3EFE6", HDS = "#DCD5C7", PNT = "#2B3140";
+  const bob = Math.sin(t * 2.2) * 2 * (1 - ride) + Math.sin(t * 18) * 2.5 * ride;
+  // scooter (drawn first, behind the rider's legs)
+  const dist = (o.dist || 0), wr = 34, spin = dist / wr;
+  const wheel = (wx) => { add(circ(wx, 30, wr), "#15171C", 5); add(circ(wx, 30, 13), WHITE, 3.5); parts.push(["SPOKE", wx, spin]); };
+  add(rr(140, -262, 22, 290, 8), RD, 4.5);                                  // stem
+  add(rr(112, -278, 84, 22, 10), "#22252C", 4);                             // handlebar
+  wheel(-110); wheel(168);
+  add(rr(-150, -6, 330, 26, 12), RD, 4.5);                                  // deck
+  add(rr(-120, -12, 260, 8, 4), "#1C1F26", 0);                              // grip tape
+  // legs: front leg planted, back leg kicks while riding
+  const kick = ride * Math.max(0, Math.sin(t * 7.5)) * .7;
+  const leg = (dx, ang) => { const L = new Path2D(), hx = dx, hy = -112 - bob; const fx = hx - Math.sin(ang) * 100, fy = hy + Math.cos(ang) * 100;
+    L.moveTo(hx - 18, hy); L.lineTo(hx + 18, hy); L.lineTo(fx + 16, fy - 6); L.lineTo(fx - 16, fy - 6); L.closePath(); add(L, PNT);
+    add(ell(fx + 10, fy - 6, 30, 14), WHITE, 4); };
+  leg(-26, kick); leg(26, 0);
+  const by = -112 - bob;
+  add(ell(0, by - 146, 74, 30), HDS, 4);                                     // hood behind the neck
+  const torso = new Path2D(); torso.moveTo(-66, by + 4); torso.lineTo(66, by + 4); torso.lineTo(60, by - 130); torso.quadraticCurveTo(0, by - 152, -60, by - 130); torso.closePath(); add(torso, HD0);
+  add(rr(-66, by - 12, 132, 18, 7), HDS, 3.5);                               // waistband
+  add(rr(-44, by - 58, 88, 40, 12), HDS, 3);                                 // kangaroo pocket
+  // arms (white sleeves); right hand holds the bar unless pointing / waving
+  const arm = (side, a) => { const sx = side * 60, sy = by - 118; const ex = sx + Math.sin(a) * 94, ey = sy + Math.cos(a) * 94; const A = new Path2D(); const nx = Math.cos(a) * 19, ny = -Math.sin(a) * 19;
+    A.moveTo(sx - nx, sy - ny); A.lineTo(sx + nx, sy + ny); A.lineTo(ex + nx, ey + ny); A.lineTo(ex - nx, ey - ny); A.closePath(); add(A, HD0); add(circ(ex, ey, 19), SK); };
+  const pt = o.point || 0; let ra = lerp(1.32, 2.35, pt); if (o.wave) ra = 2.7 + Math.sin(t * 14) * .3;
+  arm(-1, -(.2 + .05 * Math.sin(t * 2)) - (o.cheer || 0) * 2.2); arm(1, ra);
+  parts.push(["PRINT", by]);
+  // head (same DP look: hair, beard, sunglasses)
+  const hy = by - 205;
+  add(rr(-14, by - 160, 28, 28, 8), SKD, 3);
+  add(ell(-84, hy + 20, 15, 22), SK); add(ell(84, hy + 20, 15, 22), SK);
+  add(rr(-80, hy - 74, 160, 162, 70), SK, 5);
+  const beard = new Path2D(); beard.moveTo(-78, hy + 10); beard.quadraticCurveTo(-74, hy + 92, 0, hy + 98); beard.quadraticCurveTo(74, hy + 92, 78, hy + 10);
+  beard.quadraticCurveTo(66, hy + 52, 34, hy + 50); beard.quadraticCurveTo(0, hy + 40, -34, hy + 50); beard.quadraticCurveTo(-66, hy + 52, -78, hy + 10); beard.closePath(); add(beard, HAIR, 4);
+  const hair = new Path2D(); hair.moveTo(-86, hy + 14); hair.quadraticCurveTo(-98, hy - 76, -24, hy - 98); hair.quadraticCurveTo(46, hy - 116, 88, hy - 58);
+  hair.quadraticCurveTo(98, hy - 18, 86, hy + 12); hair.quadraticCurveTo(76, hy - 36, 40, hy - 52); hair.quadraticCurveTo(-10, hy - 60, -60, hy - 38); hair.quadraticCurveTo(-78, hy - 20, -86, hy + 14); hair.closePath(); add(hair, HAIR, 5);
+  parts.push(["FACE", hy]);
+  x.save(); x.translate(X, Y); x.scale(s, s); x.rotate(-.05 * ride); x.lineJoin = "round"; x.lineCap = "round";
+  // speed lines + dust while riding
+  if (ride > .05) { x.save(); x.globalAlpha = ride * .8; x.lineWidth = 9; x.strokeStyle = "rgba(255,253,247,.75)";
+    for (let i = 0; i < 5; i++) { const yy = -360 + i * 80, off = ((t * 900 + i * 137) % 240); x.beginPath(); x.moveTo(-200 - off, yy); x.lineTo(-200 - off - 120 - i * 18, yy); x.stroke(); }
+    for (let i = 0; i < 4; i++) { const u = ((t * 2.2 + i * .25) % 1); x.fillStyle = `rgba(200,205,215,${(1 - u) * .5})`; x.fill(circ(-170 - u * 160, 40 - u * 40, 14 + u * 22)); } x.restore(); }
+  x.save(); x.translate(8, 10); for (const q of parts) if (q[0] instanceof Path2D) { x.lineWidth = 26; x.strokeStyle = "rgba(0,0,0,.38)"; x.stroke(q[0]); x.fillStyle = "rgba(0,0,0,.38)"; x.fill(q[0]); } x.restore();
+  for (const q of parts) if (q[0] instanceof Path2D) { x.lineWidth = 24; x.strokeStyle = WHITE; x.stroke(q[0]); }
+  for (const q of parts) {
+    if (q[0] === "SPOKE") { x.save(); x.translate(q[1], 30); x.rotate(q[2]); x.strokeStyle = "#9AA3B2"; x.lineWidth = 4; for (let i = 0; i < 3; i++) { x.rotate(Math.PI / 3); x.beginPath(); x.moveTo(-26, 0); x.lineTo(26, 0); x.stroke(); } x.fillStyle = INK; x.fill(circ(0, 0, 6)); x.restore(); continue; }
+    if (q[0] === "PRINT") { const yb = q[1] - 92; T("TRADE WITH", 0, yb, 13, INK, { f: BD, al: "center", ls: .03 }); T("ARSHAD", 0, yb + 25, 21, RD, { f: HD, al: "center" });
+      x.strokeStyle = HDS; x.lineWidth = 4; x.beginPath(); x.moveTo(-16, q[1] - 136); x.lineTo(-20, q[1] - 108); x.moveTo(16, q[1] - 136); x.lineTo(20, q[1] - 108); x.stroke(); continue; }
+    if (q[0] === "FACE") { const yh = q[1];
+      const gl = (cx) => rr(cx - 34, yh - 22, 68, 40, 12); x.fillStyle = "#0B0B0D"; x.fill(gl(-36)); x.fill(gl(36)); x.lineWidth = 5; x.strokeStyle = INK; x.stroke(gl(-36)); x.stroke(gl(36));
+      x.beginPath(); x.moveTo(-3, yh - 12); x.quadraticCurveTo(0, yh - 18, 3, yh - 12); x.stroke(); x.beginPath(); x.moveTo(-70, yh - 10); x.lineTo(-82, yh - 4); x.moveTo(70, yh - 10); x.lineTo(82, yh - 4); x.stroke();
+      x.fillStyle = "rgba(255,255,255,.75)"; x.fill(poly([[-58, yh - 16], [-46, yh - 16], [-58, yh + 6]])); x.fill(poly([[14, yh - 16], [26, yh - 16], [14, yh + 6]]));
+      x.lineWidth = 7; x.strokeStyle = HAIR; const br = o.brow || 0; x.beginPath(); x.moveTo(-64, yh - 32 - br); x.lineTo(-14, yh - 36 - br); x.moveTo(14, yh - 36 - br); x.lineTo(64, yh - 32 - br); x.stroke();
+      x.lineWidth = 4; x.strokeStyle = "#9C6644"; x.beginPath(); x.moveTo(0, yh + 14); x.quadraticCurveTo(8, yh + 28, -2, yh + 32); x.stroke();
+      const m = o.talk || 0; x.fillStyle = "#5A1E1E"; x.fill(ell(0, yh + 62, 16 + 4 * m, 4 + 12 * m)); x.lineWidth = 3.5; x.strokeStyle = INK; x.stroke(ell(0, yh + 62, 16 + 4 * m, 4 + 12 * m));
+      if (m < .3) { x.fillStyle = WHITE; x.fill(rr(-10, yh + 58, 20, 5, 2)); }
+      const mus = new Path2D(); mus.moveTo(-34, yh + 52); mus.quadraticCurveTo(0, yh + 34, 34, yh + 52); mus.quadraticCurveTo(0, yh + 44, -34, yh + 52); mus.closePath(); x.fillStyle = HAIR; x.fill(mus);
+      continue; }
+    x.fillStyle = q[1]; x.fill(q[0]); if (q[2]) { x.lineWidth = q[2]; x.strokeStyle = INK; x.stroke(q[0]); }
+  }
+  x.restore();
+}
+
+// ---------- stations (local coords: local x 540 = station centre; host stands at screen x ~225) ----------
+const ST = [];
+const at = (wx, fn) => ST.push([wx, fn]);
+// A · Day 1 milestone, "seekhna shuru", the first question
+at(0, t => {
+  card(760, 700, 560, 130, PAPER, P(t, 1.1, .4), { rot: -.04, draw: () => { T("TRADING SEEKHNA", 0, -6, 38, INK, { f: HD, al: "center" }); T("SHURU", 0, 42, 40, RED, { f: HD, al: "center" }); } });
+  milestone(740, 1430, "1", t < 2.6 ? "— KM" : "0 KM", P(t, .15, .45), { w: 300, h: 430 });
+  if (t >= 2.6) { const q = P(t, 2.6, .3); if (q < 1) { x.save(); x.globalAlpha = 1 - q; x.strokeStyle = YEL; x.lineWidth = 8; x.beginPath(); x.arc(740, 1394, 60 + q * 90, 0, 7); x.stroke(); x.restore(); } }
+  label("SAWAAL #1", 890, 960, 36, YEL, INK, P(t, 3.75, .35), { rot: .08 });
+  bubble(480, 900, 470, 210, "TRADING = ?", P(t, 5.0, .4), { ts: 50, tail: [[320, 1040, 22], [270, 1090, 13]] });
+});
+// B · the formula on a chalkboard
+at(1300, t => {
+  chalkboard(700, 860, 600, 400, P(t, 6.55, .45), () => {
+    T("Trading", 0, -90, 62, WHITE, { f: HD, al: "center" }); T("formula", 0, -20, 62, YEL, { f: HD, al: "center" });
+    x.save(); x.setLineDash([16, 12]); x.lineWidth = 5; x.strokeStyle = "rgba(255,253,247,.7)"; x.beginPath(); x.moveTo(-200, 10); x.lineTo(200 * (2 * eo(P(t, 7.2, .6)) - 1), 10); x.stroke(); x.restore();
+    const b = P(t, 8.5, .3); if (b > 0) card(-160, 110, 200, 104, GRN, b, { r: 16, edge: 9, draw: () => T("BUY", 0, 20, 52, WHITE, { f: HD, al: "center", stroke: INK, sw: 7 }) });
+    const pl = P(t, 9.05, .25); if (pl > 0) T("+", 0, 132, 80 * back(pl), WHITE, { f: HD, al: "center" });
+    const s = P(t, 9.35, .3); if (s > 0) card(160, 110, 200, 104, RED, s, { r: 16, edge: 9, draw: () => T("SELL", 0, 20, 52, WHITE, { f: HD, al: "center", stroke: INK, sw: 7 }) });
+  });
+  label("SIMPLE ✓", 900, 640, 40, GRN, WHITE, P(t, 7.6, .35), { rot: .07 });
+});
+// C · BUY stall: gold at $3,700 = sasta
+at(2500, t => {
+  shop(700, 1430, 460, GRN, "BUY", P(t, 9.4, .45), { inner: () => {} });
+  goldBar(700, 1180, 1.5, P(t, 10.25, .4), "999");
+  label("$3,700", 590, 1060, 52, WHITE, INK, P(t, 10.75, .35), { rot: -.06, f: HD });
+  stamp("SASTA", 830, 1000, 46, GRN, P(t, 12.0, .3), .1);
+});
+// D · SELL stall: $3,800 = mehnga
+at(3300, t => {
+  shop(700, 1430, 460, RED, "SELL", P(t, 12.2, .45));
+  goldBar(700, 1180, 1.5, P(t, 12.95, .4), "999");
+  label("$3,800", 590, 1060, 52, WHITE, INK, P(t, 13.05, .35), { rot: -.06, f: HD });
+  stamp("MEHNGA", 830, 1000, 46, RED, P(t, 13.9, .3), -.1);
+});
+// E · chart billboard: buy low, sell high = profit
+at(4100, t => {
+  billboard(700, 1430, 620, 440, P(t, 14.3, .5), (w, h) => {
+    x.strokeStyle = "#E3E8EF"; x.lineWidth = 2; for (let i = 1; i < 5; i++) { x.beginPath(); x.moveTo(-w / 2, -h / 2 + i * h / 5); x.lineTo(w / 2, -h / 2 + i * h / 5); x.stroke(); }
+    T("GOLD", -w / 2 + 24, -h / 2 + 44, 30, INK, { f: HD });
+    const pts = []; for (let i = 0; i <= 50; i++) { const u = i / 50; pts.push([-w / 2 + 30 + u * (w - 60), 120 - Math.pow(u, 1.4) * 250 + Math.sin(u * 23) * 16]); }
+    const bu = pts[12], se = pts[46];
+    const band = P(t, 15.6, .5); if (band > 0) { x.fillStyle = `rgba(34,181,115,${.22 * band})`; x.fillRect(bu[0], se[1], se[0] - bu[0], bu[1] - se[1]); }
+    const lp = P(t, 14.9, 1.1); x.lineWidth = 7; x.lineJoin = "round"; x.strokeStyle = BLU; x.beginPath(); pts.slice(0, Math.max(2, Math.round(lp * 51))).forEach(([a, b], i) => i ? x.lineTo(a, b) : x.moveTo(a, b)); x.stroke();
+    const d1 = P(t, 15.2, .25), d2 = P(t, 15.9, .25);
+    if (d1 > 0) { x.fillStyle = GRN; x.fill(circ(bu[0], bu[1], 14 * back(d1))); x.lineWidth = 4; x.strokeStyle = INK; x.stroke(circ(bu[0], bu[1], 14 * back(d1))); T("BUY $3,700", bu[0], bu[1] + 50, 24, GRN, { f: HD, al: "center", a: d1 }); }
+    if (d2 > 0) { x.fillStyle = RED; x.fill(circ(se[0], se[1], 14 * back(d2))); x.lineWidth = 4; x.strokeStyle = INK; x.stroke(circ(se[0], se[1], 14 * back(d2))); T("SELL $3,800", se[0] - 20, se[1] - 26, 24, RED, { f: HD, al: "right", a: d2 }); }
+  });
+  arrow(600, 1050, 600, 820, P(t, 15.8, .5), GRN, 12);
+  label("+$100", 470, 940, 46, YEL, INK, P(t, 16.1, .3), { rot: -.06 });
+  const pr = P(t, 17.1, .35); if (pr > 0) card(720, 1170, 420, 130, GRN, pr, { rot: -.05, r: 20, draw: () => T("PROFIT", 0, 30, 80, WHITE, { f: HD, al: "center", stroke: INK, sw: 9 }) });
+});
+// F · share market: the company tower splits into shares
+at(5300, t => {
+  label("SHARE MARKET", 560, 650, 46, YEL, INK, P(t, 17.3, .35) * (1 - P(t, 22.8, .25)), { rot: -.03 });
+  const cols = 4, rows = 6, tw0 = 340, th0 = 540, bx = 690, by = 1430;
+  label("COMPANY", bx, 805, 36, WHITE, INK, P(t, 18.8, .3));
+  const split = eio(P(t, 19.4, 1.0)), out = eo(P(t, 21.4, .6)), grow = P(t, 17.4, .6);
+  if (grow > 0) for (let r = 0; r < rows; r++) for (let c = 0; c < cols; c++) { if (r === 3 && c === 3 && out > 0) continue; const gap = 18 * split, bw = tw0 / cols, bh = th0 / rows;
+    const X = bx - tw0 / 2 + c * bw + (c - 1.5) * gap, Y = by - th0 * eo(grow) + r * bh * eo(grow) + (r - 2.5) * gap - 10;
+    sticker(rr(X, Y, bw - 2, bh * eo(grow) - 2, 6), "#9CC7EE", { edge: 4 + 4 * split, sd: .3 + .4 * split, shade: false, ink: 3.5 }); x.fillStyle = YEL; x.fill(rr(X + bw * .3, Y + bh * .25 * eo(grow), bw * .4, bh * .45 * eo(grow), 4)); }
+  if (out > 0) { const X = lerp(bx + 3 * 85 - 170 + 42 + 27, 930, out), Y = lerp(by - 540 + 3 * 90 + 45, 1150, out), s = lerp(1, 2.0, out);
+    x.save(); x.translate(X, Y); x.scale(s, s); sticker(rr(-41, -44, 82, 88, 8), "#9CC7EE", { edge: 7, bb: [-41, -44, 82, 88] }); x.fillStyle = YEL; x.fill(rr(-16, -20, 32, 40, 4)); x.lineWidth = 3; x.strokeStyle = INK; x.stroke(rr(-16, -20, 32, 40, 4)); x.restore();
+    const ring = P(t, 21.6, .5); if (ring > 0) { x.save(); x.lineWidth = 8; x.strokeStyle = YEL; x.globalAlpha = 1 - P(t, 22.6, .4); x.beginPath(); x.arc(930, 1150, 120 * eo(ring), 0, 7); x.stroke(); x.restore(); } }
+  label("1 SHARE", 930, 1310, 40, WHITE, INK, P(t, 21.8, .3), { rot: .04 });
+  const hs = P(t, 23.0, .35); if (hs > 0) card(700, 680, tw("1 SHARE = 1 HISSA", 50, HD) + 90, 120, YEL, hs, { rot: -.03, r: 18, draw: () => T("1 SHARE = 1 HISSA", 0, 18, 50, INK, { f: HD, al: "center" }) });
+});
+// G · four market stalls, numbered; then the focus on gold
+const MK = [["EQUITY", BLU], ["F&O", "#8E5CE8"], ["COMMODITY", "#F2A007"], ["CRYPTO", ORG]];
+at(7300, t => { // stall i world x = 6600 + i*560  ->  local = -160 + i*560
+  const wide = t < 26.2 || t > 37.2, foc = P(t, 38.3, .5);
+  MK.forEach(([name, col], i) => { const cx = -160 + i * 560;
+    const np = t < 25.0 ? 0 : P(t, 25.0 + i * .3, .35);
+    shop(cx, 1430, 470, col, name, 1, { num: i + 1, np, ts: name.length > 6 ? 50 : 62, inner: (w, ch) => {
+      const top = -ch;
+      if (i === 0) { cubes(-30, top - 4, 4, 3, 62, P(t, 26.5, .8)); label("COMPANY KE SHARES", 0, top - 250, 28, WHITE, INK, P(t, 27.4, .3)); label("BUY", -150, top - 70, 26, GRN, WHITE, P(t, 28.3, .25), { rot: -.08 }); label("SELL", 150, top - 70, 26, RED, WHITE, P(t, 28.5, .25), { rot: .08 }); }
+      if (i === 1) { cubes(-70, top - 4, 2, 2, 62, 1); redX(-70, top - 70, 60, P(t, 30.4, .35)); doc(110, top - 80, 1.15, P(t, 30.8, .35)); label("CONTRACT", 110, top - 190, 26, YEL, INK, P(t, 31.0, .3), { rot: .06 }); }
+      if (i === 2) { goldBar(-120, top - 40, .9, P(t, 33.5, .3), ""); silverBar(10, top - 36, .9, P(t, 34.1, .3)); barrel(135, top - 56, 1.1, P(t, 34.8, .3)); }
+      if (i === 3) coinB(0, top - 90, 78, P(t, 36.5, .4));
+    } });
+  });
+  // spotlight + focus tag on commodity in the wide shot
+  if (foc > 0) { const cx = -160 + 2 * 560; x.save(); x.globalAlpha = .55 * foc; x.fillStyle = MAPBG; x.fillRect(-900, 0, 3400, 1430); x.restore(); spot(cx, 300, 1430, 620, foc);
+    shop(cx, 1430, 470, MK[2][1], "COMMODITY", 1, { num: 3, ts: 50, inner: (w, ch) => { goldBar(-120, -ch - 40, .9, 1, ""); silverBar(10, -ch - 36, .9, 1); barrel(135, -ch - 56, 1.1, 1); } });
+    const g = P(t, 39.7, .35); if (g > 0) card(cx, 430, tw("FOCUS: GOLD", 96, HD) + 110, 190, YEL, g, { rot: -.04, r: 26, edge: 16, draw: () => T("FOCUS: GOLD", 0, 32, 96, INK, { f: HD, al: "center" }) });
+    goldBar(cx - 120, 980, 2.0 * eo(P(t, 39.9, .4)), P(t, 39.9, .4), "999"); }
+  const ft = P(t, 24.9, .35) * (1 - P(t, 26.0, .25)); if (ft > 0) card(1000 - 160, 420, tw("MARKET: 4 TYPE", 92, HD) + 110, 190, YEL, ft, { rot: -.03, r: 26, edge: 16, draw: () => T("MARKET: 4 TYPE", 0, 32, 92, INK, { f: HD, al: "center" }) });
+});
+// H · save: the 30-day climb starts here
+at(9600, t => {
+  const hp = P(t, 40.0, .6); if (hp > 0) { const k = eo(hp); x.save(); x.translate(760, 1430); x.scale(1, k);
+    const hill = new Path2D(); hill.moveTo(-480, 0); hill.bezierCurveTo(-300, -200, -160, -620, 60, -640); hill.bezierCurveTo(260, -650, 380, -240, 520, 0); hill.closePath();
+    sticker(hill, "#24402F", { bb: [-480, -640, 1000, 640], edge: 12 }); x.restore(); }
+  const path = [[520, 1400], [700, 1330], [560, 1220], [820, 1130], [660, 1010], [880, 930], [800, 820]];
+  const lp = P(t, 41.8, 1.6); if (lp > 0) { x.save(); x.lineCap = "round"; x.setLineDash([4, 30]); x.lineWidth = 16; x.strokeStyle = WHITE; x.beginPath();
+    const n = Math.max(2, Math.round(lp * 60)); for (let i = 0; i < n; i++) { const u = i / 59 * (path.length - 1), j = Math.min(path.length - 2, Math.floor(u)), k = u - j;
+      const X = lerp(path[j][0], path[j + 1][0], eio(k)), Y = lerp(path[j][1], path[j + 1][1], k); i ? x.lineTo(X, Y) : x.moveTo(X, Y); } x.stroke(); x.restore(); }
+  flag(470, 1420, RED, "SAVE", P(t, 41.0, .5), { h: 300, w: 220, fh: 100, ts: 46, tc: WHITE });
+  flag(800, 830, "#F2B705", "30 DIN", P(t, 42.2, .5), { h: 220, w: 210, fh: 86, ts: 36 });
+  const ys = P(t, 43.0, .35); if (ys > 0) { label("YAHAN SE", 760, 1250, 40, YEL, INK, ys, { rot: .05 }); arrow(700, 1290, 560, 1380, P(t, 43.2, .4), YEL, 10); }
+  label("🔖 SAVE KARO", 450, 650, 46, WHITE, INK, P(t, 41.2, .35), { rot: -.04 });
+});
+// I · chart -> candles
+at(10900, t => {
+  label("CHART", 470, 640, 44, YEL, INK, P(t, 45.6, .3), { rot: -.05 });
+  billboard(700, 1430, 640, 470, P(t, 44.0, .5), (w, h) => {
+    x.strokeStyle = "#E3E8EF"; x.lineWidth = 2; for (let i = 1; i < 5; i++) { x.beginPath(); x.moveTo(-w / 2, -h / 2 + i * h / 5); x.lineTo(w / 2, -h / 2 + i * h / 5); x.stroke(); }
+    const f = u => 120 - u * 200 + Math.sin(u * 15) * 50 + Math.sin(u * 37) * 14;
+    const lp = P(t, 45.3, 1.0), la = 1 - P(t, 47.2, .4); if (la > 0) { x.save(); x.globalAlpha = la; x.lineWidth = 7; x.lineJoin = "round"; x.strokeStyle = BLU; x.beginPath(); const n = Math.max(2, Math.round(lp * 60)); for (let i = 0; i < n; i++) { const u = i / 59; const X = -w / 2 + 30 + u * (w - 60); i ? x.lineTo(X, f(u)) : x.moveTo(X, f(u)); } x.stroke(); x.restore(); }
+    for (let i = 0; i < 14; i++) { const u = (i + .5) / 14, cx = -w / 2 + 30 + u * (w - 60), a = f(u - .5 / 14), b = f(u + .5 / 14), up = b < a;
+      candle(cx, Math.min(a, b) - 26, Math.max(a, b) + 26, Math.min(a, b), Math.max(a, b) + 4, 26, up ? GRN : RED, P(t, 47.2 + i * .05, .3)); }
+  });
+  label("= CANDLES", 900, 640, 40, GRN, WHITE, P(t, 47.5, .3), { rot: .05 });
+});
+// J · one candle: open, high, low, close; green up, red down
+at(12100, t => {
+  const st = P(t, 48.2, .4); if (st > 0) sticker(rr(560, 1430 - 120 * eo(st), 300, 120 * eo(st), 10), "#4A5568", { bb: [560, 1310, 300, 120] });
+  const cx = 710, col = t >= 52.4 ? GRN : WHITE, cp = P(t, 48.6, .4);
+  candle(cx, 640, 1260, 790, 1120, 190, col, cp);
+  const lf = 1 - P(t, 53.8, .3);
+  const L = (s, y, side, a) => { const p = P(t, a, .3); if (p <= 0) return; x.save(); x.globalAlpha *= lf; x.strokeStyle = WHITE; x.lineWidth = 5; x.setLineDash([8, 10]); x.beginPath(); x.moveTo(cx + side * (s === "HIGH" || s === "LOW" ? 14 : 100), y); x.lineTo(cx + side * 160, y); x.stroke(); x.setLineDash([]);
+    x.fillStyle = YEL; x.fill(circ(cx + side * (s === "HIGH" || s === "LOW" ? 0 : 95), y, 10)); label(s, cx + side * 255, y, 40, WHITE, INK, p, { f: HD }); x.restore(); };
+  L("OPEN", 1120, -1, 49.8); L("HIGH", 640, 1, 50.4); L("LOW", 1260, 1, 51.0); L("CLOSE", 790, -1, 51.7);
+  if (t >= 52.4) { const g = P(t, 52.4, .3); if (g < 1) { x.save(); x.globalAlpha = 1 - g; x.strokeStyle = GRN; x.lineWidth = 10; x.strokeRect(cx - 95 - 40 * g, 790 - 40 * g, 190 + 80 * g, 330 + 80 * g); x.restore(); } }
+  arrow(cx + 210, 1100, cx + 210, 760, P(t, 53.0, .45), GRN, 16); label("PRICE ↑", cx + 220, 690, 40, GRN, WHITE, P(t, 53.3, .3));
+  candle(1000, 700, 1260, 800, 1150, 160, RED, P(t, 54.0, .35));
+  arrow(1125, 820, 1125, 1160, P(t, 54.5, .45), RED, 16); label("PRICE ↓", 1000, 1360, 40, RED, WHITE, P(t, 54.8, .3));
+});
+// K · the truth: market isn't dangerous; get-rich-quick thinking is
+at(13400, t => {
+  signpost(455, 1430, "", INK, P(t, 55.3, .4), { h: 480, w: 330, sz: 38, lines: ["AB EK", "SACH BAAT"], rot: -.04 });
+  shop(830, 1430, 420, BLU, "MARKET", P(t, 55.6, .4), { ts: 56 });
+  const kp = P(t, 57.3, .3); if (kp > 0) { label("KHATARNAK?", 830, 1150, 38, WHITE, RED, kp, { rot: -.04 }); strike(690, 1160, 970, 1140, P(t, 58.0, .3)); }
+  label("✓ NAHI", 890, 1260, 40, GRN, WHITE, P(t, 58.1, .3), { rot: .06 });
+});
+at(14200, t => {
+  const sp = P(t, 58.9, .45); if (sp > 0) { x.save(); x.translate(770, 1120); x.scale(1.3, 1.3); slot(0, 0, sp); x.restore(); }
+  bubble(860, 660, 320, 170, "₹₹₹ KAL TAK!", P(t, 59.6, .4) * (1 - P(t, 62.2, .3)), { ts: 32, tc: GRN, tail: [[790, 780, 16], [760, 820, 10]] });
+  stamp("KHATARNAK", 790, 1400, 50, RED, P(t, 60.6, .3), -.1);
+  const dp = P(t, 62.2, .5); if (dp > 0) { const e = eo(dp); die(450, lerp(1100, 1400, e), 70, (1 - e) * 6 + .3, 5); die(530, lerp(1060, 1420, e), 64, (1 - e) * -7 - .2, 3); label("GAMBLING", 490, 1250, 32, WHITE, INK, P(t, 62.6, .3), { rot: -.06 }); }
+  redX(490, 1390, 66, P(t, 63.0, .35));
+  const sk = P(t, 63.7, .35); if (sk > 0) card(600, 660, tw("TRADING = SKILL ✓", 56, HD) + 90, 140, GRN, sk, { rot: -.03, r: 22, edge: 14, draw: () => T("TRADING = SKILL ✓", 0, 21, 56, WHITE, { f: HD, al: "center", stroke: INK, sw: 9 }) });
+});
+// L · how to start: four numbered posts along the road
+const STEPS = [["SEEKHO", YEL, 67.0], ["MARK", "#7FD1FF", 68.1], ["PRACTICE", "#7FE0A8", 70.6], ["REAL ₹", ORG, 72.5]];
+at(16300, t => { // post i world = 15400 + i*600 -> local -360 + i*600 (+140 so it sits right of the host)
+  label("SHURUAAT", -360 + 140, 620, 50, YEL, INK, P(t, 65.5, .35) * (1 - P(t, 66.8, .3)), { rot: -.03 });
+  STEPS.forEach(([name, col, a], i) => { const cx = -360 + i * 600 + 140, p = P(t, a, .4); if (p <= 0) return; const k = back(p);
+    x.save(); x.translate(cx, 1430); x.scale(k, k);
+    sticker(rr(-12, -360, 24, 360, 6), "#7A5230", { edge: 7, sd: .5, shade: false });
+    sticker(rr(-190, -760, 380, 400, 22), WHITE, { bb: [-190, -760, 380, 400] });
+    x.fillStyle = col; x.fill(circ(-170, -760, 46)); x.lineWidth = 6; x.strokeStyle = INK; x.stroke(circ(-170, -760, 46)); T(String(i + 1), -170, -738, 58, INK, { f: HD, al: "center" });
+    label(name, 0, -330, 46, col, INK, 1);
+    if (i === 0) { book(0, -570, 1.5, 1); }
+    if (i === 1) { x.save(); x.translate(0, -580); sticker(rr(-140, -110, 280, 220, 10), "#11151C", { edge: 6, sd: .4, shade: false }); x.lineWidth = 6; x.strokeStyle = GRN; x.beginPath(); x.moveTo(-110, 70); x.lineTo(-50, 10); x.lineTo(0, 40); x.lineTo(60, -40); x.lineTo(110, -60); x.stroke();
+      const mk = P(t, 69.6, .5); if (mk > 0) { x.strokeStyle = RED; x.lineWidth = 8; x.beginPath(); x.ellipse(0, 40, 50, 40, 0, 0, Math.PI * 2 * eo(mk)); x.stroke(); }
+      x.restore(); label("CONCEPTS", 0, -440, 28, WHITE, INK, P(t, 68.9, .3)); }
+    if (i === 2) { T("₹0", 0, -540, 150, GRN, { f: HD, al: "center", stroke: INK, sw: 10 }); stamp("BINA PAISE", 0, -450, 30, BLU, P(t, 71.0, .3), -.06); }
+    if (i === 3) { x.save(); x.translate(0, -600); x.lineWidth = 8; x.strokeStyle = INK; x.beginPath(); x.moveTo(-130, -20); x.lineTo(130, -20); x.moveTo(0, -20); x.lineTo(0, 110); x.moveTo(-60, 110); x.lineTo(60, 110); x.stroke();
+      const tilt = .12 * eo(P(t, 74.6, .5)); x.rotate(-tilt); x.fillStyle = YEL; x.fill(rr(-150, -14, 80, 30, 6)); x.lineWidth = 4; x.stroke(rr(-150, -14, 80, 30, 6)); T("₹", -110, 10, 26, INK, { f: HD, al: "center" }); x.restore();
+      label("LOSS: CHHOTA", 0, -470, 30, WHITE, RED, P(t, 74.8, .3), { rot: .04 }); emoji("😴", 100, -660, 90 * back(P(t, 75.3, .35))); label("NEEND ✓", -60, -805, 30, GRN, WHITE, P(t, 75.4, .3), { rot: -.06 }); }
+    x.restore(); });
+});
+// M · remember: money later, learning first (the two boards swap)
+at(18500, t => {
+  const sw = eio(P(t, 79.0, .7)), A = [545, 875];
+  const pos = i => { const from = A[i], to = A[1 - i]; return [lerp(from, to, sw), -Math.sin(Math.PI * sw) * (i ? 120 : -60)]; };
+  const pp = P(t, 76.7, .4);
+  for (const [i, txt, col] of [[0, "PAISA", YEL], [1, "SEEKHNA", GRN]]) { const [X, dy] = pos(i);
+    signpost(X, 1430, txt, INK, pp, { h: 360 + dy, sz: 42, fill: col, w: 290 }); }
+  for (const [n, X] of [[1, 545], [2, 875]]) { const p = P(t, 76.9, .3); if (p <= 0) continue; x.save(); x.translate(X, 940); x.scale(back(p), back(p)); sticker(circ(0, 0, 40), WHITE, { edge: 8 }); T(String(n), 0, 20, 52, INK, { f: HD, al: "center" }); x.restore(); }
+  label("BAAD MEIN", lerp(545, 875, sw), 1235, 36, WHITE, INK, P(t, 78.4, .3), { rot: .05 });
+  label("PEHLE ✓", lerp(875, 545, sw), 1235, 36, GRN, WHITE, P(t, 79.7, .3), { rot: -.05 });
+  label("YAAD RAKHO", 700, 650, 50, YEL, INK, P(t, 76.7, .35), { rot: -.03 });
+});
+// N · tomorrow: Day 2 — how many types of traders?
+at(19800, t => {
+  milestone(455, 1430, "2", "KAL", P(t, 80.1, .45), { w: 190, h: 290, cap: "#7FD1FF", sc: RED });
+  const cp = P(t, 81.4, .45); if (cp > 0) { const k = back(cp); x.save(); x.translate(800, 1430); x.scale(k, k);
+    sticker(rr(-225, -460, 450, 460, 10), "#6B4226", { bb: [-250, -460, 500, 460] }); x.fillStyle = "#1A2130"; x.fillRect(-197, -430, 394, 360); x.fillStyle = "rgba(160,200,255,.10)"; x.fillRect(-197, -430, 394, 360);
+    x.strokeStyle = "rgba(255,255,255,.35)"; x.lineWidth = 6; x.beginPath(); x.moveTo(-180, -400); x.lineTo(-120, -330); x.stroke(); x.lineWidth = 4; x.strokeStyle = INK; x.strokeRect(-197, -430, 394, 360);
+    const tum = P(t, 83.7, .35);
+    [-135, -45, 45].forEach((fx, i) => { figure(fx, -80, .85, "#A0A8B5"); const q = P(t, 82.0 + i * .15, .3); if (q > 0) T("?", fx, -330, 60 * back(q), [YEL, RED, YEL][i], { f: HD, al: "center", stroke: INK, sw: 8 }); });
+    if (tum > 0) { x.globalAlpha = tum; figure(135, -80, .85, null, { dashed: true }); label("TUM?", 135, -350, 30, RED, WHITE, tum, { rot: .06 }); x.globalAlpha = 1; }
+    x.restore();
+    const sg = t < 83.5 ? "KITNE TYPE?" : "KAUN SA TRADER?"; card(800, 905, tw(sg, 40, HD) + 60, 84, WHITE, P(t, 81.6, .35), { r: 14, draw: () => T(sg, 0, 15, 40, INK, { f: HD, al: "center" }) }); }
+});
+// O · end: profile on the shop wall, follow
+at(21100, t => {
+  const wp = P(t, 84.6, .5); if (wp > 0) { const k = eo(wp); sticker(rr(385, 1430 - 790 * k, 630, 790 * k, 12), "#EFE6D2", { bb: [385, 640, 630, 790] });
+    x.save(); x.beginPath(); x.rect(385, 1430 - 790 * k, 630, 790 * k); x.clip(); x.globalAlpha = .35; x.fillStyle = HT; x.fillRect(385, 640, 630, 790); x.restore();
+     }
+  label("TRADE WITH ARSHAD", 700, 720, 40, YEL, INK, P(t, 85.0, .35), { rot: -.02 });
+  const p = P(t, 85.2, .45); if (p > 0) { const k = back(p); x.save(); x.translate(700, 930); x.scale(k * .95, k * .95);
+    sticker(rr(-310, -130, 620, 260, 26), "#101418", { bb: [-310, -130, 620, 260], edge: 12 });
+    x.save(); x.translate(-205, -20); const r = 78; const ring = x.createLinearGradient(-r, r, r, -r); ring.addColorStop(0, "#FEDA75"); ring.addColorStop(.35, "#FA7E1E"); ring.addColorStop(.6, "#D62976"); ring.addColorStop(1, "#962FBF");
+    x.lineWidth = 9; x.strokeStyle = ring; x.beginPath(); x.arc(0, 0, r + 9, 0, 7); x.stroke(); x.save(); x.beginPath(); x.arc(0, 0, r, 0, 7); x.clip(); x.imageSmoothingQuality = "high"; x.drawImage(DP, -r, -r, 2 * r, 2 * r); x.restore(); x.restore();
+    T("Arshad Shaikh", -100, -60, 40, WHITE, { f: BD }); T("@arshad_76__", -100, -16, 30, "#B6BDC8", { f: BT }); T("Day 1 → Day 30 · Trading series", -100, 26, 24, "#8E97A5", { f: MD });
+    const done = t > 85.95, bs = 1 - .08 * Math.sin(Math.PI * cl((t - 85.7) / .25));
+    x.save(); x.translate(95, 82); x.scale(bs, bs); x.fillStyle = done ? "#2A2F37" : "#0095F6"; x.fill(rr(-190, -30, 380, 60, 14)); x.lineWidth = 3; x.strokeStyle = done ? "#59606B" : INK; x.stroke(rr(-190, -30, 380, 60, 14));
+    T(done ? "Following ✓" : "Follow", 0, 11, 30, WHITE, { f: BD, al: "center" }); x.restore(); x.restore(); }
+  label("NEXT: DAY 2", 560, 1150, 34, WHITE, INK, P(t, 86.0, .3), { rot: -.05 });
+  label("KAL MILTE HAIN 👋", 720, 1265, 38, GRN, WHITE, P(t, 86.6, .35), { rot: .04 });
+  const d = P(t, 87.3, .5); if (d > 0) card(700, 1375, 560, 90, WHITE, d, { r: 12, edge: 8, shade: false, draw: () => { T("Educational content only.", 0, -6, 27, INK, { f: BT, al: "center" }); T("Not investment advice.", 0, 28, 27, INK, { f: BT, al: "center" }); } });
+});
+
+// ---------- frame ----------
+function talking(t) { for (const [a, b] of TL.words) if (t >= a && t < b) { const u = (t - a) / (b - a); return .35 + .65 * Math.abs(Math.sin(u * Math.PI * 2)); } return 0; }
+const POINT = [1.1, 3.75, 7.6, 8.5, 10.75, 12.0, 13.05, 13.9, 15.9, 17.1, 18.8, 21.6, 23.0, 26.5, 27.4, 30.4, 30.8, 33.5, 34.8, 36.5, 39.7, 41.2, 43.0, 45.6, 47.4,
+  49.8, 50.4, 51.0, 51.7, 53.0, 54.5, 57.3, 58.1, 59.6, 60.6, 62.6, 63.7, 67.0, 69.6, 71.0, 74.8, 75.3, 78.4, 79.7, 81.6, 83.7, 86.0];
+function pointAmt(t) { let m = 0; for (const a of POINT) if (t >= a - .1 && t < a + 1.1) m = Math.max(m, Math.sin(Math.PI * cl((t - a + .1) / 1.2))); return m; }
+let DIST = []; // cumulative ride distance per frame (for wheel spin)
+export function init(ctx, tl, dp) { x = ctx; TL = tl; DP = dp; HT = mkDots("rgba(0,0,0,1)", 7, 2.2); HTL = mkDots("rgba(255,255,255,.07)", 11, 3);
+  let d = 0; const n = Math.ceil(TL.duration * TL.fps) + 2; for (let f = 0; f < n; f++) { const t = f / TL.fps; d += camV(t) / TL.fps; DIST.push(d); } }
+export function frame(f) {
+  FR = f; const t = f / TL.fps; x.setTransform(SS, 0, 0, SS, 0, 0); x.clearRect(0, 0, W, H);
+  const { X: cx, Z: z } = cam(t), ride = cl(camV(t) / 2600);
+  board(cx, z);
+  x.save(); x.translate(540, 1250); x.scale(z, z); x.translate(-cx, -1250);
+  buildings(cx); street(cx, z);
+  for (const [wx, fn] of ST) { if (Math.abs(wx - cx) * z > 2600) continue; x.save(); x.translate(wx - 540, 0); fn(t); x.restore(); }
+  const hx = cx + (225 - 540) / z;
+  rider(hx, 1605, .98, t, { ride, dist: DIST[Math.min(f, DIST.length - 1)], talk: talking(t), point: pointAmt(t) * .9 * (1 - ride), wave: t > 86.6 && t < 88.0, brow: pointAmt(t) * 6 });
+  x.restore();
+  // captions band + section tag
+  x.save(); const g = x.createLinearGradient(0, 200, 0, 560); g.addColorStop(0, "rgba(18,24,33,0)"); g.addColorStop(.25, "rgba(18,24,33,.8)"); g.addColorStop(.8, "rgba(18,24,33,.8)"); g.addColorStop(1, "rgba(18,24,33,0)"); x.fillStyle = g; x.fillRect(0, 200, W, 360); x.restore();
+  sectionTag(t); captions(t);
+  // soft vignette
+  const v = x.createRadialGradient(540, 1000, 600, 540, 1000, 1300); v.addColorStop(0, "rgba(0,0,0,0)"); v.addColorStop(1, "rgba(0,0,0,.35)"); x.fillStyle = v; x.fillRect(0, 0, W, H);
+  if (t < .2) { x.fillStyle = `rgba(0,0,0,${1 - t / .2})`; x.fillRect(0, 0, W, H); }
+}
+export function cover() {
+  FR = 0; x.setTransform(SS, 0, 0, SS, 0, 0); x.clearRect(0, 0, W, H);
+  board(0, 1); x.save(); x.translate(540, 1250); x.translate(-2500, -1250); buildings(2500); street(2500, 1); x.restore();
+  x.fillStyle = "rgba(18,24,33,.35)"; x.fillRect(0, 0, W, 1400);
+  label("TRADING SERIES", 540, 360, 40, WHITE, INK, 1, { rot: -.02 });
+  card(540, 560, 760, 290, YEL, 1, { rot: -.035, r: 30, edge: 16, draw: () => { T("DAY 1", 0, 40, 150, INK, { f: HD, al: "center" }); T("OF 30", 0, 108, 46, INK, { f: HD, al: "center", a: .85 }); } });
+  card(540, 820, 820, 150, PAPER, 1, { rot: .025, edge: 14, draw: () => { T("TRADING,", 0, -6, 58, INK, { f: HD, al: "center" }); T("BILKUL ZERO SE", 0, 52, 46, RED, { f: HD, al: "center" }); } });
+  shop(820, 1430, 330, GRN, "BUY", 1, { ts: 48, ch: 150, ph: 180 }); goldBar(820, 1240, 1.0, 1, "999");
+  label("$3,700", 820, 1170, 34, WHITE, INK, 1, { rot: -.05 }); label("+$100 PROFIT", 330, 1010, 42, GRN, WHITE, 1, { rot: -.05 });
+  rider(330, 1605, 1.08, 1.3, { point: .9 });
+  T("@arshad_76__", 540, 1830, 34, "rgba(255,253,247,.9)", { f: BT, al: "center" });
+}

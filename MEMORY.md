@@ -149,6 +149,10 @@ Build notes:
 - End card: user's DP (from the vidIQ account avatar; Instagram CDN host allowed in env) + handle + Follow.
 - Each reel ends by teasing the next day's topic. Template: pipeline/ts-v2/reels/reel28/.
 - Day 1 (reel 28): reels/2026-12-16-day01-trading-zero/, RENDERED, POSTED MANUALLY by the user on the main feed (16 Dec 2026). Next in the series: Day 2. It promises Day 2 = "trader kitne type ke hote hain".
+- Day 1 v2 (reel 32, 17 Dec 2026): the user asked to re-generate Day 1 from the creator's newer Day 1 ref DhARLKFBnQm (82 s): script copied word for word ("Gopal" -> "Arshad"),
+  Map Explainer look. NEW SERIES LOOK: host rides a red kick-scooter in a white "TRADE WITH ARSHAD" hoodie (our DP-look face) down a paper-sticker market street
+  on the dark map board; one stall/sign per idea, camera tracks + zooms between stations. 88.8 s, -14.1 LUFS. reels/2026-12-17-day01-v2-street/, code pipeline/ts-v2/reels/reel32/.
+  Script promises "is series mein hamara focus rahega gold". Status: RENDERED, NOT POSTED (main feed needs the user's OK).
 - vidIQ credits ran out on 16 Dec (profile lookups fail); posting tools are free.
 
 ## Reel 30/31 (16 Dec 2026): "Trader group join" (@arshad_76__), from ref DhAGSGFBPVq (script copied word for word, "creator" -> "trader", user asked for a full copy)
