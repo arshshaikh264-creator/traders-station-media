@@ -60,7 +60,9 @@ _Last updated: 15 Dec 2026._
    - Traders Station source now exports to `pipeline/ts-v2/reels/ts-reelN/` (the plain `reelN/` numbers 24/25 are the @arshad_76__ session's).
 8. **List reels shortcut:** `tools/listreel.py N [tl|scenes|synth|all]` builds everything from one `reelN/spec.py` (TITLE, BEATS, HEADS, HOOKH, HOOK, BODY0, HOOKE, BODYE, TURN, Q, RISERS). Element kinds: icon, num, lab, tag, stamp, burst, flag, mark, bar, card, follow.
    - Speko TTS caps a clip at about 150 s; split longer bodies and concatenate.
-   - Stock data: the Dhan MCP historical tool works without login (search → securityId → daily candles).
+   - Stock data: Dhan MCP historical tool (search → securityId → daily candles). As of 17 Dec 2026 it needs sign-in again (claude.ai connector settings).
+   - 3D reels: render a Three.js scene to an offscreen WebGL canvas and drawImage it after `K.bg` (see ts-reel35 `g3.js`, `patch3d.py`; kit C draws it through `K.inLo` for the pixel look).
+   - Posting to @traders_station____: Windsor.ai `instagram_create_video_post` (account 17841438451897494), trial_params MANUAL, is_ai_generated true, video_url = GitHub raw URL. vidIQ is limited to @arshad_76__.
 
 ## Reels made (all in `reels/`)
 | # | Topic | Versions | Notes |
@@ -83,6 +85,12 @@ _Last updated: 15 Dec 2026._
 | TS 28 | 3 SIP mistakes: regular plan, expense ratio only, one fund (Dg90U1_hTVd) | A–C | evergreen |
 | TS 29 | 10 mutual fund types (Dg9Y3XrhBiW) | A–C | evergreen |
 | TS 30 | 5 stocks near breakout, prices at 14 Dec 2026 close (Dg-bwMxRfnx) | A–C | post fast, levels go stale |
+| TS 31 | Traders Station community call (from @arshad_76__ Dg-b0CcBilD) | A–C | keyword "IN" |
+| TS 32 | Trader group ban raha hai + rules (from Dg-io8OoNDl) | A–C | keyword "IN" |
+| TS 33 | Trader group: 3 steps to join (bio link) | A–C | keyword "IN" |
+| TS 34 | Groups full → new groups, comment "LET'S GROW" (exact copy of DhAGSGFBPVq) | A–C | Trial post pending approval |
+| TS 35 | Mid-air refueling explained in **3D** (Three.js, ref DhAMWy5hPkv) | A–C | 3D layer `web/g3.js` + `patch3d.py`; ~69 s |
+| TS 36 | Event day: Nifty top/bottom on big events (ref DhAxBkjAZcv) | A–C | chart element via `patchspark.py`; 2026 points unverified (Dhan sign-in) |
 
 Each reel folder's `post_captions.md` has the captions, hashtags, fact base and mood song.
 
