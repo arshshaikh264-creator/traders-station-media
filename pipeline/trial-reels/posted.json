@@ -197,7 +197,13 @@
     "2026-12-17-day01-v2-c",
     "2026-12-17-day01-v2-d",
     "2026-12-17-day01-v2-e",
-    "2026-12-17-day01-v2-f"
+    "2026-12-17-day01-v2-f",
+    "2026-12-16-trader-group-a",
+    "2026-12-16-trader-group-b",
+    "2026-12-16-trader-group-c",
+    "2026-12-16-trader-group-d",
+    "2026-12-16-trader-group-e",
+    "2026-12-16-trader-group-f"
   ],
   "hold": {
     "2026-12-03-direct-vs-regular": "publish result unclear on 16 Dec (API error); check Instagram, then move to posted or remove from hold",
@@ -212,6 +218,10 @@
     "2026-12-16-10-mutual-fund-types-a": "publish result unclear on 17 Dec 09:0x IST slot (Windsor 'unexpected error'); fresh Windsor read right after did not list it (nor the reel posted minutes earlier in this slot), so could not confirm; check Instagram, then move to posted or remove from hold",
     "2026-12-17-mid-air-refueling-3d-a": "publish result unclear on 17 Dec 15:0x IST slot (Windsor 'unexpected error'); fresh Windsor read right after did not list it (nor the 2 event-day-nifty Trial Reels posted minutes earlier), so could not confirm; check Instagram, then move to posted or remove from hold",
     "2026-12-16-10-mutual-fund-types-b": "publish result unclear on 17 Dec 18:0x IST slot (Windsor 'unexpected error'); Windsor read right after was a ~3h-old cache and could not confirm; check Instagram, then move to posted or remove from hold",
-    "2026-12-15-india-us-deal-tariff-edge-c": "publish result unclear on 18 Dec 06:0x slot (Windsor 'unexpected error'); fresh Windsor read right after (cache ~4 min old) did not list it, nor tariff-edge-a/b posted minutes earlier, so could not confirm; check Instagram, then move to posted or remove from hold"
+    "2026-12-15-india-us-deal-tariff-edge-c": "publish result unclear on 18 Dec 06:0x slot (Windsor 'unexpected error'); fresh Windsor read right after (cache ~4 min old) did not list it, nor tariff-edge-a/b posted minutes earlier, so could not confirm; check Instagram, then move to posted or remove from hold",
+    "2026-12-16-trader-group-single": "no caption; same Reel 30/31 batch as the @arshad_76__-only trader-group six-pack (#tradewitharshad), account unclear; confirm it is meant for Traders Station, then remove from hold",
+    "2026-12-16-groups-full-new-groups-a": "notes.md says post only if both trader groups are really full, the bio has the join link and the team approves requests; confirm, then remove from hold",
+    "2026-12-16-groups-full-new-groups-b": "notes.md says post only if both trader groups are really full, the bio has the join link and the team approves requests; confirm, then remove from hold",
+    "2026-12-16-groups-full-new-groups-c": "notes.md says post only if both trader groups are really full, the bio has the join link and the team approves requests; confirm, then remove from hold"
   }
 }
