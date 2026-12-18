@@ -169,7 +169,8 @@
     "2026-12-15-1024-trader-scam-a": "media_id:18117657368580151",
     "2026-12-15-1024-trader-scam-b": "media_id:18001637547016440",
     "2026-12-15-bank-rules-1-jan-2027-a": "media_id 18133067503919249",
-    "2026-12-15-bank-rules-1-jan-2027-b": "media_id 18124126226083209"
+    "2026-12-15-bank-rules-1-jan-2027-b": "media_id 18124126226083209",
+    "2026-12-15-hormuz-attack-indian-crew-a": "media_id:18156682114552246"
   },
   "skip": [
     "2026-12-15-group-open-a",
@@ -234,6 +235,16 @@
     "2026-12-15-fd-vs-inflation-tax-c": "publish result unclear on 18 Dec 09:0x slot (Windsor 'unexpected error'); fresh Windsor read right after was still the ~3 h old cache (did not list fd-vs-inflation-tax-a/b posted minutes earlier), so could not confirm; check Instagram, then move to posted or remove from hold",
     "2026-12-15-7-insurance-types-pmsby-c": "publish result unclear on 18 Dec 12:0x IST slot (Windsor 'unexpected error'); fresh Windsor read right after (cache ~5 min old) did not list it, nor 7-insurance-types-pmsby-a/b posted minutes earlier, so could not confirm; check Instagram, then move to posted or remove from hold",
     "2026-12-15-1024-trader-scam-c": "publish result unclear on 18 Dec 15:0x slot (Windsor 'unexpected error'); fresh Windsor read right after was still the ~3 h old cache (did not list 1024-trader-scam-a/b posted minutes earlier), so could not confirm; check Instagram, then move to posted or remove from hold",
-    "2026-12-15-bank-rules-1-jan-2027-c": "publish result unclear on 18 Dec 18:0x IST slot (Windsor 'unexpected error'); Windsor data cache ~6 h old so could not confirm; check Instagram, then move to posted or remove from hold"
+    "2026-12-15-bank-rules-1-jan-2027-c": "publish result unclear on 18 Dec 18:0x IST slot (Windsor 'unexpected error'); Windsor data cache ~6 h old so could not confirm; check Instagram, then move to posted or remove from hold",
+    "2026-12-15-oyo-ipo-7-terms-a": "notes.md says post during IPO bidding (closed 15 Dec) or skip; stale on 18 Dec, so held instead of posting; remove from hold to release",
+    "2026-12-15-oyo-ipo-7-terms-b": "notes.md says post during IPO bidding (closed 15 Dec) or skip; stale on 18 Dec, so held instead of posting; remove from hold to release",
+    "2026-12-15-oyo-ipo-7-terms-c": "notes.md says post during IPO bidding (closed 15 Dec) or skip; stale on 18 Dec, so held instead of posting; remove from hold to release",
+    "2026-12-14-21-december-gann-date-a": "notes.md says post before Fri 18 Dec 2026 (about the week before 21 Dec); deadline passed, so held; remove from hold to release",
+    "2026-12-14-21-december-gann-date-b": "notes.md says post before Fri 18 Dec 2026 (about the week before 21 Dec); deadline passed, so held; remove from hold to release",
+    "2026-12-14-21-december-gann-date-c": "notes.md says post before Fri 18 Dec 2026 (about the week before 21 Dec); deadline passed, so held; remove from hold to release",
+    "2026-12-14-atomberg-ipo-a": "notes.md says post by 15 Dec (IPO issue closed 15 Dec); stale, so held; remove from hold to release",
+    "2026-12-14-atomberg-ipo-b": "notes.md says post by 15 Dec (IPO issue closed 15 Dec); stale, so held; remove from hold to release",
+    "2026-12-14-atomberg-ipo-c": "notes.md says post by 15 Dec (IPO issue closed 15 Dec); stale, so held; remove from hold to release",
+    "2026-12-14-atomberg-ipo-d": "notes.md says post by 15 Dec (IPO issue closed 15 Dec); stale, so held; remove from hold to release"
   }
 }
