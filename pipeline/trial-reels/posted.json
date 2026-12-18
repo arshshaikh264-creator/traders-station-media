@@ -252,6 +252,7 @@
     "2026-12-14-atomberg-ipo-c": "notes.md says post by 15 Dec (IPO issue closed 15 Dec); stale, so held; remove from hold to release",
     "2026-12-14-atomberg-ipo-d": "notes.md says post by 15 Dec (IPO issue closed 15 Dec); stale, so held; remove from hold to release",
     "2026-12-15-hormuz-attack-indian-crew-c": "publish result unclear on 18 Dec 21:0x slot (Windsor 'unexpected error'); Windsor read right after was a ~9 h old cache (did not list hormuz-a/b posted minutes earlier), so could not confirm; check Instagram, then move to posted or remove from hold",
-    "2026-12-15-india-us-trade-deal-b": "publish result unclear on 19 Dec ~05:3x IST slot (Windsor 'unexpected error'); fresh Windsor read right after (cache ~6 min old) did not list it, nor hormuz-d/trade-deal-a posted minutes earlier, so could not confirm; check Instagram, then move to posted or remove from hold"
+    "2026-12-15-india-us-trade-deal-b": "publish result unclear on 19 Dec ~05:3x IST slot (Windsor 'unexpected error'); fresh Windsor read right after (cache ~6 min old) did not list it, nor hormuz-d/trade-deal-a posted minutes earlier, so could not confirm; check Instagram, then move to posted or remove from hold",
+    "2026-12-14-sasta-share-5-checks-b": "publish result unclear on 19 Dec 03:0x IST slot (Windsor 'unexpected error'); Windsor read right after was still the ~3 h old cache (did not list sasta-share-5-checks-a or india-us-trade-deal-c posted minutes earlier), so could not confirm; check Instagram, then move to posted or remove from hold"
   }
 }
