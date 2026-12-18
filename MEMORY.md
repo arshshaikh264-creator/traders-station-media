@@ -177,6 +177,12 @@ Reference: DhC2m6aOi09 (script word for word, Gopal→Arshad). Code: pipeline/ts
   D https://www.instagram.com/reel/DhDYly2SyuK/ · E https://www.instagram.com/reel/DhDYobWiLcQ/ · F https://www.instagram.com/reel/DhDZX9yB0Ub/
 - Next: Day 3 = "candle ki poori bhasha".
 
+## Day 3 of 30 · "Pip kya hai?" (reel 36) · RENDERING 18 Dec 2026 (@arshad_76__)
+Reference: DhFczmrBoN0 (script word for word, Gopal→Arshad). Topic PIPS (the reference itself teases Day 4 = candles; Day 2's caption had said candles for Day 3, user told).
+Code: pipeline/ts-v2/reels/reel36/ · covers: reels/2026-12-18-day03/covers/ · captions: reels/2026-12-18-day03/captions_day03.md
+- MAIN FEED final: 106.5 s, -14.1 LUFS. Trials A-F: same six-pack + combos. NOT POSTED yet: waiting for the user's go.
+- Next: Day 4 = "candle ki poori bhasha".
+
 ## STANDING RULE: Day N posting set (@arshad_76__, 17 Dec 2026)
 User: "this will go to main feed and rest 6 will go to trail" + "in trail and main both use Proper cover Page and Caption, SEO hashtags and Keywords for more reach and Engagement".
 - Every series day = 7 posts: 1 MAIN FEED reel (Map Explainer, reference hook + script word for word, no hook card, normal Reel) + 6 TRIAL reels (v2 six-pack hooks/looks, zoom-out copies, MANUAL graduation).
