@@ -215,3 +215,27 @@ User: "this will go to main feed and rest 6 will go to trail" + "in trail and ma
   - C: mocha brown, champagne gold and burnt amber.
 - Use the reference's own illustrations (cropped, never the creator) as `pic` elements.
 - Captions fade in word by word with no clipping, sitting at baseline y 1410. The disclaimer sits at y 1500. Keep all content above y 1240.
+
+### HQ template (from reel 38, 19 Dec 2026). User: "render in ultra bestest quality and FPS with sharpness, clarity"
+- New reel: `bash tools/newreel2.sh N` clones `tools/tpl`. It holds the reel-37 caption fixes (baseline 1410, fade) and the standard kits A/B/C, NOT the reel-37 colour grid. It also sets up the geo map, symlinks node_modules and assigns a unique render port.
+- **60 fps** (listreel writes fps 60).
+  - Intermediate encode: CRF 10.
+  - Final encode in mix.sh: `unsharp=5:5:0.55`, `libx264 -preset slow -crf 14 -tune animation -profile:v high -level 4.2 -r 60 -g 120`, AAC 320k, −14 LUFS.
+  - Files come out at about 35–50 MB for about 85 s.
+- Build:
+  ```
+  listreel N tl
+  listreel N scenes
+  patch_spark.py reelN
+  patch_pic.py reelN
+  patch_map.py reelN
+  listreel N synth
+  ```
+  - CUTS in spec are NOT applied by tl: run `cut.py audio/body.wav audio/body_cut.wav '[[a,b]]'` yourself first.
+- Map element: `["map",t0,t1,camX,camY,zoom,{isoNumericId:"#colour"}]`. For the world view use cam 1000,880,.52.
+  - Flags: IN, SA, PK, TR, AU, ZA, US, CA, BD, ID, CN, VN, EU, GB, TW.
+- Pics from the reference: frame-grab ref.mp4 (720x1280).
+  - Crop: square `700:700:10:205`, or chart `676:610:22:246`. Scale with lanczos to 1000 px.
+  - Placement: `["pic",t0,t1,name,540,985,500]`. Labels go at y 690.
+  - Never use frames with the creator, their mascot (cat) or their character. The ffmpeg `-ss` frame times drift about 3 s from a `fps=1/3` tile sheet, so always verify with a check sheet.
+- Queue: `nohup bash tools/q2.sh PREV N &` renders N after PREV writes `out/reel.done`. Expect about 15–20 minutes per reel (A–C in parallel).
