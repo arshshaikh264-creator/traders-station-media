@@ -207,6 +207,8 @@ Code: pipeline/ts-v2/reels/reel38/ · covers + captions: reels/2026-12-19-arshad
   M https://www.instagram.com/reel/DhI6Es3T-s3/ · A https://www.instagram.com/reel/DhI8HHxgmwi/ · B https://www.instagram.com/reel/DhI9ga1AzB0/ ·
   C https://www.instagram.com/reel/DhI_OXYRu_C/ · D 18:52Z (postId 6e87f8ee-…) · E 19:07Z (postId b7652606-…) · F 19:22Z (postId 38fb0b9e-…): fetch links via social_post_status.
 - USER RULE (19 Dec): "Do not use any box or hide my rider" → watermark is plain text with a soft shadow (no pill); hook cards sit at y=760 so they never cover the rider.
+- USER RULE (19 Dec): "From next Video the Pacing should be little Slow" → from Day 2 on: longer holds on each station/graphic,
+  calmer transitions and camera moves, a short breath (~0.3-0.5 s) between voice lines. Never speed the voice up.
 - Next: Day 2 = "Stock market kya hai?" (reel 39, ref Dg7h5Yyvb91): voice, timeline, stations, captions done; render waits for the host.
 
 ## HOST v3 (@arshad_76__, 19 Dec 2026, user-chosen) — replaces the red scooter + bearded host
