@@ -195,7 +195,22 @@ Code: pipeline/ts-v2/reels/reel38/ · covers + captions: reels/2026-12-19-arshad
   MAIN https://www.instagram.com/reel/DhIjSbyOI6U/ · A https://www.instagram.com/reel/DhIk3XTqDEc/ · B https://www.instagram.com/reel/DhImEa-hwRi/
   C https://www.instagram.com/reel/DhInhKXgIl7/ · D https://www.instagram.com/reel/DhIo2MohQNi/
 - PENDING: E and F were rendering (finals land in scratch r38/post/). User said STOP, so they are not posted. Post them only on the user's go.
-- Next: Day 2 = "stock actually hota kya hai?".
+- D was flagged by IG ("shared before") → user deleted it; reposted D2 with a stronger zoom-out https://www.instagram.com/reel/DhIqb2mpynW/
+  E scheduled 16:37Z (postId ec5e3b8a-…), F 16:52Z (postId 121b4b06-…): 15 min apart. Fetch links via social_post_status.
+- LESSON: Trials use per-version zoom-outs (0.93–0.88, different offsets), never the same 0.95 twice.
+- 19 Dec: Day 1 MAIN re-rendered with the NEW HOST (see "HOST v3" below): out/final/arshad_day01_M.mp4 (hand points) and
+  arshad_day01_M_nohand.mp4 (hand still + @arshad_76__ watermark top-right). Not posted yet.
+- Next: Day 2 = "Stock market kya hai?" (reel 39, ref Dg7h5Yyvb91): voice, timeline, stations, captions done; render waits for the host.
+
+## HOST v3 (@arshad_76__, 19 Dec 2026, user-chosen) — replaces the red scooter + bearded host
+- User picked their own picture: green race-replica bike + helmeted rider (graffiti background cut away with rembg isnet-anime).
+  User: "Instead of 54 use 76. Rest every single details will be as it is" → race number 76; logos kept as in the picture (user's call).
+- No name on the character ("No need my character name"); the Insta handle is enough → @arshad_76__ watermark top-right on every frame.
+- Hand: forearm sprite swings up toward the explainer on POINT beats, waves at the end. A no-hand variant exists (?nohand=1).
+- Wheels: parked = picture as drawn; riding = rims spin as smooth blur bands + light streaks, exhaust/fork stay sharp in front.
+- Both tyres were cut by the picture edges → completed as round tyres (user flagged the "imperfect" wheels).
+- Files: scratch alt/ (split.py, wheels.py, patch_alt2.py, patch_wm.py); apply after bike/patch_bike3.py + rider/patch_rider3.py.
+  The source picture is NOT in the repo (third-party art).
 
 ## STANDING RULE: save after every creation (@arshad_76__, 19 Dec 2026)
 User: "After every Creation Please Compact the Chat. This should run Automatically".
