@@ -98,7 +98,7 @@ export function chrome(t, D, logo, idx, label, total = 10) {
     T("/ " + total, L + 44, 392, 30, COL.gr, { w: 600, ls: 0, f: "UI" });
     T(label, R, 392, 26, COL.gr, { w: 700, al: "right", ls: .12, f: "UI" });
   }
-  T("Education only · Not financial advice", W / 2, 1448, 26, "#6A6A66", { w: 600, al: "center", ls: 0, f: "UI" });
+  T("Education only · Not financial advice", W / 2, 1500, 26, "#6A6A66", { w: 600, al: "center", ls: 0, f: "UI" });
 }
 
 // ---------- captions: flush-left, mask-up per word, accent on *WORDS* ----------
@@ -113,7 +113,7 @@ export function captions(t, caps, accent = COL.g) {
   const dur = Math.max(.3, (c.e - c.s) * .6); let i = 0; const n = toks.length;
   const out = e3(P(t, c.e - .12, .17));
   ls.forEach((line, li) => {
-    let X = L; const Y = 1338 - (ls.length - 1 - li) * sz * 1.12;
+    let X = L; const Y = 1410 - (ls.length - 1 - li) * sz * 1.12;
     x.save(); x.beginPath(); x.rect(0, Y - sz * 1.0, W, sz * 1.28); x.clip();
     for (const k of line) {
       const p = eo(P(t, c.s + dur * i / n, .28)); const ww = tw(k.w, sz, k.em ? 900 : 800);

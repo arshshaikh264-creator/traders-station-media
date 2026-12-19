@@ -18,9 +18,9 @@ function uiPanel(t, sec) {
   x.save(); x.beginPath(); x.roundRect(PX0, PY0, Math.max(52, PW * w), PH, 26); x.clip();
   const gr = x.createLinearGradient(PX0, PY0, PX0 + PW, PY0 + PH); gr.addColorStop(0, u.body[0]); gr.addColorStop(1, u.body[1]); x.fillStyle = gr; x.fillRect(PX0, PY0, PW, PH);
   x.fillStyle = u.nav; x.fillRect(PX0, PY0, PW, NAV);
-  x.fillStyle = "#39FF14"; x.beginPath(); x.arc(PX0 + 34, PY0 + NAV / 2, 9, 0, 7); x.fill();
-  T("TRADERS STATION", PX0 + 54, PY0 + 35, 21, u.ink, { f: "A", w: 600, ls: .06 });
-  const act = MIDX[sec.n] || 0; let mx = PX0 + 372;
+  const LG = IMG && IMG.r37_logo; if (LG) { x.save(); x.beginPath(); x.roundRect(PX0 + 16, PY0 + 9, 52, 36, 8); x.clip(); x.drawImage(LG, PX0 + 16, PY0 + 9, 52, 36); x.restore(); }
+  T("TRADERS STATION", PX0 + 80, PY0 + 35, 21, u.ink, { f: "A", w: 600, ls: .06 });
+  const act = MIDX[sec.n] || 0; let mx = PX0 + 398;
   let ms = 17; const msum = z => MENU.reduce((q, m) => q + tw(m, z, 500, "A", .08) + 26, -26); while (ms > 11 && msum(ms) > PX0 + PW - 130 - mx) ms--;
   MENU.forEach((m, i) => { const ww = tw(m, ms, 500, "A", .08); T(m, mx, PY0 + 34, ms, u.ink, { f: "A", w: 500, ls: .08, a: i === act ? 1 : .55 });
     if (i === act) { x.fillStyle = u.acc === u.nav ? u.ink : u.acc; x.fillRect(mx, PY0 + 42, ww * eo(P(lt, .05, .35)), 4); } mx += ww + 26; });
@@ -29,6 +29,10 @@ function uiPanel(t, sec) {
   if (lt < .55 && sec.n !== "hook") { const k = e3(P(lt, 0, .55)); x.globalAlpha = .55 * (1 - k); x.fillStyle = u.acc; x.fillRect(PX0 + (PW + 240) * k - 240, PY0 + NAV, 240, PH - NAV); x.globalAlpha = 1; }
   x.restore();
 }
+function pic(g, p) { const [nm, cx, cy, hh] = g; const im = IMG && IMG[nm]; if (!im) return; const ww = hh * im.width / im.height, k = back(p);
+  x.save(); x.translate(cx, cy); x.scale(k, k); x.globalAlpha *= eo(p); x.shadowColor = "rgba(0,0,0,.5)"; x.shadowBlur = 30; x.shadowOffsetY = 12;
+  x.fillStyle = "#000"; x.beginPath(); x.roundRect(-ww / 2, -hh / 2, ww, hh, 18); x.fill(); x.shadowColor = "transparent";
+  x.beginPath(); x.roundRect(-ww / 2, -hh / 2, ww, hh, 18); x.clip(); x.drawImage(im, -ww / 2, -hh / 2, ww, hh); x.restore(); }
 function uiSwatch(t, sec) {
   const u = UI[V] || UI.A, lt = t - sec.a, act = (sec.idx || 0) % 3;
   u.sw.forEach(([a, b, hx], i) => { const p = eo(P(t, .35 + i * .45, .4)); if (p <= 0) return;
@@ -43,6 +47,6 @@ function uiSwatch(t, sec) {
 '''
 s=s.replace('function draw(t, sec) {', JS+'function draw(t, sec) {',1)
 s=s.replace('  K.compose(t, sec);\n','  K.compose(t, sec);\n  uiPanel(t, sec);\n',1)
-s=s.replace('  for (const fn of OV) fn();\n','  for (const fn of OV) fn();\n  uiSwatch(t, sec);\n',1)
-assert s.count('  uiPanel(t, sec);')==1 and s.count('  uiSwatch(t, sec);')==1
+s=s.replace('  else if (k === "candle") candle(g, p, t, t0);','  else if (k === "candle") candle(g, p, t, t0);\n  else if (k === "pic") pic(g, p);',1)
+assert s.count('  uiPanel(t, sec);')==1 and s.count('pic(g, p);')==1
 open(p,'w').write(s); print('ui ok')
