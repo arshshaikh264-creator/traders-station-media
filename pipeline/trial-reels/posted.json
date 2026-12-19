@@ -265,6 +265,7 @@
     "2026-12-19-trading-from-zero-day01-b": "Day 1 series PAUSED by user on 19 Dec: start this journey only after the Trial Reel backlog is cleared. Do not post until the user says to restart. (B: Windsor post failed 04:46 UTC; it did not publish.)",
     "2026-12-19-trading-from-zero-day01-main": "Day 1 series PAUSED by user on 19 Dec: start this journey only after the Trial Reel backlog is cleared. Do not post until the user says to restart.",
     "2026-12-19-trading-from-zero-day01-c": "Day 1 series PAUSED by user on 19 Dec: start this journey only after the Trial Reel backlog is cleared. Do not post until the user says to restart.",
-    "2026-12-14-top10-profitable-companies-a": "publish result unclear on 19 Dec 12:0x IST slot (Windsor 'unexpected error'); Windsor read right after was a ~6 h old cache (did not list loan-list-repo-6-d posted minutes earlier), so could not confirm; check Instagram, then move to posted or remove from hold"
+    "2026-12-14-top10-profitable-companies-a": "publish result unclear on 19 Dec 12:0x IST slot (Windsor 'unexpected error'); Windsor read right after was a ~6 h old cache (did not list loan-list-repo-6-d posted minutes earlier), so could not confirm; check Instagram, then move to posted or remove from hold",
+    "2026-12-19-bucket-strategy-2cr-c": "publish result unclear on 19 Dec 20:3x IST slot (Windsor 'unexpected error'); fresh Windsor read right after (cache ~6 min old) did not list it, nor bucket-strategy-2cr-a/b posted minutes earlier, so could not confirm; check Instagram, then move to posted or remove from hold"
   }
 }
