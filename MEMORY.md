@@ -91,6 +91,7 @@ _Last updated: 15 Dec 2026._
 | TS 34 | Groups full → new groups, comment "LET'S GROW" (exact copy of DhAGSGFBPVq) | A–C | Trial post pending approval |
 | TS 35 | Mid-air refueling explained in **3D** (Three.js, ref DhAMWy5hPkv) | A–C | 3D layer `web/g3.js` + `patch3d.py`; ~69 s |
 | TS 36 | Event day: Nifty top/bottom on big events (ref DhAxBkjAZcv) | A–C | chart element via `patchspark.py`; 2026 points unverified (Dhan sign-in) |
+| TS 37 | Trading from zero · Day 1: trading kya hai (ref Dg2cTi0hnhs; UI ref De37Qbfodht) | M (feed, no hook) + A–C trial | new series; M = sections in looks A/B/C via `TL=M` range renders, concatenated; website panel + swatch UI via `patchui.py` (A theme 1, B theme 2, C theme 3) |
 
 Each reel folder's `post_captions.md` has the captions, hashtags, fact base and mood song.
 
@@ -204,3 +205,9 @@ User: "this will go to main feed and rest 6 will go to trail" + "in trail and ma
   single https://www.instagram.com/reel/DhA7Ixmun7K/ · A https://www.instagram.com/reel/DhA7Qr1BPaP/ · B https://www.instagram.com/reel/DhA7LoYO602/ ·
   C https://www.instagram.com/reel/DhA7L_kAEZM/ · D https://www.instagram.com/reel/DhA7OORygca/ · E https://www.instagram.com/reel/DhA7SkAz2uW/ · F https://www.instagram.com/reel/DhA7NSuAkJe/
   Rank by shares first.
+
+### Series: Trading from zero (from reel 37)
+- One **main feed reel (M)** with no hook and the exact reference script. Its sections alternate between the A, B and C looks.
+- **A, B, C** go out as Trial Reels, each with its own hook.
+- Render M with `V=<look> TL=M OUT=M_k PORT=… node render.cjs range f0 f1` for each section, concatenate the pieces into `silent_M.mp4`, then run `./mix.sh M`. Its audio is made with `VERS=M listreel.py N synth`.
+- UI from De37Qbfodht: website-style panel with a nav bar, plus 3 colour-swatch cards below the captions. A = charcoal/forest/crimson, B = lemon/charcoal/lavender, C = mocha/champagne/amber. Applied with `patchui.py`, run after the other patches.
