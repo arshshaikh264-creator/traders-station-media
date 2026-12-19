@@ -187,6 +187,20 @@ Code: pipeline/ts-v2/reels/reel36/ · covers: reels/2026-12-18-day03/covers/ · 
   D https://www.instagram.com/reel/DhF7z0PJHH6/ · E https://www.instagram.com/reel/DhF7w1lTGr8/ · F https://www.instagram.com/reel/DhF7wqYhBOl/
 - Next: Day 4 = "candle ki poori bhasha".
 
+## Day 1 RESTART · "Trading from zero" (reel 38) · 19 Dec 2026 (@arshad_76__)
+User: "Starting again from Day 1" (reference Dg2cTi0hnhs). Then: "Post all on Trail No Main feed video as of now Total 7 video will go in trail".
+Colours v3 (MAIN charcoal/silver/red; A–F per colour_combos_v3). The MAIN build was done by the Fable 5.2 subagent.
+Code: pipeline/ts-v2/reels/reel38/ · covers + captions: reels/2026-12-19-arshad-day01-restart/
+- All posted as TRIAL (zoom copy, MANUAL graduation, AI label ON; −14.1/−14.3 LUFS):
+  MAIN https://www.instagram.com/reel/DhIjSbyOI6U/ · A https://www.instagram.com/reel/DhIk3XTqDEc/ · B https://www.instagram.com/reel/DhImEa-hwRi/
+  C https://www.instagram.com/reel/DhInhKXgIl7/ · D https://www.instagram.com/reel/DhIo2MohQNi/
+- PENDING: E and F were rendering (finals land in scratch r38/post/). User said STOP, so they are not posted. Post them only on the user's go.
+- Next: Day 2 = "stock actually hota kya hai?".
+
+## STANDING RULE: save after every creation (@arshad_76__, 19 Dec 2026)
+User: "After every Creation Please Compact the Chat. This should run Automatically".
+Claude can't run /compact, and no hook can. So after every creation, update the Day entry here and push it, so that any compaction (by the user or automatic) loses nothing.
+
 ## STANDING RULE: Day N posting set (@arshad_76__, 17 Dec 2026)
 User: "this will go to main feed and rest 6 will go to trail" + "in trail and main both use Proper cover Page and Caption, SEO hashtags and Keywords for more reach and Engagement".
 - Every series day = 7 posts: 1 MAIN FEED reel (Map Explainer, reference hook + script word for word, no hook card, normal Reel) + 6 TRIAL reels (v2 six-pack hooks/looks, zoom-out copies, MANUAL graduation).
