@@ -199,17 +199,21 @@ Code: pipeline/ts-v2/reels/reel38/ · covers + captions: reels/2026-12-19-arshad
   E scheduled 16:37Z (postId ec5e3b8a-…), F 16:52Z (postId 121b4b06-…): 15 min apart. Fetch links via social_post_status.
 - LESSON: Trials use per-version zoom-outs (0.93–0.88, different offsets), never the same 0.95 twice.
 - 19 Dec: Day 1 MAIN re-rendered with the NEW HOST (see "HOST v3" below): out/final/arshad_day01_M.mp4 (hand points) and
-  arshad_day01_M_nohand.mp4 (hand still + @arshad_76__ watermark top-right). Not posted yet.
+  arshad_day01_M_nohand.mp4 (hand still, safe zone fixed, @arshad_76__ pill above the bike; cover has the pill too). Sent to user 19 Dec,
+  not posted yet. The hand version (arshad_day01_M.mp4) predates the safe-zone fix → re-render it with patch_safe before any use.
 - Next: Day 2 = "Stock market kya hai?" (reel 39, ref Dg7h5Yyvb91): voice, timeline, stations, captions done; render waits for the host.
 
 ## HOST v3 (@arshad_76__, 19 Dec 2026, user-chosen) — replaces the red scooter + bearded host
 - User picked their own picture: green race-replica bike + helmeted rider (graffiti background cut away with rembg isnet-anime).
   User: "Instead of 54 use 76. Rest every single details will be as it is" → race number 76; logos kept as in the picture (user's call).
-- No name on the character ("No need my character name"); the Insta handle is enough → @arshad_76__ watermark top-right on every frame.
+- No name on the character ("No need my character name"); the Insta handle is enough → @arshad_76__ watermark pill ABOVE THE BIKE on every frame (and on the cover).
 - Hand: forearm sprite swings up toward the explainer on POINT beats, waves at the end. A no-hand variant exists (?nohand=1).
 - Wheels: parked = picture as drawn; riding = rims spin as smooth blur bands + light streaks, exhaust/fork stay sharp in front.
 - Both tyres were cut by the picture edges → completed as round tyres (user flagged the "imperfect" wheels).
-- Files: scratch alt/ (split.py, wheels.py, patch_alt2.py, patch_wm.py); apply after bike/patch_bike3.py + rider/patch_rider3.py.
+- SAFE ZONE (user: "you are not following the safe zone why ?"): content must stay clear of IG UI — top ~220 px, bottom ~400 px
+  (nothing important below y≈1520), right ~130 px in the lower half. Fix used: whole world scaled .9 and lifted
+  (translate(510,520) scale(.9) translate(-540,-640)) → tyres at y≈1490; text starts at y≥236. No boxes drawn on screen.
+- Files: scratch alt/ (split.py, wheels.py, patch_alt2.py, patch_wm.py, patch_safe.py); apply after bike/patch_bike3.py + rider/patch_rider3.py.
   The source picture is NOT in the repo (third-party art).
 
 ## STANDING RULE: save after every creation (@arshad_76__, 19 Dec 2026)
