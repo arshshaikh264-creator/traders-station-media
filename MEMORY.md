@@ -193,6 +193,9 @@ User: "this will go to main feed and rest 6 will go to trail" + "in trail and ma
 - Every post gets its OWN cover in its look + colour combo (DAY N card + short hook headline, @arshad_76__). Instagram via vidIQ has no cover field, so the cover is baked in as the first 3 frames (0.1 s) of the video (pipeline: reel35/final.sh, covers.cjs, webc/cover()).
 - Every post gets its OWN SEO caption: keyword-rich first line (e.g. "Types of Traders explained in Hindi"), searchable terms (trading for beginners in Hindi, scalping vs intraday vs swing…), comment CTA, save + follow, disclaimer, 8 focused hashtags. Trial captions open with their hook line.
 
+## STANDING RULE: MAIN reel on Fable 5.2 (@arshad_76__, 19 Dec 2026)
+User: "for Main can u use fable 5.2 model ?" From Day 4 on, the MAIN FEED reel's build (script map, stations, layout, fixes) is done by a subagent on model "fable" (Fable 5.2), using the same pipeline (reel36 layout, colour combos v3, cover + SEO caption). Trials A-F stay on the session model unless the user says otherwise.
+
 ## STANDING RULE: colour combos v3 (@arshad_76__, 19 Dec 2026), REPLACES the red/black/yellow rule from Day 4 on
 User sent 3 reference reels and said which palette goes where. Order = base · second · accent, as shown in the reels. Swatch sheet: pipeline/ts-v2/brand/colour_combos_v3.png
 - MAIN (DeboH8CodGP, 1st): Charcoal Grey #2A2A2A · Moonlit Silver #C0C0C0 · Signal Red #E10600
