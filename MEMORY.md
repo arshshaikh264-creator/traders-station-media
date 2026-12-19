@@ -300,4 +300,5 @@ Use on covers, hook cards and caption pills: dark colour = background, lighter o
 
 ## Status log (keep short; update after every creation so a compacted chat loses nothing)
 - 2026-12-19: reels 38–49 (A/B/C, HQ 60fps, −14 LUFS) rendered, pushed, sent with post_captions.md. None posted from the main session. Reel 43 A+B were posted as Trial Reels by a different session (needs user confirmation).
+- 2026-12-19: reel 50 stt-trap-costliest-futures (A/B/C) pushed in commit cf3da20, sent with post_captions.md. User copies use the reference music; repo copies use the in-house bed. Speko and vidIQ were out of credit (hooks were cut from body TTS). Not posted.
 - Rule: after each reel is pushed + sent, add one line here (reel, slug, commit). Chat compaction can't be triggered by Claude; user can type /compact, or the harness compacts automatically when context fills.
