@@ -179,7 +179,7 @@
     "2026-12-17-event-day-nifty-top-bottom-c": "media_id:18184801945471329",
     "2026-12-17-mid-air-refueling-3d-b": "media_id:17909881212356496",
     "2026-12-17-mid-air-refueling-3d-c": "media_id:18162238846515191",
-    "2026-12-19-trading-from-zero-day01-a": "media_id:18003003588020460"
+    "2026-12-19-trading-from-zero-day01-a": "media_id:18003003588020460 (old version, website-panel UI, auto-posted 03:35 UTC). The new no-hook A went to the feed at 04:42 UTC as media 18142484635803453. The user deleted a Day 1 video afterwards. Never repost A."
   },
   "skip": [
     "2026-12-15-group-open-a",
@@ -259,7 +259,8 @@
     "2026-12-15-india-us-trade-deal-b": "publish result unclear on 19 Dec ~05:3x IST slot (Windsor 'unexpected error'); fresh Windsor read right after (cache ~6 min old) did not list it, nor hormuz-d/trade-deal-a posted minutes earlier, so could not confirm; check Instagram, then move to posted or remove from hold",
     "2026-12-14-sasta-share-5-checks-b": "publish result unclear on 19 Dec 03:0x IST slot (Windsor 'unexpected error'); Windsor read right after was still the ~3 h old cache (did not list sasta-share-5-checks-a or india-us-trade-deal-c posted minutes earlier), so could not confirm; check Instagram, then move to posted or remove from hold",
     "2026-12-14-loan-list-repo-6-b": "publish result unclear on 19 Dec 06:0x IST slot (Windsor 'unexpected error'); fresh Windsor read right after (no cache, listed sasta-share-5-checks-c and loan-list-repo-6-a posted minutes earlier) did not list it, so could not confirm; check Instagram, then move to posted or remove from hold",
-    "2026-12-19-trading-from-zero-day01-b": "publish result unclear on 19 Dec 09:0x IST slot (Windsor 'unexpected error'); Windsor read right after was still the ~3 h old cache (did not list loan-list-repo-6-c or trading-from-zero-day01-a posted minutes earlier), so could not confirm; check Instagram, then move to posted or remove from hold",
-    "2026-12-19-trading-from-zero-day01-main": "notes.md says M = main feed post (no hook), while A, B, C are the Trial Reels; held so it is not posted as a Trial Reel; post it to the main feed yourself or remove from hold to release"
+    "2026-12-19-trading-from-zero-day01-b": "Day 1 series PAUSED by user on 19 Dec: start this journey only after the Trial Reel backlog is cleared. Do not post until the user says to restart. (B: Windsor post failed 04:46 UTC; it did not publish.)",
+    "2026-12-19-trading-from-zero-day01-main": "Day 1 series PAUSED by user on 19 Dec: start this journey only after the Trial Reel backlog is cleared. Do not post until the user says to restart.",
+    "2026-12-19-trading-from-zero-day01-c": "Day 1 series PAUSED by user on 19 Dec: start this journey only after the Trial Reel backlog is cleared. Do not post until the user says to restart."
   }
 }
