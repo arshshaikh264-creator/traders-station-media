@@ -114,13 +114,11 @@ export function captions(t, caps, accent = COL.g) {
   const out = e3(P(t, c.e - .12, .17));
   ls.forEach((line, li) => {
     let X = L; const Y = 1410 - (ls.length - 1 - li) * sz * 1.12;
-    x.save(); x.beginPath(); x.rect(0, Y - sz * 1.0, W, sz * 1.28); x.clip();
     for (const k of line) {
-      const p = eo(P(t, c.s + dur * i / n, .28)); const ww = tw(k.w, sz, k.em ? 900 : 800);
-      T(k.w, X, Y + (1 - p) * sz * 1.1 - out * sz * 1.1, sz, k.em ? accent : COL.w, { w: k.em ? 900 : 800 });
+      const p = eo(P(t, c.s + dur * i / n, .22)); const ww = tw(k.w, sz, k.em ? 900 : 800);
+      if (p > 0) T(k.w, X, Y + (1 - p) * sz * .22 - out * sz * .15, sz, k.em ? accent : COL.w, { w: k.em ? 900 : 800, a: p * (1 - out) });
       X += ww + gap(); i++;
     }
-    x.restore();
   });
 }
 

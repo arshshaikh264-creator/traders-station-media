@@ -31,7 +31,10 @@ const S = {
   chipInk: PAPER,
 };
 const K = makeKit(S);
-K.bg = (t) => { x.fillStyle = "#11100E"; x.fillRect(0, 0, W, H); x.drawImage(HT, 0, Math.sin(t * .3) * 6); };
+K.bg = (t) => { const g = x.createLinearGradient(0, 0, 0, H); g.addColorStop(0, "#161616"); g.addColorStop(.5, "#141C18"); g.addColorStop(1, "#123524"); x.fillStyle = g; x.fillRect(0, 0, W, H);
+  const r = x.createRadialGradient(1000, 1560, 30, 1000, 1560, 760); r.addColorStop(0, "rgba(179,18,30,.42)"); r.addColorStop(1, "rgba(179,18,30,0)"); x.fillStyle = r; x.fillRect(0, 0, W, H);
+  x.save(); x.translate(0, 1640); x.rotate(-.16); for (let i = 0; i < 3; i++) { x.globalAlpha = (.16 - i * .04) * (.8 + .2 * Math.sin(t * .9 + i)); x.fillStyle = "#B3121E"; x.fillRect(-300 + ((t * 40 + i * 300) % 600) - 300, i * 34, 1900, 8 - i * 2); } x.restore();
+  x.drawImage(HT, 0, Math.sin(t * .3) * 6); };
 K.post = (t) => { const f = Math.round(t * 30); x.save(); x.globalAlpha = .07; x.globalCompositeOperation = "overlay"; x.drawImage(NZ[f % 3], 0, 0, W, H); x.restore();
   const g = x.createRadialGradient(540, 930, 420, 540, 930, 1150); g.addColorStop(0, "rgba(0,0,0,0)"); g.addColorStop(1, "rgba(0,0,0,.45)"); x.fillStyle = g; x.fillRect(0, 0, W, H); };
 export default K;

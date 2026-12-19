@@ -91,7 +91,7 @@ _Last updated: 15 Dec 2026._
 | TS 34 | Groups full → new groups, comment "LET'S GROW" (exact copy of DhAGSGFBPVq) | A–C | Trial post pending approval |
 | TS 35 | Mid-air refueling explained in **3D** (Three.js, ref DhAMWy5hPkv) | A–C | 3D layer `web/g3.js` + `patch3d.py`; ~69 s |
 | TS 36 | Event day: Nifty top/bottom on big events (ref DhAxBkjAZcv) | A–C | chart element via `patchspark.py`; 2026 points unverified (Dhan sign-in) |
-| TS 37 | Trading from zero · Day 1: trading kya hai (ref Dg2cTi0hnhs; UI ref De37Qbfodht) | M (feed, no hook) + A–C trial | new series; M = sections in looks A/B/C via `TL=M` range renders, concatenated; website panel + logo nav + reference illustrations (`pic` element) via `patchui.py`; captions moved below the panel (core.js Y 1410) (A theme 1, B theme 2, C theme 3) |
+| TS 37 | Trading from zero · Day 1: trading kya hai (ref Dg2cTi0hnhs; colour grid from De37Qbfodht) | A primary (feed, no hook) + B, C trial | our usual layout + colour grid per version via `patchpal.py`; reference illustrations via `patchpic.py`; captions now fade in (core.js) |
 
 Each reel folder's `post_captions.md` has the captions, hashtags, fact base and mood song.
 
@@ -207,7 +207,11 @@ User: "this will go to main feed and rest 6 will go to trail" + "in trail and ma
   Rank by shares first.
 
 ### Series: Trading from zero (from reel 37)
-- One **main feed reel (M)** with no hook and the exact reference script. Its sections alternate between the A, B and C looks.
-- **A, B, C** go out as Trial Reels, each with its own hook.
-- Render M with `V=<look> TL=M OUT=M_k PORT=… node render.cjs range f0 f1` for each section, concatenate the pieces into `silent_M.mp4`, then run `./mix.sh M`. Its audio is made with `VERS=M listreel.py N synth`.
-- UI from De37Qbfodht: website-style panel with the logo in its nav bar and illustrations from the reference inside. The user rejected the colour-swatch cards, so never add them. A = charcoal/forest/crimson, B = lemon/charcoal/lavender, C = mocha/champagne/amber. Applied with `patchui.py`, run after the other patches.
+- **A is the primary feed video.** It has no hook and follows the exact reference script. To render it, use `V=A TL=M OUT=M node render.cjs full`, run `./mix.sh M`, then rename the output to A. Make its audio with `VERS=M listreel.py N synth`.
+- B and C are Trial Reels, each with its own hook.
+- The user REJECTED the website-panel UI and the colour-swatch cards. Keep our usual layout and take only the reference's colour grid:
+  - A: charcoal black, forest green and crimson red.
+  - B: lemon, charcoal black and electric lavender.
+  - C: mocha brown, champagne gold and burnt amber.
+- Use the reference's own illustrations (cropped, never the creator) as `pic` elements.
+- Captions fade in word by word with no clipping, sitting at baseline y 1410. The disclaimer sits at y 1500. Keep all content above y 1240.

@@ -6,7 +6,7 @@ let lo, lx, main, BLUR, bx, DUST = [];
 const NAMES = { "356": "INDIA" };
 const OFF = { "356": [60, 80] };
 const S = {
-  dash: [12, 12], bld: "#3A2F4A", bld2: "#4B3A5E", win: "rgba(255,200,110,.85)", tagFill: "#F2C14E",
+  dash: [12, 12], bld: "#4A3326", bld2: "#5C4030", win: "rgba(255,200,110,.85)", tagFill: "#F1D7A1",
   init() {
     lo = document.createElement("canvas"); lo.width = LW; lo.height = LH; lx = lo.getContext("2d");
     BLUR = document.createElement("canvas"); BLUR.width = W; BLUR.height = H; bx = BLUR.getContext("2d");
@@ -32,17 +32,17 @@ const S = {
   bigText(s, sz, col) { x.font = s.includes("%") ? `900 ${sz}px IT` : `400 ${sz}px A`; x.textAlign = "center"; x.lineJoin = "round"; x.save(); x.shadowColor = "rgba(0,0,0,.6)"; x.shadowBlur = 20; x.shadowOffsetY = 10; x.lineWidth = sz * .12; x.strokeStyle = OUT; x.strokeText(s, 0, sz * .36); x.restore(); x.save(); x.shadowColor = col; x.shadowBlur = 40; x.fillStyle = col; x.fillText(s, 0, sz * .36); x.restore(); },
   chartBg(w, h) { x.save(); x.shadowColor = "rgba(0,0,0,.6)"; x.shadowBlur = 40; x.fillStyle = "rgba(26,16,32,.88)"; x.fillRect(0, 0, w, h); x.restore(); x.fillStyle = "#C9A25A"; x.fillRect(0, 0, w, 8); x.fillRect(0, h - 8, w, 8); },
 };
-const K = makeKit(S); K.accent = "#F2C14E"; K.late = [];
+const K = makeKit(S); K.accent = "#F1D7A1"; K.late = [];
 const inLo = f => (...a) => { const prev = x; setCtx(lx); lx.setTransform(LW / W, 0, 0, LH / H, 0, 0); const r = f(...a); setCtx(prev); return r; };
 const baseMine = K.mine, baseMap = K.map, basePin = K.pin, baseArc = K.arc, baseBoom = K.boom, baseSky = K.skyline;
 function bgLo(t, sec) {
-  const g = x.createLinearGradient(0, 0, 0, H); g.addColorStop(0, "#0B0B24"); g.addColorStop(.45, "#2A1E4A"); g.addColorStop(.72, "#8A4A5A"); g.addColorStop(.85, "#E0915A"); g.addColorStop(1, "#3A2418"); x.fillStyle = g; x.fillRect(0, 0, W, H);
-  const r = rng(3); x.fillStyle = "#FFF6D8"; for (let i = 0; i < 70; i++) { const X = r() * W, Y = r() * 900, tw = (Math.sin(t * 3 + i) + 1) / 2; if (tw > .3) x.fillRect(X, Y, 4, 4); }
+  const g = x.createLinearGradient(0, 0, 0, H); g.addColorStop(0, "#1A100B"); g.addColorStop(.45, "#4A3326"); g.addColorStop(.72, "#9A5424"); g.addColorStop(.85, "#C8651B"); g.addColorStop(1, "#2E1D13"); x.fillStyle = g; x.fillRect(0, 0, W, H);
+  const r = rng(3); x.fillStyle = "#F1D7A1"; for (let i = 0; i < 70; i++) { const X = r() * W, Y = r() * 900, tw = (Math.sin(t * 3 + i) + 1) / 2; if (tw > .3) x.fillRect(X, Y, 4, 4); }
 
   // distant dunes + far skyline parallax layers
-  x.fillStyle = "#4A2E3A"; x.beginPath(); x.moveTo(0, 1300); for (let X = 0; X <= W; X += 40) x.lineTo(X, 1260 + Math.sin(X * .008 + t * .05) * 30); x.lineTo(W, H); x.lineTo(0, H); x.fill();
-  x.fillStyle = "#2E1E30"; const r2 = rng(8); for (let i = 0; i < 16; i++) { const X = i * 72 - ((t * 6) % 72), h = 60 + r2() * 160; x.fillRect(X, 1290 - h, 56, h); }
-  x.fillStyle = "#24161E"; x.fillRect(0, 1290, W, H - 1290);
+  x.fillStyle = "#4A3326"; x.beginPath(); x.moveTo(0, 1300); for (let X = 0; X <= W; X += 40) x.lineTo(X, 1260 + Math.sin(X * .008 + t * .05) * 30); x.lineTo(W, H); x.lineTo(0, H); x.fill();
+  x.fillStyle = "#2E1E15"; const r2 = rng(8); for (let i = 0; i < 16; i++) { const X = i * 72 - ((t * 6) % 72), h = 60 + r2() * 160; x.fillRect(X, 1290 - h, 56, h); }
+  x.fillStyle = "#20150E"; x.fillRect(0, 1290, W, H - 1290);
 }
 K.bg = inLo(bgLo);
 K.map = inLo(baseMap);

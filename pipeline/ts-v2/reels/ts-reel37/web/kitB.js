@@ -1,12 +1,12 @@
 // B · SCI-FI TOON — deep-space night, thick black toon outlines, neon cyan/magenta glow, hologram cards
 import { W, H, COL, cl, eo, lerp, x, T, rng } from "./core.js";
 import { makeKit } from "./base.js";
-const OUT = "#07060F", CY = "#22E6FF", MG = "#FF3DD8";
+const OUT = "#07060F", CY = "#FFF200", MG = "#8B5CF6";
 let STARS;
 const NAMES = { "356": "INDIA" };
 const OFF = { "356": [60, 80] };
 const S = {
-  dash: [4, 16], bld: "#2A1F5C", bld2: "#3B2C7A", win: "rgba(34,230,255,.6)", bubbleFill: "#F4F1FF", tagFill: CY,
+  dash: [4, 16], bld: "#26223A", bld2: "#352C55", win: "rgba(255,242,0,.6)", bubbleFill: "#F4F1FF", tagFill: CY,
   init() {
     STARS = document.createElement("canvas"); STARS.width = W; STARS.height = H * 2; const g = STARS.getContext("2d"), r = rng(21);
     for (let i = 0; i < 520; i++) { const X = r() * W, Y = r() * H * 2, s = r(); g.fillStyle = s > .93 ? CY : s > .86 ? MG : "rgba(255,255,255,.75)"; g.beginPath(); g.arc(X, Y, s * 2.4 + .4, 0, 7); g.fill(); }
@@ -36,10 +36,10 @@ const S = {
 };
 const K = makeKit(S); K.accent = CY;
 K.bg = (t) => {
-  const g = x.createLinearGradient(0, 0, 0, H); g.addColorStop(0, "#05030F"); g.addColorStop(.6, "#120A33"); g.addColorStop(1, "#1E0B3A"); x.fillStyle = g; x.fillRect(0, 0, W, H);
+  const g = x.createLinearGradient(0, 0, 0, H); g.addColorStop(0, "#0C0C0E"); g.addColorStop(.6, "#161616"); g.addColorStop(1, "#241845"); x.fillStyle = g; x.fillRect(0, 0, W, H); { const q = x.createRadialGradient(920, 330, 20, 920, 330, 620); q.addColorStop(0, "rgba(139,92,246,.30)"); q.addColorStop(1, "rgba(139,92,246,0)"); x.fillStyle = q; x.fillRect(0, 0, W, H); const q2 = x.createRadialGradient(120, 1580, 10, 120, 1580, 420); q2.addColorStop(0, "rgba(255,242,0,.10)"); q2.addColorStop(1, "rgba(255,242,0,0)"); x.fillStyle = q2; x.fillRect(0, 0, W, H); } //
   x.drawImage(STARS, 0, -((t * 18) % H)); x.drawImage(STARS, 0, H - ((t * 18) % H));
   // neon floor grid fading in from the bottom of the safe area
-  x.save(); const hz = 1260; x.strokeStyle = MG; for (let i = -10; i <= 10; i++) { const gg = x.createLinearGradient(0, hz, 0, 1470); gg.addColorStop(0, "rgba(255,61,216,.0)"); gg.addColorStop(1, "rgba(255,61,216,.35)"); x.strokeStyle = gg; x.lineWidth = 2; x.beginPath(); x.moveTo(540 + i * 30, hz); x.lineTo(540 + i * 110, 1470); x.stroke(); }
+  x.save(); const hz = 1260; x.strokeStyle = MG; for (let i = -10; i <= 10; i++) { const gg = x.createLinearGradient(0, hz, 0, 1470); gg.addColorStop(0, "rgba(139,92,246,.0)"); gg.addColorStop(1, "rgba(139,92,246,.45)"); x.strokeStyle = gg; x.lineWidth = 2; x.beginPath(); x.moveTo(540 + i * 30, hz); x.lineTo(540 + i * 110, 1470); x.stroke(); }
   for (let k = 0; k < 6; k++) { const u = ((k + t * .8) % 6) / 6, yy = hz + (1470 - hz) * u * u; x.globalAlpha = u * .4; x.beginPath(); x.moveTo(60, yy); x.lineTo(1020, yy); x.stroke(); } x.restore();
 };
 K.live = null;
