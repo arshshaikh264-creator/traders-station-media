@@ -253,3 +253,7 @@ Use on covers, hook cards and caption pills: dark colour = background, lighter o
   - Placement: `["pic",t0,t1,name,540,985,500]`. Labels go at y 690.
   - Never use frames with the creator, their mascot (cat) or their character. The ffmpeg `-ss` frame times drift about 3 s from a `fps=1/3` tile sheet, so always verify with a check sheet.
 - Queue: `nohup bash tools/q2.sh PREV N &` renders N after PREV writes `out/reel.done`. Expect about 15–20 minutes per reel (A–C in parallel).
+
+## Status log (keep short; update after every creation so a compacted chat loses nothing)
+- 2026-12-19: reels 38–49 (A/B/C, HQ 60fps, −14 LUFS) rendered, pushed, sent with post_captions.md. None posted from the main session. Reel 43 A+B were posted as Trial Reels by a different session (needs user confirmation).
+- Rule: after each reel is pushed + sent, add one line here (reel, slug, commit). Chat compaction can't be triggered by Claude; user can type /compact, or the harness compacts automatically when context fills.
