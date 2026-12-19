@@ -201,12 +201,18 @@ Code: pipeline/ts-v2/reels/reel38/ · covers + captions: reels/2026-12-19-arshad
 - 19 Dec: Day 1 MAIN re-rendered with the NEW HOST (see "HOST v3" below): out/final/arshad_day01_M.mp4 (hand points) and
   arshad_day01_M_nohand.mp4 (hand still, safe zone fixed, @arshad_76__ pill above the bike; cover has the pill too). Sent to user 19 Dec,
   not posted yet. The hand version (arshad_day01_M.mp4) predates the safe-zone fix → re-render it with patch_safe before any use.
+- 19 Dec (v3 set, NEW HOST, no hand, safe zone, text-only @arshad_76__ watermark): user "No hand movement video looks good… Upload that with
+  Cover and Caption On Trail… Render Rest 6… Do not ask for any approval for vidIQ". ALL 7 POSTED as Trial Reels (MANUAL, AI label ON,
+  per-version zoom-outs M .91 / A .93 / B .89 / C .92 / D .90 / E .88 / F .94, 15 min apart):
+  M https://www.instagram.com/reel/DhI6Es3T-s3/ · A https://www.instagram.com/reel/DhI8HHxgmwi/ · B https://www.instagram.com/reel/DhI9ga1AzB0/ ·
+  C https://www.instagram.com/reel/DhI_OXYRu_C/ · D 18:52Z (postId 6e87f8ee-…) · E 19:07Z (postId b7652606-…) · F 19:22Z (postId 38fb0b9e-…): fetch links via social_post_status.
+- USER RULE (19 Dec): "Do not use any box or hide my rider" → watermark is plain text with a soft shadow (no pill); hook cards sit at y=760 so they never cover the rider.
 - Next: Day 2 = "Stock market kya hai?" (reel 39, ref Dg7h5Yyvb91): voice, timeline, stations, captions done; render waits for the host.
 
 ## HOST v3 (@arshad_76__, 19 Dec 2026, user-chosen) — replaces the red scooter + bearded host
 - User picked their own picture: green race-replica bike + helmeted rider (graffiti background cut away with rembg isnet-anime).
   User: "Instead of 54 use 76. Rest every single details will be as it is" → race number 76; logos kept as in the picture (user's call).
-- No name on the character ("No need my character name"); the Insta handle is enough → @arshad_76__ watermark pill ABOVE THE BIKE on every frame (and on the cover).
+- No name on the character ("No need my character name"); the Insta handle is enough → @arshad_76__ watermark (plain text, NO box) above the bike on every frame (and on the cover).
 - Hand: forearm sprite swings up toward the explainer on POINT beats, waves at the end. A no-hand variant exists (?nohand=1).
 - Wheels: parked = picture as drawn; riding = rims spin as smooth blur bands + light streaks, exhaust/fork stay sharp in front.
 - Both tyres were cut by the picture edges → completed as round tyres (user flagged the "imperfect" wheels).
