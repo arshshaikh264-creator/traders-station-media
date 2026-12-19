@@ -193,6 +193,17 @@ User: "this will go to main feed and rest 6 will go to trail" + "in trail and ma
 - Every post gets its OWN cover in its look + colour combo (DAY N card + short hook headline, @arshad_76__). Instagram via vidIQ has no cover field, so the cover is baked in as the first 3 frames (0.1 s) of the video (pipeline: reel35/final.sh, covers.cjs, webc/cover()).
 - Every post gets its OWN SEO caption: keyword-rich first line (e.g. "Types of Traders explained in Hindi"), searchable terms (trading for beginners in Hindi, scalping vs intraday vs swing…), comment CTA, save + follow, disclaimer, 8 focused hashtags. Trial captions open with their hook line.
 
+## STANDING RULE: colour combos v3 (@arshad_76__, 19 Dec 2026), REPLACES the red/black/yellow rule from Day 4 on
+User sent 3 reference reels and said which palette goes where. Order = base · second · accent, as shown in the reels. Swatch sheet: pipeline/ts-v2/brand/colour_combos_v3.png
+- MAIN (DeboH8CodGP, 1st): Charcoal Grey #2A2A2A · Moonlit Silver #C0C0C0 · Signal Red #E10600
+- A (DeboH8CodGP, 2nd): Jet Black #050505 · Royal Amethyst #3B0A6B · Electric Cyan #00E5FF
+- B (DeboH8CodGP, 3rd): Sage Green #87A96B · Walnut Brown #5A3E2B · Amber Glow #D26F12 (hex hidden in reel, sampled)
+- C (Df5cyu0TePb, 1st): Deep Burgundy #290A17 · Champagne Cream #F0DDC3 · Copper Orange #CE593B
+- D (Df5cyu0TePb, 2nd): Ink Black #0E0E10 · Olive Green #292F08 · Amber Gold #CD8117
+- E (Df5cyu0TePb, 3rd): Deep Blue #002973 · Warm Cream #FAE6C8 · Chili Red #CF100A
+- F (DfzqwB3y0vS, 1st): Bottle Green #0F372B · Bone #EFE7DA · Vermilion #E8392B
+Use on covers, hook cards and caption pills: dark colour = background, lighter of base/second = headline card, accent = DAY N card / highlight. Text black or white by contrast.
+
 ## STANDING RULE: colour combos (@arshad_76__, 17 Dec 2026)
 - Covers, hook cards, caption highlights use ONLY red+white, black+white, yellow #FFF800+black. Six-pack: A red, B yellow, C black, D red, E yellow, F black.
   Details in pipeline/ts-v2/brand/brand.md ("Colour combo rule"). Reel 33 (already posted) predates it; its code in reel33/ now has the combo switch for the next reels.
