@@ -226,6 +226,8 @@ Code: pipeline/ts-v2/reels/reel38/ · covers + captions: reels/2026-12-19-arshad
   downloaded with yt-dlp (vidIQ IG import = 10/day): DhI_q0zzhev forging (r40), DhGT6pqxIAk IPO watchlist (r41), DhKFyejOCz7 bank cyber attack/RBI (r42),
   DhIEPA2s3-3 BSE charges (r43), DhKJ4aToi0H mutual fund (r44). Each = 6 Trial versions A–F (no M), same host v3 + slow pacing (pauses baked into
   the voice, no warp). Hooks: all 6 TTS'd in one call; split by word timestamps from Speko transcribe (word_timestamps) → audio/hookcuts.json.
+  USER RULE (20 Dec, answer to vidIQ daily_limit warning): SPREAD POSTS OVER DAYS: ~8 reels/day, 45 min apart, evenings
+  5:00-10:15 PM IST. Standalone queue: 21 Dec r41 E,F + r40 A-F; 22 Dec r42 A-F + r43 A,B; 23 Dec r43 C-F + r44 A-D; 24 Dec r44 E,F.
   USER RULE (20 Dec): "Please Use Indian Time zone": tell the user every time in IST (UTC+5:30), 12-hour format (e.g. 2:28 PM IST), and write publishAt with +05:30.
   USER RULE (20 Dec): "Every video should in No Hand Movement": video renders use render_nh.cjs (?nohand=1) AND the cover page
   webc/index.html must set globalThis.NO_HAND = true (the cover once showed the raised hand: r41 A v1 DhKf3wfuc7s, reposted as v2).
