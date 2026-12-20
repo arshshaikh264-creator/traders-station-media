@@ -345,3 +345,6 @@ Use on covers, hook cards and caption pills: dark colour = background, lighter o
   Post until you get the error." -> slots 12 AM, 4 AM, 8 AM, 12 PM, 4 PM, 8 PM IST, next free slot to the latest rendered video
   (versions A->F), keep scheduling until vidIQ refuses. Replaces the 45-min 5-10:15 PM spread.
   r40 A-F moved to Mon 21 Dec 12 AM/4/8 AM/12/4/8 PM. Then r41 E,F Tue 22 Dec 12 AM, 4 AM; r42 A from 8 AM, r43, r44 follow.
+- RULE UPDATE (20 Dec, user): "I need maximum reels to go on Trails in Each Slot". Each 4-hour slot (from 12 AM IST) gets EVERY
+  rendered-but-unposted reel (latest first), adding until vidIQ errors; leftovers go to the next slot. Done: r40 A-F + r41 E,F all at
+  Mon 21 Dec 12:00 AM IST. r42/r43/r44 batches go to the next slot after each finishes rendering.
