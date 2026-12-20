@@ -335,3 +335,9 @@ Use on covers, hook cards and caption pills: dark colour = background, lighter o
   r41 E bike draft (postId 021f4337-...) stays unpublished.
 - RULE (20 Dec, user): "You can use anything from reference video, like Data source, Image of anybody, Flags Maps except creator Photo".
   Crop these from the reference (refs/ via yt-dlp, never committed) into web/img; never the reference creator's face/handle.
+- RULE (20 Dec, user): "Also use the background music" -> answer "Use ref's actual music". Standalone reels use the reference's own
+  music bed: separate with audio-separator (UVR-MDX-NET-Inst_HQ_3.onnx; needs `pip install audio-separator audioread`) into
+  refmus/{N}_ref_(Instrumental)*.wav (never committed); alist.py synth loops it (1 s crossfade) under the voice (x0.22, sidechained).
+  This overrides the older no-copyrighted-songs rule for these reels only.
+- r40 forging-casting-tailwind (TS look) posted as Trial Reels Mon 21 Dec IST: A 6:30 PM c61f6940, B 7:15 dd3b2166, C 8:00 277153e8,
+  D 8:45 173008f4, E 9:30 2b8a7f42, F 10:15 PM 86ffe0dd. r41-r44 render via ts/queue.sh, post per the spread schedule (5:00-10:15 PM, 45 min).

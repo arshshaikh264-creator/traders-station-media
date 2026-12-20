@@ -114,6 +114,17 @@ def synth():
             for k in range(2): add(mus, lead(ch[[0,2,1,2][(b*2+k) % 4]]*(2 if K != 'C' else 4)), t0+k*beat/2, 1)
             if b % 4 == 0: add(mus, pad(ch, 4*beat), t0, 1.2)
         fo = np.ones(Nn); a = int((DUR-2.5)*SR); fo[a:] = np.linspace(1, 0, Nn-a)**1.5; mus *= fo; fi = int(.3*SR); mus[:fi] *= np.linspace(0, 1, fi)
+        import glob as _g
+        rf = _g.glob(f'{SP}/refmus/{N}_ref_(Instrumental)*.wav')
+        if rf:  # user (20 Dec): "Also use the background music" -> the reference's own music, separated from its voice
+            raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', rf[0], '-ac', '1', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True, check=True).stdout
+            src = np.frombuffer(raw, np.float32).astype(float); src = src[int(.3*SR):]; xf = int(1.0*SR); m = np.zeros(Nn); pos = 0
+            ramp = np.linspace(0, 1, xf)
+            while pos < Nn:
+                seg = src.copy()
+                if pos > 0: seg[:xf] *= ramp; m[pos:pos+xf] *= 1 - ramp[:max(0, min(xf, Nn-pos))] if pos+xf <= Nn else 1
+                n = min(len(seg), Nn-pos); m[pos:pos+n] += seg[:n]; pos += len(seg) - xf
+            mus = m * fo; mus[:fi] *= np.linspace(0, 1, fi)
         mus = mus/np.max(np.abs(mus))*.9; write(f'{R}/audio/music_{V}.wav', mus)
         sfx = np.zeros(Nn); Sx = lambda n, t, g=1.: add(sfx, HS[n], t, g)
         def riser_to(t_end, d=1.0, g=.5): s = HS['riser']; s = s[-int(d*SR):] if len(s) > d*SR else s; add(sfx, s, t_end-len(s)/SR, g)
