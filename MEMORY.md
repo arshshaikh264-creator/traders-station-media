@@ -326,6 +326,7 @@ Use on covers, hook cards and caption pills: dark colour = background, lighter o
 - 2026-12-19: reel 50 stt-trap-costliest-futures (A/B/C) pushed in commit cf3da20, sent with post_captions.md. User copies use the reference music; repo copies use the in-house bed. Speko and vidIQ were out of credit (hooks were cut from body TTS). Not posted.
 - 2026-12-20: reels 51–54 (A/B/C, HQ 60fps, about −14 LUFS) pushed and sent with post_captions.md, none posted: 51 mutual-fund-kya-hai a65504e · 52 credit-card-4-checks 7637fbf (ad + comment-CTA removed) · 53 ipo-2027-top5 5ea4094 · 54 six-bank-accounts 312c648.
 - Reference download method (free, no daily cap): `pip install yt-dlp` then `yt-dlp "<instagram reel url>" -o refs/<id>.mp4` (works on public reels; avoid big bursts). Use before vidIQ import (10/day).
+- 2026-12-20: reel 55 iran-oil-hormuz-crude (A/B/C, 60fps, −14 LUFS) afe878d, sent, not posted. IR + IL flags added to tools/tpl base.js. Gulf map zoom: ["map",t0,t1,1255,965,3.4,{...}]. Local transcription: faster-whisper with HF_HUB_DISABLE_XET=1, audio passed as numpy array.
 - Rule: after each reel is pushed + sent, add one line here (reel, slug, commit). Chat compaction can't be triggered by Claude; user can type /compact, or the harness compacts automatically when context fills.
 
 - RULE (20 Dec, user): "Use bike explainer only for trading day series / For rest others please use the Style that we used in Traders station".
