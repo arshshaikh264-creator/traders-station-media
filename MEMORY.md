@@ -327,3 +327,11 @@ Use on covers, hook cards and caption pills: dark colour = background, lighter o
 - 2026-12-20: reels 51–54 (A/B/C, HQ 60fps, about −14 LUFS) pushed and sent with post_captions.md, none posted: 51 mutual-fund-kya-hai a65504e · 52 credit-card-4-checks 7637fbf (ad + comment-CTA removed) · 53 ipo-2027-top5 5ea4094 · 54 six-bank-accounts 312c648.
 - Reference download method (free, no daily cap): `pip install yt-dlp` then `yt-dlp "<instagram reel url>" -o refs/<id>.mp4` (works on public reels; avoid big bursts). Use before vidIQ import (10/day).
 - Rule: after each reel is pushed + sent, add one line here (reel, slug, commit). Chat compaction can't be triggered by Claude; user can type /compact, or the harness compacts automatically when context fills.
+
+- RULE (20 Dec, user): "Use bike explainer only for trading day series / For rest others please use the Style that we used in Traders station".
+  Bike/rider Map Explainer = ONLY the Trading Day 1-30 series. Every other @arshad_76__ reel = Traders Station ts-v2 list-reel look
+  (kit A dark / kit B sci-fi / kit C HD-2D; versions A,B->A C,D->B E,F->C), branded ARSHAD SHAIKH · @arshad_76__, end card + FOLLOW + "ARSHAD shaikh" lockup.
+  Tools: reels/2026-12-20-arshad-standalone/ts/ (alist.py builder, runT.sh renderer, hs.py SFX). The bike r40-r44 standalone renders are dropped;
+  r41 E bike draft (postId 021f4337-...) stays unpublished.
+- RULE (20 Dec, user): "You can use anything from reference video, like Data source, Image of anybody, Flags Maps except creator Photo".
+  Crop these from the reference (refs/ via yt-dlp, never committed) into web/img; never the reference creator's face/handle.
