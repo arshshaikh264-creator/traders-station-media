@@ -363,3 +363,4 @@ Use on covers, hook cards and caption pills: dark colour = background, lighter o
   - Verified on r44 test build: 100/100 chunks exactly 0.06 s before their word; pauses cluster at 0.2/0.4/0.55/0.8.
 - Rule: always measure sync (re-align final voice) + music level before posting.
 - v2 rebuild of r40–r44 started 20 Dec 10:00 PM IST (tsa/rebuild_v2.sh, order r44→r40; old finals kept in out/final_v1). tmap.py maps old→new body/hook times so spec.py visuals move with the re-paced voice (applied in alist spec()). r44 A v2 checked: captions a constant 0.16 s ahead of the word (0.06 pre-roll + 0.1 s mix delay), −14.0 LUFS; sent to user.
+- 20 Dec "Post all now" result: 14 of 26 live (r44 A–F, r43 A C D E F, r42 A B E). Other 12 → vidIQ "reconciliationRequired" (Instagram never confirmed; likely limit after 14 quick posts). Rule: do not republish those; ask the user to check the account. ~14 per burst seems to be the ceiling.
