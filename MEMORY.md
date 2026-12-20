@@ -353,3 +353,12 @@ Use on covers, hook cards and caption pills: dark colour = background, lighter o
   (max-per-slot rule). vidIQ never errored; its pacing hints suggested Instagram's daily cap is ~24 (last 2 hinted "next day").
   After the slot, check vidiq_social_post_status for failures and move failed ones to the next 4-hour slot.
   Fixes: hs.py gained 'cash_register' SFX (r42 synth had crashed on it). Log: standalone/posted.txt (scratchpad).
+
+## Sync / pauses / music fix (20 Dec 2026, user: "captions and voice are not syncing", "uneven pauses", "no background music")
+- Measured on r44 A (posted): captions ran up to 3.9 s AHEAD of the voice (mean 1.8 s); pauses 0.12–1.34 s at random; music bed 26.5 dB under the voice (inaudible).
+- Fixed from the NEXT video on (reels/2026-12-20-arshad-standalone/tools/):
+  - walign.py: CTC forced alignment of every script word to the voice (HF model MahmoudAshraf/mms-300m-1130-forced-aligner; download with HF_HUB_DISABLE_XET=1 because the xet CAS host is blocked).
+  - buildS.py v2: every pause set to a FIXED length: in-line ≤0.22 s, comma 0.40, sentence 0.55, new section 0.80 (hook→body 0.5). Captions timed from aligned words, 0.06 s before the first word.
+  - alist.py: caption chunks use aligned word times; music volume 0.70 + gentle duck (threshold 0.08, ratio 2.5) → bed ≈12–13 dB under voice.
+  - Verified on r44 test build: 100/100 chunks exactly 0.06 s before their word; pauses cluster at 0.2/0.4/0.55/0.8.
+- Rule: always measure sync (re-align final voice) + music level before posting.
