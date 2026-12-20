@@ -219,7 +219,8 @@
     "2026-12-19-seven-income-sources-a": "media_id:17970839670235094",
     "2026-12-19-nifty-monday-plan-b": "same video as 2026-12-19-nifty-monday-plan-a (re-rendered copy): media_id:18096579326293849",
     "2026-12-19-seven-income-sources-c": "media_id:17959870191298108",
-    "2026-12-19-fd-rates-8-percent-a": "media_id:18112533959255781"
+    "2026-12-19-fd-rates-8-percent-a": "media_id:18112533959255781",
+    "2026-12-19-stt-trap-costliest-futures-a": "https://www.instagram.com/reel/DhJTxFMqdMW/ (media_id:18123215552052579; confirmed on Instagram 20 Dec, moved from hold)"
   },
   "skip": [
     "2026-12-15-group-open-a",
@@ -309,9 +310,6 @@
     "2026-12-19-trading-from-zero-day01-c": "Day 1 series PAUSED by user on 19 Dec: start this journey only after the Trial Reel backlog is cleared. Do not post until the user says to restart.",
     "2026-12-19-trading-from-zero-day01-main": "Day 1 series PAUSED by user on 19 Dec: start this journey only after the Trial Reel backlog is cleared. Do not post until the user says to restart.",
     "2026-12-19-swing-trading-system-b": "same video as 2026-12-19-swing-trading-system-a",
-    "2026-12-19-ai-backup-plan-b": "same video as 2026-12-19-ai-backup-plan-a (re-rendered copy, same length); -a is itself on hold because its publish result was unclear, so -b waits too to avoid a double post",
-    "2026-12-19-seven-income-sources-b": "publish result unclear on 19 Dec 21:1x IST slot (Windsor 'unexpected error', history logs it as failed); Windsor data cache ~6 h old so could not confirm; check Instagram, then move to posted or remove from hold",
-    "2026-12-19-fd-rates-8-percent-b": "publish result unclear on 20 Dec 00:1x IST slot (Windsor call timed out after 180 s; no action-history entry and Instagram data cache too old to confirm); check Instagram, then move to posted or remove from hold",
-    "2026-12-19-stt-trap-costliest-futures-a": "publish result unclear on 20 Dec 08:3x IST slot (Windsor call timed out after 180 s; no action-history entry and Instagram data cache ~3 h old, so could not confirm); check Instagram, then move to posted or remove from hold"
+    "2026-12-19-ai-backup-plan-b": "same video as 2026-12-19-ai-backup-plan-a (re-rendered copy, same length); -a is itself on hold because its publish result was unclear, so -b waits too to avoid a double post"
   }
 }
