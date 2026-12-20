@@ -224,7 +224,8 @@
     "2026-12-19-stt-trap-costliest-futures-b": "media_id:18122525384583872",
     "2026-12-19-stt-trap-costliest-futures-c": "confirmed posted via Windsor action history (create_video_post succeeded 2026-12-20 00:43 UTC; moved from hold 20 Dec)",
     "2026-12-19-seven-income-sources-b": "media_id:17883409041562597",
-    "2026-12-19-fd-rates-8-percent-b": "media_id:18161283634533257"
+    "2026-12-19-fd-rates-8-percent-b": "media_id:18161283634533257",
+    "2026-12-19-fd-rates-8-percent-c": "posted (Windsor call timed out after 180 s, then action history showed create_video_post succeeded 2026-12-20 03:44 UTC; media id not returned)"
   },
   "skip": [
     "2026-12-15-group-open-a",
