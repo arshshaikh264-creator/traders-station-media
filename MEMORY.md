@@ -217,7 +217,12 @@ Code: pipeline/ts-v2/reels/reel38/ · covers + captions: reels/2026-12-19-arshad
   safe zone) and SLOW PACING: build39s.py inserts pauses into body voice (section .6 s, sentence .35 s, comma .15 s; +12.7 s, M 89.1 s) and writes
   TL.warp knots; film_main WB() maps new->old body clock so stations/camera/SFX stay in sync (camera moves stretched = calmer). Voice speed untouched.
   Scratch r39/: build = r38 final film_main.js with r39 MOVES/stations/POINT swapped in + WB warp; runT.sh -> out/final/zoom2/arshad_day02_V.mp4.
-  Zoom-outs Day 2: M .92 A .89 B .93 C .90 D .94 E .91 F .88 (offsets differ from Day 1). Posting plan: all 7 as Trial (MANUAL, AI ON), 15 min apart.
+  Zoom-outs Day 2: M .92 A .89 B .93 C .90 D .94 E .91 F .88 (offsets differ from Day 1).
+  ALL 7 POSTED 20 Dec as Trial Reels (MANUAL, AI label ON, cover first 3 frames, captions verbatim from captions_day02.md), 15 min apart;
+  M 89.2 s, trials 93.8-96.2 s, -13.6..-13.9 LUFS. Captions + build39s.py: reels/2026-12-20-arshad-day02/.
+  M https://www.instagram.com/reel/DhJ86DRBcJm/ · A https://www.instagram.com/reel/DhJ-n5JhbGd/ · B https://www.instagram.com/reel/DhKAVsHTMx4/ ·
+  C https://www.instagram.com/reel/DhKCEpWhsmJ/ · D 04:36Z (postId aa4c45b8-…) · E 04:51Z (postId 649e17ee-…) · F 05:06Z (postId baa566a2-…): fetch links via social_post_status.
+- Next: Day 3 = "share ka price roz upar-neeche kyun hota hai" (Day 2 teases it). Needs the user's Day 3 reference reel.
 
 ## HOST v3 (@arshad_76__, 19 Dec 2026, user-chosen) — replaces the red scooter + bearded host
 - User picked their own picture: green race-replica bike + helmeted rider (graffiti background cut away with rembg isnet-anime).
