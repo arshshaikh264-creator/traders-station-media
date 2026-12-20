@@ -205,14 +205,19 @@ Code: pipeline/ts-v2/reels/reel38/ · covers + captions: reels/2026-12-19-arshad
   Cover and Caption On Trail… Render Rest 6… Do not ask for any approval for vidIQ". ALL 7 POSTED as Trial Reels (MANUAL, AI label ON,
   per-version zoom-outs M .91 / A .93 / B .89 / C .92 / D .90 / E .88 / F .94, 15 min apart):
   M https://www.instagram.com/reel/DhI6Es3T-s3/ · A https://www.instagram.com/reel/DhI8HHxgmwi/ · B https://www.instagram.com/reel/DhI9ga1AzB0/ ·
-  C https://www.instagram.com/reel/DhI_OXYRu_C/ · D 18:52Z (postId 6e87f8ee-…) · E 19:07Z (postId b7652606-…) · F 19:22Z (postId 38fb0b9e-…): fetch links via social_post_status.
+  C https://www.instagram.com/reel/DhI_OXYRu_C/ · D https://www.instagram.com/reel/DhJA85qhcl-/ · E https://www.instagram.com/reel/DhJCqKwR9ua/ ·
+  F https://www.instagram.com/reel/DhJEX6yxhT7/
 - USER RULE (19 Dec): "Do not use any box or hide my rider" → watermark is plain text with a soft shadow (no pill); hook cards sit at y=760 so they never cover the rider.
 - USER RULE (19 Dec): "Can you do everything without permission or approval" → @arshad_76__ ONLY: do the whole flow
   (render, covers, captions, vidIQ upload + Trial posting 15 min apart, MEMORY push) without asking. Still never touch
   Traders Station, never spend paid credits beyond 0-cost without a quote, keep all on-screen/privacy rules.
 - USER RULE (19 Dec): "From next Video the Pacing should be little Slow" → from Day 2 on: longer holds on each station/graphic,
   calmer transitions and camera moves, a short breath (~0.3-0.5 s) between voice lines. Never speed the voice up.
-- Next: Day 2 = "Stock market kya hai?" (reel 39, ref Dg7h5Yyvb91): voice, timeline, stations, captions done; render waits for the host.
+- Day 2 = "Stock market kya hai?" (reel 39, ref Dg7h5Yyvb91), user "Start Day 2" (20 Dec): RENDERING M + A–F with HOST v3 (no hand, no-box watermark,
+  safe zone) and SLOW PACING: build39s.py inserts pauses into body voice (section .6 s, sentence .35 s, comma .15 s; +12.7 s, M 89.1 s) and writes
+  TL.warp knots; film_main WB() maps new->old body clock so stations/camera/SFX stay in sync (camera moves stretched = calmer). Voice speed untouched.
+  Scratch r39/: build = r38 final film_main.js with r39 MOVES/stations/POINT swapped in + WB warp; runT.sh -> out/final/zoom2/arshad_day02_V.mp4.
+  Zoom-outs Day 2: M .92 A .89 B .93 C .90 D .94 E .91 F .88 (offsets differ from Day 1). Posting plan: all 7 as Trial (MANUAL, AI ON), 15 min apart.
 
 ## HOST v3 (@arshad_76__, 19 Dec 2026, user-chosen) — replaces the red scooter + bearded host
 - User picked their own picture: green race-replica bike + helmeted rider (graffiti background cut away with rembg isnet-anime).
