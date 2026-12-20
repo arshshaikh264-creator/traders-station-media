@@ -362,3 +362,4 @@ Use on covers, hook cards and caption pills: dark colour = background, lighter o
   - alist.py: caption chunks use aligned word times; music volume 0.70 + gentle duck (threshold 0.08, ratio 2.5) → bed ≈12–13 dB under voice.
   - Verified on r44 test build: 100/100 chunks exactly 0.06 s before their word; pauses cluster at 0.2/0.4/0.55/0.8.
 - Rule: always measure sync (re-align final voice) + music level before posting.
+- v2 rebuild of r40–r44 started 20 Dec 10:00 PM IST (tsa/rebuild_v2.sh, order r44→r40; old finals kept in out/final_v1). tmap.py maps old→new body/hook times so spec.py visuals move with the re-paced voice (applied in alist spec()). r44 A v2 checked: captions a constant 0.16 s ahead of the word (0.06 pre-roll + 0.1 s mix delay), −14.0 LUFS; sent to user.

@@ -60,7 +60,23 @@ def tl():
         print(v, S['off'], S['duration'], len(C))
 
 def spec():
-    sp = importlib.util.spec_from_file_location('spec', f'{R}/spec.py'); S = importlib.util.module_from_spec(sp); sp.loader.exec_module(S); return S
+    sp = importlib.util.spec_from_file_location('spec', f'{R}/spec.py'); S = importlib.util.module_from_spec(sp); sp.loader.exec_module(S)
+    if os.path.exists(f'{R}/tmap.json'):  # v2 re-paced voice: move every visual cue with its words (tools/tmap.py)
+        import numpy as np; M = json.load(open(f'{R}/tmap.json'))
+        def mk(P):
+            P = np.array(P, float)
+            def f(t):
+                if t is None or t >= 900: return t
+                if t <= P[-1][0]: return round(float(np.interp(t, P[:, 0], P[:, 1])), 3)
+                return round(t + P[-1][1] - P[-1][0], 3)
+            return f
+        fb = mk(M['body'])
+        S.BEATS = [[b[0], fb(b[1]), fb(b[2])] + list(b[3:]) for b in S.BEATS]
+        S.HEADS = {k: [(fb(h[0]),) + tuple(h[1:]) for h in v] for k, v in S.HEADS.items()}
+        S.BODYE = [[e[0], fb(e[1]), fb(e[2])] + list(e[3:]) for e in S.BODYE]
+        if hasattr(S, 'RISERS'): S.RISERS = [fb(t) for t in S.RISERS]
+        S.HOOKE = {V: [[e[0], mk(M['hook'][V])(e[1]), mk(M['hook'][V])(e[2])] + list(e[3:]) for e in L] for V, L in S.HOOKE.items()}
+    return S
 
 def scenes():
     S = spec(); src = open('/home/user/arshshaikh264-creator/traders-station-media/pipeline/ts-v2/tools/listreel.py').read()
