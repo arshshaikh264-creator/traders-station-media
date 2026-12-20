@@ -32,3 +32,5 @@ def typing(d):
 HS['keyboard_typing'] = typing(.6)
 o = np.zeros(int(1.4 * SR)); [add(o, tone(f, 1.0, 4) * .5, i * .07) for i, f in enumerate([1046, 1318, 1568, 2093, 2637])]; t = tt(1.4); HS['magic_reveal'] = norm(o + .25 * hpf(noise(1.4), 6000) * np.exp(-t * 3))
 t = tt(.12); HS['pop'] = norm(np.sin(2 * np.pi * np.cumsum(300 + 900 * np.exp(-t * 40)) / SR) * np.exp(-t * 30))
+# cash register "ka-ching": drawer click + two bright bells
+o = np.zeros(int(.8 * SR)); add(o, HS['click'], 0); add(o, tone(2093, .5), .05, .8); add(o, tone(2637, .6), .14, .9); HS['cash_register'] = norm(o)

@@ -349,3 +349,7 @@ Use on covers, hook cards and caption pills: dark colour = background, lighter o
 - RULE UPDATE (20 Dec, user): "I need maximum reels to go on Trails in Each Slot". Each 4-hour slot (from 12 AM IST) gets EVERY
   rendered-but-unposted reel (latest first), adding until vidIQ errors; leftovers go to the next slot. Done: r40 A-F + r41 E,F all at
   Mon 21 Dec 12:00 AM IST. r42/r43/r44 batches go to the next slot after each finishes rendering.
+- 20 Dec: all 26 standalone TS-look trial reels (r40 A-F, r41 E-F, r42/r43/r44 A-F) scheduled in ONE slot, Mon 21 Dec 12:00 AM IST
+  (max-per-slot rule). vidIQ never errored; its pacing hints suggested Instagram's daily cap is ~24 (last 2 hinted "next day").
+  After the slot, check vidiq_social_post_status for failures and move failed ones to the next 4-hour slot.
+  Fixes: hs.py gained 'cash_register' SFX (r42 synth had crashed on it). Log: standalone/posted.txt (scratchpad).
