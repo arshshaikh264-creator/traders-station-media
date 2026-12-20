@@ -221,7 +221,12 @@ Code: pipeline/ts-v2/reels/reel38/ · covers + captions: reels/2026-12-19-arshad
   ALL 7 POSTED 20 Dec as Trial Reels (MANUAL, AI label ON, cover first 3 frames, captions verbatim from captions_day02.md), 15 min apart;
   M 89.2 s, trials 93.8-96.2 s, -13.6..-13.9 LUFS. Captions + build39s.py: reels/2026-12-20-arshad-day02/.
   M https://www.instagram.com/reel/DhJ86DRBcJm/ · A https://www.instagram.com/reel/DhJ-n5JhbGd/ · B https://www.instagram.com/reel/DhKAVsHTMx4/ ·
-  C https://www.instagram.com/reel/DhKCEpWhsmJ/ · D 04:36Z (postId aa4c45b8-…) · E 04:51Z (postId 649e17ee-…) · F 05:06Z (postId baa566a2-…): fetch links via social_post_status.
+  C https://www.instagram.com/reel/DhKCEpWhsmJ/ · D https://www.instagram.com/reel/DhKDxmfBUm9/ · E https://www.instagram.com/reel/DhKFfVdBdtz/ · F https://www.instagram.com/reel/DhKHNXiTpiA/ (all 7 Day 2 posted).
+- STANDALONE reels (20 Dec, user: "Use it for Arshad Account and this is standalone reel not a day 3 / I want all four reel"): 5 refs
+  downloaded with yt-dlp (vidIQ IG import = 10/day): DhI_q0zzhev forging (r40), DhGT6pqxIAk IPO watchlist (r41), DhKFyejOCz7 bank cyber attack/RBI (r42),
+  DhIEPA2s3-3 BSE charges (r43), DhKJ4aToi0H mutual fund (r44). Each = 6 Trial versions A–F (no M), same host v3 + slow pacing (pauses baked into
+  the voice, no warp). Hooks: all 6 TTS'd in one call; split by word timestamps from Speko transcribe (word_timestamps) → audio/hookcuts.json.
+  Status: stations being written, then render + post (15 min apart). Files: reels/2026-12-20-arshad-standalone/.
 - Next: Day 3 = "share ka price roz upar-neeche kyun hota hai" (Day 2 teases it). Needs the user's Day 3 reference reel.
 
 ## HOST v3 (@arshad_76__, 19 Dec 2026, user-chosen) — replaces the red scooter + bearded host
