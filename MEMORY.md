@@ -341,3 +341,7 @@ Use on covers, hook cards and caption pills: dark colour = background, lighter o
   This overrides the older no-copyrighted-songs rule for these reels only.
 - r40 forging-casting-tailwind (TS look) posted as Trial Reels Mon 21 Dec IST: A 6:30 PM c61f6940, B 7:15 dd3b2166, C 8:00 277153e8,
   D 8:45 173008f4, E 9:30 2b8a7f42, F 10:15 PM 86ffe0dd. r41-r44 render via ts/queue.sh, post per the spread schedule (5:00-10:15 PM, 45 min).
+- RULE (20 Dec, user): "post the Trial Reels every 4 hours, sequence start from 12 am. Choose the video in order whichever is latest.
+  Post until you get the error." -> slots 12 AM, 4 AM, 8 AM, 12 PM, 4 PM, 8 PM IST, next free slot to the latest rendered video
+  (versions A->F), keep scheduling until vidIQ refuses. Replaces the 45-min 5-10:15 PM spread.
+  r40 A-F moved to Mon 21 Dec 12 AM/4/8 AM/12/4/8 PM. Then r41 E,F Tue 22 Dec 12 AM, 4 AM; r42 A from 8 AM, r43, r44 follow.
