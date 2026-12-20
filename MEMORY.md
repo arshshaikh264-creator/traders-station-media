@@ -364,3 +364,7 @@ Use on covers, hook cards and caption pills: dark colour = background, lighter o
 - Rule: always measure sync (re-align final voice) + music level before posting.
 - v2 rebuild of r40–r44 started 20 Dec 10:00 PM IST (tsa/rebuild_v2.sh, order r44→r40; old finals kept in out/final_v1). tmap.py maps old→new body/hook times so spec.py visuals move with the re-paced voice (applied in alist spec()). r44 A v2 checked: captions a constant 0.16 s ahead of the word (0.06 pre-roll + 0.1 s mix delay), −14.0 LUFS; sent to user.
 - 20 Dec "Post all now" result: 14 of 26 live (r44 A–F, r43 A C D E F, r42 A B E). Other 12 → vidIQ "reconciliationRequired" (Instagram never confirmed; likely limit after 14 quick posts). Rule: do not republish those; ask the user to check the account. ~14 per burst seems to be the ceiling.
+
+## Voice decision (20 Dec 2026)
+- Tried to match the narrator voice from a reference true-crime reel: 26 stock voices (Gemini + ElevenLabs Hindi female) all scored 0.11–0.26 speaker similarity (same-voice benchmark 0.85). No match found.
+- User decided: **keep our existing voice** (Speko `google-tts:gemini-3.8-flash-tts`, hi-IN, as in all reels so far). Do not change the voice unless the user asks.
