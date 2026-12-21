@@ -1,0 +1,163 @@
+{
+ "slug": "trader-community",
+ "ref": "Dg-bzFeTtSV (own reel 24 C)",
+ "title": "Trader community: milkar grow karein",
+ "LINES": [
+  [
+   "GROUP",
+   "Kyun na hum *chhote traders*"
+  ],
+  [
+   null,
+   "milkar ek *group* create karein,"
+  ],
+  [
+   "SETUPS",
+   "jahan hum apne *trade setups* share karenge."
+  ],
+  [
+   "LIKE + FEEDBACK",
+   "Setups pe ek dusre ko *like* karenge,"
+  ],
+  [
+   null,
+   "ek dusre ke setup pe *feedback* denge,"
+  ],
+  [
+   null,
+   "*comment* karenge."
+  ],
+  [
+   "GROW",
+   "Totally ek dusre ko *grow* karne mein help karenge."
+  ],
+  [
+   "NO COMPETITION",
+   "No *competition*, no *jealousy*,"
+  ],
+  [
+   null,
+   "just *genuine support*."
+  ],
+  [
+   "COMMUNITY",
+   "Saath mein milkar ek aisi *community* banate hain,"
+  ],
+  [
+   null,
+   "jo ek dusre ko *grow* karne mein bahut help karegi."
+  ],
+  [
+   "TOGETHER",
+   "Because *growing together*"
+  ],
+  [
+   null,
+   "is better than *growing alone*."
+  ],
+  [
+   "COMMENT IN",
+   "Interested? Comment *IN*,"
+  ],
+  [
+   null,
+   "ya mujhe *DM* karo."
+  ],
+  [
+   null,
+   "Aur *follow* karo Arshad ko."
+  ]
+ ],
+ "HOOKS": [
+  [
+   "❓ SAWAAL",
+   [
+    [
+     "AKELE SEEKH",
+     0
+    ],
+    [
+     "RAHE HO?",
+     1
+    ]
+   ],
+   "Trading mein sab kuch akele seekh rahe ho?"
+  ],
+  [
+   "🎯 AAPKE LIYE",
+   [
+    [
+     "CHHOTE TRADER?",
+     0
+    ],
+    [
+     "YE AAPKE LIYE",
+     1
+    ]
+   ],
+   "Agar aap chhote trader ho aur seriously grow karna chahte ho, ye aapke liye hai."
+  ],
+  [
+   "⚖️ AKELE VS GROUP",
+   [
+    [
+     "AKELE = SLOW",
+     0
+    ],
+    [
+     "GROUP = FEEDBACK",
+     1
+    ]
+   ],
+   "Akela trader slow seekhta hai. Group mein feedback turant milta hai."
+  ],
+  [
+   "🔄 ULTA",
+   [
+    [
+     "COMPETITION NAHI",
+     0
+    ],
+    [
+     "COMMUNITY",
+     1
+    ]
+   ],
+   "Competition nahi, community. Join karna aapki marzi."
+  ],
+  [
+   "💬 EK SETUP",
+   [
+    [
+     "SETUP PE DOUBT?",
+     0
+    ],
+    [
+     "EK SETUP SHARE KARO",
+     1
+    ]
+   ],
+   "Setup pe doubt hai? Bas ek setup share karo, feedback milega."
+  ],
+  [
+   "📈 KUCH LOG",
+   [
+    [
+     "ZYADA AKELE",
+     0
+    ],
+    [
+     "KUCH MILKAR AAGE",
+     1
+    ]
+   ],
+   "Zyada traders akele atakte hain. Kuch milkar aage badhte hain."
+  ]
+ ],
+ "CAPTION": {
+  "kw": "Trader community: share setups, grow together",
+  "body": "",
+  "ask": "",
+  "tags": ""
+ }
+}

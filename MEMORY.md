@@ -461,3 +461,10 @@ User sent a reference upload (creator gives his WhatsApp number for guidance/gro
 - User sent https://www.instagram.com/reel/Dg-bzFeTtSV/ (= reel 24 C, 15 Dec; 269 likes, 296 comments) and said: "dont use the style,
   i shared it so you can re-create it in our style". Do NOT adopt the neon mascot look. Rebuild the same content with the standalone
   pipeline (ts-v2 list look, as r46), 6 Trial versions A-F, our voice, all standing rules.
+- STATUS (21 Dec, built): reels/2026-12-21-arshad-trader-community/ (video A-F = zoom2 finals, captions, covers, build/).
+  Speko Gemini hi-IN voice (body 28.7 s raw; hooks take had the F hook spoken twice, first take cut out of hooks_raw.wav before
+  buildS46). Visuals: people icons/group card, ILLUSTRATIVE setup chart (ENTRY/TARGET/SL, "EXAMPLE ONLY"), like heart + feedback +
+  comment bubbles, rising bars, NO COMPETITION / NO JEALOUSY stamps, network, COMMENT "IN" card + "ya DM karo", follow end card.
+  Durations A 36.4 / B 38.8 / C 38.1 / D 37.8 / E 37.8 / F 37.6 s; LUFS -14.0 to -14.5; sync (walign on final audio): captions
+  lead by a constant 0.10 s, max deviation 0.16 s. Queue: 6 items 2026-12-21-trader-community-A..F added 2026-12-21, all in
+  'hold' (not approved for posting). NOT posted.

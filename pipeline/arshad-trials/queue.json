@@ -91,6 +91,48 @@
       "title": "WhatsApp CTA (number + comment WHATSAPP for group link) · Trial F",
       "video": "reels/2026-12-21-arshad-whatsapp-cta/video/arshad_whatsapp_cta_F.mp4",
       "caption": "reels/2026-12-21-arshad-whatsapp-cta/captions/F.txt"
+    },
+    {
+      "id": "2026-12-21-trader-community-A",
+      "added": "2026-12-21",
+      "title": "Trader community (share setups, grow together, comment IN) · Trial A",
+      "video": "reels/2026-12-21-arshad-trader-community/video/arshad_trader_community_A.mp4",
+      "caption": "reels/2026-12-21-arshad-trader-community/captions/A.txt"
+    },
+    {
+      "id": "2026-12-21-trader-community-B",
+      "added": "2026-12-21",
+      "title": "Trader community (share setups, grow together, comment IN) · Trial B",
+      "video": "reels/2026-12-21-arshad-trader-community/video/arshad_trader_community_B.mp4",
+      "caption": "reels/2026-12-21-arshad-trader-community/captions/B.txt"
+    },
+    {
+      "id": "2026-12-21-trader-community-C",
+      "added": "2026-12-21",
+      "title": "Trader community (share setups, grow together, comment IN) · Trial C",
+      "video": "reels/2026-12-21-arshad-trader-community/video/arshad_trader_community_C.mp4",
+      "caption": "reels/2026-12-21-arshad-trader-community/captions/C.txt"
+    },
+    {
+      "id": "2026-12-21-trader-community-D",
+      "added": "2026-12-21",
+      "title": "Trader community (share setups, grow together, comment IN) · Trial D",
+      "video": "reels/2026-12-21-arshad-trader-community/video/arshad_trader_community_D.mp4",
+      "caption": "reels/2026-12-21-arshad-trader-community/captions/D.txt"
+    },
+    {
+      "id": "2026-12-21-trader-community-E",
+      "added": "2026-12-21",
+      "title": "Trader community (share setups, grow together, comment IN) · Trial E",
+      "video": "reels/2026-12-21-arshad-trader-community/video/arshad_trader_community_E.mp4",
+      "caption": "reels/2026-12-21-arshad-trader-community/captions/E.txt"
+    },
+    {
+      "id": "2026-12-21-trader-community-F",
+      "added": "2026-12-21",
+      "title": "Trader community (share setups, grow together, comment IN) · Trial F",
+      "video": "reels/2026-12-21-arshad-trader-community/video/arshad_trader_community_F.mp4",
+      "caption": "reels/2026-12-21-arshad-trader-community/captions/F.txt"
     }
   ],
   "posted": {
@@ -108,5 +150,12 @@
     "2026-12-21-whatsapp-cta-E": "sent NOW 21 Dec 3:41 PM IST (user \"post right now\"), Trial MANUAL",
     "2026-12-21-whatsapp-cta-F": "sent NOW 21 Dec 3:41 PM IST (user \"post right now\"), Trial MANUAL"
   },
-  "hold": {}
+  "hold": {
+    "2026-12-21-trader-community-A": "ON HOLD: built 21 Dec, user has not approved posting yet",
+    "2026-12-21-trader-community-B": "ON HOLD: built 21 Dec, user has not approved posting yet",
+    "2026-12-21-trader-community-C": "ON HOLD: built 21 Dec, user has not approved posting yet",
+    "2026-12-21-trader-community-D": "ON HOLD: built 21 Dec, user has not approved posting yet",
+    "2026-12-21-trader-community-E": "ON HOLD: built 21 Dec, user has not approved posting yet",
+    "2026-12-21-trader-community-F": "ON HOLD: built 21 Dec, user has not approved posting yet"
+  }
 }
