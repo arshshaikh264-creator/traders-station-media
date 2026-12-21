@@ -452,3 +452,7 @@ User sent a reference upload (creator gives his WhatsApp number for guidance/gro
   Mon 21 Dec 9:45 / 10:00 / 10:15 / 10:30 / 10:45 / 11:00 PM IST (postIds A 1dd23e0c, B 294e9b6a, C 309c1d5f, D b1c578a2, E 77495c4a, F 82e3eba7).
   Moved from 3:50 PM because vidIQ flagged Instagram's daily limit until ~9:41 PM IST. Remaining limit warnings: with allowDeferral, vidIQ waits instead of failing.
   User must answer "WHATSAPP" comments with the group link manually (no auto-DM set up).
+- UPDATE 21 Dec 3:41 PM IST: user "Post all … on Trail right now" -> the 9:45 PM schedule was cancelled and all 6 were sent immediately (allowDeferral).
+  LIVE: B https://www.instagram.com/reel/DhNO-o0Brm_/ · C https://www.instagram.com/reel/DhNO-vUBWHO/. A, D, E, F "waiting for Instagram to confirm" at 3:47 PM
+  (daily-limit pattern). Do NOT republish them; check social_post_status later (postIds A 1dd23e0c, D b1c578a2, E 77495c4a, F 82e3eba7).
+  The posted files were already the zoomed-out copies (repo video/ == zoom2/).

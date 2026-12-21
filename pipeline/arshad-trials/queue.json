@@ -101,12 +101,12 @@
     "2026-12-21-day03-D": "scheduled via vidIQ for Tue 22 Dec 9:00 AM IST, postId 82fa9c00-5bf9-4c16-a589-7a149b8f0ad0",
     "2026-12-21-day03-E": "scheduled via vidIQ for Tue 22 Dec 9:15 AM IST, postId 1f22898c-1384-4ff4-b3eb-5b2a4c06095f",
     "2026-12-21-day03-F": "scheduled via vidIQ for Tue 22 Dec 9:30 AM IST, postId efe7e9fc-8deb-4606-afae-0bec03f83021",
-    "2026-12-21-whatsapp-cta-A": "scheduled via vidIQ Mon 21 Dec 9:45 PM IST (Trial, MANUAL, allowDeferral), postId 1dd23e0c",
-    "2026-12-21-whatsapp-cta-B": "scheduled via vidIQ Mon 21 Dec 10:00 PM IST (Trial, MANUAL, allowDeferral), postId 294e9b6a",
-    "2026-12-21-whatsapp-cta-C": "scheduled via vidIQ Mon 21 Dec 10:15 PM IST (Trial, MANUAL, allowDeferral), postId 309c1d5f",
-    "2026-12-21-whatsapp-cta-D": "scheduled via vidIQ Mon 21 Dec 10:30 PM IST (Trial, MANUAL, allowDeferral), postId b1c578a2",
-    "2026-12-21-whatsapp-cta-E": "scheduled via vidIQ Mon 21 Dec 10:45 PM IST (Trial, MANUAL, allowDeferral), postId 77495c4a",
-    "2026-12-21-whatsapp-cta-F": "scheduled via vidIQ Mon 21 Dec 11:00 PM IST (Trial, MANUAL, allowDeferral), postId 82e3eba7"
+    "2026-12-21-whatsapp-cta-A": "sent NOW 21 Dec 3:41 PM IST (user \"post right now\"), Trial MANUAL",
+    "2026-12-21-whatsapp-cta-B": "sent NOW 21 Dec 3:41 PM IST (user \"post right now\"), Trial MANUAL LIVE https://www.instagram.com/reel/DhNO-o0Brm_/",
+    "2026-12-21-whatsapp-cta-C": "sent NOW 21 Dec 3:41 PM IST (user \"post right now\"), Trial MANUAL LIVE https://www.instagram.com/reel/DhNO-vUBWHO/",
+    "2026-12-21-whatsapp-cta-D": "sent NOW 21 Dec 3:41 PM IST (user \"post right now\"), Trial MANUAL",
+    "2026-12-21-whatsapp-cta-E": "sent NOW 21 Dec 3:41 PM IST (user \"post right now\"), Trial MANUAL",
+    "2026-12-21-whatsapp-cta-F": "sent NOW 21 Dec 3:41 PM IST (user \"post right now\"), Trial MANUAL"
   },
   "hold": {}
 }
