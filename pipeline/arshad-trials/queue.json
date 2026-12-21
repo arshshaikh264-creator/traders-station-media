@@ -51,14 +51,14 @@
       "caption": "reels/2026-12-21-arshad-day03/captions/F.txt"
     }
   ],
-  "posted": {},
-  "hold": {
-    "2026-12-21-day03-M": "user 21 Dec: keep Day 3 on hold",
-    "2026-12-21-day03-A": "user 21 Dec: keep Day 3 on hold",
-    "2026-12-21-day03-B": "user 21 Dec: keep Day 3 on hold",
-    "2026-12-21-day03-C": "user 21 Dec: keep Day 3 on hold",
-    "2026-12-21-day03-D": "user 21 Dec: keep Day 3 on hold",
-    "2026-12-21-day03-E": "user 21 Dec: keep Day 3 on hold",
-    "2026-12-21-day03-F": "user 21 Dec: keep Day 3 on hold"
-  }
+  "posted": {
+    "2026-12-21-day03-M": "scheduled via vidIQ for Tue 22 Dec 8:00 AM FEED IST, postId 6d9fa86f-d635-47fa-885b-025c13058eaa",
+    "2026-12-21-day03-A": "scheduled via vidIQ for Tue 22 Dec 8:15 AM IST, postId a2b03af6-319c-4fa4-a0e7-832abf73f8ff",
+    "2026-12-21-day03-B": "scheduled via vidIQ for Tue 22 Dec 8:30 AM IST, postId 207b99a2-2f92-4457-a254-8e0d36bd9706",
+    "2026-12-21-day03-C": "scheduled via vidIQ for Tue 22 Dec 8:45 AM IST, postId e6a8e9fa-ed54-4fa6-b878-a93629b554fa",
+    "2026-12-21-day03-D": "scheduled via vidIQ for Tue 22 Dec 9:00 AM IST, postId 82fa9c00-5bf9-4c16-a589-7a149b8f0ad0",
+    "2026-12-21-day03-E": "scheduled via vidIQ for Tue 22 Dec 9:15 AM IST, postId 1f22898c-1384-4ff4-b3eb-5b2a4c06095f",
+    "2026-12-21-day03-F": "scheduled via vidIQ for Tue 22 Dec 9:30 AM IST, postId efe7e9fc-8deb-4606-afae-0bec03f83021"
+  },
+  "hold": {}
 }

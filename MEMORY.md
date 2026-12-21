@@ -432,3 +432,6 @@ Use on covers, hook cards and caption pills: dark colour = background, lighter o
   r42 C https://www.instagram.com/reel/DhM3ZXCighd/ · D https://www.instagram.com/reel/DhM3ZT4I46q/ · F https://www.instagram.com/reel/DhM3ZP4gekr/
   r43 B https://www.instagram.com/reel/DhM3bvrSFg3/
 - Now every rendered @arshad_76__ reel is posted except Day 3 (held). r41 E bike draft 021f4337 stays an unpublished draft (dropped look).
+- 21 Dec (user "this will go live tomorrow at 8 AM, main on Feed, rest on Trial"): Day 3 SCHEDULED via vidIQ, Tue 22 Dec IST:
+  M 8:00 AM regular FEED Reel (AI label ON) postId 6d9fa86f · Trials (MANUAL, AI label ON): A 8:15 a2b03af6 · B 8:30 207b99a2 · C 8:45 e6a8e9fa ·
+  D 9:00 82fa9c00 · E 9:15 1f22898c · F 9:30 AM efe7e9fc. queue.json marks all 7 as posted (so the 3-hour run never re-posts them). Fetch links via social_post_status after 9:30 AM.
