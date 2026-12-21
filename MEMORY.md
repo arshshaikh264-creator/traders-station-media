@@ -457,13 +457,7 @@ User sent a reference upload (creator gives his WhatsApp number for guidance/gro
   (daily-limit pattern). Do NOT republish them; check social_post_status later (postIds A 1dd23e0c, D b1c578a2, E 77495c4a, F 82e3eba7).
   The posted files were already the zoomed-out copies (repo video/ == zoom2/).
 
-## STYLE RULE (21 Dec 2026, user): next reel uses the "trader community" neon mascot look
-- User sent https://www.instagram.com/reel/Dg-bzFeTtSV/ (= reel 24 version C, posted 15 Dec; 269 likes, 296 comments, 24 s) and chose
-  "use as next reel's style". So the NEXT @arshad_76__ reel (non-Day-series, esp. group/community/CTA reels) is built in this look,
-  not the ts-v2 list look: dark navy/purple bg with neon purple floor grid, glowing cyan headline text with thin outline,
-  cute chibi trader mascots (helmet-style heads, cyan/purple/green), hologram cards (setup chart with TARGET/ENTRY/SL, like card,
-  growth bars), radial speed-line burst beat, community network of mascots + heart, end: "INTERESTED?" + input "IN" + magenta "DM ME" pill,
-  captions in white with cyan/green key words, @arshad_76__ chip top-left, signal bars top-right, "Education only · Not financial advice".
-- Source/renderer: pipeline/ts-v2/reels/reel24/ (web/film.js, version C look). Reuse it; keep all standing rules (voice, medium pacing,
-  sync, no hand, safe zone, no "AI" text, zoom-out on trials, AI label ON, one hook type + one sales effect per version).
-- Day series keeps the bike look.
+## Reel 47 (21 Dec 2026): remake of reel 24 C "trader community, comment IN" in OUR style
+- User sent https://www.instagram.com/reel/Dg-bzFeTtSV/ (= reel 24 C, 15 Dec; 269 likes, 296 comments) and said: "dont use the style,
+  i shared it so you can re-create it in our style". Do NOT adopt the neon mascot look. Rebuild the same content with the standalone
+  pipeline (ts-v2 list look, as r46), 6 Trial versions A-F, our voice, all standing rules.
