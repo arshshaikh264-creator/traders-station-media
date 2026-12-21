@@ -97,42 +97,48 @@
       "added": "2026-12-21",
       "title": "Trader community (share setups, grow together, comment IN) · Trial A",
       "video": "reels/2026-12-21-arshad-trader-community/video/arshad_trader_community_A.mp4",
-      "caption": "reels/2026-12-21-arshad-trader-community/captions/A.txt"
+      "caption": "reels/2026-12-21-arshad-trader-community/captions/A.txt",
+      "status": "scheduled"
     },
     {
       "id": "2026-12-21-trader-community-B",
       "added": "2026-12-21",
       "title": "Trader community (share setups, grow together, comment IN) · Trial B",
       "video": "reels/2026-12-21-arshad-trader-community/video/arshad_trader_community_B.mp4",
-      "caption": "reels/2026-12-21-arshad-trader-community/captions/B.txt"
+      "caption": "reels/2026-12-21-arshad-trader-community/captions/B.txt",
+      "status": "scheduled"
     },
     {
       "id": "2026-12-21-trader-community-C",
       "added": "2026-12-21",
       "title": "Trader community (share setups, grow together, comment IN) · Trial C",
       "video": "reels/2026-12-21-arshad-trader-community/video/arshad_trader_community_C.mp4",
-      "caption": "reels/2026-12-21-arshad-trader-community/captions/C.txt"
+      "caption": "reels/2026-12-21-arshad-trader-community/captions/C.txt",
+      "status": "scheduled"
     },
     {
       "id": "2026-12-21-trader-community-D",
       "added": "2026-12-21",
       "title": "Trader community (share setups, grow together, comment IN) · Trial D",
       "video": "reels/2026-12-21-arshad-trader-community/video/arshad_trader_community_D.mp4",
-      "caption": "reels/2026-12-21-arshad-trader-community/captions/D.txt"
+      "caption": "reels/2026-12-21-arshad-trader-community/captions/D.txt",
+      "status": "scheduled"
     },
     {
       "id": "2026-12-21-trader-community-E",
       "added": "2026-12-21",
       "title": "Trader community (share setups, grow together, comment IN) · Trial E",
       "video": "reels/2026-12-21-arshad-trader-community/video/arshad_trader_community_E.mp4",
-      "caption": "reels/2026-12-21-arshad-trader-community/captions/E.txt"
+      "caption": "reels/2026-12-21-arshad-trader-community/captions/E.txt",
+      "status": "scheduled"
     },
     {
       "id": "2026-12-21-trader-community-F",
       "added": "2026-12-21",
       "title": "Trader community (share setups, grow together, comment IN) · Trial F",
       "video": "reels/2026-12-21-arshad-trader-community/video/arshad_trader_community_F.mp4",
-      "caption": "reels/2026-12-21-arshad-trader-community/captions/F.txt"
+      "caption": "reels/2026-12-21-arshad-trader-community/captions/F.txt",
+      "status": "scheduled"
     }
   ],
   "posted": {
@@ -148,14 +154,13 @@
     "2026-12-21-whatsapp-cta-C": "sent NOW 21 Dec 3:41 PM IST (user \"post right now\"), Trial MANUAL LIVE https://www.instagram.com/reel/DhNO-vUBWHO/",
     "2026-12-21-whatsapp-cta-D": "sent NOW 21 Dec 3:41 PM IST (user \"post right now\"), Trial MANUAL",
     "2026-12-21-whatsapp-cta-E": "sent NOW 21 Dec 3:41 PM IST (user \"post right now\"), Trial MANUAL",
-    "2026-12-21-whatsapp-cta-F": "sent NOW 21 Dec 3:41 PM IST (user \"post right now\"), Trial MANUAL"
+    "2026-12-21-whatsapp-cta-F": "sent NOW 21 Dec 3:41 PM IST (user \"post right now\"), Trial MANUAL",
+    "2026-12-21-trader-community-A": "scheduled Trial (MANUAL) 21 Dec 6:00 PM IST, allowDeferral on, vidIQ postId 3773b653-0a56-456f-ba03-b2c8e446ae96",
+    "2026-12-21-trader-community-B": "scheduled Trial (MANUAL) 21 Dec 6:15 PM IST, allowDeferral on, vidIQ postId fa492a1e-5692-4d54-ac87-c07a1de8790f",
+    "2026-12-21-trader-community-C": "scheduled Trial (MANUAL) 21 Dec 6:30 PM IST, allowDeferral on, vidIQ postId a8c38cab-32fb-4cf0-ac02-9c090c4ba169",
+    "2026-12-21-trader-community-D": "scheduled Trial (MANUAL) 21 Dec 6:45 PM IST, allowDeferral on, vidIQ postId 01a5df15-dfe4-46ad-8ee9-c3b3c5508174",
+    "2026-12-21-trader-community-E": "scheduled Trial (MANUAL) 21 Dec 7:00 PM IST, allowDeferral on, vidIQ postId e7343bc7-b0d7-4f4d-aa79-ddf8145dfc6c",
+    "2026-12-21-trader-community-F": "scheduled Trial (MANUAL) 21 Dec 7:15 PM IST, allowDeferral on, vidIQ postId 7467a5bb-a52a-4a54-9054-8ac16b359951"
   },
-  "hold": {
-    "2026-12-21-trader-community-A": "ON HOLD: built 21 Dec, user has not approved posting yet",
-    "2026-12-21-trader-community-B": "ON HOLD: built 21 Dec, user has not approved posting yet",
-    "2026-12-21-trader-community-C": "ON HOLD: built 21 Dec, user has not approved posting yet",
-    "2026-12-21-trader-community-D": "ON HOLD: built 21 Dec, user has not approved posting yet",
-    "2026-12-21-trader-community-E": "ON HOLD: built 21 Dec, user has not approved posting yet",
-    "2026-12-21-trader-community-F": "ON HOLD: built 21 Dec, user has not approved posting yet"
-  }
+  "hold": {}
 }

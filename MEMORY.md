@@ -469,3 +469,8 @@ User sent a reference upload (creator gives his WhatsApp number for guidance/gro
   Durations A 36.4 / B 38.8 / C 38.1 / D 37.8 / E 37.8 / F 37.6 s; LUFS -14.0 to -14.5; sync (walign on final audio): captions
   lead by a constant 0.10 s, max deviation 0.16 s. Queue: 6 items 2026-12-21-trader-community-A..F added 2026-12-21, all in
   'hold' (not approved for posting). NOT posted.
+
+### Reel 47 posting (21 Dec 2026)
+- User: "try posting them on trail, at 6 PM". All 6 scheduled as Trials (MANUAL, AI label on, allowDeferral true), 15 min apart:
+  A 6:00 PM 3773b653 · B 6:15 PM fa492a1e · C 6:30 PM a8c38cab · D 6:45 PM 01a5df15 · E 7:00 PM e7343bc7 · F 7:15 PM 7467a5bb (IST).
+- vidIQ warned daily_limit (suggested 22 Dec 12:17 PM IST); user chose to try today. With deferral on, IG may post some later than planned. Do NOT republish while waiting.
