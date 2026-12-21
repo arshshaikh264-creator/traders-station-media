@@ -423,3 +423,12 @@ Use on covers, hook cards and caption pills: dark colour = background, lighter o
 ## Voice decision (20 Dec 2026)
 - Tried to match the narrator voice from a reference true-crime reel: 26 stock voices (Gemini + ElevenLabs Hindi female) all scored 0.11–0.26 speaker similarity (same-voice benchmark 0.85). No match found.
 - User decided: **keep our existing voice** (Speko `google-tts:gemini-3.8-flash-tts`, hi-IN, as in all reels so far). Do not change the voice unless the user asks.
+
+## 21 Dec 2026 ~12:15 PM IST: user "post as many trial reels possible, just keep Day 3 on hold"
+- Day 3 (M, A-F) put back on HOLD in pipeline/arshad-trials/queue.json (c12220e). The Arshad scheduled run skips held items, so it has nothing to post until the hold is removed or new reels are queued.
+- The 12 "reconciliationRequired" reels from 20 Dec had become "failed: Instagram prepared the post but never published it" (never live). Retried the same publications (free): ALL 12 LIVE as Trial Reels:
+  r40 A https://www.instagram.com/reel/DhM3XB1u6xW/ · B https://www.instagram.com/reel/DhM3YEGhg59/ · C https://www.instagram.com/reel/DhM3YM4yYbG/ · D https://www.instagram.com/reel/DhM3bPAMBSe/ · E https://www.instagram.com/reel/DhM3YaZB32d/ · F https://www.instagram.com/reel/DhM3YkvAbtd/
+  r41 E https://www.instagram.com/reel/DhM3dKnzU8d/ · F https://www.instagram.com/reel/DhM3Y7fJEla/
+  r42 C https://www.instagram.com/reel/DhM3ZXCighd/ · D https://www.instagram.com/reel/DhM3ZT4I46q/ · F https://www.instagram.com/reel/DhM3ZP4gekr/
+  r43 B https://www.instagram.com/reel/DhM3bvrSFg3/
+- Now every rendered @arshad_76__ reel is posted except Day 3 (held). r41 E bike draft 021f4337 stays an unpublished draft (dropped look).
