@@ -1,0 +1,56 @@
+{
+ "_about": "Trial Reel queue for @arshad_76__ ONLY (vidIQ platformAccountId 29437730042558335). Never post any of this to @traders_station____. Scheduled task 'Arshad Trial Reels daily' posts pending items OLDEST first (by 'added', then list order), 8 per day, 5:00 PM IST then every 45 min. 'posted' = done (never again); 'hold' = do not post (remove to release). To queue a new reel: append items at the end with today's date in 'added'.",
+ "items": [
+  {
+   "id": "2026-12-21-day03-M",
+   "added": "2026-12-21",
+   "title": "Day 3 · Share price upar-neeche kyun · MAIN",
+   "video": "reels/2026-12-21-arshad-day03/video/arshad_day03_M.mp4",
+   "caption": "reels/2026-12-21-arshad-day03/captions/M.txt"
+  },
+  {
+   "id": "2026-12-21-day03-A",
+   "added": "2026-12-21",
+   "title": "Day 3 · Share price upar-neeche kyun · Trial A",
+   "video": "reels/2026-12-21-arshad-day03/video/arshad_day03_A.mp4",
+   "caption": "reels/2026-12-21-arshad-day03/captions/A.txt"
+  },
+  {
+   "id": "2026-12-21-day03-B",
+   "added": "2026-12-21",
+   "title": "Day 3 · Share price upar-neeche kyun · Trial B",
+   "video": "reels/2026-12-21-arshad-day03/video/arshad_day03_B.mp4",
+   "caption": "reels/2026-12-21-arshad-day03/captions/B.txt"
+  },
+  {
+   "id": "2026-12-21-day03-C",
+   "added": "2026-12-21",
+   "title": "Day 3 · Share price upar-neeche kyun · Trial C",
+   "video": "reels/2026-12-21-arshad-day03/video/arshad_day03_C.mp4",
+   "caption": "reels/2026-12-21-arshad-day03/captions/C.txt"
+  },
+  {
+   "id": "2026-12-21-day03-D",
+   "added": "2026-12-21",
+   "title": "Day 3 · Share price upar-neeche kyun · Trial D",
+   "video": "reels/2026-12-21-arshad-day03/video/arshad_day03_D.mp4",
+   "caption": "reels/2026-12-21-arshad-day03/captions/D.txt"
+  },
+  {
+   "id": "2026-12-21-day03-E",
+   "added": "2026-12-21",
+   "title": "Day 3 · Share price upar-neeche kyun · Trial E",
+   "video": "reels/2026-12-21-arshad-day03/video/arshad_day03_E.mp4",
+   "caption": "reels/2026-12-21-arshad-day03/captions/E.txt"
+  },
+  {
+   "id": "2026-12-21-day03-F",
+   "added": "2026-12-21",
+   "title": "Day 3 · Share price upar-neeche kyun · Trial F",
+   "video": "reels/2026-12-21-arshad-day03/video/arshad_day03_F.mp4",
+   "caption": "reels/2026-12-21-arshad-day03/captions/F.txt"
+  }
+ ],
+ "posted": {},
+ "hold": {}
+}
