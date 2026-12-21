@@ -435,3 +435,16 @@ Use on covers, hook cards and caption pills: dark colour = background, lighter o
 - 21 Dec (user "this will go live tomorrow at 8 AM, main on Feed, rest on Trial"): Day 3 SCHEDULED via vidIQ, Tue 22 Dec IST:
   M 8:00 AM regular FEED Reel (AI label ON) postId 6d9fa86f · Trials (MANUAL, AI label ON): A 8:15 a2b03af6 · B 8:30 207b99a2 · C 8:45 e6a8e9fa ·
   D 9:00 82fa9c00 · E 9:15 1f22898c · F 9:30 AM efe7e9fc. queue.json marks all 7 as posted (so the 3-hour run never re-posts them). Fetch links via social_post_status after 9:30 AM.
+
+## Reel 46 · WhatsApp CTA (standalone, @arshad_76__) · 21 Dec 2026 · RENDERED, ON HOLD (not posted)
+User sent a reference upload (creator gives his WhatsApp number for guidance/group) + "Use this no +91 91679 03413"; then
+"can we use the CTA or comment 'Whatsapp' for Group link" -> answer: add it, KEEP the number.
+- 6 Trial versions A–F, TS ts-v2 look (kits A,A,B,B,C,C), Speko Gemini hi-IN (same body settings), MEDIUM pacing (buildS46.py: .60/.45/.28, no line pause, word gap ≤.26),
+  forced-aligned captions (number shown as digits via numfix.py), in-house bed 0.70 + duck, −14.1..−14.7 LUFS, 37.0–37.9 s. Captions lead words by a constant 0.16 s (as r44 v2).
+- Script: DM question → personal WhatsApp number (spoken digit by digit) → message your problem → "group ka link chahiye? comment karo WHATSAPP, link DM mein" →
+  no profit guarantee, sirf seekhna → screenshot le lo → follow. Visuals = PIL-made chat bubbles / WhatsApp number card / comment card (build/img), no reference creator.
+- Hooks (type + sales effect): A relevant question+confirmation · B identity+Barnum · C A-vs-B (DM vs WhatsApp)+illusion of control · D contrarian+reactance ·
+  E problem-solution+unit bias · F percentile ladder+optimism.
+- Files: reels/2026-12-21-arshad-whatsapp-cta/ (video/, captions/, covers/, build/). Scratch: r46/ (old no-comment-CTA renders in ts/out/final_v1).
+- Queue: 6 items 2026-12-21-whatsapp-cta-A..F in pipeline/arshad-trials/queue.json, ALL ON HOLD until the user picks a posting time.
+- Note: the user's own phone number is in these captions/videos at the user's explicit request (public reel CTA).

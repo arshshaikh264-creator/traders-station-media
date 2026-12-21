@@ -1,0 +1,153 @@
+{
+ "slug": "whatsapp-cta",
+ "ref": "upload-21dec",
+ "title": "Mera personal WhatsApp number",
+ "LINES": [
+  [
+   "DM KA SAWAAL",
+   "Roz DM mein *ek hi sawaal* aata hai."
+  ],
+  [
+   null,
+   "Bhai, trading mein ye *problem* hai, iska *solution* kya hai?"
+  ],
+  [
+   null,
+   "*Guidance* kaise milegi? *Group* kaise join karein?"
+  ],
+  [
+   "SOLUTION",
+   "Toh simple."
+  ],
+  [
+   null,
+   "Ye raha mera *personal WhatsApp* number:"
+  ],
+  [
+   "NUMBER",
+   "*plus nine one,* *nine one six seven nine,* *zero three four one three.*"
+  ],
+  [
+   null,
+   "Is number pe *seedha message* karo,"
+  ],
+  [
+   null,
+   "jo bhi *problem* hai, likh ke bhejo."
+  ],
+  [
+   "GROUP LINK",
+   "Aur *group ka link* chahiye?"
+  ],
+  [
+   null,
+   "Toh comment karo *WHATSAPP*,"
+  ],
+  [
+   null,
+   "link main *DM mein* bhej dunga."
+  ],
+  [
+   "SACH",
+   "Profit ki *guarantee* koi nahi de sakta,"
+  ],
+  [
+   null,
+   "yahan baat *seekhne* ki hogi."
+  ],
+  [
+   "SCREENSHOT",
+   "Number screen pe hai, *screenshot* le lo,"
+  ],
+  [
+   null,
+   "aur *follow* karo Arshad ko."
+  ]
+ ],
+ "HOOKS": [
+  [
+   "❓ SAWAAL",
+   [
+    [
+     "TRADING MEIN",
+     0
+    ],
+    [
+     "ATAK GAYE?",
+     1
+    ]
+   ],
+   "Trading mein atak gaye ho, aur koi guide karne wala nahi?"
+  ],
+  [
+   "🎯 AAPKE LIYE",
+   [
+    [
+     "SERIOUS TRADER?",
+     0
+    ],
+    [
+     "YE AAPKE LIYE",
+     1
+    ]
+   ],
+   "Agar aap trading seriously seekhna chahte ho, ye reel aapke liye hai."
+  ],
+  [
+   "⚖️ DM VS WHATSAPP",
+   [
+    [
+     "DM MEIN KHO GAYA",
+     0
+    ],
+    [
+     "WHATSAPP PE SEEDHA",
+     1
+    ]
+   ],
+   "DM mein message kho jaata hai. WhatsApp pe seedha mujh tak pahunchta hai."
+  ],
+  [
+   "🔄 ULTA",
+   [
+    [
+     "COMMENT MAT KARO",
+     0
+    ],
+    [
+     "SEEDHA MESSAGE",
+     1
+    ]
+   ],
+   "Comment mein mat poochho. Seedha mujhe message karo."
+  ],
+  [
+   "💬 EK MESSAGE",
+   [
+    [
+     "EK DOUBT?",
+     0
+    ],
+    [
+     "EK MESSAGE KAAFI",
+     1
+    ]
+   ],
+   "Trading ka ek doubt? Bas ek message kaafi hai."
+  ],
+  [
+   "📈 KUCH LOG",
+   [
+    [
+     "ZYADA LOG ATAKTE",
+     0
+    ],
+    [
+     "KUCH LOG POOCHTE",
+     1
+    ]
+   ],
+   "Zyada log akele atakte hain. Kuch log sahi insaan se pooch lete hain."
+  ]
+ ]
+}
