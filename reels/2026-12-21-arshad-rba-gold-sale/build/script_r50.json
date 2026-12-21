@@ -1,0 +1,155 @@
+{
+ "slug": "rba-gold-sale",
+ "ref": "DhFiNcyvuL7 (Australia gold sell-off)",
+ "title": "Australia ne aadha gold kyun becha?",
+ "LINES": [
+  [
+   "HEADLINE",
+   "Australia ke central bank *RBA* ne lagbhag *aadha gold* bech diya."
+  ],
+  [
+   "KITNA",
+   "Karib *chhattis tonne*, lagbhag *saat point do billion* Australian dollar ka."
+  ],
+  [
+   null,
+   "Aur aisa *unnees sau sattanave* ke baad pehli baar hua hai."
+  ],
+  [
+   "CRASH?",
+   "Toh kya *gold crash* aane wala hai?"
+  ],
+  [
+   "ASLI REASON",
+   "Asli reason? Gold ka price itna *upar* gaya,"
+  ],
+  [
+   null,
+   "ki reserves mein gold ka *hissa* bahut *bada* ho gaya."
+  ],
+  [
+   "10% TARGET",
+   "Ab RBA ka gold *target* hai *das percent*."
+  ],
+  [
+   null,
+   "Extra gold becha, paisa *foreign currency* mein rakha."
+  ],
+  [
+   "FORECAST NAHI",
+   "RBA ne kaha, ye price ka *forecast* nahi,"
+  ],
+  [
+   null,
+   "ye *risk management* hai."
+  ],
+  [
+   "SEEKH",
+   "News dekh ke *panic* mat karo, apna *time frame* dekho."
+  ],
+  [
+   "COMMENT IN",
+   "Aise updates group mein chahiye? Comment *IN*,"
+  ],
+  [
+   null,
+   "ya mujhe *DM* karo."
+  ],
+  [
+   null,
+   "Aur *follow* karo Arshad ko."
+  ]
+ ],
+ "HOOKS": [
+  [
+   "❓ SAWAAL",
+   [
+    [
+     "AUSTRALIA NE",
+     0
+    ],
+    [
+     "GOLD KYUN BECHA?",
+     1
+    ]
+   ],
+   "Australia ne apna aadha gold kyun becha?"
+  ],
+  [
+   "🔢 NUMBER",
+   [
+    [
+     "36 TONNE GOLD",
+     0
+    ],
+    [
+     "BECH DIYA",
+     1
+    ]
+   ],
+   "Chhattis tonne gold bech diya. Kyun?"
+  ],
+  [
+   "🔄 MYTH",
+   [
+    [
+     "GOLD CRASH KA SIGNAL?",
+     0
+    ],
+    [
+     "RBA KA JAWAB SUNO",
+     1
+    ]
+   ],
+   "Gold crash ka signal? Pehle RBA ka jawab suno."
+  ],
+  [
+   "⚖️ PANIC VS PLAN",
+   [
+    [
+     "PANIC YA PLAN?",
+     0
+    ],
+    [
+     "GOLD SALE KA SACH",
+     1
+    ]
+   ],
+   "Panic ya plan? Australia ke gold sale ka sach."
+  ],
+  [
+   "🎯 AAPKE LIYE",
+   [
+    [
+     "GOLD MEIN PAISA HAI?",
+     0
+    ],
+    [
+     "YE NEWS SAMJHO",
+     1
+    ]
+   ],
+   "Gold mein paisa lagaya hai? Ye news samajh lo."
+  ],
+  [
+   "📅 30 SAAL BAAD",
+   [
+    [
+     "1997 KE BAAD",
+     0
+    ],
+    [
+     "PEHLI BAAR",
+     1
+    ]
+   ],
+   "Nineteen ninety-seven ke baad pehli baar, Australia ne gold becha."
+  ]
+ ],
+ "CAPTION": {
+  "kw": "Australia (RBA) ne aadha gold kyun becha?",
+  "body": "",
+  "ask": "",
+  "tags": ""
+ }
+}

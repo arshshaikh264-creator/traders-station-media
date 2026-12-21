@@ -187,6 +187,90 @@
       "video": "reels/2026-12-21-arshad-eu-deal-cars/video/arshad_eu_deal_cars_F.mp4",
       "caption": "reels/2026-12-21-arshad-eu-deal-cars/captions/F.txt",
       "status": "scheduled"
+    },
+    {
+      "id": "2026-12-21-us-week-events-A",
+      "added": "2026-12-21",
+      "title": "US week 21-25 Dec: 5 big data (IST) · Trial A",
+      "video": "reels/2026-12-21-arshad-us-week-events/video/arshad_us_week_events_A.mp4",
+      "caption": "reels/2026-12-21-arshad-us-week-events/captions/A.txt"
+    },
+    {
+      "id": "2026-12-21-us-week-events-B",
+      "added": "2026-12-21",
+      "title": "US week 21-25 Dec: 5 big data (IST) · Trial B",
+      "video": "reels/2026-12-21-arshad-us-week-events/video/arshad_us_week_events_B.mp4",
+      "caption": "reels/2026-12-21-arshad-us-week-events/captions/B.txt"
+    },
+    {
+      "id": "2026-12-21-us-week-events-C",
+      "added": "2026-12-21",
+      "title": "US week 21-25 Dec: 5 big data (IST) · Trial C",
+      "video": "reels/2026-12-21-arshad-us-week-events/video/arshad_us_week_events_C.mp4",
+      "caption": "reels/2026-12-21-arshad-us-week-events/captions/C.txt"
+    },
+    {
+      "id": "2026-12-21-us-week-events-D",
+      "added": "2026-12-21",
+      "title": "US week 21-25 Dec: 5 big data (IST) · Trial D",
+      "video": "reels/2026-12-21-arshad-us-week-events/video/arshad_us_week_events_D.mp4",
+      "caption": "reels/2026-12-21-arshad-us-week-events/captions/D.txt"
+    },
+    {
+      "id": "2026-12-21-us-week-events-E",
+      "added": "2026-12-21",
+      "title": "US week 21-25 Dec: 5 big data (IST) · Trial E",
+      "video": "reels/2026-12-21-arshad-us-week-events/video/arshad_us_week_events_E.mp4",
+      "caption": "reels/2026-12-21-arshad-us-week-events/captions/E.txt"
+    },
+    {
+      "id": "2026-12-21-us-week-events-F",
+      "added": "2026-12-21",
+      "title": "US week 21-25 Dec: 5 big data (IST) · Trial F",
+      "video": "reels/2026-12-21-arshad-us-week-events/video/arshad_us_week_events_F.mp4",
+      "caption": "reels/2026-12-21-arshad-us-week-events/captions/F.txt"
+    },
+    {
+      "id": "2026-12-21-rba-gold-sale-A",
+      "added": "2026-12-21",
+      "title": "Australia (RBA) sold ~half its gold: why · Trial A",
+      "video": "reels/2026-12-21-arshad-rba-gold-sale/video/arshad_rba_gold_sale_A.mp4",
+      "caption": "reels/2026-12-21-arshad-rba-gold-sale/captions/A.txt"
+    },
+    {
+      "id": "2026-12-21-rba-gold-sale-B",
+      "added": "2026-12-21",
+      "title": "Australia (RBA) sold ~half its gold: why · Trial B",
+      "video": "reels/2026-12-21-arshad-rba-gold-sale/video/arshad_rba_gold_sale_B.mp4",
+      "caption": "reels/2026-12-21-arshad-rba-gold-sale/captions/B.txt"
+    },
+    {
+      "id": "2026-12-21-rba-gold-sale-C",
+      "added": "2026-12-21",
+      "title": "Australia (RBA) sold ~half its gold: why · Trial C",
+      "video": "reels/2026-12-21-arshad-rba-gold-sale/video/arshad_rba_gold_sale_C.mp4",
+      "caption": "reels/2026-12-21-arshad-rba-gold-sale/captions/C.txt"
+    },
+    {
+      "id": "2026-12-21-rba-gold-sale-D",
+      "added": "2026-12-21",
+      "title": "Australia (RBA) sold ~half its gold: why · Trial D",
+      "video": "reels/2026-12-21-arshad-rba-gold-sale/video/arshad_rba_gold_sale_D.mp4",
+      "caption": "reels/2026-12-21-arshad-rba-gold-sale/captions/D.txt"
+    },
+    {
+      "id": "2026-12-21-rba-gold-sale-E",
+      "added": "2026-12-21",
+      "title": "Australia (RBA) sold ~half its gold: why · Trial E",
+      "video": "reels/2026-12-21-arshad-rba-gold-sale/video/arshad_rba_gold_sale_E.mp4",
+      "caption": "reels/2026-12-21-arshad-rba-gold-sale/captions/E.txt"
+    },
+    {
+      "id": "2026-12-21-rba-gold-sale-F",
+      "added": "2026-12-21",
+      "title": "Australia (RBA) sold ~half its gold: why · Trial F",
+      "video": "reels/2026-12-21-arshad-rba-gold-sale/video/arshad_rba_gold_sale_F.mp4",
+      "caption": "reels/2026-12-21-arshad-rba-gold-sale/captions/F.txt"
     }
   ],
   "posted": {
@@ -216,5 +300,18 @@
     "2026-12-21-eu-deal-cars-E": "scheduled Trial (MANUAL) 22 Dec 6:00 PM IST, allowDeferral on, vidIQ postId 318d3417-0789-4bbb-9ebe-d228d988f905",
     "2026-12-21-eu-deal-cars-F": "scheduled Trial (MANUAL) 22 Dec 6:30 PM IST, allowDeferral on, vidIQ postId d2561a1d-1b81-4247-942a-cb700f548332"
   },
-  "hold": {}
+  "hold": {
+    "2026-12-21-us-week-events-A": "ON HOLD: built 21 Dec, user has not approved posting yet",
+    "2026-12-21-us-week-events-B": "ON HOLD: built 21 Dec, user has not approved posting yet",
+    "2026-12-21-us-week-events-C": "ON HOLD: built 21 Dec, user has not approved posting yet",
+    "2026-12-21-us-week-events-D": "ON HOLD: built 21 Dec, user has not approved posting yet",
+    "2026-12-21-us-week-events-E": "ON HOLD: built 21 Dec, user has not approved posting yet",
+    "2026-12-21-us-week-events-F": "ON HOLD: built 21 Dec, user has not approved posting yet",
+    "2026-12-21-rba-gold-sale-A": "ON HOLD: built 21 Dec, user has not approved posting yet",
+    "2026-12-21-rba-gold-sale-B": "ON HOLD: built 21 Dec, user has not approved posting yet",
+    "2026-12-21-rba-gold-sale-C": "ON HOLD: built 21 Dec, user has not approved posting yet",
+    "2026-12-21-rba-gold-sale-D": "ON HOLD: built 21 Dec, user has not approved posting yet",
+    "2026-12-21-rba-gold-sale-E": "ON HOLD: built 21 Dec, user has not approved posting yet",
+    "2026-12-21-rba-gold-sale-F": "ON HOLD: built 21 Dec, user has not approved posting yet"
+  }
 }

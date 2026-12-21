@@ -1,0 +1,147 @@
+{
+ "slug": "us-week-events",
+ "ref": "DhNi-0VvWiP (This week: 5 big US events)",
+ "title": "Is hafte America ke 5 bade data",
+ "LINES": [
+  [
+   "IS HAFTE",
+   "Is hafte *America* se *paanch* bade data aa rahe hain."
+  ],
+  [
+   "CONSUMER CONFIDENCE",
+   "Pehla, *Tuesday* raat *saade aath* baje, *consumer confidence*."
+  ],
+  [
+   "PCE INFLATION",
+   "Doosra aur sabse bada, *Wednesday* shaam *saat* baje, *PCE inflation*."
+  ],
+  [
+   null,
+   "Ye *Fed* ka favourite *inflation* data hai."
+  ],
+  [
+   "GDP",
+   "Teesra, usi waqt *July se September* quarter ka *GDP*."
+  ],
+  [
+   "NEW HOME SALES",
+   "Chautha, Wednesday raat *saade aath* baje, *new home sales*."
+  ],
+  [
+   "CHRISTMAS",
+   "Aur paanchva, *pachchees December* ko *Christmas*,"
+  ],
+  [
+   null,
+   "India aur US, dono market *band* rahenge."
+  ],
+  [
+   "RISK",
+   "Data ke din *volatility* badh sakti hai, *risk* sambhal ke."
+  ],
+  [
+   "COMMENT IN",
+   "Aise updates group mein chahiye? Comment *IN*,"
+  ],
+  [
+   null,
+   "ya mujhe *DM* karo."
+  ],
+  [
+   null,
+   "Aur *follow* karo Arshad ko."
+  ]
+ ],
+ "HOOKS": [
+  [
+   "❓ SAWAAL",
+   [
+    [
+     "IS HAFTE KAUNSA DATA",
+     0
+    ],
+    [
+     "MARKET HILAYEGA?",
+     1
+    ]
+   ],
+   "Is hafte America ka kaunsa data market hila sakta hai?"
+  ],
+  [
+   "📋 LIST",
+   [
+    [
+     "AMERICA SE",
+     0
+    ],
+    [
+     "5 BADE DATA",
+     1
+    ]
+   ],
+   "Is hafte America se paanch bade data. Note kar lo."
+  ],
+  [
+   "⏰ TIME",
+   [
+    [
+     "WEDNESDAY",
+     0
+    ],
+    [
+     "SHAAM 7 BAJE",
+     1
+    ]
+   ],
+   "Wednesday shaam saat baje ka time yaad rakhna."
+  ],
+  [
+   "🔄 ULTA",
+   [
+    [
+     "CHHUTTI KA HAFTA",
+     0
+    ],
+    [
+     "PAR MARKET BUSY",
+     1
+    ]
+   ],
+   "Chhutti wala hafta hai, par market chup nahi rahega."
+  ],
+  [
+   "🎯 AAPKE LIYE",
+   [
+    [
+     "US DATA DEKHTE HO?",
+     0
+    ],
+    [
+     "YE LIST SAVE KARO",
+     1
+    ]
+   ],
+   "Agar aap US data dekhkar trade karte ho, ye list save karo."
+  ],
+  [
+   "📅 MISS MAT KARO",
+   [
+    [
+     "YE 5 DATES",
+     0
+    ],
+    [
+     "MISS MAT KARNA",
+     1
+    ]
+   ],
+   "Is hafte ki ye paanch dates miss mat karna."
+  ]
+ ],
+ "CAPTION": {
+  "kw": "Is hafte America ke 5 bade data (IST)",
+  "body": "",
+  "ask": "",
+  "tags": ""
+ }
+}

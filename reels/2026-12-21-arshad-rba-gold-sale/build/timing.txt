@@ -1,0 +1,33 @@
+r50 · Australia ne aadha gold kyun becha?
+BODY CLOCK (seconds from body start; the hook plays before 0). Body length BD = 43.18 s (last 2.6 s = outro hold).
+
+
+== STATION: HEADLINE (starts 0)
+   0.00  Australia ke central bank *RBA* ne lagbhag *aadha gold* bech diya.
+
+== STATION: KITNA (starts 4.523)
+   4.52  Karib *chhattis tonne*, lagbhag *saat point do billion* Australian dollar ka.
+   9.25  Aur aisa *unnees sau sattanave* ke baad pehli baar hua hai.
+
+== STATION: CRASH? (starts 12.849)
+  12.85  Toh kya *gold crash* aane wala hai?
+
+== STATION: ASLI REASON (starts 14.99)
+  14.99  Asli reason? Gold ka price itna *upar* gaya,
+  18.21  ki reserves mein gold ka *hissa* bahut *bada* ho gaya.
+
+== STATION: 10% TARGET (starts 20.614)
+  20.61  Ab RBA ka gold *target* hai *das percent*.
+  24.22  Extra gold becha, paisa *foreign currency* mein rakha.
+
+== STATION: FORECAST NAHI (starts 27.558)
+  27.56  RBA ne kaha, ye price ka *forecast* nahi,
+  30.16  ye *risk management* hai.
+
+== STATION: SEEKH (starts 31.801)
+  31.80  News dekh ke *panic* mat karo, apna *time frame* dekho.
+
+== STATION: COMMENT IN (starts 35.284)
+  35.28  Aise updates group mein chahiye? Comment *IN*,
+  38.16  ya mujhe *DM* karo.
+  39.45  Aur *follow* karo Arshad ko.

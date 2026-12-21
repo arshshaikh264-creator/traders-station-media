@@ -479,7 +479,7 @@ User sent a reference upload (creator gives his WhatsApp number for guidance/gro
 - r46 A/D/E/F at 4:47 PM IST, 21 Dec: vidIQ status "reconciliationRequired" (could not confirm with Instagram after 8–9 tries). May already be live. User asked to check IG; do NOT republish (risk of duplicates).
 - 7:30 PM IST check: A LIVE https://www.instagram.com/reel/DhNe5TDA5yO/ · B LIVE https://www.instagram.com/reel/DhNghxHuYvd/ · C D E F FAILED "reconnectRequired": the @arshad_76__ Instagram connection in vidIQ expired around 6:30 PM IST (connectionActive false). Reconnect link sent to user. After reconnect, retry free with publicationIds C cf0c338b-e53b-452f-9e54-6c618d4d5877, D 1f456308-9963-4c22-a12d-5301fd0d7798, E 3e0e81af-a65e-41b5-957c-e32f2f4a6e2b, F 5c3b918b-4ec0-4849-bfb7-f3e9ed63c72b. Day 3 (22 Dec 8 AM) also needs the connection.
 
-### Saved reference for later (21 Dec 2026)
+### Saved reference for later (21 Dec 2026) — BUILT as Reel 49 (see below)
 - https://www.instagram.com/reel/DhNi-0VvWiP/ : another creator's 80 s reel "This week: 5 big US events" (PCE inflation etc.). User: save for later, finish reel 48 first. When built: our ts-v2 style, 6 Trials, verify every event/date against official sources (time-sensitive news), no creator face. Local copy (not committed): SP/ref_DhNi/v.mp4.
 
 ## Reel 48 (21 Dec 2026): India-EU deal, "BMW, Mercedes kal se saste?" (re-created in OUR style)
@@ -501,3 +501,21 @@ User sent a reference upload (creator gives his WhatsApp number for guidance/gro
 - Day 3 CHANGED (21 Dec ~9:25 PM IST): user "Try Posting Day 3 all Reels on Trail now". All 7 (M included, so M is now a Trial, not Feed) re-drafted with replaceScheduled, publishAt null, MANUAL trial, AI label, allowDeferral, and sent. 22 Dec 8 AM schedule is cancelled. vidIQ flagged daily_limit, so some may wait until IG allows (deferral on).
 - r47 retry 9:31 PM IST: D LIVE https://www.instagram.com/reel/DhN1Bervl9Z/ · E LIVE https://www.instagram.com/reel/DhN1BoqNcl5/ · C, F waiting for IG to confirm (do not republish).
 - 9:51 PM IST 21 Dec: all 7 Day 3 Trials + r47 C/F still 'waiting for Instagram to confirm' (daily cap). Morning check set for 8:00 AM IST 22 Dec. Do not republish.
+
+## Reel 49 (21 Dec 2026): US week 21–25 Dec, "5 bade data" (IST) · BUILT, ON HOLD
+- Reference: https://www.instagram.com/reel/DhNi-0VvWiP/ (other creator; content only). User: "generate in Our Theme For Arshad id".
+- Fact-checked (build/SOURCES.md): Tue 22 Dec 8:30 PM IST consumer confidence; Wed 23 Dec 7 PM IST PCE + Q3 GDP (3rd est.);
+  Wed 8:30 PM IST new home sales; Fri 25 Dec India (NSE) + US closed. Dropped: crude-inventory slot, all forecast numbers.
+- 6 Trials A–F, ts-v2 look, Speko Gemini hi-IN (r47 settings), MEDIUM pacing; own PIL event cards (no reference images).
+  42.1–43.2 s, −14.0..−14.2 LUFS; sync: captions lead ~0.10 s constant (A, D checked). Numbers shown as digits (numcap.py).
+- Files: reels/2026-12-21-arshad-us-week-events/. Queue: 2026-12-21-us-week-events-A..F in hold. NOT posted.
+  Time-sensitive: only useful before Wed 23 Dec evening IST.
+
+## Reel 50 (21 Dec 2026): RBA (Australia) sold ~half its gold · BUILT, ON HOLD
+- Reference: https://www.instagram.com/reel/DhFiNcyvuL7/ (other creator; content only).
+- Fact-checked (build/SOURCES.md, RBA speech 15 Dec 2026): ~36 t, just under half, ~A$7.2 bn kept as FX, first sale since 1997,
+  gold share grew with price, 10% benchmark, "not a gold price forecast". Dropped: 22%, 44/80 t left, "gold below sale price".
+- 6 Trials A–F, ts-v2 look, our voice (hook F re-voiced: "Nineteen ninety-seven"; original take dropped the year).
+  46.1–48.1 s, −14.5..−14.8 LUFS; sync: captions lead ~0.10 s (A, F checked). Own PIL cards.
+- Files: reels/2026-12-21-arshad-rba-gold-sale/. Queue: 2026-12-21-rba-gold-sale-A..F in hold. NOT posted.
+- Speko spend r49+r50: ~$0.037 (balance ~$4.08).
