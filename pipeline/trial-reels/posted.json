@@ -344,6 +344,7 @@
     "2026-12-19-sip-5000-stepup-b": "publish result unclear (Windsor 'unexpected error' 21 Dec 03:40 UTC; not confirmed on Instagram) - check the account before releasing",
     "2026-12-21-jan-1-six-money-rules-c": "same video as 2026-12-21-jan-1-six-money-rules-a",
     "2026-12-09-swing-setup-basics-v2": "likely re-rendered copy of 2026-12-09-swing-setup-basics (posted 21 Dec; v2 is 38.53 s vs 37.49 s, so outside the 0.05 s rule but almost certainly the same video). Held to avoid Instagram's 'shared before' warning; remove from hold to post it",
-    "2026-12-10-india-investor-gap": "publish result unclear on 21 Dec 12:0x IST slot (Windsor 'unexpected error' 06:39 UTC, action history marks it failed); Windsor data cache ~6 min old and does not yet list even the two reels posted minutes earlier, so could not confirm; check Instagram, then move to posted or remove from hold"
+    "2026-12-10-india-investor-gap": "publish result unclear on 21 Dec 12:0x IST slot (Windsor 'unexpected error' 06:39 UTC, action history marks it failed); Windsor data cache ~6 min old and does not yet list even the two reels posted minutes earlier, so could not confirm; check Instagram, then move to posted or remove from hold",
+    "2026-12-11-gold-loan-stress-full": "publish failed 21 Dec 06:43 UTC (Windsor 'unexpected error', 3rd post of the slot, same pattern as the per-window Trial Reel cap); not confirmed on Instagram; likely not published - remove from hold to retry"
   }
 }
