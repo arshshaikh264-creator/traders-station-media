@@ -22,12 +22,19 @@ _Last updated: 15 Dec 2026._
 - Post nothing, on either account, without the user's explicit approval of that exact post.
 
 ## Standing rules (short version; brand.md wins if they differ)
-- **Versions:** only **A, B and C** per reel, since 15 Dec 2026 ("do not generate D").
-  - A = map explainer → main feed.
-  - B = sci-fi toon → Trial Reel.
-  - C = HD-2D → Trial Reel.
-  - This A–C rule is for Traders Station reels. For @arshad_76__ the user names the looks per film
-    (reel 24: six looks A–F = comic-history, midcentury toon, sci-fi toon, rubber-hose, 80s cel anime, manga panels).
+- **Versions (from 21 Dec 2026, replaces the A–C rule):** ONE look only, theme **A** (dark map-explainer kit, DrukX/Inter). Every reel gets **7 hook versions, M + A–F**, same body, different opening hook (hook audio, hook title HOOKH, hook visuals HOOKE, captions):
+  | Ver | Hook type | Paired effect | Example |
+  |---|---|---|---|
+  | M | Curiosity gap (opening title + cover) → main feed | Because | "Zyada log nahi jaante ki…, aur ye bahut easy hai" |
+  | A | Relevant question | Confirmation bias | "Aapko bhi lagta hai na ki…?" |
+  | B | Identity framing | Barnum | "Agar aap beginner ho jo…, ye reel aapke liye hai" |
+  | C | A vs B | Illusion of control | "BUY ya SELL?" |
+  | D | Contrarian take (calm tone) | Reactance | "[Popular method] sabse slow tareeka hai. Compare karte hain." |
+  | E | Problem-solution | Unit bias | "Sabse simple tareeka, bina [painful step] ke" |
+  | F | Percentile ladder | Optimism bias | "Agar aap X aur Y samajh gaye, aap top 50% beginners mein ho" |
+  - M = main feed reel (its frame at 2 s is the cover); A–F = Trial Reels.
+  - Pipeline: version letter only picks hook/timeline; look comes from `?look=` (default A) in web/index.html. listreel VERS default MABCDEF; run_reel.sh renders 4 at a time. spec.py needs HOOK/HOOKH/HOOKE keys M,A,B,C,D,E,F and audio/hook{M..F}.wav.
+  - Reels 55–57 were made under the old A/B/C rule.
 - **Deliverables:** only the full-mix videos, no "_nomusic" copies. Plus a `post_captions.md` per reel.
 - **Length and order:** same length and line order as the reference. Never speed up the voice; cut words instead.
 - **Script:** Stakes → Big Question → Head Fake → Re-hook. Facts must be verified; flag anything unconfirmed.
