@@ -382,6 +382,7 @@ Use on covers, hook cards and caption pills: dark colour = background, lighter o
 - Reference download method (free, no daily cap): `pip install yt-dlp` then `yt-dlp "<instagram reel url>" -o refs/<id>.mp4` (works on public reels; avoid big bursts). Use before vidIQ import (10/day).
 - 2026-12-20: reel 55 iran-oil-hormuz-crude (A/B/C, 60fps, −14 LUFS) afe878d, sent, not posted. IR + IL flags added to tools/tpl base.js. Gulf map zoom: ["map",t0,t1,1255,965,3.4,{...}]. Local transcription: faster-whisper with HF_HUB_DISABLE_XET=1, audio passed as numpy array.
 - 2026-12-21: reels 56 bank-cyber-attack-6-steps 413371e · 57 jan-1-six-money-rules e34747f (A/B/C, 60fps, −14 LUFS) pushed + sent with captions, not posted. Creator's "Day N of teaching Gen Z" line dropped. Tags overflow past ~22 chars: use lab for long text.
+- 2026-12-21: reel 58 ghar-lene-se-pehle-5-words e35ba12 · reel 59 whatsapp-cta-traders-station a980e93 (single theme A, 7 hooks M+A-F with paired effects, 60fps, about −14 LUFS) pushed + sent with captions, not posted. Reel 59 uses the user's WhatsApp number at the user's request; reel 58 has no number.
 - Rule: after each reel is pushed + sent, add one line here (reel, slug, commit). Chat compaction can't be triggered by Claude; user can type /compact, or the harness compacts automatically when context fills.
 
 - RULE (20 Dec, user): "Use bike explainer only for trading day series / For rest others please use the Style that we used in Traders station".
