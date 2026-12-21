@@ -497,3 +497,4 @@ User sent a reference upload (creator gives his WhatsApp number for guidance/gro
   Durations A 36.4 / B 35.9 / C 36.6 / D 36.4 / E 36.1 / F 36.1 s; LUFS -14.2 to -14.8; captions lead audio by ~0.10 s, max 0.23 s.
   Queue: 6 items 2026-12-21-eu-deal-cars-A..F, all in 'hold'. NOT posted.
 - 21 Dec ~9 PM IST: user reconnected @arshad_76__ in vidIQ (connectionActive true). Retried r47 C D E F free via publicationIds; status "processing" at first check. Day 3 (7 posts, 22 Dec 8:00–9:30 AM IST) confirmed still scheduled.
+- Reel 48 posting: user "post reel 48 on trail tomorrow". Scheduled 6 Trials (MANUAL, AI label, allowDeferral) 22 Dec IST: A 4:00 PM e8ceadee · B 4:30 PM 2101d48f · C 5:00 PM a38d8cc2 · D 5:30 PM 70ba8e2d · E 6:00 PM 318d3417 · F 6:30 PM d2561a1d. Afternoon chosen to stay clear of Day 3 (8–9:30 AM) and IG's rolling-24h cap.

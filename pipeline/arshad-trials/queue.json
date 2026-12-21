@@ -145,42 +145,48 @@
       "added": "2026-12-21",
       "title": "India-EU deal: BMW, Mercedes kal se saste? (fine print) · Trial A",
       "video": "reels/2026-12-21-arshad-eu-deal-cars/video/arshad_eu_deal_cars_A.mp4",
-      "caption": "reels/2026-12-21-arshad-eu-deal-cars/captions/A.txt"
+      "caption": "reels/2026-12-21-arshad-eu-deal-cars/captions/A.txt",
+      "status": "scheduled"
     },
     {
       "id": "2026-12-21-eu-deal-cars-B",
       "added": "2026-12-21",
       "title": "India-EU deal: BMW, Mercedes kal se saste? (fine print) · Trial B",
       "video": "reels/2026-12-21-arshad-eu-deal-cars/video/arshad_eu_deal_cars_B.mp4",
-      "caption": "reels/2026-12-21-arshad-eu-deal-cars/captions/B.txt"
+      "caption": "reels/2026-12-21-arshad-eu-deal-cars/captions/B.txt",
+      "status": "scheduled"
     },
     {
       "id": "2026-12-21-eu-deal-cars-C",
       "added": "2026-12-21",
       "title": "India-EU deal: BMW, Mercedes kal se saste? (fine print) · Trial C",
       "video": "reels/2026-12-21-arshad-eu-deal-cars/video/arshad_eu_deal_cars_C.mp4",
-      "caption": "reels/2026-12-21-arshad-eu-deal-cars/captions/C.txt"
+      "caption": "reels/2026-12-21-arshad-eu-deal-cars/captions/C.txt",
+      "status": "scheduled"
     },
     {
       "id": "2026-12-21-eu-deal-cars-D",
       "added": "2026-12-21",
       "title": "India-EU deal: BMW, Mercedes kal se saste? (fine print) · Trial D",
       "video": "reels/2026-12-21-arshad-eu-deal-cars/video/arshad_eu_deal_cars_D.mp4",
-      "caption": "reels/2026-12-21-arshad-eu-deal-cars/captions/D.txt"
+      "caption": "reels/2026-12-21-arshad-eu-deal-cars/captions/D.txt",
+      "status": "scheduled"
     },
     {
       "id": "2026-12-21-eu-deal-cars-E",
       "added": "2026-12-21",
       "title": "India-EU deal: BMW, Mercedes kal se saste? (fine print) · Trial E",
       "video": "reels/2026-12-21-arshad-eu-deal-cars/video/arshad_eu_deal_cars_E.mp4",
-      "caption": "reels/2026-12-21-arshad-eu-deal-cars/captions/E.txt"
+      "caption": "reels/2026-12-21-arshad-eu-deal-cars/captions/E.txt",
+      "status": "scheduled"
     },
     {
       "id": "2026-12-21-eu-deal-cars-F",
       "added": "2026-12-21",
       "title": "India-EU deal: BMW, Mercedes kal se saste? (fine print) · Trial F",
       "video": "reels/2026-12-21-arshad-eu-deal-cars/video/arshad_eu_deal_cars_F.mp4",
-      "caption": "reels/2026-12-21-arshad-eu-deal-cars/captions/F.txt"
+      "caption": "reels/2026-12-21-arshad-eu-deal-cars/captions/F.txt",
+      "status": "scheduled"
     }
   ],
   "posted": {
@@ -202,14 +208,13 @@
     "2026-12-21-trader-community-C": "scheduled Trial (MANUAL) 21 Dec 6:30 PM IST, allowDeferral on, vidIQ postId a8c38cab-32fb-4cf0-ac02-9c090c4ba169 | FAILED reconnectRequired (IG connection expired ~6:30 PM IST); retry free via publicationId after reconnect",
     "2026-12-21-trader-community-D": "scheduled Trial (MANUAL) 21 Dec 6:45 PM IST, allowDeferral on, vidIQ postId 01a5df15-dfe4-46ad-8ee9-c3b3c5508174 | FAILED reconnectRequired (IG connection expired ~6:30 PM IST); retry free via publicationId after reconnect",
     "2026-12-21-trader-community-E": "scheduled Trial (MANUAL) 21 Dec 7:00 PM IST, allowDeferral on, vidIQ postId e7343bc7-b0d7-4f4d-aa79-ddf8145dfc6c | FAILED reconnectRequired (IG connection expired ~6:30 PM IST); retry free via publicationId after reconnect",
-    "2026-12-21-trader-community-F": "scheduled Trial (MANUAL) 21 Dec 7:15 PM IST, allowDeferral on, vidIQ postId 7467a5bb-a52a-4a54-9054-8ac16b359951 | FAILED reconnectRequired (IG connection expired ~6:30 PM IST); retry free via publicationId after reconnect"
+    "2026-12-21-trader-community-F": "scheduled Trial (MANUAL) 21 Dec 7:15 PM IST, allowDeferral on, vidIQ postId 7467a5bb-a52a-4a54-9054-8ac16b359951 | FAILED reconnectRequired (IG connection expired ~6:30 PM IST); retry free via publicationId after reconnect",
+    "2026-12-21-eu-deal-cars-A": "scheduled Trial (MANUAL) 22 Dec 4:00 PM IST, allowDeferral on, vidIQ postId e8ceadee-0719-4320-80a0-912eaf05e2c3",
+    "2026-12-21-eu-deal-cars-B": "scheduled Trial (MANUAL) 22 Dec 4:30 PM IST, allowDeferral on, vidIQ postId 2101d48f-5705-4f34-830d-217069d05a82",
+    "2026-12-21-eu-deal-cars-C": "scheduled Trial (MANUAL) 22 Dec 5:00 PM IST, allowDeferral on, vidIQ postId a38d8cc2-d5a5-4431-b7c2-30a2f2f87b24",
+    "2026-12-21-eu-deal-cars-D": "scheduled Trial (MANUAL) 22 Dec 5:30 PM IST, allowDeferral on, vidIQ postId 70ba8e2d-5572-4629-882f-236dcf60e380",
+    "2026-12-21-eu-deal-cars-E": "scheduled Trial (MANUAL) 22 Dec 6:00 PM IST, allowDeferral on, vidIQ postId 318d3417-0789-4bbb-9ebe-d228d988f905",
+    "2026-12-21-eu-deal-cars-F": "scheduled Trial (MANUAL) 22 Dec 6:30 PM IST, allowDeferral on, vidIQ postId d2561a1d-1b81-4247-942a-cb700f548332"
   },
-  "hold": {
-    "2026-12-21-eu-deal-cars-A": "ON HOLD: built 21 Dec, user has not approved posting yet",
-    "2026-12-21-eu-deal-cars-B": "ON HOLD: built 21 Dec, user has not approved posting yet",
-    "2026-12-21-eu-deal-cars-C": "ON HOLD: built 21 Dec, user has not approved posting yet",
-    "2026-12-21-eu-deal-cars-D": "ON HOLD: built 21 Dec, user has not approved posting yet",
-    "2026-12-21-eu-deal-cars-E": "ON HOLD: built 21 Dec, user has not approved posting yet",
-    "2026-12-21-eu-deal-cars-F": "ON HOLD: built 21 Dec, user has not approved posting yet"
-  }
+  "hold": {}
 }
