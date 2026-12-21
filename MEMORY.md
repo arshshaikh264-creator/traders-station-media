@@ -475,3 +475,4 @@ User sent a reference upload (creator gives his WhatsApp number for guidance/gro
 - User: "try posting them on trail, at 6 PM". All 6 scheduled as Trials (MANUAL, AI label on, allowDeferral true), 15 min apart:
   A 6:00 PM 3773b653 · B 6:15 PM fa492a1e · C 6:30 PM a8c38cab · D 6:45 PM 01a5df15 · E 7:00 PM e7343bc7 · F 7:15 PM 7467a5bb (IST).
 - vidIQ warned daily_limit (suggested 22 Dec 12:17 PM IST); user chose to try today. With deferral on, IG may post some later than planned. Do NOT republish while waiting.
+- r46 A/D/E/F at 4:47 PM IST, 21 Dec: vidIQ status "reconciliationRequired" (could not confirm with Instagram after 8–9 tries). May already be live. User asked to check IG; do NOT republish (risk of duplicates).
