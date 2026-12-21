@@ -34,6 +34,8 @@ def wr(p, a, sr):
 dur = lambda p: float(subprocess.check_output(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', p]).decode())
 src = open('/tmp/claude-0/s/192500004830/scratchpad/standalone/buildS.py').read()
 exec(src[src.index('PAUSE_SECTION, PAUSE_SENT'):src.index('b, bsr = rd(')])   # PAUSE_*, toks, quiet_span, pace
+# v2b (21 Dec, user: "still gaps and pauses" + "pacing medium, not too fast or too slow"): medium pauses; line breaks inside a sentence keep natural speech
+PAUSE_SECTION, PAUSE_SENT, PAUSE_COMMA, PAUSE_LINE, PAUSE_WORD_MAX = .60, .45, .28, None, .26
 b, bsr = rd(f'{base}/audio/body_fast_raw.wav')
 LT = [toks(l) for _, l in LINES]; FLAT = [w for t in LT for w in t]; LID = [k for k, t in enumerate(LT) for _ in t]
 wr(f'{base}/audio/body_raw.wav', b, bsr)
@@ -41,15 +43,24 @@ WA0 = walign.align(f'{base}/audio/body_raw.wav', FLAT)
 def body_gap(i, g):
     if LID[i + 1] != LID[i]:
         k = LID[i + 1]; prev = LINES[k - 1][1].replace('*', '').strip()
-        return PAUSE_SECTION if LINES[k][0] else (PAUSE_SENT if prev[-1:] in '.?!' else (PAUSE_COMMA if prev[-1:] in ',:;' or prev.endswith('...') else PAUSE_LINE))
+        if LINES[k][0]: return PAUSE_SECTION
+        if prev[-1:] in '.?!': return PAUSE_SENT
+        if prev[-1:] in ',:;' or prev.endswith('...'): return PAUSE_COMMA if g > .1 else None
+        return PAUSE_WORD_MAX if g > PAUSE_WORD_MAX else None
     if FLAT[i][-1:] in '.?!': return PAUSE_SENT
     if FLAT[i][-1:] in ',;:': return PAUSE_COMMA if g > .1 else None
     return PAUSE_WORD_MAX if g > PAUSE_WORD_MAX else None
 nb, _ = pace(b, bsr, WA0, body_gap); wr(f'{base}/audio/body.wav', nb, bsr)
 WB = walign.align(f'{base}/audio/body.wav', FLAT)
+WO = walign.align(f'{base}/audio/body_v1.wav', FLAT); BDO = 61.76
+K = [[0.0, 0.0]]
+for (ns, ne), (os_, oe) in zip(WB, WO):
+    for n_, o_ in ((ns, os_), (ne, oe)):
+        if n_ > K[-1][0] + .01 and o_ > K[-1][1] + .01: K.append([round(n_, 3), round(o_, 3)])
+WARP = K
 fi = np.cumsum([0] + [len(t) for t in LT])
 CAP = [(round(max(0, WB[fi[k]][0] - .06), 3), LINES[k][1]) for k in range(len(LT))]
-BD = round(len(nb) / bsr + 2.6, 2)
+BD = round(len(nb) / bsr + 2.6, 2); WARP.append([BD, BDO])
 SEC = [(CAP[k][0], LINES[k][0]) for k in range(len(LINES)) if LINES[k][0]]
 fix = lambda tx: re.sub(r'\*([^*]+)\*([.,:?!…]+)', r'*\1\2*', tx)
 def mkcaps(caps, end, words, ntok, off=0):
@@ -70,12 +81,12 @@ for i, V in enumerate('ABCDEF'):
     secs = [{'a': 0, 'b': OFF, 'title': pill.split(' ', 1)[1]}] + [{'a': round(a + OFF, 3), 'b': round((SEC[k + 1][0] if k + 1 < len(SEC) else BD) + OFF, 3), 'title': tt} for k, (a, tt) in enumerate(SEC)]
     tl = {'fps': 30, 'width': 1080, 'height': 1920, 'duration': D, 'theme': th, 'combo': V, 'ver': V, 'off': OFF,
           'hook': {'n': n, 'pill': pill, 'head': head}, 'sections': secs, 'captions': caps, 'words': words}
-    json.dump(tl, open(f'{base}/web/tl_{V}.json', 'w'), ensure_ascii=False); info[V] = (OFF, D)
+    tl['warp'] = WARP; json.dump(tl, open(f'{base}/web/tl_{V}.json', 'w'), ensure_ascii=False); info[V] = (OFF, D)
 subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', f'{base}/audio/body.wav', '-ar', '48000', f'{base}/audio/voice_M.wav'], check=True)
 words = [[round(s, 3), round(e, 3)] for s, e in WB]
 caps = mkcaps(CAP, BD, words, [len(t) for t in LT])
 secs = [{'a': round(a, 3), 'b': round(SEC[k + 1][0] if k + 1 < len(SEC) else BD, 3), 'title': tt} for k, (a, tt) in enumerate(SEC)]
-json.dump({'fps': 30, 'width': 1080, 'height': 1920, 'duration': BD, 'theme': 'map', 'combo': 'M', 'ver': 'M', 'off': 0, 'hook': None, 'sections': secs, 'captions': caps, 'words': words}, open(f'{base}/web/tl_M.json', 'w'), ensure_ascii=False)
+json.dump({'fps': 30, 'width': 1080, 'height': 1920, 'duration': BD, 'theme': 'map', 'combo': 'M', 'ver': 'M', 'off': 0, 'hook': None, 'sections': secs, 'captions': caps, 'words': words, 'warp': WARP}, open(f'{base}/web/tl_M.json', 'w'), ensure_ascii=False)
 with open(f'{base}/timing.txt', 'w') as f:
     f.write(f'r45 · Day 3 "Share ka price upar-neeche kyun?"\nBODY CLOCK (seconds from body start; the hook plays before 0). BD = {BD} s (last 2.6 s = outro hold).\n')
     for k, (t, tx) in enumerate(CAP):

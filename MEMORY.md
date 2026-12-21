@@ -241,12 +241,18 @@ Code: pipeline/ts-v2/reels/reel38/ · covers + captions: reels/2026-12-19-arshad
 Reference: DhA-JJwPCAu (Prasad Day 3, 51 s; script word for word). User sent it with "Day 3".
 - Voice: same Speko Gemini hi-IN body settings as Day 2 (no voice id). Hooks TTS'd in one call; write "share" in Devanagari (शेयर) for the hooks,
   otherwise the TTS says "shehar". v2 pacing: build45.py = forced alignment (walign) + FIXED pauses (.8/.55/.40/.30) + captions from aligned words; no warp.
-  Body 51.2 -> 59.2 s, M 61.9 s (-14.3 LUFS). Hooks OFF: A 5.81 B 4.48 C 5.51 D 6.74 E 4.57 F 5.67.
+  First cut: body 51.2 -> 59.2 s (M 61.9 s) -> user: "still gaps and pauses" + "pacing medium, not too fast or too slow".
+  USER RULE (21 Dec): MEDIUM PACING. Pauses section .60 / sentence .45 / comma .28 s, NO pause at caption line breaks inside a sentence
+  (natural speech), word gaps capped .26 s. Body 51.2 -> 52.8 s, M 55.5 s (-14.3 LUFS). Visuals kept via TL.warp (new body clock -> v1 clock).
+  Hooks OFF: A 5.57 B 4.36 C 5.27 D 6.51 E 4.33 F 5.55.
 - Stations by the Fable 5.2 subagent (13 stations: title, Day 2 recap, question chart, demand/supply scale, 8 buyers vs 3 sellers, mirror, NEWS,
   result sheet ₹100 Cr vs ₹150 Cr, "Bhai yeh company achha kar rahi hai" + BUY, bad result ₹60 Cr + SELL, "ek insaan ✗ / milkar decide ✓", Day 4 demat folder, end card).
 - Music: the reference has almost no music (separated instrumental mean -41 dB), so the series' own synth bed is used at the v2 level (0.70, gentle sidechain).
 - Zoom-outs Day 3: M .90 A .93 B .88 C .94 D .89 E .92 F .91 (offsets differ from Day 1/2). Cover page now forces NO_HAND.
 - Files: reels/2026-12-21-arshad-day03/ (build45.py, stations.js, splice.py, synth45.py, runT.sh, mix.sh, make_webc.py, captions_day03.md, covers/). Scratch: r45/.
+- Posting: user (21 Dec) "Do not post it to trails, just keep it in github, schedule runs will automatically post it". Videos in
+  reels/2026-12-21-arshad-day03/video/ (NOT named reel.mp4, folder in posted.json skip) so the Traders Station run can never take them.
+- Schedule change (21 Dec, user "older reels should go first"): Traders Station Trial Reels task now posts OLDEST topics first; also never posts a folder named *arshad*.
 - Next: Day 4 = "Demat account kya hota hai?" (the reference teases it). Needs the user's Day 4 reference reel.
 
 ## HOST v3 (@arshad_76__, 19 Dec 2026, user-chosen) — replaces the red scooter + bearded host

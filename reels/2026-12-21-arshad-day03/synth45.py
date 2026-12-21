@@ -67,7 +67,7 @@ end = TL['sections'][-1]['a']
 for b in range(int(DUR / beat) + 1):
     t0 = b * beat
     if t0 >= DUR - 1.2: break
-    root, ch = prog[(b // 4) % 4]; hot = t0 < OFF - .2 or 12.9 + OFF <= t0 < 23.4 + OFF or 29.2 + OFF <= t0 < 44.5 + OFF
+    root, ch = prog[(b // 4) % 4]; hot = t0 < OFF - .2 or o2n(12.9) + OFF <= t0 < o2n(23.4) + OFF or o2n(29.2) + OFF <= t0 < o2n(44.5) + OFF
     if V == 'D':
         add(mus, bass(root if b % 2 == 0 else root * 1.5, beat * .5), t0, 1); add(mus, block(), t0 + beat * .5, .9)
         for k, f in enumerate(ch): add(mus, lead(f * 2, beat * .45), t0 + beat * .5 + k * .02, .5)
