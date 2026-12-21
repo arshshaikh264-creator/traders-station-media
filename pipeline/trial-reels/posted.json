@@ -350,6 +350,9 @@
     "2026-12-11-gold-loan-stress-full": "publish failed 21 Dec 06:43 UTC (Windsor 'unexpected error', 3rd post of the slot, same pattern as the per-window Trial Reel cap); not confirmed on Instagram; likely not published - remove from hold to retry",
     "2026-12-11-india-investor-gap-full": "publish result unclear on 21 Dec 12:3x IST slot (Windsor 'unexpected error' 07:03 UTC, action history marks it failed); Windsor data is a ~30-min-old cache (no refresh on this plan) that does not yet show reels posted at 06:35 UTC either, so could not confirm. Check Instagram for the '140 crore log, par invest kitne karte hain?' reel, then move to posted or remove from hold",
     "2026-12-12-pay-yourself-first": "publish result unclear on 21 Dec manual run (Windsor 'unexpected error' 07:05 UTC, action history marks it failed); Windsor data is a stale cache (no refresh on this plan), so could not confirm. Check Instagram for the 'Salary aate hi sabse pehle kisko pay karte ho?' reel, then move to posted or remove from hold",
-    "2026-12-13-samba-tunnel-d": "publish result unclear (21 Dec 15:10 IST: Windsor \"unexpected error\", feed data too stale to confirm); check Instagram before releasing"
+    "2026-12-13-samba-tunnel-d": "publish result unclear (21 Dec 15:10 IST: Windsor \"unexpected error\", feed data too stale to confirm); check Instagram before releasing",
+    "2026-12-21-ghar-lene-se-pehle-5-words-m": "main feed version (M), not a Trial Reel; post to the feed only with the user's approval",
+    "2026-12-21-whatsapp-cta-traders-station-m": "main feed version (M), not a Trial Reel; post to the feed only with the user's approval",
+    "2026-12-21-chhote-traders-group-comment-in-m": "main feed version (M), not a Trial Reel; post to the feed only with the user's approval"
   }
 }
