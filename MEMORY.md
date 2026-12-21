@@ -448,3 +448,7 @@ User sent a reference upload (creator gives his WhatsApp number for guidance/gro
 - Files: reels/2026-12-21-arshad-whatsapp-cta/ (video/, captions/, covers/, build/). Scratch: r46/ (old no-comment-CTA renders in ts/out/final_v1).
 - Queue: 6 items 2026-12-21-whatsapp-cta-A..F in pipeline/arshad-trials/queue.json, ALL ON HOLD until the user picks a posting time.
 - Note: the user's own phone number is in these captions/videos at the user's explicit request (public reel CTA).
+- 21 Dec 3:40 PM IST, user "Post all reel on Trail": r46 WhatsApp CTA A–F scheduled as Trial Reels (MANUAL, AI label ON, allowDeferral true)
+  Mon 21 Dec 9:45 / 10:00 / 10:15 / 10:30 / 10:45 / 11:00 PM IST (postIds A 1dd23e0c, B 294e9b6a, C 309c1d5f, D b1c578a2, E 77495c4a, F 82e3eba7).
+  Moved from 3:50 PM because vidIQ flagged Instagram's daily limit until ~9:41 PM IST. Remaining limit warnings: with allowDeferral, vidIQ waits instead of failing.
+  User must answer "WHATSAPP" comments with the group link manually (no auto-DM set up).
