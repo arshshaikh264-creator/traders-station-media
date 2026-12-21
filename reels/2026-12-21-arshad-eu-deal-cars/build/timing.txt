@@ -1,0 +1,30 @@
+r48 · India-EU deal: BMW, Mercedes kal se saste?
+BODY CLOCK (seconds from body start; the hook plays before 0). Body length BD = 32.85 s (last 2.6 s = outro hold).
+
+
+== STATION: DEAL SIGN (starts 0)
+   0.00  India aur *Europe* ki trade deal *sign* ho gayi,
+   2.50  aur sab soch rahe hain ki *BMW, Mercedes* kal se saste.
+
+== STATION: TIME LAGEGA (starts 6.284)
+   6.28  Lekin deal *sign* hone ke baad bhi,
+   8.45  usse *lagu* hone mein *time* lagta hai.
+
+== STATION: DO ALAG DEALS (starts 10.587)
+  10.59  Trade aur *tariff* wali deal alag hai,
+  12.39  aur *investment* wali baat abhi *negotiation* mein hai.
+
+== STATION: INDIA MEIN ASSEMBLE (starts 15.991)
+  15.99  Jo gaadiyan India mein *assemble* hoti hain,
+  17.95  unka price *thoda* hi kam ho sakta hai.
+
+== STATION: POORI IMPORT (starts 20.234)
+  20.23  Jo *poori bani hui* import hoti hain,
+  22.36  unpe *zyada* fark dikh sakta hai.
+
+== STATION: FINE PRINT (starts 24.196)
+  24.20  Isliye headline nahi, *fine print* padho.
+
+== STATION: COMMENT (starts 26.798)
+  26.80  Aap kaunsi gaadi loge? *Comment* karo.
+  29.06  Aur *follow* karo Arshad ko.

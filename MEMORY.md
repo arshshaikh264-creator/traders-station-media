@@ -480,3 +480,18 @@ User sent a reference upload (creator gives his WhatsApp number for guidance/gro
 
 ### Saved reference for later (21 Dec 2026)
 - https://www.instagram.com/reel/DhNi-0VvWiP/ : another creator's 80 s reel "This week: 5 big US events" (PCE inflation etc.). User: save for later, finish reel 48 first. When built: our ts-v2 style, 6 Trials, verify every event/date against official sources (time-sensitive news), no creator face. Local copy (not committed): SP/ref_DhNi/v.mp4.
+
+## Reel 48 (21 Dec 2026): India-EU deal, "BMW, Mercedes kal se saste?" (re-created in OUR style)
+- Reference shared by user: https://www.instagram.com/reel/DhDLoT9hL-x/ (talking-head creator, 68 s). User chose "Re-create in our style".
+  Message: deal signed but takes time to apply; tariff deal and investment pact are separate (investment still in negotiation);
+  India-assembled (CKD) cars may get only a little cheaper, fully imported (CBU) cars may see a bigger drop; read the fine print.
+- Built in ts-v2 list look (same pipeline as r46/r47), Speko Gemini hi-IN voice, 6 Trial versions A-F, no numbers/prices claimed.
+  Images cropped from the reference's news inserts only (NDTV headline, signing/handshake photos, EU Commission policy page,
+  ThePrint headline, Indian Express CKD paragraph, Mercedes/BMW car shots, assembly line). Creator's face and the showroom clip NOT used.
+  Hooks: A question "BMW aur Mercedes kal se saste? Ruko zara." · B myth-bust "Deal sign hui, par gaadi abhi sasti nahi hui." ·
+  C stop/loss "Deal ke chakkar mein car lena rok diya? Pehle ye samjho." · D insider "Headline sabne padhi. Fine print kisi ne nahi." ·
+  E contrast "Ek gaadi pe bada fark, dusri pe thoda. Kyun?" · F mistake "India Europe deal ki sabse badi galatfehmi."
+  CTA: "Aap kaunsi gaadi loge? Comment karo" + follow.
+- STATUS (21 Dec, built): reels/2026-12-21-arshad-eu-deal-cars/ (video = zoom2 finals, captions, covers, build/).
+  Durations A 36.4 / B 35.9 / C 36.6 / D 36.4 / E 36.1 / F 36.1 s; LUFS -14.2 to -14.8; captions lead audio by ~0.10 s, max 0.23 s.
+  Queue: 6 items 2026-12-21-eu-deal-cars-A..F, all in 'hold'. NOT posted.

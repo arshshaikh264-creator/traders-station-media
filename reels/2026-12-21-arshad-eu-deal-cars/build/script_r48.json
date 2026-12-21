@@ -1,0 +1,151 @@
+{
+ "slug": "eu-deal-cars",
+ "ref": "DhDLoT9hL-x (India-EU deal, BMW/Mercedes cheaper?)",
+ "title": "India-EU deal: BMW, Mercedes kal se saste?",
+ "LINES": [
+  [
+   "DEAL SIGN",
+   "India aur *Europe* ki trade deal *sign* ho gayi,"
+  ],
+  [
+   null,
+   "aur sab soch rahe hain ki *BMW, Mercedes* kal se saste."
+  ],
+  [
+   "TIME LAGEGA",
+   "Lekin deal *sign* hone ke baad bhi,"
+  ],
+  [
+   null,
+   "usse *lagu* hone mein *time* lagta hai."
+  ],
+  [
+   "DO ALAG DEALS",
+   "Trade aur *tariff* wali deal alag hai,"
+  ],
+  [
+   null,
+   "aur *investment* wali baat abhi *negotiation* mein hai."
+  ],
+  [
+   "INDIA MEIN ASSEMBLE",
+   "Jo gaadiyan India mein *assemble* hoti hain,"
+  ],
+  [
+   null,
+   "unka price *thoda* hi kam ho sakta hai."
+  ],
+  [
+   "POORI IMPORT",
+   "Jo *poori bani hui* import hoti hain,"
+  ],
+  [
+   null,
+   "unpe *zyada* fark dikh sakta hai."
+  ],
+  [
+   "FINE PRINT",
+   "Isliye headline nahi, *fine print* padho."
+  ],
+  [
+   "COMMENT",
+   "Aap kaunsi gaadi loge? *Comment* karo."
+  ],
+  [
+   null,
+   "Aur *follow* karo Arshad ko."
+  ]
+ ],
+ "HOOKS": [
+  [
+   "❓ SAWAAL",
+   [
+    [
+     "BMW, MERCEDES",
+     0
+    ],
+    [
+     "KAL SE SASTE?",
+     1
+    ]
+   ],
+   "BMW aur Mercedes kal se saste? Ruko zara."
+  ],
+  [
+   "🔄 MYTH",
+   [
+    [
+     "DEAL SIGN HUI",
+     0
+    ],
+    [
+     "GAADI SASTI NAHI",
+     1
+    ]
+   ],
+   "Deal sign hui, par gaadi abhi sasti nahi hui."
+  ],
+  [
+   "⏸️ RUKO",
+   [
+    [
+     "CAR LENA ROKA?",
+     0
+    ],
+    [
+     "PEHLE YE SAMJHO",
+     1
+    ]
+   ],
+   "Deal ke chakkar mein car lena rok diya? Pehle ye samjho."
+  ],
+  [
+   "📰 FINE PRINT",
+   [
+    [
+     "HEADLINE SABNE PADHI",
+     0
+    ],
+    [
+     "FINE PRINT NAHI",
+     1
+    ]
+   ],
+   "Headline sabne padhi. Fine print kisi ne nahi."
+  ],
+  [
+   "⚖️ FARK",
+   [
+    [
+     "EK PE BADA FARK",
+     0
+    ],
+    [
+     "DUSRI PE THODA",
+     1
+    ]
+   ],
+   "Ek gaadi pe bada fark, dusri pe thoda. Kyun?"
+  ],
+  [
+   "🚨 GALATFEHMI",
+   [
+    [
+     "INDIA-EUROPE DEAL",
+     0
+    ],
+    [
+     "SABSE BADI GALATFEHMI",
+     1
+    ]
+   ],
+   "India Europe deal ki sabse badi galatfehmi."
+  ]
+ ],
+ "CAPTION": {
+  "kw": "India-EU trade deal: BMW, Mercedes kab saste?",
+  "body": "",
+  "ask": "",
+  "tags": ""
+ }
+}
