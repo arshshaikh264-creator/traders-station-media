@@ -269,6 +269,20 @@ Reference: DhA-JJwPCAu (Prasad Day 3, 51 s; script word for word). User sent it 
 - Not used: FOMO (needs real numbers, no fake counts), less-is-better (overlaps unit bias), bizarreness (clashes with the look).
 - Never promise money/returns; disclaimer stays on every reel.
 
+## RULE for next creations: hook type per reel (user, 21 Dec 2026)
+- Source: reference reel DgAPC44zCT- (10 "S-Tier" hook types). User: "Hooks psychology for next Creations". Applies from Day 4 and to new standalone reels; Day 3 is not changed.
+- Each reel gets one hook type, paired with its sales effect (above):
+  - M  = Curiosity gap ("Zyada log nahi jaante ki ..., aur ye bahut easy hai") on the opening title and cover + Because CTA.
+  - A  = Relevant question ("Aapko bhi lagta hai na ki ...?") + Confirmation bias.
+  - B  = Identity framing ("Agar aap [beginner jo ...] ho, ye reel aapke liye hai") + Barnum.
+  - C  = A vs B ("[This] ya [that]? BUY ya SELL?") + Illusion of control.
+  - D  = Contrarian take ("[Popular method] sabse slow tareeka hai. Compare karte hain.") + Reactance (calm tone).
+  - E  = Problem-solution ("Sabse simple tareeka [goal] ka, bina [painful step] ke") + Unit bias.
+  - F  = Percentile ladder ("Agar aap [X] aur [Y] samajh gaye, aap top 50% beginners mein ho") + Optimism bias.
+- Authority hacking: only with a real, accurately quoted figure (e.g. a verified Warren Buffett line); can replace a hook when the topic has one.
+- Not used: Extreme vulnerability and Instant credibility. Both need real personal results/earnings; never invent them (faceless page, finance rules).
+- Hook card on screen = the hook line, short; keep it inside the IG safe zone.
+
 ## HOST v3 (@arshad_76__, 19 Dec 2026, user-chosen) — replaces the red scooter + bearded host
 - User picked their own picture: green race-replica bike + helmeted rider (graffiti background cut away with rembg isnet-anime).
   User: "Instead of 54 use 76. Rest every single details will be as it is" → race number 76; logos kept as in the picture (user's call).
