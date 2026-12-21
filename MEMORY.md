@@ -255,6 +255,20 @@ Reference: DhA-JJwPCAu (Prasad Day 3, 51 s; script word for word). User sent it 
 - Schedule change (21 Dec, user "older reels should go first"): Traders Station Trial Reels task now posts OLDEST topics first; also never posts a folder named *arshad*.
 - Next: Day 4 = "Demat account kya hota hai?" (the reference teases it). Needs the user's Day 4 reference reel.
 
+## RULE from Day 4 onward: one sales-psychology effect per reel (user, 21 Dec 2026)
+- Source: reference reel DhKvvLUhY0h ("10 effects behind a page that sells"). User: "Apply each fundamental effect on each reel", then "No from Next videos this should apply" (Day 3 stays without effects).
+- Body voice stays word for word. The effect changes only: hook line + hook card, cover headline, end card CTA, caption opening + comment prompt.
+- Mapping (swap freely to fit the topic, keep one effect per reel):
+  - M  = Because effect: every ask has a reason ("SAVE KARO, KYUNKI DAY N+1 ISI PE BUILD HOGA").
+  - A  = Confirmation bias: "Aapko bhi lagta hai na ki ...? Aap sahi ho, aur ye raha proof."
+  - B  = Barnum effect: "Agar aapne kabhi socha hai ki ... ye reel aapke liye hai."
+  - C  = Illusion of control: viewer chooses first (BUY ya SELL? Socho, phir dekho); caption asks them to comment the choice.
+  - D  = Psychological reactance: calm, no-pressure hook + end card "Save karna hai toh karo, koi pressure nahi. Bas samajh lo."
+  - E  = Unit bias: "Aaj sirf EK rule: ..."; cover "1 RULE · 1 MINUTE".
+  - F  = Optimism bias: "Aap bhi ye seekh sakte ho ... aap 90% beginners se aage ho" (ahead in understanding, never profit).
+- Not used: FOMO (needs real numbers, no fake counts), less-is-better (overlaps unit bias), bizarreness (clashes with the look).
+- Never promise money/returns; disclaimer stays on every reel.
+
 ## HOST v3 (@arshad_76__, 19 Dec 2026, user-chosen) — replaces the red scooter + bearded host
 - User picked their own picture: green race-replica bike + helmeted rider (graffiti background cut away with rembg isnet-anime).
   User: "Instead of 54 use 76. Rest every single details will be as it is" → race number 76; logos kept as in the picture (user's call).
