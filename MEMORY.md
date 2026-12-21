@@ -35,6 +35,7 @@ _Last updated: 15 Dec 2026._
   - M = main feed reel (its frame at 2 s is the cover); A–F = Trial Reels.
   - Pipeline: version letter only picks hook/timeline; look comes from `?look=` (default A) in web/index.html. listreel VERS default MABCDEF; run_reel.sh renders 4 at a time. spec.py needs HOOK/HOOKH/HOOKE keys M,A,B,C,D,E,F and audio/hook{M..F}.wav.
   - Reels 55–57 were made under the old A/B/C rule.
+  - **Each version applies its effect everywhere** (hook voice, HOOKH title, HOOKE visuals, caption + CTA), not just the hook words. Full rules and honesty guards: `brand/hook_effects.md` (from the "psychology that sells" cards, reference58 DhKvvLUhY0h; that link was a framework, not a topic).
 - **Deliverables:** only the full-mix videos, no "_nomusic" copies. Plus a `post_captions.md` per reel.
 - **Length and order:** same length and line order as the reference. Never speed up the voice; cut words instead.
 - **Script:** Stakes → Big Question → Head Fake → Re-hook. Facts must be verified; flag anything unconfirmed.
