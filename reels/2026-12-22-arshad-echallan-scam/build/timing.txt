@@ -1,0 +1,30 @@
+r54 · Fake e-challan SMS scam: kaise bacho?
+BODY CLOCK (seconds from body start; the hook plays before 0). Body length BD = 51.88 s (last 2.6 s = outro hold).
+
+
+== STATION: FAKE CHALLAN SMS (starts 0)
+   0.00  Aapke phone pe bhi *e-challan* ka *SMS* aaya hai, *link* ke saath?
+   3.36  Click karne se pehle *ruko*, ye *scam* ho sakta hai.
+
+== STATION: DIMAAG KA KHEL (starts 6.624)
+   6.62  Scammer seedha *OTP* nahi maangta, wo aapke *dimaag* se khelta hai.
+  10.17  Pehle *bharosa* jeetta hai: *challan*, *refund* ya *parcel* ka message.
+  14.47  Maan lo, *sau* logon ko bheja, aur sirf *das* bhi phas gaye, to unka kaam ho gaya.
+
+== STATION: DARR (starts 18.913)
+  18.91  Phir aata hai *darr*: *court case*, *police*, ya *emergency* ki call,
+  22.89  taaki aapko *sochne ka time* hi na mile.
+
+== STATION: RUKO, CHECK KARO (starts 25.217)
+  25.22  Isliye *gehri saans* lo, aur *official site* pe hi check karo.
+  28.92  SMS ka *link* kabhi mat kholo.
+
+== STATION: 3 STEPS (starts 30.701)
+  30.70  Agar phir bhi scam ho gaya, to turant *teen steps*:
+  33.52  *Ek*, phone ko turant *flight mode* pe daalo.
+  36.06  *Do*, dusre phone se *bank* ko call karke *UPI*, *card* aur *net banking* block karao.
+  41.23  *Teen*, *one nine three zero* pe call karo, ya *cybercrime portal* pe complaint karo.
+
+== STATION: SHARE KARO (starts 45.911)
+  45.91  Ye video *family* ke saath *share* karo.
+  48.05  Aur *follow* karo Arshad ko.

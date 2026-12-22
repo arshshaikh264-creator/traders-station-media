@@ -1,0 +1,159 @@
+{
+ "slug": "echallan-scam",
+ "ref": "DhP-PcON4O3 (fake e-challan SMS scam explainer)",
+ "title": "Fake e-challan SMS scam: kaise bacho?",
+ "LINES": [
+  [
+   "FAKE CHALLAN SMS",
+   "Aapke phone pe bhi *e-challan* ka *SMS* aaya hai, *link* ke saath?"
+  ],
+  [
+   null,
+   "Click karne se pehle *ruko*, ye *scam* ho sakta hai."
+  ],
+  [
+   "DIMAAG KA KHEL",
+   "Scammer seedha *OTP* nahi maangta, wo aapke *dimaag* se khelta hai."
+  ],
+  [
+   null,
+   "Pehle *bharosa* jeetta hai: *challan*, *refund* ya *parcel* ka message."
+  ],
+  [
+   null,
+   "Maan lo, *sau* logon ko bheja, aur sirf *das* bhi phas gaye, to unka kaam ho gaya."
+  ],
+  [
+   "DARR",
+   "Phir aata hai *darr*: *court case*, *police*, ya *emergency* ki call,"
+  ],
+  [
+   null,
+   "taaki aapko *sochne ka time* hi na mile."
+  ],
+  [
+   "RUKO, CHECK KARO",
+   "Isliye *gehri saans* lo, aur *official site* pe hi check karo."
+  ],
+  [
+   null,
+   "SMS ka *link* kabhi mat kholo."
+  ],
+  [
+   "3 STEPS",
+   "Agar phir bhi scam ho gaya, to turant *teen steps*:"
+  ],
+  [
+   null,
+   "*Ek*, phone ko turant *flight mode* pe daalo."
+  ],
+  [
+   null,
+   "*Do*, dusre phone se *bank* ko call karke *UPI*, *card* aur *net banking* block karao."
+  ],
+  [
+   null,
+   "*Teen*, *one nine three zero* pe call karo, ya *cybercrime portal* pe complaint karo."
+  ],
+  [
+   "SHARE KARO",
+   "Ye video *family* ke saath *share* karo."
+  ],
+  [
+   null,
+   "Aur *follow* karo Arshad ko."
+  ]
+ ],
+ "HOOKS": [
+  [
+   "❓ SAWAAL",
+   [
+    [
+     "E-CHALLAN SMS",
+     0
+    ],
+    [
+     "AAYA HAI?",
+     1
+    ]
+   ],
+   "E-challan ka SMS aaya hai? Click karne se pehle ye suno."
+  ],
+  [
+   "🔄 MYTH",
+   [
+    [
+     "OTP NAHI DIYA?",
+     0
+    ],
+    [
+     "PHIR BHI SCAM",
+     1
+    ]
+   ],
+   "Socha OTP na do to safe ho? Ye scam OTP maangta hi nahi."
+  ],
+  [
+   "🤫 SACH",
+   [
+    [
+     "SCAMMER KA",
+     0
+    ],
+    [
+     "DIMAAG KA KHEL",
+     1
+    ]
+   ],
+   "Scammer aapke dimaag se kaise khelte hain? Iska sach jaano."
+  ],
+  [
+   "⚠️ WARNING",
+   [
+    [
+     "LINK PE CLICK?",
+     0
+    ],
+    [
+     "RUKO",
+     1
+    ]
+   ],
+   "Challan ke link pe click karne wale, ek minute ruko."
+  ],
+  [
+   "🎯 AAPKE LIYE",
+   [
+    [
+     "GAADI HO YA NA HO",
+     0
+    ],
+    [
+     "AAPKE LIYE",
+     1
+    ]
+   ],
+   "Gaadi ho ya na ho, ye scam aapke saath bhi ho sakta hai."
+  ],
+  [
+   "⚖️ ASLI VS NAKLI",
+   [
+    [
+     "ASLI YA",
+     0
+    ],
+    [
+     "NAKLI CHALLAN?",
+     1
+    ]
+   ],
+   "Asli challan ya nakli? Farak samjho."
+  ]
+ ],
+ "CAPTION": {
+  "kw": "Fake e-challan SMS scam: kaise bacho?",
+  "body": "",
+  "ask": "",
+  "tags": ""
+ }
+}
