@@ -551,7 +551,10 @@
       "scheduled": "Thu 24 Dec 2026 6:00 PM IST",
       "trial": "MANUAL",
       "postId": "0af878a0-4813-4532-8766-14d8a918bf78",
-      "uploadId": "a53f4431-767f-4dfe-ac82-abca57544332"
+      "uploadId": "a53f4431-767f-4dfe-ac82-abca57544332",
+      "publishAt_IST": "2026-12-25 15:00",
+      "publicationId": "b85af4c5-e3c2-478f-9685-930ae6a37c7f",
+      "rescheduled": "2026-12-22 spread-out (max 12/day, hourly)"
     },
     "2026-12-22-commodity-evening-B": {
       "id": "2026-12-22-commodity-evening-B",
@@ -559,7 +562,10 @@
       "scheduled": "Thu 24 Dec 2026 6:30 PM IST",
       "trial": "MANUAL",
       "postId": "907861c1-fefc-49aa-8af4-5a6c30025121",
-      "uploadId": "a51b2ee9-fa1f-43c3-8682-e2b9d7e04413"
+      "uploadId": "a51b2ee9-fa1f-43c3-8682-e2b9d7e04413",
+      "publishAt_IST": "2026-12-25 16:00",
+      "publicationId": "806d1f0f-abe1-4dc0-8d5f-89dcba64b977",
+      "rescheduled": "2026-12-22 spread-out (max 12/day, hourly)"
     },
     "2026-12-22-commodity-evening-C": {
       "id": "2026-12-22-commodity-evening-C",
@@ -567,7 +573,10 @@
       "scheduled": "Thu 24 Dec 2026 7:00 PM IST",
       "trial": "MANUAL",
       "postId": "ed6979a2-aa85-42fc-a812-c437e49d4e16",
-      "uploadId": "1c1d8716-94f1-463f-af4e-d3a0d742874a"
+      "uploadId": "1c1d8716-94f1-463f-af4e-d3a0d742874a",
+      "publishAt_IST": "2026-12-25 17:00",
+      "publicationId": "6b5697cc-5300-44bd-85b0-1bb04fea6c2b",
+      "rescheduled": "2026-12-22 spread-out (max 12/day, hourly)"
     },
     "2026-12-22-commodity-evening-D": {
       "id": "2026-12-22-commodity-evening-D",
@@ -575,7 +584,10 @@
       "scheduled": "Thu 24 Dec 2026 7:30 PM IST",
       "trial": "MANUAL",
       "postId": "50203fb1-38b3-4485-8b62-a35ff2ca63d1",
-      "uploadId": "d47db3be-35f5-49d2-a1c0-b2997e733167"
+      "uploadId": "d47db3be-35f5-49d2-a1c0-b2997e733167",
+      "publishAt_IST": "2026-12-25 18:00",
+      "publicationId": "610afeb6-9f32-490d-be60-58e42ecdad61",
+      "rescheduled": "2026-12-22 spread-out (max 12/day, hourly)"
     },
     "2026-12-22-commodity-evening-E": {
       "id": "2026-12-22-commodity-evening-E",
@@ -583,7 +595,10 @@
       "scheduled": "Thu 24 Dec 2026 8:00 PM IST",
       "trial": "MANUAL",
       "postId": "9527ae1c-6a13-4ed9-a1f6-47eb5221e31f",
-      "uploadId": "5f0bb465-fcb1-4b0c-b49a-e36d794e9ab9"
+      "uploadId": "5f0bb465-fcb1-4b0c-b49a-e36d794e9ab9",
+      "publishAt_IST": "2026-12-25 19:00",
+      "publicationId": "6d4ff219-d380-46e6-8adb-acc34b7bc5a1",
+      "rescheduled": "2026-12-22 spread-out (max 12/day, hourly)"
     },
     "2026-12-22-commodity-evening-F": {
       "id": "2026-12-22-commodity-evening-F",
@@ -591,7 +606,10 @@
       "scheduled": "Thu 24 Dec 2026 8:30 PM IST",
       "trial": "MANUAL",
       "postId": "1ef3d59e-3311-4262-9b9e-db65e6bc89ca",
-      "uploadId": "bd320cdd-71bf-4fef-b620-a5c4862fbb09"
+      "uploadId": "bd320cdd-71bf-4fef-b620-a5c4862fbb09",
+      "publishAt_IST": "2026-12-25 20:00",
+      "publicationId": "ed1b7493-3f59-4d89-9935-0ee38d7c1064",
+      "rescheduled": "2026-12-22 spread-out (max 12/day, hourly)"
     },
     "2026-12-22-nifty-recap-A": "scheduled Trial (MANUAL) 23 Dec 7:00 AM IST, allowDeferral on, vidIQ postId 9a40ea37-4bd3-4568-8798-0b31d5c52ca1, uploadId cf5fa6aa-58f6-4c44-9d44-fb6a744bd299",
     "2026-12-22-nifty-recap-B": "scheduled Trial (MANUAL) 23 Dec 7:20 AM IST, allowDeferral on, vidIQ postId cf4794f3-6f64-41d7-b7cd-f745a1175708, uploadId df7b00b8-611c-44fe-b8b3-c3968f0adbd0",
@@ -605,6 +623,331 @@
     "2026-12-22 18:45 IST r48: A/B/C live; D reconciliationRequired (don't republish); E/F submitted, recheck 19:30 IST",
     "2026-12-22 19:30 IST r48: D failed->rescheduled Thu 24 Dec 16:00 IST (pub 52cd9263-9fdf-4c4f-b20e-ed4f42db4d4d); E reconciliationRequired; F submitted",
     "2026-12-22 21:00 IST r48 E->Thu 24 Dec 16:30 (pub 977cb41a-8b88-4041-a9e1-8390a31595b9), F->17:00 (pub a59a5ffd-ccac-46f7-afa0-13f14165ef1d)",
-    "2026-12-22 22:45 IST r51: A live DhQRipshpZk; B failed (pub 7d73d149-e430-45ca-a425-80669ff120ab, retry held); C/D reconciliationRequired; E/F submitted"
+    "2026-12-22 22:45 IST r51: A live DhQRipshpZk; B failed (pub 7d73d149-e430-45ca-a425-80669ff120ab, retry held); C/D reconciliationRequired; E/F submitted",
+    "2026-12-22 22:50 IST: all pending Arshad trials spread to max 12/day hourly (user: 'ok spread it out'); see schedule_2026_12_22_spread"
+  ],
+  "schedule_2026_12_22_spread": [
+    {
+      "reel": "r56",
+      "ver": "A",
+      "publishAt_IST": "2026-12-23 07:00",
+      "postId": "9a40ea37-4bd3-4568-8798-0b31d5c52ca1",
+      "publicationId": "7a19f41d-8f59-40ab-a631-dec557df2e64"
+    },
+    {
+      "reel": "r56",
+      "ver": "B",
+      "publishAt_IST": "2026-12-23 08:00",
+      "postId": "cf4794f3-6f64-41d7-b7cd-f745a1175708",
+      "publicationId": "4a65fdd7-dfd0-4f87-afea-0d4067144f37"
+    },
+    {
+      "reel": "r56",
+      "ver": "C",
+      "publishAt_IST": "2026-12-23 09:00",
+      "postId": "353e562f-3363-4e65-8f05-656c137c19ef",
+      "publicationId": "132551a9-602a-4968-9f32-08f16ba2f7c6"
+    },
+    {
+      "reel": "r56",
+      "ver": "D",
+      "publishAt_IST": "2026-12-23 10:00",
+      "postId": "832794dd-c239-4d3c-a9c9-d07020157bda",
+      "publicationId": "f7f5392e-a3f7-46d7-b4a2-42c9e25bfdcb"
+    },
+    {
+      "reel": "r56",
+      "ver": "E",
+      "publishAt_IST": "2026-12-23 11:00",
+      "postId": "4a175498-fdea-40e4-afce-ce352b2d0a64",
+      "publicationId": "da7c64bd-5fca-43e4-8371-458824db241d"
+    },
+    {
+      "reel": "r56",
+      "ver": "F",
+      "publishAt_IST": "2026-12-23 12:00",
+      "postId": "79567c28-e993-40bb-a979-ede75e828be7",
+      "publicationId": "a02b1c5b-e50f-48d9-ad29-ad4e7e291d2a"
+    },
+    {
+      "reel": "r53",
+      "ver": "A",
+      "publishAt_IST": "2026-12-23 13:00",
+      "postId": "54cdbf7d-3f4e-4c11-b63c-35fc670e0577",
+      "publicationId": "f0f80177-96b2-46fb-a05e-7cc3048db987"
+    },
+    {
+      "reel": "r53",
+      "ver": "B",
+      "publishAt_IST": "2026-12-23 14:00",
+      "postId": "30ca23a5-2bb4-4c80-ad5c-fa130d59cd76",
+      "publicationId": "2b900ae0-8b6b-40eb-b973-0eb6383dd48b"
+    },
+    {
+      "reel": "r53",
+      "ver": "C",
+      "publishAt_IST": "2026-12-23 15:00",
+      "postId": "8a173722-e874-49ea-970b-546bb158d63e",
+      "publicationId": "7dac93fe-e328-42c9-b48c-69141df104a3"
+    },
+    {
+      "reel": "r53",
+      "ver": "D",
+      "publishAt_IST": "2026-12-23 16:00",
+      "postId": "653bbc85-de24-4e36-b9ad-3a5875cb0113",
+      "publicationId": "e033afa8-255e-4c0a-a6fc-038a977fb8cc"
+    },
+    {
+      "reel": "r53",
+      "ver": "E",
+      "publishAt_IST": "2026-12-23 17:00",
+      "postId": "62ea8b65-b2b5-4b8f-b2ce-5114b9e75c54",
+      "publicationId": "81b8c7bf-fb50-4ee8-aa8b-3bbe75c5ef8b"
+    },
+    {
+      "reel": "r53",
+      "ver": "F",
+      "publishAt_IST": "2026-12-23 18:00",
+      "postId": "848c8192-3957-4b8f-b847-8921fc0992b9",
+      "publicationId": "60c91834-2166-49b8-8f06-7268adc3f747"
+    },
+    {
+      "reel": "r50",
+      "ver": "A",
+      "publishAt_IST": "2026-12-24 09:00",
+      "postId": "4d025bf2-d609-4705-9232-846dba5b5a99",
+      "publicationId": "63fbfec0-13cd-46db-a44d-8ae07c814179"
+    },
+    {
+      "reel": "r50",
+      "ver": "B",
+      "publishAt_IST": "2026-12-24 10:00",
+      "postId": "a564f6eb-1bc1-4608-8f4b-1596e869864f",
+      "publicationId": "eab947f8-f349-45b7-aeac-247c38bf1927"
+    },
+    {
+      "reel": "r50",
+      "ver": "C",
+      "publishAt_IST": "2026-12-24 11:00",
+      "postId": "d6e92050-53ab-4989-b3c5-a6f14c317ff6",
+      "publicationId": "382a95c5-f059-4ae6-b0ee-476e1db20172"
+    },
+    {
+      "reel": "r50",
+      "ver": "D",
+      "publishAt_IST": "2026-12-24 12:00",
+      "postId": "3b78d341-06d1-4afa-9ccd-4ac0b75f99b5",
+      "publicationId": "afca190e-dae6-4d7b-8d83-7b533c668481"
+    },
+    {
+      "reel": "r50",
+      "ver": "E",
+      "publishAt_IST": "2026-12-24 13:00",
+      "postId": "115b178a-77b5-4776-b623-9f2643c25367",
+      "publicationId": "689e6893-1538-41bc-8b1e-4354c08cd8d8"
+    },
+    {
+      "reel": "r50",
+      "ver": "F",
+      "publishAt_IST": "2026-12-24 14:00",
+      "postId": "4e483766-830c-4e81-a960-a28d25747c08",
+      "publicationId": "a43cca3e-92b8-49f9-b154-b7d2cbf69315"
+    },
+    {
+      "reel": "r52",
+      "ver": "A",
+      "publishAt_IST": "2026-12-24 15:00",
+      "postId": "c2f15db4-d49d-439f-9696-ef55244607e5",
+      "publicationId": "a188f612-4e96-4d64-ace3-2ece11a7822c"
+    },
+    {
+      "reel": "r52",
+      "ver": "B",
+      "publishAt_IST": "2026-12-24 16:00",
+      "postId": "e4150a12-bf1a-4846-8458-d0b942d28519",
+      "publicationId": "8f404f61-b80e-41b9-b091-66fbf7d2f871"
+    },
+    {
+      "reel": "r52",
+      "ver": "C",
+      "publishAt_IST": "2026-12-24 17:00",
+      "postId": "98910955-bdbd-47ab-9543-24a7a101e5a0",
+      "publicationId": "5c4d90d6-e6fe-4c0d-aea5-fb29844cd734"
+    },
+    {
+      "reel": "r52",
+      "ver": "D",
+      "publishAt_IST": "2026-12-24 18:00",
+      "postId": "48348207-f768-43d2-ba41-fb50c5324bd5",
+      "publicationId": "6345bf06-07cc-4947-96ef-5919ce1fbb54"
+    },
+    {
+      "reel": "r52",
+      "ver": "E",
+      "publishAt_IST": "2026-12-24 19:00",
+      "postId": "2a8f8688-533b-4bdd-ba94-0b1b88d279f1",
+      "publicationId": "53f26c12-9870-42f9-986b-f981beb2e2b9"
+    },
+    {
+      "reel": "r52",
+      "ver": "F",
+      "publishAt_IST": "2026-12-24 20:00",
+      "postId": "a82b7019-2b50-40a6-a359-c9f4a739b89f",
+      "publicationId": "83f481d0-5c75-4a0d-a4fe-2daf695f8050"
+    },
+    {
+      "reel": "r54",
+      "ver": "A",
+      "publishAt_IST": "2026-12-25 09:00",
+      "postId": "aa35fdc0-4d5c-4377-b78d-c75996e3105b",
+      "publicationId": "ebd08b31-7253-4a2e-95fc-4ee42741304e"
+    },
+    {
+      "reel": "r54",
+      "ver": "B",
+      "publishAt_IST": "2026-12-25 10:00",
+      "postId": "5d5ff439-e5c3-4a27-a153-35a3d3a3b936",
+      "publicationId": "edcb0e61-6c86-4176-ab25-dbc981cb46fe"
+    },
+    {
+      "reel": "r54",
+      "ver": "C",
+      "publishAt_IST": "2026-12-25 11:00",
+      "postId": "6daf5fb6-693c-4d3e-97f3-5f1b870a1c7d",
+      "publicationId": "e01c3e09-aef6-46a5-9ba3-8d36fda7c66f"
+    },
+    {
+      "reel": "r54",
+      "ver": "D",
+      "publishAt_IST": "2026-12-25 12:00",
+      "postId": "d97dbf8b-b600-4534-9fd9-a8594fae414d",
+      "publicationId": "0c93950f-81a0-40d9-a732-bcf302a72c5a"
+    },
+    {
+      "reel": "r54",
+      "ver": "E",
+      "publishAt_IST": "2026-12-25 13:00",
+      "postId": "667a6f2a-7ec5-46e5-8ea0-9655ca380747",
+      "publicationId": "3e11e483-c774-489c-9ee6-c68f3f227591"
+    },
+    {
+      "reel": "r54",
+      "ver": "F",
+      "publishAt_IST": "2026-12-25 14:00",
+      "postId": "7e0b0f25-af4b-493a-a918-4f3e8839e831",
+      "publicationId": "859d6c07-d897-4a2d-bc96-93b6226ac1af"
+    },
+    {
+      "reel": "r55",
+      "ver": "A",
+      "publishAt_IST": "2026-12-25 15:00",
+      "postId": "0af878a0-4813-4532-8766-14d8a918bf78",
+      "publicationId": "b85af4c5-e3c2-478f-9685-930ae6a37c7f"
+    },
+    {
+      "reel": "r55",
+      "ver": "B",
+      "publishAt_IST": "2026-12-25 16:00",
+      "postId": "907861c1-fefc-49aa-8af4-5a6c30025121",
+      "publicationId": "806d1f0f-abe1-4dc0-8d5f-89dcba64b977"
+    },
+    {
+      "reel": "r55",
+      "ver": "C",
+      "publishAt_IST": "2026-12-25 17:00",
+      "postId": "ed6979a2-aa85-42fc-a812-c437e49d4e16",
+      "publicationId": "6b5697cc-5300-44bd-85b0-1bb04fea6c2b"
+    },
+    {
+      "reel": "r55",
+      "ver": "D",
+      "publishAt_IST": "2026-12-25 18:00",
+      "postId": "50203fb1-38b3-4485-8b62-a35ff2ca63d1",
+      "publicationId": "610afeb6-9f32-490d-be60-58e42ecdad61"
+    },
+    {
+      "reel": "r55",
+      "ver": "E",
+      "publishAt_IST": "2026-12-25 19:00",
+      "postId": "9527ae1c-6a13-4ed9-a1f6-47eb5221e31f",
+      "publicationId": "6d4ff219-d380-46e6-8adb-acc34b7bc5a1"
+    },
+    {
+      "reel": "r55",
+      "ver": "F",
+      "publishAt_IST": "2026-12-25 20:00",
+      "postId": "1ef3d59e-3311-4262-9b9e-db65e6bc89ca",
+      "publicationId": "ed1b7493-3f59-4d89-9935-0ee38d7c1064"
+    },
+    {
+      "reel": "r48",
+      "ver": "D",
+      "publishAt_IST": "2026-12-26 09:00",
+      "postId": "70ba8e2d-5572-4629-882f-236dcf60e380",
+      "publicationId": "a3a0cb96-a267-4f59-922d-3df95fba03e0"
+    },
+    {
+      "reel": "r48",
+      "ver": "E",
+      "publishAt_IST": "2026-12-26 10:00",
+      "postId": "318d3417-0789-4bbb-9ebe-d228d988f905",
+      "publicationId": "42f755a0-ed67-4056-96c8-740d055ffb83"
+    },
+    {
+      "reel": "r48",
+      "ver": "F",
+      "publishAt_IST": "2026-12-26 11:00",
+      "postId": "d2561a1d-1b81-4247-942a-cb700f548332",
+      "publicationId": "1b213309-62cc-4449-979a-c7fa03418f86"
+    },
+    {
+      "reel": "r47",
+      "ver": "C",
+      "publishAt_IST": "2026-12-26 12:00",
+      "postId": "a8c38cab-32fb-4cf0-ac02-9c090c4ba169",
+      "publicationId": "790c02d0-a0a5-4c9e-9d5c-d2ffb09acb72"
+    },
+    {
+      "reel": "r47",
+      "ver": "F",
+      "publishAt_IST": "2026-12-26 13:00",
+      "postId": "7467a5bb-a52a-4a54-9054-8ac16b359951",
+      "publicationId": "9f9a008b-2894-43a9-a297-788c706fbb7d"
+    },
+    {
+      "reel": "r46",
+      "ver": "A",
+      "publishAt_IST": "2026-12-26 14:00",
+      "postId": "1dd23e0c-3702-4ace-8d92-3d246406980d",
+      "publicationId": "dc0657d2-d3d1-4042-89b1-0ced3702ed00"
+    },
+    {
+      "reel": "r46",
+      "ver": "D",
+      "publishAt_IST": "2026-12-26 15:00",
+      "postId": "b1c578a2-2e18-4a04-b51c-860a3e7831c0",
+      "publicationId": "33d9b0b8-27e1-4992-9748-8ac93c762285"
+    },
+    {
+      "reel": "r46",
+      "ver": "E",
+      "publishAt_IST": "2026-12-26 16:00",
+      "postId": "77495c4a-5ece-475e-907f-aed5cbce2305",
+      "publicationId": "600fac4c-a52e-42c5-8c89-4b62f053d04a"
+    },
+    {
+      "reel": "r46",
+      "ver": "F",
+      "publishAt_IST": "2026-12-26 17:00",
+      "postId": "82e3eba7-e49c-4b15-86d0-9e146f85df5a",
+      "publicationId": "6881628a-b67c-4a2f-a565-ba50d609ae16"
+    },
+    {
+      "reel": "r51",
+      "ver": "B",
+      "publishAt_IST": "2026-12-26 18:00",
+      "postId": "27921074-02c2-46f2-b84f-23103c218fc6",
+      "publicationId": "59843436-efdd-4759-9448-f0bcf3df5f35"
+    }
   ]
 }

@@ -607,3 +607,15 @@ User sent a reference upload (creator gives his WhatsApp number for guidance/gro
 - A live: https://www.instagram.com/reel/DhQRipshpZk/
 - B failed (retriesExhausted, pub 7d73d149…); C, D reconciliationRequired (don't republish); E, F still submitted.
 - Instagram is choking since ~5:30 PM (r48 D/E/F + r51 B–F). Proposed to user: cap ~12 posts/day, 1 per hour, move overflow to Fri 25 / Sat 26 Dec. Waiting for answer; B retry held until then.
+
+### STANDING RULE (user approved 22 Dec): Max ~12 Arshad posts/day, 1 per hour
+- Reason: from ~5:30 PM 22 Dec Instagram kept "preparing but never publishing" (r48 D/E/F, r51 B–F) when ~24 posts/day at 30-min gaps.
+
+### 22 Dec ~10:50 PM IST: schedule spread out (user: "ok spread it out")
+All Trial, MANUAL, AI label on, allowDeferral true, @arshad_76__ only. Full table with postIds/publicationIds in queue.json → schedule_2026_12_22_spread.
+- Wed 23 Dec: r56 A–F 7:00 AM–12:00 PM hourly · r53 A–F 1:00–6:00 PM hourly
+- Thu 24 Dec: r50 A–F 9:00 AM–2:00 PM · r52 A–F 3:00–8:00 PM
+- Fri 25 Dec: r54 A–F 9:00 AM–2:00 PM · r55 A–F 3:00–8:00 PM
+- Sat 26 Dec: r48 D/E/F 9–11 AM · r47 C/F 12–1 PM · r46 A/D/E/F 2–5 PM · r51 B 6 PM (free retry of failed post)
+- Checks (send_later triggers): Wed 12:15 PM r56 (trig_01NvPFGeiLdk3T7798baTrdy) · Wed 6:15 PM r53 (trig_01N56uvCZ1GLcog5TGp87jSs) · Thu 2:15 PM r50 (trig_01RJjCsvUdqzwdQ3qKxgiJxv) · Thu 8:15 PM r52 (trig_01KXk3RfEKDC3u5FzYz4nL5h) · Fri 2:15 PM r54 (trig_01NuNcjFED43XJL747svdP6c) · Fri 8:15 PM r55 (trig_01DoFgDM16ThpGGA17recRf9) · Sat 6:15 PM r48/r47/r46/r51B (trig_01CBNFqX9WQma2WUykfGAxBY)
+- Not rescheduled (unconfirmed, must not republish): r51 C, D (reconciliationRequired). r51 E/F still "submitted" from tonight.
