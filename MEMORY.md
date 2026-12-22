@@ -528,3 +528,11 @@ User sent a reference upload (creator gives his WhatsApp number for guidance/gro
 - 6 Trials A–F, ts-v2 look, Speko Gemini hi-IN (r47–r50 settings), MEDIUM pacing, own PIL cards (illustrative chart labelled EXAMPLE ONLY). ~41.7–42.6 s, −14.1/−14.2 LUFS; sync A/D captions lead ~0.10 s.
 - Hooks: A ❓ "Kya 21 December se market palat sakta hai?" · B 🔄 "Ek date se market predict hota hai? Pehle sach suno." · C 🤫 "Gann traders har saal ek date ka intezaar karte hain." · D ⚠️ "Jo bole January tak market ka pata hai, pehle ye suno." · E 🎯 "Time cycle seekh rahe ho? Ye galti mat karna." · F ⚖️ "Date pe trade karoge ya price pe? Farak samjho."
 - Folder reels/2026-12-22-arshad-gann-time-cycle/. Queue items 2026-12-22-gann-time-cycle-A..F ON HOLD. Not posted. Topical (21/22 Dec): best posted soon.
+
+## 22 Dec 2026 ~8:15 AM IST: "GO WITH YOUR PLAN" schedule (all Trials, MANUAL, AI label on, allowDeferral)
+- Reel 49 US data week A–F: 22 Dec 11:00, 11:30 AM, 12:00, 12:30, 1:00, 1:30 PM IST (scheduled in vidIQ).
+- Reel 48 EU deal A–F: 22 Dec 4:00–6:30 PM IST (scheduled earlier).
+- Reel 51 Gann time cycle A–F: 22 Dec 8:00, 8:30, 9:00, 9:30, 10:00, 10:30 PM IST.
+- Reel 50 RBA gold sale A–F: 23 Dec 9:00, 9:30, 10:00, 10:30, 11:00, 11:30 AM IST.
+- Reel 47 Trader Community C, F resend: 23 Dec 12:00 PM, 12:30 PM IST (new publicationIds 37b30c43…, 21e7bf4f…).
+- postIds in pipeline/arshad-trials/queue.json "posted". Hold list now empty for 49/50/51.
