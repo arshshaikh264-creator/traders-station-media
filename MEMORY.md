@@ -550,3 +550,4 @@ User sent a reference upload (creator gives his WhatsApp number for guidance/gro
 - Hooks: A ❓ "2027 mein kaunsa sector chalega? Pehle ye suno." · B 🔄 "Planets se sector predict hota hai? Pehle sach suno." · C 🤫 "Har saal ek nayi sector prediction aati hai. Iska sach jaano." · D ⚠️ "Prediction sunke paisa lagane wale, ek minute ruko." · E 🎯 "Agle saal ke liye sector chun rahe ho? Ye check karo." · F ⚖️ "Prediction pe chaloge ya data pe? Farak samjho."
 - Folder reels/2026-12-22-arshad-sector-2027/. Queue items 2026-12-22-sector-2027-A..F.
 - Reel 52 scheduled as Trials (MANUAL, AI label on): Wed 23 Dec 4:00, 4:30, 5:00, 5:30, 6:00, 6:30 PM IST. postIds in queue.json "posted".
+- 22 Dec 1:45 PM IST check: reel 49 A–F all LIVE as Trials (A DhPTjN_qw4D, B DhPXA6MIIU3, C DhPaajYhoLw, D DhPeFr2ByRG, E DhPhSk8B5Ax, F DhPk0OlvQmT).
