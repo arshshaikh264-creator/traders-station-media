@@ -547,3 +547,4 @@ User sent a reference upload (creator gives his WhatsApp number for guidance/gro
 - 6 Trials A–F, ts-v2 look, Speko Gemini hi-IN (same settings as r51, cost ≈$0.02), MEDIUM pacing. 41.6–42.8 s, −14.2/−14.5 LUFS; captions lead ~0.10 s (same as r51).
 - Hooks: A ❓ "2027 mein kaunsa sector chalega? Pehle ye suno." · B 🔄 "Planets se sector predict hota hai? Pehle sach suno." · C 🤫 "Har saal ek nayi sector prediction aati hai. Iska sach jaano." · D ⚠️ "Prediction sunke paisa lagane wale, ek minute ruko." · E 🎯 "Agle saal ke liye sector chun rahe ho? Ye check karo." · F ⚖️ "Prediction pe chaloge ya data pe? Farak samjho."
 - Folder reels/2026-12-22-arshad-sector-2027/. Queue items 2026-12-22-sector-2027-A..F.
+- Reel 52 scheduled as Trials (MANUAL, AI label on): Wed 23 Dec 4:00, 4:30, 5:00, 5:30, 6:00, 6:30 PM IST. postIds in queue.json "posted".
