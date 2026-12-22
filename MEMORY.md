@@ -572,3 +572,8 @@ User sent a reference upload (creator gives his WhatsApp number for guidance/gro
 - Ref images used: fake SMS (link blurred), official-site "No challan found", hooded scammer, hacker desk, confidence tree, 100-people example, FEAR timer, "police" video call, "relative" call, breath shot, re-verify card, flight mode / call bank / 1930 step panels. Creator's profile frames not used.
 - Hooks: A ❓ E-challan ka SMS aaya hai? · B 🔄 Socha OTP na do to safe ho? · C 🤫 Scammer dimaag se kaise khelte hain? · D ⚠️ Link pe click karne wale, ruko · E 🎯 Gaadi ho ya na ho · F ⚖️ Asli challan ya nakli?
 - Scheduled Trials (MANUAL, AI label on): Thu 24 Dec 1:00, 1:30, 2:00, 2:30, 3:00, 3:30 PM IST. postIds in queue.json. Check: Thu 24 Dec 3:45 PM IST (trig_01NuNcjFED43XJL747svdP6c).
+
+### 22 Dec 6:45 PM IST check: reel 48 (India–EU deal)
+- A/B/C live (DhP14OVNQV2, DhP5jFQMsOC, DhP80Z4twzW).
+- D (5:30 PM): reconciliationRequired; Instagram never confirmed. Do NOT republish; user to check the account.
+- E (6:00 PM), F (6:30 PM): still "submitted", waiting for Instagram to confirm. Re-check at 7:30 PM IST.

@@ -504,5 +504,8 @@
     "2026-12-22-echallan-scam-E": "scheduled Trial (MANUAL) 24 Dec 3:00 PM IST, allowDeferral on, vidIQ postId 667a6f2a-7ec5-46e5-8ea0-9655ca380747, uploadId d68486ac-1ca5-42b0-8e7f-0b904644a8ce",
     "2026-12-22-echallan-scam-F": "scheduled Trial (MANUAL) 24 Dec 3:30 PM IST, allowDeferral on, vidIQ postId 7e0b0f25-af4b-493a-a918-4f3e8839e831, uploadId 1d59a681-f8be-4b5e-b96e-89460ed838e8"
   },
-  "hold": {}
+  "hold": {},
+  "_notes": [
+    "2026-12-22 18:45 IST r48: A/B/C live; D reconciliationRequired (don't republish); E/F submitted, recheck 19:30 IST"
+  ]
 }
