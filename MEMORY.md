@@ -590,3 +590,10 @@ User sent a reference upload (creator gives his WhatsApp number for guidance/gro
 - Hooks: A ❓ Share market band, phir bhi shaam ko trading? · B 🔄 Socha 3:30 baje sab market band? · C 🤫 Shaam ko bhi trading hoti hai · D ⚠️ Raat ko commodity trade? ruko · E 🎯 Office ke baad market seekhna? · F ⚖️ Stock ya commodity? timing ka farak.
 - Durations 54.8–55.8 s. Speko ≈$0.022 (balance ≈$3.90).
 - Scheduled Trials (MANUAL, AI label on, allowDeferral): Thu 24 Dec 6:00, 6:30, 7:00, 7:30, 8:00, 8:30 PM IST. postIds in queue.json. Check: Thu 24 Dec 8:45 PM IST (trig_01DoFgDM16ThpGGA17recRf9).
+
+## Reel 56: Nifty recap 22 Dec 2026 (built 22 Dec ~10:25 PM IST)
+- Reference DhQHIbVA-nJ (Nifty daily recap). Own PIL cards only (date, simplified hourly chart, ~360 fall, +217 recovery, close, drags, crude, levels to watch); no creator face/office shots. Folder reels/2026-12-22-arshad-nifty-recap/ (video A–F 48.7–49.2 s, −14.1/−14.3 LUFS, captions lead ~0.10 s).
+- Verified: close 25,465.20 (−97.35, −0.38%), 2nd day fall, Sensex 82,831.56 (−446), Airtel + banks top drags (Business Standard, The Hawk; Dhan NSE index data: prev close 25,562.55); open/high ~25,608; low 25,247.85 (Dhan + reports); crude ~$90 concern (reports). Dropped (unverified): FII 21 Dec figure, Gift Nifty, "7/12 sectors red", ref's stock calls.
+- Hooks: A ❓ Kal Nifty mein kya hua? · B 🔄 Upar khula, phir bhi laal · C 🤫 Kal ke chart mein chhupi baat · D ⚠️ Trade se pehle ye 2 level · E 🎯 Nifty trader? Kal ka recap · F ⚖️ Kal ka high ya low?
+- Speko ≈ $0.022 (+ $0.0015 transcribe), balance ≈ $3.88.
+- Scheduled Trials (MANUAL, AI label on, deferral on): Wed 23 Dec 7:00, 7:20, 7:40, 8:00, 8:20, 8:40 AM IST. postIds in queue.json. Check: Wed 23 Dec 8:55 AM IST (trig_01NvPFGeiLdk3T7798baTrdy).

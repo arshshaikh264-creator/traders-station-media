@@ -592,7 +592,13 @@
       "trial": "MANUAL",
       "postId": "1ef3d59e-3311-4262-9b9e-db65e6bc89ca",
       "uploadId": "bd320cdd-71bf-4fef-b620-a5c4862fbb09"
-    }
+    },
+    "2026-12-22-nifty-recap-A": "scheduled Trial (MANUAL) 23 Dec 7:00 AM IST, allowDeferral on, vidIQ postId 9a40ea37-4bd3-4568-8798-0b31d5c52ca1, uploadId cf5fa6aa-58f6-4c44-9d44-fb6a744bd299",
+    "2026-12-22-nifty-recap-B": "scheduled Trial (MANUAL) 23 Dec 7:20 AM IST, allowDeferral on, vidIQ postId cf4794f3-6f64-41d7-b7cd-f745a1175708, uploadId df7b00b8-611c-44fe-b8b3-c3968f0adbd0",
+    "2026-12-22-nifty-recap-C": "scheduled Trial (MANUAL) 23 Dec 7:40 AM IST, allowDeferral on, vidIQ postId 353e562f-3363-4e65-8f05-656c137c19ef, uploadId 33ae5c53-dfe6-4491-9dc7-99f1185908f6",
+    "2026-12-22-nifty-recap-D": "scheduled Trial (MANUAL) 23 Dec 8:00 AM IST, allowDeferral on, vidIQ postId 832794dd-c239-4d3c-a9c9-d07020157bda, uploadId f4287bae-d2fb-475d-8737-496bd172b237",
+    "2026-12-22-nifty-recap-E": "scheduled Trial (MANUAL) 23 Dec 8:20 AM IST, allowDeferral on, vidIQ postId 4a175498-fdea-40e4-afce-ce352b2d0a64, uploadId 2b741108-e7e8-4b56-95c5-36b074343139",
+    "2026-12-22-nifty-recap-F": "scheduled Trial (MANUAL) 23 Dec 8:40 AM IST, allowDeferral on, vidIQ postId 79567c28-e993-40bb-a979-ede75e828be7, uploadId 8789c6c8-cee5-41f6-8a6c-08090d97ea73"
   },
   "hold": {},
   "_notes": [
