@@ -536,3 +536,7 @@ User sent a reference upload (creator gives his WhatsApp number for guidance/gro
 - Reel 50 RBA gold sale A–F: 23 Dec 9:00, 9:30, 10:00, 10:30, 11:00, 11:30 AM IST.
 - Reel 47 Trader Community C, F resend: 23 Dec 12:00 PM, 12:30 PM IST (new publicationIds 37b30c43…, 21e7bf4f…).
 - postIds in pipeline/arshad-trials/queue.json "posted". Hold list now empty for 49/50/51.
+
+## 22 Dec 2026 ~10:20 AM IST
+- User: reel 48 keep news screenshots/press photos "as it is". A trial swap to own graphics was reverted (scratchpad only, nothing re-rendered). Don't ask again.
+- User: r46 A, D, E not live. vidIQ shows A, D, E, F all failed (retriesExhausted). Resent all four free: Wed 23 Dec 1:00, 1:30, 2:00, 2:30 PM IST (Trial MANUAL).
