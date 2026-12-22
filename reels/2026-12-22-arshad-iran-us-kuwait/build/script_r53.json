@@ -1,0 +1,151 @@
+{
+ "slug": "iran-us-kuwait",
+ "ref": "DhPu3wjT2xV (news creator: Iran strike on US forces in Kuwait)",
+ "title": "Kuwait airbase attack: traders ke liye kya matlab?",
+ "LINES": [
+  [
+   "KUWAIT MEIN ATTACK",
+   "Kuwait ke *Ali Al Salem* airbase pe, *missile* aur *drone* attack hua."
+  ],
+  [
+   null,
+   "Iran ke *IRGC* ka *claim* hai ki unhone wahan *US Patriot* system ko target kiya."
+  ],
+  [
+   "KYA CONFIRMED HAI",
+   "Kuwait ki army ne kaha, unke *air defence* ne hamle ka saamna kiya,"
+  ],
+  [
+   null,
+   "par *nuksaan* ki poori jaankari abhi *confirm* nahi hui."
+  ],
+  [
+   "IRAQ STRIKE",
+   "Isse pehle *Iraq* mein ek drone strike mein *teen Iranian* maare gaye,"
+  ],
+  [
+   null,
+   "aur ek *US official* ke mutabik, ye strike *US* ne ki thi."
+  ],
+  [
+   "TRADERS KYUN DEKHEIN",
+   "Middle East mein *tension* badhe, to *crude oil*, *gold* aur *rupee* pe asar dikh sakta hai."
+  ],
+  [
+   null,
+   "Aur market mein *volatility* badh sakti hai."
+  ],
+  [
+   "RISK SAMBHALO",
+   "Situation abhi *developing* hai, *afwaah* pe trade mat karo."
+  ],
+  [
+   null,
+   "*Risk* sambhal ke trade karo, *stop loss* ke saath."
+  ],
+  [
+   "COMMENT IN",
+   "Aise updates chahiye? Comment *IN*,"
+  ],
+  [
+   null,
+   "ya mujhe *DM* karo."
+  ],
+  [
+   null,
+   "Aur *follow* karo Arshad ko."
+  ]
+ ],
+ "HOOKS": [
+  [
+   "❓ SAWAAL",
+   [
+    [
+     "KUWAIT MEIN",
+     0
+    ],
+    [
+     "US BASE PE ATTACK?",
+     1
+    ]
+   ],
+   "Kuwait mein US base pe attack? Kya hua, simple mein samjho."
+  ],
+  [
+   "🔄 MYTH",
+   [
+    [
+     "TENSION KHATAM?",
+     0
+    ],
+    [
+     "NAYI KHABAR",
+     1
+    ]
+   ],
+   "Socha tha tension khatam? Middle East se nayi khabar aayi hai."
+  ],
+  [
+   "🚨 ALERT",
+   [
+    [
+     "MIDDLE EAST SE",
+     0
+    ],
+    [
+     "BADI KHABAR",
+     1
+    ]
+   ],
+   "Middle East se badi khabar. Traders ke liye iska kya matlab hai?"
+  ],
+  [
+   "⚠️ WARNING",
+   [
+    [
+     "KHABAR PE TRADE?",
+     0
+    ],
+    [
+     "RUKO",
+     1
+    ]
+   ],
+   "War ki khabar pe trade karne wale, ek minute ruko."
+  ],
+  [
+   "🎯 AAPKE LIYE",
+   [
+    [
+     "CRUDE · GOLD · RUPEE",
+     0
+    ],
+    [
+     "YE SAMJHO",
+     1
+    ]
+   ],
+   "Crude, gold ya rupee trade karte ho? Ye khabar samjho."
+  ],
+  [
+   "⚖️ CLAIM VS FACT",
+   [
+    [
+     "CLAIM",
+     0
+    ],
+    [
+     "YA CONFIRMED?",
+     1
+    ]
+   ],
+   "Claim kya hai, confirmed kya hai? Farak samjho."
+  ]
+ ],
+ "CAPTION": {
+  "kw": "Kuwait airbase attack: traders ke liye kya matlab?",
+  "body": "",
+  "ask": "",
+  "tags": ""
+ }
+}

@@ -552,3 +552,10 @@ User sent a reference upload (creator gives his WhatsApp number for guidance/gro
 - Folder reels/2026-12-22-arshad-sector-2027/. Queue items 2026-12-22-sector-2027-A..F.
 - Reel 52 scheduled as Trials (MANUAL, AI label on): Wed 23 Dec 4:00, 4:30, 5:00, 5:30, 6:00, 6:30 PM IST. postIds in queue.json "posted".
 - 22 Dec 1:45 PM IST check: reel 49 A–F all LIVE as Trials (A DhPTjN_qw4D, B DhPXA6MIIU3, C DhPaajYhoLw, D DhPeFr2ByRG, E DhPhSk8B5Ax, F DhPk0OlvQmT).
+
+## Reel 53 (22 Dec 2026): "Kuwait airbase attack: traders ke liye kya matlab?"
+- Reference: https://www.instagram.com/reel/DhPu3wjT2xV/ (another creator's news reel on Iran striking US forces in Kuwait). Topic only.
+- Fact-check (22 Dec): Al Jazeera (article + live blog) and The National. Confirmed: IRGC CLAIMS missiles hit a US Patriot site at Ali Al Salem airbase; Kuwait army says air defences confronted missile/drone attacks; Kuwait condemned; damage not independently verified; a drone strike in Iraq killed 3 Iranians, a US official told Axios US forces did it. DROPPED: "chemical weapons scientist", "US alert across Middle East/UAE", "car with two Iranians". Trigger disputed (IRGC cites Jask airspace), so the script does not state the motive. build/SOURCES.md has links.
+- 6 Trials A–F, ts-v2 look, own PIL cards only (schematic region dots, claim-vs-confirmed, Iraq strike, crude/gold/rupee watch, volatility wave, developing, r52 stoploss EXAMPLE ONLY). Speko Gemini hi-IN, medium pacing, ≈$0.019. ~45.6 s. Captions lead ~0.10 s.
+- Hooks: A ❓ "Kuwait mein US base pe attack? Kya hua, simple mein samjho." · B 🔄 "Socha tha tension khatam? Middle East se nayi khabar aayi hai." · C 🚨 "Middle East se badi khabar. Traders ke liye iska kya matlab hai?" · D ⚠️ "War ki khabar pe trade karne wale, ek minute ruko." · E 🎯 "Crude, gold ya rupee trade karte ho? Ye khabar samjho." · F ⚖️ "Claim kya hai, confirmed kya hai? Farak samjho."
+- Reel 52 moved to Thu 24 Dec 9:00–11:30 AM IST (news reel 53 takes Wed 23 Dec 4:00–6:30 PM).
