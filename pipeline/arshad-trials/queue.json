@@ -603,6 +603,7 @@
   "hold": {},
   "_notes": [
     "2026-12-22 18:45 IST r48: A/B/C live; D reconciliationRequired (don't republish); E/F submitted, recheck 19:30 IST",
-    "2026-12-22 19:30 IST r48: D failed->rescheduled Thu 24 Dec 16:00 IST (pub 52cd9263-9fdf-4c4f-b20e-ed4f42db4d4d); E reconciliationRequired; F submitted"
+    "2026-12-22 19:30 IST r48: D failed->rescheduled Thu 24 Dec 16:00 IST (pub 52cd9263-9fdf-4c4f-b20e-ed4f42db4d4d); E reconciliationRequired; F submitted",
+    "2026-12-22 21:00 IST r48 E->Thu 24 Dec 16:30 (pub 977cb41a-8b88-4041-a9e1-8390a31595b9), F->17:00 (pub a59a5ffd-ccac-46f7-afa0-13f14165ef1d)"
   ]
 }

@@ -597,3 +597,8 @@ User sent a reference upload (creator gives his WhatsApp number for guidance/gro
 - Hooks: A ❓ Kal Nifty mein kya hua? · B 🔄 Upar khula, phir bhi laal · C 🤫 Kal ke chart mein chhupi baat · D ⚠️ Trade se pehle ye 2 level · E 🎯 Nifty trader? Kal ka recap · F ⚖️ Kal ka high ya low?
 - Speko ≈ $0.022 (+ $0.0015 transcribe), balance ≈ $3.88.
 - Scheduled Trials (MANUAL, AI label on, deferral on): Wed 23 Dec 7:00, 7:20, 7:40, 8:00, 8:20, 8:40 AM IST. postIds in queue.json. Check: Wed 23 Dec 8:55 AM IST (trig_01NvPFGeiLdk3T7798baTrdy).
+
+### 22 Dec ~9 PM IST: reel 48 E/F resend (user: "E is not live, resend it")
+- E failed (retriesExhausted) → rescheduled Thu 24 Dec 4:30 PM IST (pub 977cb41a…).
+- F failed (retriesExhausted) → rescheduled Thu 24 Dec 5:00 PM IST (pub a59a5ffd…).
+- D already at Thu 4:00 PM. Check trig_01NuNcjFED43XJL747svdP6c moved to Thu 5:15 PM IST (covers r54 + r48 D/E/F).
