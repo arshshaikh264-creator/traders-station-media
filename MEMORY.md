@@ -577,3 +577,8 @@ User sent a reference upload (creator gives his WhatsApp number for guidance/gro
 - A/B/C live (DhP14OVNQV2, DhP5jFQMsOC, DhP80Z4twzW).
 - D (5:30 PM): reconciliationRequired; Instagram never confirmed. Do NOT republish; user to check the account.
 - E (6:00 PM), F (6:30 PM): still "submitted", waiting for Instagram to confirm. Re-check at 7:30 PM IST.
+
+### 22 Dec 7:30 PM IST re-check: reel 48
+- D: changed to failed (retriesExhausted) → rescheduled free to Thu 24 Dec 4:00 PM IST (publicationId 52cd9263…). r54 check moved to 4:15 PM Thu and covers it.
+- E: reconciliationRequired → do NOT republish; user to check the account.
+- F: still "submitted" (Instagram confirming). Covered by the r51 check at 10:45 PM tonight.
