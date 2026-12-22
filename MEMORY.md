@@ -602,3 +602,8 @@ User sent a reference upload (creator gives his WhatsApp number for guidance/gro
 - E failed (retriesExhausted) → rescheduled Thu 24 Dec 4:30 PM IST (pub 977cb41a…).
 - F failed (retriesExhausted) → rescheduled Thu 24 Dec 5:00 PM IST (pub a59a5ffd…).
 - D already at Thu 4:00 PM. Check trig_01NuNcjFED43XJL747svdP6c moved to Thu 5:15 PM IST (covers r54 + r48 D/E/F).
+
+### 22 Dec 10:45 PM IST check: reel 51 (Gann)
+- A live: https://www.instagram.com/reel/DhQRipshpZk/
+- B failed (retriesExhausted, pub 7d73d149…); C, D reconciliationRequired (don't republish); E, F still submitted.
+- Instagram is choking since ~5:30 PM (r48 D/E/F + r51 B–F). Proposed to user: cap ~12 posts/day, 1 per hour, move overflow to Fri 25 / Sat 26 Dec. Waiting for answer; B retry held until then.
