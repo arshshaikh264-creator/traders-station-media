@@ -519,3 +519,4 @@ User sent a reference upload (creator gives his WhatsApp number for guidance/gro
   46.1–48.1 s, −14.5..−14.8 LUFS; sync: captions lead ~0.10 s (A, F checked). Own PIL cards.
 - Files: reels/2026-12-21-arshad-rba-gold-sale/. Queue: 2026-12-21-rba-gold-sale-A..F in hold. NOT posted.
 - Speko spend r49+r50: ~$0.037 (balance ~$4.08).
+- 22 Dec ~7:45 AM IST: Day 3 overnight attempts failed ("prepared but never published"); user "Publish Day 3 reel" → retried free via publicationIds; ALL 7 LIVE as Trials: M DhO8Mw6s-tu · A DhO8NHONfzd · B DhO8UK9KHsj · C DhO8N2Ph-CO · D DhO8OYhsa5t · E DhO8O9AqyQC · F DhO8PO4NIZg (instagram.com/reel/<code>/). r47 C/F also failed overnight (retriesExhausted); not yet resent.
