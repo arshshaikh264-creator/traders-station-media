@@ -496,7 +496,13 @@
     "2026-12-22-iran-us-kuwait-C": "scheduled Trial (MANUAL) 23 Dec 5:00 PM IST, allowDeferral on, vidIQ postId 8a173722-e874-49ea-970b-546bb158d63e | v2 22 Dec: re-rendered with reference-video images, media swapped (uploadId 0059d896...), rescheduled same time",
     "2026-12-22-iran-us-kuwait-D": "scheduled Trial (MANUAL) 23 Dec 5:30 PM IST, allowDeferral on, vidIQ postId 653bbc85-de24-4e36-b9ad-3a5875cb0113 | v2 22 Dec: re-rendered with reference-video images, media swapped (uploadId ce3f7156...), rescheduled same time",
     "2026-12-22-iran-us-kuwait-E": "scheduled Trial (MANUAL) 23 Dec 6:00 PM IST, allowDeferral on, vidIQ postId 62ea8b65-b2b5-4b8f-b2ce-5114b9e75c54 | v2 22 Dec: re-rendered with reference-video images, media swapped (uploadId 5742123f...), rescheduled same time",
-    "2026-12-22-iran-us-kuwait-F": "scheduled Trial (MANUAL) 23 Dec 6:30 PM IST, allowDeferral on, vidIQ postId 848c8192-3957-4b8f-b847-8921fc0992b9 | v2 22 Dec: re-rendered with reference-video images, media swapped (uploadId 2d7a4da5...), rescheduled same time"
+    "2026-12-22-iran-us-kuwait-F": "scheduled Trial (MANUAL) 23 Dec 6:30 PM IST, allowDeferral on, vidIQ postId 848c8192-3957-4b8f-b847-8921fc0992b9 | v2 22 Dec: re-rendered with reference-video images, media swapped (uploadId 2d7a4da5...), rescheduled same time",
+    "2026-12-22-echallan-scam-A": "scheduled Trial (MANUAL) 24 Dec 1:00 PM IST, allowDeferral on, vidIQ postId aa35fdc0-4d5c-4377-b78d-c75996e3105b, uploadId 7ba71d8c-2994-4065-b7c0-2c1fdbf57700",
+    "2026-12-22-echallan-scam-B": "scheduled Trial (MANUAL) 24 Dec 1:30 PM IST, allowDeferral on, vidIQ postId 5d5ff439-e5c3-4a27-a153-35a3d3a3b936, uploadId 6d0dba39-8ffd-4977-9961-0a40d37dc59b",
+    "2026-12-22-echallan-scam-C": "scheduled Trial (MANUAL) 24 Dec 2:00 PM IST, allowDeferral on, vidIQ postId 6daf5fb6-693c-4d3e-97f3-5f1b870a1c7d, uploadId d05e3667-89d0-4cf2-bcc8-46d9f5fc423b",
+    "2026-12-22-echallan-scam-D": "scheduled Trial (MANUAL) 24 Dec 2:30 PM IST, allowDeferral on, vidIQ postId d97dbf8b-b600-4534-9fd9-a8594fae414d, uploadId ba75fb64-8cd7-45be-b7fd-2659228769ca",
+    "2026-12-22-echallan-scam-E": "scheduled Trial (MANUAL) 24 Dec 3:00 PM IST, allowDeferral on, vidIQ postId 667a6f2a-7ec5-46e5-8ea0-9655ca380747, uploadId d68486ac-1ca5-42b0-8e7f-0b904644a8ce",
+    "2026-12-22-echallan-scam-F": "scheduled Trial (MANUAL) 24 Dec 3:30 PM IST, allowDeferral on, vidIQ postId 7e0b0f25-af4b-493a-a918-4f3e8839e831, uploadId 1d59a681-f8be-4b5e-b96e-89460ed838e8"
   },
   "hold": {}
 }

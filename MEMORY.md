@@ -566,3 +566,9 @@ User sent a reference upload (creator gives his WhatsApp number for guidance/gro
   - r52: red candlestick "Sectors in stock market For 2027" (hook A/F + body open) · stressed trader, face hidden (hook D "Prediction sunke paisa") · rupee cash (sector-money beat) · dollars + gold coins ("Saara paisa ek sector mein" beat). No podcast guest faces.
   - Renderer: tsa/tools/alist.py gained a "vid" element (frame-sequence player: ["vid",a,b,prefix,nFrames,fps,cx,cy,hh]).
   - Third-party images are .gitignored and never committed (build/img/{wion,ajhead,ajphoto,wana,xpost,carv*}.jpg, {chart2027,stress,dollar,rupee}.jpg).
+
+## Reel 54: fake e-challan SMS scam (22 Dec 2026, ~5:55 PM IST)
+- Reference DhP-PcON4O3 (scam explainer). Retold in our words, no personal story. Folder reels/2026-12-22-arshad-echallan-scam/ (video A–F 55.1–56.2 s, captions, covers, build/SOURCES.md). Ref crops gitignored (build/img/).
+- Ref images used: fake SMS (link blurred), official-site "No challan found", hooded scammer, hacker desk, confidence tree, 100-people example, FEAR timer, "police" video call, "relative" call, breath shot, re-verify card, flight mode / call bank / 1930 step panels. Creator's profile frames not used.
+- Hooks: A ❓ E-challan ka SMS aaya hai? · B 🔄 Socha OTP na do to safe ho? · C 🤫 Scammer dimaag se kaise khelte hain? · D ⚠️ Link pe click karne wale, ruko · E 🎯 Gaadi ho ya na ho · F ⚖️ Asli challan ya nakli?
+- Scheduled Trials (MANUAL, AI label on): Thu 24 Dec 1:00, 1:30, 2:00, 2:30, 3:00, 3:30 PM IST. postIds in queue.json. Check: Thu 24 Dec 3:45 PM IST (trig_01NuNcjFED43XJL747svdP6c).
