@@ -386,6 +386,7 @@ Use on covers, hook cards and caption pills: dark colour = background, lighter o
 - 2026-12-21: reel 60 chhote-traders-group-comment-in 0f1bb4c (community invite, comment IN, no number; M+A-F, 60fps, about −14 LUFS) pushed + sent with captions, not posted.
 - 2026-12-21: reel 61 superstar-investors-portfolio dde8e1e (ref DhNciq_xSNs finance.bros; SEBI 1% rule + Trendlyne 3 steps; M+A-F, 60fps, about −14 LUFS) pushed + sent with captions, not posted.
 - 2026-12-22: reel 62 budget-2027-5-demands d617204 (ref DhPUl03xbAZ finance.bros; demands labelled as demands; M+A-F, 60fps, about −14 LUFS) pushed + sent with captions, not posted.
+- 2026-12-22: reel 63 parents-phone-5-sarkari-apps 89c6ac0 (ref DhN5eNIgjmX finance.bros; Sanchar Saathi, eSanjeevani, myAadhaar lock, RBI CMS, Elderline 14567; M+A-F, 60fps, about −14 LUFS) pushed + sent with captions, not posted.
 - Rule: after each reel is pushed + sent, add one line here (reel, slug, commit). Chat compaction can't be triggered by Claude; user can type /compact, or the harness compacts automatically when context fills.
 
 - RULE (20 Dec, user): "Use bike explainer only for trading day series / For rest others please use the Style that we used in Traders station".
