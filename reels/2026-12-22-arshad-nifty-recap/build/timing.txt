@@ -1,0 +1,28 @@
+r56 · 22 December: Nifty ka din kaisa raha?
+BODY CLOCK (seconds from body start; the hook plays before 0). Body length BD = 45.97 s (last 2.6 s = outro hold).
+
+
+== STATION: 22 DEC KA HAAL (starts 0)
+   0.00  *Baais December*, Tuesday ko *Nifty* ka din kaisa raha? Simple mein samjho.
+
+== STATION: OPEN SE LOW (starts 4.583)
+   4.58  Nifty *pachchees hazaar chhe sau* ke upar khula,
+   7.08  lekin wahan se phisal ke lagbhag *pachchees hazaar do sau pachaas* tak gira.
+  11.01  Yaani upar se lagbhag *teen sau saath points* ki girawat.
+
+== STATION: RECOVERY (starts 14.55)
+  14.55  Phir neeche se *do sau points* se zyada recover hua,
+  16.91  aur *pachchees hazaar chaar sau painsath* pe band hua, *sattaanve points* neeche.
+
+== STATION: WAJAH (starts 21.474)
+  21.47  Ye lagaatar *doosra din* tha girawat ka. *Airtel* aur *banking* shares sabse zyada dabaav mein rahe,
+  26.48  aur *crude oil* ki tezi bhi chinta bani rahi.
+
+== STATION: LEVELS TO WATCH (starts 28.999)
+  29.00  Ab dhyaan mein rakhne wale *do level*:
+  30.86  neeche *pachchees hazaar do sau pachaas*, jo kal ka *low* tha,
+  34.22  aur upar *pachchees hazaar chhe sau*, jo kal ka *high* tha.
+  37.70  Ye *prediction nahi*, sirf dekhne wale levels hain.
+
+== STATION: FOLLOW KARO (starts 40.807)
+  40.81  Roz ka *market recap* chahiye? *Follow* karo Arshad ko.

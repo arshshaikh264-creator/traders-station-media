@@ -1,0 +1,151 @@
+{
+ "slug": "nifty-recap",
+ "ref": "DhQHIbVA-nJ (Nifty daily recap, 22 Dec 2026)",
+ "title": "22 December: Nifty ka din kaisa raha?",
+ "LINES": [
+  [
+   "22 DEC KA HAAL",
+   "*Baais December*, Tuesday ko *Nifty* ka din kaisa raha? Simple mein samjho."
+  ],
+  [
+   "OPEN SE LOW",
+   "Nifty *pachchees hazaar chhe sau* ke upar khula,"
+  ],
+  [
+   null,
+   "lekin wahan se phisal ke lagbhag *pachchees hazaar do sau pachaas* tak gira."
+  ],
+  [
+   null,
+   "Yaani upar se lagbhag *teen sau saath points* ki girawat."
+  ],
+  [
+   "RECOVERY",
+   "Phir neeche se *do sau points* se zyada recover hua,"
+  ],
+  [
+   null,
+   "aur *pachchees hazaar chaar sau painsath* pe band hua, *sattaanve points* neeche."
+  ],
+  [
+   "WAJAH",
+   "Ye lagaatar *doosra din* tha girawat ka. *Airtel* aur *banking* shares sabse zyada dabaav mein rahe,"
+  ],
+  [
+   null,
+   "aur *crude oil* ki tezi bhi chinta bani rahi."
+  ],
+  [
+   "LEVELS TO WATCH",
+   "Ab dhyaan mein rakhne wale *do level*:"
+  ],
+  [
+   null,
+   "neeche *pachchees hazaar do sau pachaas*, jo kal ka *low* tha,"
+  ],
+  [
+   null,
+   "aur upar *pachchees hazaar chhe sau*, jo kal ka *high* tha."
+  ],
+  [
+   null,
+   "Ye *prediction nahi*, sirf dekhne wale levels hain."
+  ],
+  [
+   "FOLLOW KARO",
+   "Roz ka *market recap* chahiye? *Follow* karo Arshad ko."
+  ]
+ ],
+ "HOOKS": [
+  [
+   "❓ SAWAAL",
+   [
+    [
+     "KAL NIFTY MEIN",
+     0
+    ],
+    [
+     "KYA HUA?",
+     1
+    ]
+   ],
+   "Kal Nifty mein kya hua? Simple mein samjho."
+  ],
+  [
+   "🔄 ULTA",
+   [
+    [
+     "UPAR KHULA,",
+     0
+    ],
+    [
+     "PHIR BHI LAAL",
+     1
+    ]
+   ],
+   "Upar khula, phir bhi laal mein band. Kyun?"
+  ],
+  [
+   "🤫 CHHUPI BAAT",
+   [
+    [
+     "KAL KE CHART MEIN",
+     0
+    ],
+    [
+     "EK CHHUPI BAAT",
+     1
+    ]
+   ],
+   "Kal ke chart mein ek baat chhupi hai. Dhyaan se dekho."
+  ],
+  [
+   "⚠️ WARNING",
+   [
+    [
+     "TRADE SE PEHLE",
+     0
+    ],
+    [
+     "YE 2 LEVEL",
+     1
+    ]
+   ],
+   "Trade karne se pehle, ye do level zaroor dekho."
+  ],
+  [
+   "🎯 AAPKE LIYE",
+   [
+    [
+     "NIFTY TRADER?",
+     0
+    ],
+    [
+     "KAL KA RECAP",
+     1
+    ]
+   ],
+   "Nifty trade karte ho? Kal ka poora recap yahan hai."
+  ],
+  [
+   "⚖️ HIGH VS LOW",
+   [
+    [
+     "KAL KA HIGH",
+     0
+    ],
+    [
+     "YA KAL KA LOW?",
+     1
+    ]
+   ],
+   "Kal ka high ya kal ka low? Dono level samjho."
+  ]
+ ],
+ "CAPTION": {
+  "kw": "22 December: Nifty ka din kaisa raha?",
+  "body": "",
+  "ask": "",
+  "tags": ""
+ }
+}
