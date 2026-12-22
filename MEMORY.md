@@ -582,3 +582,11 @@ User sent a reference upload (creator gives his WhatsApp number for guidance/gro
 - D: changed to failed (retriesExhausted) → rescheduled free to Thu 24 Dec 4:00 PM IST (publicationId 52cd9263…). r54 check moved to 4:15 PM Thu and covers it.
 - E: reconciliationRequired → do NOT republish; user to check the account.
 - F: still "submitted" (Instagram confirming). Covered by the r51 check at 10:45 PM tonight.
+
+## Reel 55: commodity market evening timing (22 Dec 2026, ~10:20 PM IST)
+- Reference DhQLldkziOM was a broker's paid ad (SAHI). Rebuilt as pure education: no broker name/logo/app screens/offer/account CTA, no creator face. All visuals are own PIL cards (build/mkimg55.py: market timings, MCX tiles, non-agri hours winter/summer, agri close, global link/US open in IST, futures+lot size+leverage risk, learn path) + US flag.
+- Facts (build/SOURCES.md): NSE/BSE normal 9:15 AM–3:30 PM; MCX non-agri 9:00 AM–11:55 PM (US winter, from 2 Nov 2026) / 11:30 PM (US DST); agri mostly 5 PM, cotton etc 9 PM; US open = 8:00 PM IST winter / 7:00 PM summer.
+- Spoken times written in Hindi words for TTS; captions show digits (build/numcap.py).
+- Hooks: A ❓ Share market band, phir bhi shaam ko trading? · B 🔄 Socha 3:30 baje sab market band? · C 🤫 Shaam ko bhi trading hoti hai · D ⚠️ Raat ko commodity trade? ruko · E 🎯 Office ke baad market seekhna? · F ⚖️ Stock ya commodity? timing ka farak.
+- Durations 54.8–55.8 s. Speko ≈$0.022 (balance ≈$3.90).
+- Scheduled Trials (MANUAL, AI label on, allowDeferral): Thu 24 Dec 6:00, 6:30, 7:00, 7:30, 8:00, 8:30 PM IST. postIds in queue.json. Check: Thu 24 Dec 8:45 PM IST (trig_01DoFgDM16ThpGGA17recRf9).

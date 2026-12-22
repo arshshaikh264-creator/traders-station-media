@@ -502,7 +502,55 @@
     "2026-12-22-echallan-scam-C": "scheduled Trial (MANUAL) 24 Dec 2:00 PM IST, allowDeferral on, vidIQ postId 6daf5fb6-693c-4d3e-97f3-5f1b870a1c7d, uploadId d05e3667-89d0-4cf2-bcc8-46d9f5fc423b",
     "2026-12-22-echallan-scam-D": "scheduled Trial (MANUAL) 24 Dec 2:30 PM IST, allowDeferral on, vidIQ postId d97dbf8b-b600-4534-9fd9-a8594fae414d, uploadId ba75fb64-8cd7-45be-b7fd-2659228769ca",
     "2026-12-22-echallan-scam-E": "scheduled Trial (MANUAL) 24 Dec 3:00 PM IST, allowDeferral on, vidIQ postId 667a6f2a-7ec5-46e5-8ea0-9655ca380747, uploadId d68486ac-1ca5-42b0-8e7f-0b904644a8ce",
-    "2026-12-22-echallan-scam-F": "scheduled Trial (MANUAL) 24 Dec 3:30 PM IST, allowDeferral on, vidIQ postId 7e0b0f25-af4b-493a-a918-4f3e8839e831, uploadId 1d59a681-f8be-4b5e-b96e-89460ed838e8"
+    "2026-12-22-echallan-scam-F": "scheduled Trial (MANUAL) 24 Dec 3:30 PM IST, allowDeferral on, vidIQ postId 7e0b0f25-af4b-493a-a918-4f3e8839e831, uploadId 1d59a681-f8be-4b5e-b96e-89460ed838e8",
+    "2026-12-22-commodity-evening-A": {
+      "id": "2026-12-22-commodity-evening-A",
+      "video": "reels/2026-12-22-arshad-commodity-evening/video/arshad_commodity_evening_A.mp4",
+      "scheduled": "Thu 24 Dec 2026 6:00 PM IST",
+      "trial": "MANUAL",
+      "postId": "0af878a0-4813-4532-8766-14d8a918bf78",
+      "uploadId": "a53f4431-767f-4dfe-ac82-abca57544332"
+    },
+    "2026-12-22-commodity-evening-B": {
+      "id": "2026-12-22-commodity-evening-B",
+      "video": "reels/2026-12-22-arshad-commodity-evening/video/arshad_commodity_evening_B.mp4",
+      "scheduled": "Thu 24 Dec 2026 6:30 PM IST",
+      "trial": "MANUAL",
+      "postId": "907861c1-fefc-49aa-8af4-5a6c30025121",
+      "uploadId": "a51b2ee9-fa1f-43c3-8682-e2b9d7e04413"
+    },
+    "2026-12-22-commodity-evening-C": {
+      "id": "2026-12-22-commodity-evening-C",
+      "video": "reels/2026-12-22-arshad-commodity-evening/video/arshad_commodity_evening_C.mp4",
+      "scheduled": "Thu 24 Dec 2026 7:00 PM IST",
+      "trial": "MANUAL",
+      "postId": "ed6979a2-aa85-42fc-a812-c437e49d4e16",
+      "uploadId": "1c1d8716-94f1-463f-af4e-d3a0d742874a"
+    },
+    "2026-12-22-commodity-evening-D": {
+      "id": "2026-12-22-commodity-evening-D",
+      "video": "reels/2026-12-22-arshad-commodity-evening/video/arshad_commodity_evening_D.mp4",
+      "scheduled": "Thu 24 Dec 2026 7:30 PM IST",
+      "trial": "MANUAL",
+      "postId": "50203fb1-38b3-4485-8b62-a35ff2ca63d1",
+      "uploadId": "d47db3be-35f5-49d2-a1c0-b2997e733167"
+    },
+    "2026-12-22-commodity-evening-E": {
+      "id": "2026-12-22-commodity-evening-E",
+      "video": "reels/2026-12-22-arshad-commodity-evening/video/arshad_commodity_evening_E.mp4",
+      "scheduled": "Thu 24 Dec 2026 8:00 PM IST",
+      "trial": "MANUAL",
+      "postId": "9527ae1c-6a13-4ed9-a1f6-47eb5221e31f",
+      "uploadId": "5f0bb465-fcb1-4b0c-b49a-e36d794e9ab9"
+    },
+    "2026-12-22-commodity-evening-F": {
+      "id": "2026-12-22-commodity-evening-F",
+      "video": "reels/2026-12-22-arshad-commodity-evening/video/arshad_commodity_evening_F.mp4",
+      "scheduled": "Thu 24 Dec 2026 8:30 PM IST",
+      "trial": "MANUAL",
+      "postId": "1ef3d59e-3311-4262-9b9e-db65e6bc89ca",
+      "uploadId": "bd320cdd-71bf-4fef-b620-a5c4862fbb09"
+    }
   },
   "hold": {},
   "_notes": [
