@@ -1,0 +1,28 @@
+r52 · 2027 mein kaunsa sector chalega? Planets ya data?
+BODY CLOCK (seconds from body start; the hook plays before 0). Body length BD = 38.23 s (last 2.6 s = outro hold).
+
+
+== STATION: 2027 KA SECTOR? (starts 0)
+   0.00  Har saal koi bolta hai, *agle saal* kaunsa *sector* chalega,
+   3.32  aur kabhi ye *planets* dekh ke bataya jaata hai.
+
+== STATION: PREDICTION ≠ PROOF (starts 5.804)
+   5.80  Par yaad rakho, aisi *prediction* koi *proof* nahi hoti.
+   9.11  *Sectors* ghoomte rehte hain, kabhi *upar*, kabhi *neeche*.
+
+== STATION: KYA CHECK KARO (starts 12.588)
+  12.59  Kisi bhi sector mein paisa lagane se pehle, *company ke results* dekho,
+  16.19  *valuation* dekho, aur apna *time frame* tay karo.
+
+== STATION: RISK SAMBHALO (starts 19.633)
+  19.63  Saara paisa *ek sector* mein mat daalo,
+  22.18  aur *stop loss* ke bina trade mat karo.
+
+== STATION: RED FLAG (starts 24.817)
+  24.82  Jo bole ki use *do hazaar sattaees* ka market pata hai,
+  27.88  usse *proof* zaroor maango.
+
+== STATION: COMMENT IN (starts 29.98)
+  29.98  Aise learning updates chahiye? Comment *IN*,
+  32.88  ya mujhe *DM* karo.
+  34.24  Aur *follow* karo Arshad ko.

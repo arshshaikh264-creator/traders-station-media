@@ -540,3 +540,10 @@ User sent a reference upload (creator gives his WhatsApp number for guidance/gro
 ## 22 Dec 2026 ~10:20 AM IST
 - User: reel 48 keep news screenshots/press photos "as it is". A trial swap to own graphics was reverted (scratchpad only, nothing re-rendered). Don't ask again.
 - User: r46 A, D, E not live. vidIQ shows A, D, E, F all failed (retriesExhausted). Resent all four free: Wed 23 Dec 1:00, 1:30, 2:00, 2:30 PM IST (Trial MANUAL).
+
+## Reel 52 (22 Dec 2026): "2027 mein kaunsa sector chalega? Planets ya data?"
+- Reference: https://www.instagram.com/reel/DhO_AHZPBY4/ (another creator's podcast clip: astrologer predicting 2027 sectors from planets). Topic only; nothing from it on screen or committed.
+- Our take: no prediction, no sector call. Planet/any prediction ≠ proof; sectors rotate; check company results, valuation, your time frame; don't put all money in one sector; trade with stop loss; ask proof from anyone claiming to know 2027. Own PIL cards (stop-loss chart labelled EXAMPLE ONLY; sector wheel names are generic examples).
+- 6 Trials A–F, ts-v2 look, Speko Gemini hi-IN (same settings as r51, cost ≈$0.02), MEDIUM pacing. 41.6–42.8 s, −14.2/−14.5 LUFS; captions lead ~0.10 s (same as r51).
+- Hooks: A ❓ "2027 mein kaunsa sector chalega? Pehle ye suno." · B 🔄 "Planets se sector predict hota hai? Pehle sach suno." · C 🤫 "Har saal ek nayi sector prediction aati hai. Iska sach jaano." · D ⚠️ "Prediction sunke paisa lagane wale, ek minute ruko." · E 🎯 "Agle saal ke liye sector chun rahe ho? Ye check karo." · F ⚖️ "Prediction pe chaloge ya data pe? Farak samjho."
+- Folder reels/2026-12-22-arshad-sector-2027/. Queue items 2026-12-22-sector-2027-A..F.

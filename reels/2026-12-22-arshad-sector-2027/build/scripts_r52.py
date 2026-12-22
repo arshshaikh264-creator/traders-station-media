@@ -1,0 +1,22 @@
+R['r52'] = dict(slug='sector-2027', ref='DhO_AHZPBY4 (astrologer podcast: 2027 sectors from planets)', title='2027 mein kaunsa sector chalega? Planets ya data?', LINES=[
+ ("2027 KA SECTOR?", "Har saal koi bolta hai, *agle saal* kaunsa *sector* chalega,"),
+ (None, "aur kabhi ye *planets* dekh ke bataya jaata hai."),
+ ("PREDICTION ≠ PROOF", "Par yaad rakho, aisi *prediction* koi *proof* nahi hoti."),
+ (None, "*Sectors* ghoomte rehte hain, kabhi *upar*, kabhi *neeche*."),
+ ("KYA CHECK KARO", "Kisi bhi sector mein paisa lagane se pehle, *company ke results* dekho,"),
+ (None, "*valuation* dekho, aur apna *time frame* tay karo."),
+ ("RISK SAMBHALO", "Saara paisa *ek sector* mein mat daalo,"),
+ (None, "aur *stop loss* ke bina trade mat karo."),
+ ("RED FLAG", "Jo bole ki use *do hazaar sattaees* ka market pata hai,"),
+ (None, "usse *proof* zaroor maango."),
+ ("COMMENT IN", "Aise learning updates chahiye? Comment *IN*,"),
+ (None, "ya mujhe *DM* karo."),
+ (None, "Aur *follow* karo Arshad ko."),
+], HOOKS=[
+ ("❓ SAWAAL", [["2027 MEIN", 0], ["KAUNSA SECTOR?", 1]], "Do hazaar sattaees mein kaunsa sector chalega? Pehle ye suno."),
+ ("🔄 MYTH", [["PLANETS SE", 0], ["SECTOR PREDICT?", 1]], "Planets se sector predict hota hai? Pehle sach suno."),
+ ("🤫 CURIOSITY", [["HAR SAAL NAYI", 0], ["SECTOR PREDICTION", 1]], "Har saal ek nayi sector prediction aati hai. Iska sach jaano."),
+ ("⚠️ WARNING", [["PREDICTION SUNKE", 0], ["PAISA? RUKO", 1]], "Prediction sunke paisa lagane wale, ek minute ruko."),
+ ("🎯 AAPKE LIYE", [["SECTOR CHUN RAHE?", 0], ["YE CHECK KARO", 1]], "Agle saal ke liye sector chun rahe ho? Ye check karo."),
+ ("⚖️ PREDICTION VS DATA", [["PREDICTION", 0], ["YA DATA?", 1]], "Prediction pe chaloge ya data pe? Farak samjho."),
+], CAPTION=dict(kw='2027 mein kaunsa sector chalega? Planets ya data?', body="", ask="", tags=""))
