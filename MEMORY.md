@@ -520,3 +520,11 @@ User sent a reference upload (creator gives his WhatsApp number for guidance/gro
 - Files: reels/2026-12-21-arshad-rba-gold-sale/. Queue: 2026-12-21-rba-gold-sale-A..F in hold. NOT posted.
 - Speko spend r49+r50: ~$0.037 (balance ~$4.08).
 - 22 Dec ~7:45 AM IST: Day 3 overnight attempts failed ("prepared but never published"); user "Publish Day 3 reel" → retried free via publicationIds; ALL 7 LIVE as Trials: M DhO8Mw6s-tu · A DhO8NHONfzd · B DhO8UK9KHsj · C DhO8N2Ph-CO · D DhO8OYhsa5t · E DhO8O9AqyQC · F DhO8PO4NIZg (instagram.com/reel/<code>/). r47 C/F also failed overnight (retriesExhausted); not yet resent.
+
+## Reel 51 (22 Dec 2026): "21 December: magic date ya hype?" (Gann time cycle)
+- Reference: https://www.instagram.com/reel/DhODUjHTNOA/ (another creator's talking-head "21 Dec time cycle / Nifty roadmap" self-promo). Used as topic only.
+- Our take: educational, no prediction. Gann traders watch solstice/equinox dates; 2026 winter solstice = 21 Dec 20:50 UTC (22 Dec 2:20 AM IST); no date guarantees direction; use a date only as an alert, decide with price action + stop loss; ask proof from anyone claiming to know the market "till January". Sources in build/SOURCES.md.
+- Dropped from reference: "+172 pts" short claim, IPO stock % claims, Nifty levels, "roadmap till January" promise, creator face/branding/screens.
+- 6 Trials A–F, ts-v2 look, Speko Gemini hi-IN (r47–r50 settings), MEDIUM pacing, own PIL cards (illustrative chart labelled EXAMPLE ONLY). ~41.7–42.6 s, −14.1/−14.2 LUFS; sync A/D captions lead ~0.10 s.
+- Hooks: A ❓ "Kya 21 December se market palat sakta hai?" · B 🔄 "Ek date se market predict hota hai? Pehle sach suno." · C 🤫 "Gann traders har saal ek date ka intezaar karte hain." · D ⚠️ "Jo bole January tak market ka pata hai, pehle ye suno." · E 🎯 "Time cycle seekh rahe ho? Ye galti mat karna." · F ⚖️ "Date pe trade karoge ya price pe? Farak samjho."
+- Folder reels/2026-12-22-arshad-gann-time-cycle/. Queue items 2026-12-22-gann-time-cycle-A..F ON HOLD. Not posted. Topical (21/22 Dec): best posted soon.
