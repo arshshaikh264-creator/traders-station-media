@@ -1,0 +1,28 @@
+r55 · Commodity market shaam ko bhi khula kyun?
+BODY CLOCK (seconds from body start; the hook plays before 0). Body length BD = 51.06 s (last 2.6 s = outro hold).
+
+
+== STATION: 3:30 PE BAND (starts 0)
+   0.00  Share market ka normal session *saadhe teen* baje band ho jaata hai.
+   3.32  Par *commodity market* raat tak khula rehta hai.
+
+== STATION: MCX PE KYA (starts 5.944)
+   5.94  India mein ye trading hoti hai *MCX* pe: *gold*, *silver*, *crude oil*, *natural gas*,
+  11.51  aur *copper*, *zinc* jaise metals.
+
+== STATION: TIMING (starts 13.469)
+  13.47  Metal aur energy ki trading *subah nau* baje se *raat* tak chalti hai.
+  17.25  Abhi winter mein raat *gyaarah pachpan* tak, aur US summer time mein *gyaarah tees* tak.
+  22.18  *Agri* commodities isse pehle band ho jaati hain.
+
+== STATION: SHAAM KYUN (starts 24.717)
+  24.72  Shaam tak kyun? Kyunki *gold* aur *crude* ke daam *international market* se jude hote hain,
+  29.78  aur shaam ko *America* ka market khulta hai, tab *movement* bhi aata hai.
+
+== STATION: SAMBHAL KE (starts 33.322)
+  33.32  Par dhyan rakho: yahan mostly *futures* chalte hain, bade *lot size* aur *leverage* ke saath.
+  38.33  Chhota sa move bhi *bada nuksaan* kara sakta hai.
+  41.09  Isliye pehle *seekho*, *paper trade* karo, phir socho.
+
+== STATION: FOLLOW (starts 44.67)
+  44.67  Aise simple market basics ke liye, *save* karo aur *follow* karo Arshad ko.

@@ -1,0 +1,7 @@
+# Reel 55 sources (checked 22 Dec 2026)
+Reference: Instagram reel DhQLldkziOM (a broker's paid ad). Rebuilt as education only: no broker name, logo, app screen, offer or account-open CTA; no creator face. All visuals are our own PIL graphics.
+
+- **NSE/BSE equity hours:** pre-open 9:00–9:15 AM, normal market 9:15 AM–3:30 PM (BSE trading-session page: https://bseindia.com/markets/equity/session_timings.aspx). The reel says "normal session 3:30 baje band" for the cash market only.
+- **MCX hours:** non-agri (metals, energy) 9:00 AM–11:55 PM during US standard time, effective 2 Nov 2026; 9:00 AM–11:30 PM during US daylight saving time (Mar–Nov). Agri: most 9:00 AM–5:00 PM; cotton, cotton oil and kapas 9:00 AM–9:00 PM. Source: MCX circular as relayed in the broker bulletin "Revision in commodity market trading hours from November 02, 2026" (https://zerodha.com/marketintel/bulletin/459705/revision-in-commodity-market-trading-hours-from-november-02-2026) and the March 2026 DST revision (https://www.icicidirect.com/ilearn/commodity/articles/mcx-revision-in-trading-hours-from-march-09-2026).
+- **US market open in IST:** NYSE/Nasdaq open 9:30 AM New York time = 8:00 PM IST in US winter (UTC−5) and 7:00 PM IST in US summer (UTC−4). Arithmetic from the exchange hours.
+- **Risk line:** MCX contracts are futures/options with fixed lot sizes and margin (leverage). No figures, returns or trade calls are given.

@@ -1,0 +1,22 @@
+R['r55'] = dict(slug='commodity-evening', ref='DhQLldkziOM (broker ad about evening commodity trading; rebuilt as education, no broker)', title='Commodity market shaam ko bhi khula kyun?', LINES=[
+ ("3:30 PE BAND", "Share market ka normal session *saadhe teen* baje band ho jaata hai."),
+ (None, "Par *commodity market* raat tak khula rehta hai."),
+ ("MCX PE KYA", "India mein ye trading hoti hai *MCX* pe: *gold*, *silver*, *crude oil*, *natural gas*,"),
+ (None, "aur *copper*, *zinc* jaise metals."),
+ ("TIMING", "Metal aur energy ki trading *subah nau* baje se *raat* tak chalti hai."),
+ (None, "Abhi winter mein raat *gyaarah pachpan* tak, aur US summer time mein *gyaarah tees* tak."),
+ (None, "*Agri* commodities isse pehle band ho jaati hain."),
+ ("SHAAM KYUN", "Shaam tak kyun? Kyunki *gold* aur *crude* ke daam *international market* se jude hote hain,"),
+ (None, "aur shaam ko *America* ka market khulta hai, tab *movement* bhi aata hai."),
+ ("SAMBHAL KE", "Par dhyan rakho: yahan mostly *futures* chalte hain, bade *lot size* aur *leverage* ke saath."),
+ (None, "Chhota sa move bhi *bada nuksaan* kara sakta hai."),
+ (None, "Isliye pehle *seekho*, *paper trade* karo, phir socho."),
+ ("FOLLOW", "Aise simple market basics ke liye, *save* karo aur *follow* karo Arshad ko."),
+], HOOKS=[
+ ("❓ SAWAAL", [["SHARE MARKET BAND", 0], ["PHIR BHI TRADING?", 1]], "Share market band, phir bhi shaam ko trading? Kaise, ye suno."),
+ ("🔄 MYTH", [["3:30 PE SAB BAND?", 0], ["POORA SACH NAHI", 1]], "Socha saadhe teen baje sab market band? Poora sach nahi."),
+ ("🤫 SACH", [["SHAAM KO BHI", 0], ["TRADING HOTI HAI", 1]], "Shaam ko bhi trading hoti hai. Ye baat kam log jaante hain."),
+ ("⚠️ WARNING", [["RAAT KO TRADE?", 0], ["RUKO", 1]], "Raat ko commodity trade karne ka soch rahe ho? Ek minute ruko."),
+ ("🎯 AAPKE LIYE", [["OFFICE KE BAAD", 0], ["MARKET SEEKHO", 1]], "Office ke baad market seekhna chahte ho? Ye aapke liye hai."),
+ ("⚖️ STOCK VS COMMODITY", [["STOCK YA", 0], ["COMMODITY?", 1]], "Stock market ya commodity market? Timing ka farak samjho."),
+], CAPTION=dict(kw='Commodity market timing', body="", ask="", tags=""))
