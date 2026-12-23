@@ -1,0 +1,32 @@
+r58 · Gold ki chaal: 3 events jo dhyaan mein rakho
+BODY CLOCK (seconds from body start; the hook plays before 0). Body length BD = 53.16 s (last 2.6 s = outro hold).
+
+
+== STATION: GOLD KA HAAL (starts 0)
+   0.00  MCX pe *gold* abhi lagbhag *ek lakh chaubees hazaar* hai, das gram ka.
+   4.06  Agle mahine ke *teen events* pe nazar rakho.
+
+== STATION: EVENT 1: INFLATION (starts 6.424)
+   6.42  Pehla, *terah January*, America ka *inflation* data.
+  10.09  Abhi ye *teen point saat percent* hai, jabki target sirf *do percent*.
+
+== STATION: EVENT 2: FED (starts 14.109)
+  14.11  Doosra, *sattaees January*, *Fed* ka rate faisla.
+  17.37  Market *assi percent* se zyada chance de raha hai, ki rate *phir badhega*.
+  20.91  US bond lagbhag *paanch percent* de raha hai, aur gold pe *byaaj* nahi milta.
+
+== STATION: EVENT 3: JUNG (starts 25.057)
+  25.06  Teesra, *US-Iran jung*. Ek din mein kam se kam *aath tankers* pe hamla hua,
+  30.02  aur *Brent crude* lagbhag *nabbe dollar* tak pahuncha.
+
+== STATION: TWIST (starts 33.002)
+  33.00  Mehnga *oil*, yaani zyada *inflation*, yaani *rates* aur upar.
+  36.80  Isliye jung bhi gold pe *dabaav* bana sakti hai.
+
+== STATION: BANK FORECAST (starts 39.526)
+  39.53  *UBS* ka forecast hai *paanch hazaar dollar* prati ounce, *do hazaar sattaees* ke end tak.
+  44.13  Par ye sirf *forecast* hai, *guarantee nahi*.
+
+== STATION: AAPKI RAAY (starts 46.571)
+  46.57  January mein gold *upar* ya *neeche*? *Comment* karo,
+  49.55  aur *follow* karo Arshad ko.
