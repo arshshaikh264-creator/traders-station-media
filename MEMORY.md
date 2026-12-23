@@ -632,3 +632,11 @@ All Trial, MANUAL, AI label on, allowDeferral true, @arshad_76__ only. Full tabl
 - Motion is our own free 2D puppet rig on the still photo (breathing, sway, head nods, small hand lifts, voice-driven procedural mouth). User overrode "no hand movement" for this presenter reel only. Wav2Lip run was blocked by auto mode (needs user approval if real lip-sync is wanted).
 
 ### r57 v2 (23 Dec): Wav2Lip lip-sync (user approved). Free/local CPU. Weights via HF with HF_HUB_DISABLE_XET=1 (xethub host blocked). Patched Wav2Lip for librosa 1.x / torch 2.x. Close-up dropped (too soft). video/arshad_presenter_recap_lipsync.mp4. Not posted.
+
+### 23 Dec 12:15 PM IST check: r56 Nifty recap — ALL 6 LIVE (hourly spacing works: 6/6 first try)
+- A 7:00 AM https://www.instagram.com/reel/DhRc9fxBvdd/
+- B 8:00 AM https://www.instagram.com/reel/DhRj2LZssOR/
+- C 9:00 AM https://www.instagram.com/reel/DhRqtQeToYl/
+- D 10:00 AM https://www.instagram.com/reel/DhRxextoO8l/
+- E 11:00 AM https://www.instagram.com/reel/DhR4Vrytf_j/
+- F 12:00 PM https://www.instagram.com/reel/DhR_NwZJoeS/
