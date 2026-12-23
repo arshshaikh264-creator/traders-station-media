@@ -621,3 +621,7 @@ All Trial, MANUAL, AI label on, allowDeferral true, @arshad_76__ only. Full tabl
 - Sat 26 Dec: r48 D/E/F 9–11 AM · r47 C/F 12–1 PM · r46 A/D/E/F 2–5 PM · r51 B 6 PM (free retry of failed post)
 - Checks (send_later triggers): Wed 12:15 PM r56 (trig_01NvPFGeiLdk3T7798baTrdy) · Wed 6:15 PM r53 (trig_01N56uvCZ1GLcog5TGp87jSs) · Thu 2:15 PM r50 (trig_01RJjCsvUdqzwdQ3qKxgiJxv) · Thu 8:15 PM r52 (trig_01KXk3RfEKDC3u5FzYz4nL5h) · Fri 2:15 PM r54 (trig_01NuNcjFED43XJL747svdP6c) · Fri 8:15 PM r55 (trig_01DoFgDM16ThpGGA17recRf9) · Sat 6:15 PM r48/r47/r46/r51B (trig_01CBNFqX9WQma2WUykfGAxBY)
 - Not rescheduled (unconfirmed, must not republish): r51 C, D (reconciliationRequired). r51 E/F still "submitted" from tonight.
+
+### 23 Dec 9:30 AM IST check
+- r56 A live https://www.instagram.com/reel/DhRc9fxBvdd/ (7:01 AM); r56 B live https://www.instagram.com/reel/DhRj2LZssOR/ (8:00 AM).
+- r51 E/F failed (retriesExhausted) → rescheduled free Sat 26 Dec 7:00 PM (pub 4366ee6e…) and 8:00 PM (pub ca046eff…). Sat check trig_01CBNFqX9WQma2WUykfGAxBY moved to 8:15 PM and covers them.
