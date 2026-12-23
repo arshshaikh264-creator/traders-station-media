@@ -1,0 +1,29 @@
+r62 · 2027 ki market chhuttiyan
+BODY CLOCK (seconds from body start; the hook plays before 0). Body length BD = 50.12 s (last 2.6 s = outro hold).
+
+
+== STATION: 2027 CALENDAR (starts 0)
+   0.00  *Do hazaar sattaees* mein share bazaar sirf *das weekday* band rahega.
+   4.62  *NSE* aur *BSE* ne poori list jaari kar di hai.
+
+== STATION: WEEKEND PAR TYOHAAR (starts 7.385)
+   7.38  Kyunki *Independence Day*, *Gandhi Jayanti* aur *Christmas*, teeno *weekend* par hain.
+
+== STATION: MARCH (starts 11.808)
+  11.81  March mein *teen chhuttiyan* hain: *das* ko Eid, *baees* ko Holi, aur *chhabbees* ko Good Friday.
+  16.61  *Teis se pachees March* ki leave lo, toh *nau din* ka break.
+
+== STATION: APRIL (starts 19.853)
+  19.85  April mein bhi teen: *chaudah*, *pandrah*, aur *unnees*.
+  22.82  Sirf *solah April* ki leave lo, toh *chhe din* ka break.
+
+== STATION: SABSE LAMBA GAP (starts 25.777)
+  25.78  Phir *solah June*, Muharram ke baad, *ek sau chauntees din* tak koi weekday chhutti nahi.
+  31.26  Agli chhutti seedha *unatees October*, Diwali. Usi din *Muhurat trading* bhi hogi.
+
+== STATION: TRADERS KE LIYE (starts 36.364)
+  36.36  Traders dhyaan rakhein: *expiry* ke din chhutti ho, toh expiry *pehle* aa jaati hai.
+
+== STATION: SAVE KARO (starts 41.007)
+  41.01  Dates badal sakti hain, isliye *NSE ki website* par check karna.
+  44.67  Ise *save* karo, doston ko bhejo, aur *follow* karo.
