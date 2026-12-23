@@ -14,16 +14,49 @@ GREEN, REDC, YEL, NAVY, OFF = (24, 200, 110), (232, 52, 62), (250, 204, 40), (13
 
 import json, math
 SW, SH = 1600, 1200                                   # drawing size of every street screen
-class Screen(Item):
-    """Content drawn in perspective on the blank LED screen inside a street picture (four corners from the 3D render)."""
-    z = 20
-    def __init__(self, pr, quad, draw, doc, t_in=0): super().__init__(t_in, sfx=False); self.pr, self.q, self.fn, self.doc = pr, quad, draw, doc
-    def bounds(self, res): return self.pr.bounds(res)
+def quad_to(c, src, pts):
+    A = []; B = []
+    for (x, y), (u, v) in zip(src, pts): A += [[x, y, 1, 0, 0, 0, -u * x, -u * y], [0, 0, 0, x, y, 1, -v * x, -v * y]]; B += [u, v]
+    m = np.linalg.solve(np.array(A, float), np.array(B, float)); M = skia.Matrix(); M.setAll(*[float(v) for v in m], 1.0); c.concat(M)
+SM = skia.SamplingOptions(skia.CubicResampler.Mitchell())
+def smooth(u): u = clamp(u); return u * u * u * (u * (6 * u - 15) + 10)
+class Stage(Item):
+    """All street scenes, drawn in frame units (1080 x 1920). Street and rider are separate layers: the street flows past
+    while the rider stays put. Scenes change with a zoom through the rider, so the bike never leaves the frame."""
+    z = 5; T = .55                                       # length of a scene change
+    def __init__(self, doc, scenes): super().__init__(-1, sfx=False); self.doc, self.sc = doc, scenes; self.box = json.load(open(doc.dir / "assets" / "riders.json"))
+    def zoom(self, s, t):
+        ks = s["keys"]
+        if t <= ks[0][0]: return ks[0][1:]
+        for a, b in zip(ks, ks[1:]):
+            if t < b[0]: u = smooth((t - a[0]) / (b[0] - a[0])); return tuple(p + (q - p) * u for p, q in zip(a[1:], b[1:]))
+        return ks[-1][1:]
+    def layer(self, c, res, s, t, extra, alpha):
+        k = s["key"]; b = self.box[k]; ax, ay = (b[0] + b[2]) / 2 * 1080, (b[1] * .45 + b[3] * .55) * 1920   # rider centre
+        z, dy, dx = self.zoom(s, t); z *= extra
+        # keep the picture covering the frame: zoom about the rider, then clamp
+        ox = clamp(ax - ax * z + (540 - ax) * .5 * min(1, (z - 1) * 3) + dx, 1080 - 1080 * z, 0); oy = clamp(ay - ay * z + dy, 1920 - 1920 * z, 0)
+        c.saveLayerAlpha(None, int(255 * alpha)) if alpha < 1 else c.save()
+        c.clipRect(skia.Rect.MakeWH(1080, 1920)); c.translate(ox, oy); c.scale(z, z)
+        u = clamp((t - s["t0"]) / (s["t1"] - s["t0"])); fl = s["flow"]; vx, vy = s["vp"][0] * 1080, s["vp"][1] * 1920
+        g = 1 + (abs(fl) - 1) * (u if fl > 0 else 1 - u) + (.004 if fl else 0)                # riding: the street grows (seen from behind) or falls back (seen from the front)
+        c.save(); c.translate(vx, vy); c.scale(g, g); c.translate(-vx, -vy); R = skia.Rect.MakeWH(1080, 1920)
+        c.drawImageRect(res.image(k + "_street.png"), R, SM)
+        if s.get("quad"):
+            c.save(); quad_to(c, [(0, 0), (SW, 0), (SW, SH), (0, SH)], [(x * 1080, y * 1920) for x, y in s["quad"]]); c.clipRect(skia.Rect.MakeWH(SW, SH), True); c.drawRect(skia.Rect.MakeWH(SW, SH), paint((8, 13, 26))); s["fn"](c, res, t); c.restore()
+        c.restore()
+        bob = 1.6 * math.sin(t * 9.1) + 1.1 * math.sin(t * 15.7 + 1); sway = .22 * math.sin(t * 1.9) + .10 * math.sin(t * 4.3)   # suspension and balance
+        c.drawImageRect(res.image(k + "_shadow.png"), R, SM)
+        c.save(); c.translate(ax, b[3] * 1920); c.rotate(sway); c.scale(1, 1 + bob * .0009); c.translate(-ax, -b[3] * 1920); c.drawImageRect(res.image(k + "_bike.png"), R, SM); c.restore()
+        c.restore()
     def draw(self, c, res, t):
-        pts = [self.doc.on(self.pr, *p) for p in self.q]; src = [(0, 0), (SW, 0), (SW, SH), (0, SH)]; A = []; B = []
-        for (x, y), (u, v) in zip(src, pts): A += [[x, y, 1, 0, 0, 0, -u * x, -u * y], [0, 0, 0, x, y, 1, -v * x, -v * y]]; B += [u, v]
-        m = np.linalg.solve(np.array(A, float), np.array(B, float)); c.save(); M = skia.Matrix(); M.setAll(*[float(v) for v in m], 1.0); c.concat(M)
-        c.clipRect(skia.Rect.MakeWH(SW, SH), True); c.drawRect(skia.Rect.MakeWH(SW, SH), paint((8, 13, 26))); self.fn(c, res, t); c.restore()
+        k = res.scale * 3840 / 1080; c.save(); c.resetMatrix(); c.scale(k, k); T = self.T
+        for i, s in enumerate(self.sc):
+            if not (s["t0"] - T / 2 <= t < s["t1"] + T / 2): continue
+            ui = 1 if i == 0 else clamp((t - s["t0"] + T / 2) / T); uo = 0 if i == len(self.sc) - 1 else clamp((t - s["t1"] + T / 2) / T)
+            ex = 1 + .30 * (1 - smooth(.5 + ui / 2)) * 2 * (ui < 1) + .30 * smooth(uo / 2) * 2 * (uo > 0)
+            self.layer(c, res, s, t, ex, 1 if i == 0 else smooth((ui - .34) / .32))
+        c.restore()
 def tx(c, res, s, x, y, sz, rgb=OFF, a=1, al="center", f="cond"): draw_text(c, res, s, x, y, sz, f, rgb, a, 0, al)
 def pop(t, t0): return ramp(t, t0, .12), .86 + .14 * ease_out_back(ramp(t, t0, .35), 1.6)
 def tile(c, x, y, w, h, rgb, t, t0, fn):
@@ -49,18 +82,19 @@ def chunks(doc, lim=23):
 class Overlay(Item):
     """Captions and watermark, fixed to the frame (1080-wide units), no box."""
     z = 900
-    def __init__(self, doc): super().__init__(0, sfx=False); self.ch = chunks(doc)
+    def __init__(self, doc, ys): super().__init__(0, sfx=False); self.ch = chunks(doc); self.ys = ys      # ys: [(from time, caption height)]
     def draw(self, c, res, t):
         k = res.scale * 3840 / 1080; c.save(); c.resetMatrix(); c.scale(k, k)
         for blur, a in ((8, .55), (0, .92)): 
             f = res.font("labelm", 34); s = "@arshad_76__"; c.drawString(s, 56, 1425, f, paint((0, 0, 0) if blur else OFF, a, blur=blur or None))
         for s0, s1, txt in self.ch:
+            s1 = min([s1] + [a - .06 for a, _ in self.ys if s0 + .25 < a < s1])      # a caption never crosses into the next scene
             if s0 <= t < s1:
                 hot = False; ws = []
                 for w in txt.split(): st = w.startswith("*"); hot = hot or st; ws.append((w.replace("*", ""), hot)); hot = hot and not (w.rstrip(".,?!:").endswith("*") and (len(w) > 1))
                 f = res.font("cond", 66); sp = 20; tot = sum(f.measureText(w) for w, _ in ws) + sp * (len(ws) - 1)
                 if tot > 960: f = res.font("cond", 66 * 960 / tot); sp *= 960 / tot; tot = 960
-                u = ease_out_cubic(ramp(t, s0, .12)); y = 274 + 14 * (1 - u)
+                u = ease_out_cubic(ramp(t, s0, .12)); y = [h for a, h in self.ys if s0 >= a - .3][-1] + 14 * (1 - u)
                 for ps in range(2):
                     x = 540 - tot / 2
                     for w, h in ws:
@@ -73,11 +107,6 @@ def build_film(doc):
     L, E, W = doc.L, doc.E, doc.W; f = Film(doc.duration, fps=60, look="night")
     f.look.update(grain=.006, glow=.06, vignette=.16, curve=.06, grade=(1.0, 1.0, 1.0)); f.fade_in = 0; f.fade_out = .5
     Q = {n: json.load(open(doc.dir / "assets" / f"quad_{n}.json")) for n in ("buysell", "types", "candle", "order")}
-    Wd, Hd = 3200, 3200 * 16 / 9; GX, GY = 3360, 5860; pos = {}
-    def scene(k, i, t, row=0): pos[k] = (i * GX, row * GY); return f.add(Print(k, *pos[k], Wd, t_in=t, pin=False, border=.006, sfx=False))
-    def at(t, k, fx, fy, z, rot=0): x, y = pos[k]; f.shot(t, x + (fx - .5) * Wd, y + (fy - .5) * Hd, z, rot, radius=6000 / z, strength=.0)
-    for n, k in enumerate(("day1", "closeup", "buysell", "market", "types", "candle", "lean", "order", "day2")):
-        row = n // 3; scene(k, n % 3 if row != 1 else 2 - n % 3, -1, row)          # snake path, so the wall is a 3 x 3 portrait
     def d_buysell(c, res, t):
         def b(a): tx(c, res, "SASTA", 60, 130, 92, OFF, a, "left", "labelm"); tx(c, res, "BUY", 60, 350, 230, OFF, a, "left")
         def s(a): tx(c, res, "MEHENGA", 60, 130, 92, OFF, a, "left", "labelm"); tx(c, res, "SELL", 60, 350, 230, OFF, a, "left")
@@ -108,19 +137,16 @@ def build_film(doc):
         for i, (n, w, col) in enumerate((("SEEKHO", "seekho", GREEN), ("DEMAT ACCOUNT", "demat", BLUE), ("PRACTICE", "bina paise", AMB), ("REAL PAISA", "real paisa", REDC))):
             def g(a, i=i, n=n, col=col): c.drawCircle(105, 105, 72, paint(col, a)); tx(c, res, str(i + 1), 105, 142, 104, OFF, a); tx(c, res, n, 220, 150, 128, OFF, a, "left")
             tile(c, 70, 235 + i * 235, 1460, 210, (26, 36, 62), t, W(16, w) - .1, g)
-    for k, fn in (("buysell", d_buysell), ("types", d_types), ("candle", d_candle), ("order", d_order)): f.add(Screen([p for p in f.items if isinstance(p, Print) and p.key == k][0], Q[k], fn, doc))
-    f.add(Overlay(doc))
-    # camera: push in on the word that matters, pull back to the whole picture, glide to the next street
-    F = 1.225                                          # picture fills the frame
-    at(0, "day1", .5, .5, F); at(1.0, "day1", .54, .46, 1.42, .4); at(3.0, "day1", .5, .5, F)
-    at(L(2) + .35, "closeup", .5, .5, F, .3); at(E(2) - .1, "closeup", .55, .47, 1.42, -.3)
-    at(L(3) + .35, "buysell", .5, .5, F); at(W(3, "mehenga"), "buysell", .52, .43, 1.42, .3); at(E(3) - .2, "buysell", .5, .47, 1.28)
-    at(L(4) + .4, "market", .5, .5, F); at(L(4) + 2.4, "market", .44, .44, 1.38, -.3); at(E(4) - .1, "market", .5, .5, F)
-    at(L(5) + .45, "types", .5, .5, F); at(L(7), "types", .5, .44, 1.40, .3); at(E(9), "types", .5, .465, 1.36, -.2); at(E(10) - .1, "types", .49, .45, 1.42)
-    at(L(11) + .45, "candle", .5, .5, F); at(W(12, "upar"), "candle", .48, .43, 1.44, .3); at(E(12), "candle", .48, .45, 1.38, -.2); at(E(13) - .1, "candle", .5, .5, F)
-    at(L(14) + .5, "lean", .5, .5, F); at(L(14) + 4.2, "lean", .5, .54, 1.45, -.5); at(E(14), "lean", .5, .5, 1.28, .3); at(E(15) - .1, "lean", .5, .55, 1.5)
-    at(L(16) + .5, "order", .5, .5, F); at(W(16, "bina paise"), "order", .53, .45, 1.42, .3); at(E(16) - .1, "order", .5, .5, F)
-    f.shot(L(17) + 1.0, GX, GY, .372, 0, 60000, 0); f.shot(E(17) - .3, GX, GY, .395, 0, 60000, 0)
-    at(L(18) + .5, "day2", .5, .5, F); at(E(18), "day2", .5, .46, 1.38, .3)
-    at(L(19) + .5, "closeup", .5, .5, F); at(doc.duration, "closeup", .54, .48, 1.36)
+    M = [0] + [L(i) - .12 for i in (2, 3, 4, 5, 11, 14, 16, 17, 18, 19)] + [doc.duration + 1]
+    def sc(key, n, keys, flow, vp, fn=None): return dict(key=key, t0=M[n], t1=M[n + 1], keys=keys, flow=flow, vp=vp, fn=fn, quad=Q.get(key))
+    S = [sc("day1", 0, [(0, 1.0, 0, 0), (1.5, 1.16, 0, -70), (3.6, 1.03, 0, 0)], -1.13, (.60, .60)),
+         sc("closeup", 1, [(L(2) + .3, 1.0, 0, 0), (E(2), 1.20, 0, 0)], -1.14, (.30, .36)),
+         sc("buysell", 2, [(L(3) + .3, 1.0, 0, 0), (W(3, "mehenga") + .3, 1.12, 40, 0), (W(3, "profit") - .3, 1.03, 0, 0), (E(3), 1.12, 40, 0)], 1.16, (.50, .62), d_buysell)]
+    f.add(Stage(doc, S))
+    f.add(Overlay(doc, [(M[0], 812), (M[1], 300), (M[2], 985)]))
+    # soft sounds on the words that make something land
+    for tt in [W(3, "sasta"), W(3, "mehenga")] + [L(i) for i in (6, 7, 8, 9)] + [W(12, w) for w in ("start", "upar", "neeche", "close")] + [L(13), W(13, "red")] + [W(16, w) for w in ("seekho", "demat", "bina paise", "real paisa")]: f.cue("pop", tt - .06, .7)
+    for tt, g in ((0.05, .55), (W(3, "profit") - .1, .6), (W(10, "equity") - .1, .4), (L(18) + .45, .5)): f.cue("impact", tt, g)
+    f.cam(0, 0, 0, 1); f.cam(doc.duration, 0, 0, 1)      # the frame itself is fixed: all movement is inside Stage
+    for m in M[1:-1]: f.cue("whoosh", m - .25, .45)
     return f

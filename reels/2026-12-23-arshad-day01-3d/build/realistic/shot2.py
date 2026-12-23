@@ -1,9 +1,11 @@
+import os
+from layers import layers
 # street-screen scenes for the film: blank LED screens (content is drawn later, in code, on the screen's four corners)
 from street import *
 import json,time
 from bpy_extras.object_utils import world_to_camera_view as wcv
 a=sys.argv[sys.argv.index('--')+1:]; shots=a[0].split(','); W=int(a[1]); spp=int(a[2]); th=int(a[3])
-bpy.ops.wm.read_factory_settings(use_empty=True); E,r=rig_bike(rider.HANG if 'order' in shots else None); road(); city(); props(); base=set(bpy.data.objects)
+bpy.ops.wm.read_factory_settings(use_empty=True); E,r=rig_bike(rider.HANG if 'order' in shots else None); BIKE=set(bpy.data.objects); road(); city(); props(); base=set(bpy.data.objects)
 from PIL import Image
 Image.new('RGB',(64,64),(6,10,20)).save(R+'blank.png'); RED=mat('red3d',(.55,.006,.010),.42,0,.25)
 FWD=(.12,.80,-.62); BACK=(.13,-.80,-.62)
@@ -25,4 +27,4 @@ for n in shots:
         except ReferenceError: pass
     light(sdir=s['sun']); settings(W,W*16//9,spp); S=bpy.context.scene; S.render.threads_mode='FIXED'; S.render.threads=th; S.view_settings.exposure=.35; p,t,l=s['cam']; c=cam(V(p)+sh,V(t)+sh,l,f=7); bpy.context.view_layer.update()
     if q: json.dump([[wcv(S,c,v).x,1-wcv(S,c,v).y] for v in q],open(R+f'quad_{n}.json','w'))
-    t0=time.time(); S.render.filepath=R+f'st_{n}_{W}.png'; bpy.ops.render.render(write_still=True); print('RENDER',n,round(time.time()-t0,1))
+    t0=time.time(); S.render.filepath=R+f'st_{n}_{W}.png'; (layers(BIKE,n,W,R) if os.environ.get('LAYERS') else bpy.ops.render.render(write_still=True)); print('RENDER',n,round(time.time()-t0,1))
