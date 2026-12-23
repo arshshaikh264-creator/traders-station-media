@@ -687,3 +687,11 @@ User: "Generate a full 3D version with high quality and 60FPS … best for insta
 - **Preview v2** (23 Dec): video/arshad_day01_3d_preview10s_v2.mp4 (10.0 s, 600 f, 60 fps, −14.0 LUFS). Font overlaps merged (A/D fixed); realistic cafe-racer + rider model "Low Poly Male Biker" by novusod, CC BY 4.0 (Objaverse/HF; NOT committed, build/assets git-ignored; skin repainted to black leather jacket); music bed raised (0.65, gentler duck); per-frame framing guard keeps bike+rider inside x60–1020 / y600–1395 (0/600 violations); bike in front lane z=3; watermark under the bike. Details: build/NOTES.md.
 - WAITING for user approval of v2 before building/rendering the full 82 s. Keep using: the v2 bike model, framing guard, v2 music levels.
 - 23 Dec: Day 1 3D preview v3 (v2 + clipped label, void under footpath, dim picture fixed) sent to user; full 82 s only after approval. Bike model needs caption credit: novusod, CC BY 4.0. Not posted.
+
+### 23 Dec 6:15 PM IST check: r53 Iran-US Kuwait: ALL 6 LIVE (12/12 posts today went out first try)
+- A 1:00 PM https://www.instagram.com/reel/DhSGK_YpEMd/
+- B 2:00 PM https://www.instagram.com/reel/DhSM8QFNEaa/
+- C 3:00 PM https://www.instagram.com/reel/DhST4X5tTHM/
+- D 4:00 PM https://www.instagram.com/reel/DhSarc7BJYP/
+- E 5:00 PM https://www.instagram.com/reel/DhShnrZhgBl/
+- F 6:00 PM https://www.instagram.com/reel/DhSog2HuHYN/
