@@ -16,7 +16,7 @@ HOOKH = {"A":[("SARKARI BIJLI",104,"w"),("COMPANY KA IPO?",92,"y")],
  "F":[("KAMAI",120,"g"),("YA PROFIT?",116,"r")]}
 HOOKE = {"A":[["pic",0.15,None,"lattice",540,930,470],["burst",1.0,None,"?",840,720,70,"y",64]],
  "B":[["pic",0.15,2.3,"tower",540,930,520],["pic",2.35,None,"profit",540,930,520],["stamp",4.0,None,"KYUN?",540,1215,60,"r"]],
- "C":[["pic",0.15,None,"ipoloan",540,930,500],["stamp",2.3,None,"DRAFT PAPERS MEIN",540,1215,54,"y"]],
+ "C":[["pic",0.15,None,"ipoloan",540,930,500],["stamp",2.3,None,"DRAFT PAPERS MEIN",540,900,54,"y"]],
  "D":[["pic",0.15,None,"regulator",540,930,520],["mark",1.6,None,0,860,720,90]],
  "E":[["pic",0.15,None,"clip",540,930,520],["stamp",1.8,None,"PEHLE SAMJHO",540,1220,56,"g"]],
  "F":[["pic",0.15,1.4,"tower",540,930,520],["pic",1.45,None,"profit",540,930,520]]}
