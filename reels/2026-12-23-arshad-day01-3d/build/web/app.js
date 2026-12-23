@@ -6,11 +6,12 @@ import { TTFLoader } from "three/addons/loaders/TTFLoader.js";
 import { Font } from "three/addons/loaders/FontLoader.js";
 import { TextGeometry } from "three/addons/geometries/TextGeometry.js";
 import { RoomEnvironment } from "three/addons/environments/RoomEnvironment.js";
+import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
 
 const W = 1080, H = 1920, FPS = 60;
 const TL = await (await fetch("tl.json")).json();
 await Promise.all(["900 60px IB", "700 60px IBd", "400 60px AW"].map(f => document.fonts.load(f)));
-const FONT = new Font(await new Promise((res, rej) => new TTFLoader().load("fonts/InterBlack.ttf", res, undefined, rej)));
+const FONT = new Font(await new Promise((res, rej) => new TTFLoader().load("fonts/InterBlackNO.ttf", res, undefined, rej)));
 
 // ---------- helpers ----------
 let seed = 76; const rand = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
@@ -41,7 +42,7 @@ const camera = new THREE.PerspectiveCamera(40, W / H, 0.1, 400);
 { const c = document.createElement("canvas"); c.width = 4; c.height = 512; const g = c.getContext("2d");
   const gr = g.createLinearGradient(0, 0, 0, 512); gr.addColorStop(0, "#05071a"); gr.addColorStop(.55, "#141537"); gr.addColorStop(.82, "#2b2350"); gr.addColorStop(1, "#3a2c55");
   g.fillStyle = gr; g.fillRect(0, 0, 4, 512); const tx = new THREE.CanvasTexture(c); tx.colorSpace = THREE.SRGBColorSpace; scene.background = tx; }
-scene.fog = new THREE.FogExp2(0x1b1838, .021);
+scene.fog = new THREE.FogExp2(0x1a1a30, .026);
 
 // lights
 scene.add(new THREE.HemisphereLight(0x8f9cff, 0x1c1a2a, 1.25));
@@ -88,11 +89,13 @@ const X0 = -60, X1 = 260, LEN = X1 - X0, XM = (X0 + X1) / 2;
     for (let r = 0; r < 16; r++) for (let c = 0; c < 6; c++) { const on = rand() < .42; g.fillStyle = on ? (rand() < .8 ? "#FFD36B" : "#ffeec2") : "#262a45";
       g.fillRect(14 + c * 40, 12 + r * 31, 26, 18); } });
   const emT = ctex(256, 512, (g, w, h) => { g.fillStyle = "#000"; g.fillRect(0, 0, w, h); seed = 76;
-    for (let r = 0; r < 16; r++) for (let c = 0; c < 6; c++) { const on = rand() < .16; const warmv = rand() < .8; if (on) { g.fillStyle = warmv ? "#FFC14D" : "#fff0c8"; g.fillRect(14 + c * 40, 12 + r * 31, 26, 18); } } });
+    for (let r = 0; r < 16; r++) for (let c = 0; c < 6; c++) { const on = rand() < .085; const warmv = rand() < .65; if (on) { g.fillStyle = warmv ? "#F5B860" : "#dfe8ff"; g.fillRect(14 + c * 40, 12 + r * 31, 26, 18); } } });
   // re-seed window texture identically
-  seed = 76; const winT2 = ctex(256, 512, (g, w, h) => { g.fillStyle = "#1a1d33"; g.fillRect(0, 0, w, h);
-    for (let r = 0; r < 16; r++) for (let c = 0; c < 6; c++) { const on = rand() < .16; const warmv = rand() < .8; g.fillStyle = on ? (warmv ? "#FFD36B" : "#fff0c8") : "#262a45"; g.fillRect(14 + c * 40, 12 + r * 31, 26, 18); } });
-  const cols = [0x262a4a, 0x2d2f55, 0x22253f, 0x31305a, 0x1f2440];
+  seed = 76; const winT2 = ctex(256, 512, (g, w, h) => { g.fillStyle = "#1c1e2a"; g.fillRect(0, 0, w, h);
+    for (let r = 0; r < 16; r++) { g.fillStyle = "#23263a"; g.fillRect(0, 31 * r + 4, w, 3); }   // floor slabs
+    for (let r = 0; r < 16; r++) for (let c = 0; c < 6; c++) { const on = rand() < .085; const warmv = rand() < .65; const v = 28 + (rand() * 10 | 0);
+      g.fillStyle = on ? (warmv ? "#F0C27A" : "#dfe8ff") : `rgb(${v},${v + 3},${v + 14})`; g.fillRect(16 + c * 40, 12 + r * 31, 22, 17); } });
+  const cols = [0x23252f, 0x2a2b33, 0x1f2129, 0x2c2d38, 0x24262e];
   seed = 1234;
   for (const row of [{ z: -17, hmin: 4, hmax: 9 }, { z: -30, hmin: 14, hmax: 26 }, { z: -48, hmin: 22, hmax: 42 }]) {
     let xx = X0;
@@ -101,7 +104,7 @@ const X0 = -60, X1 = 260, LEN = X1 - X0, XM = (X0 + X1) / 2;
       const mt = winT2.clone(), et = emT.clone(); mt.needsUpdate = et.needsUpdate = true;
       for (const t of [mt, et]) { t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(Math.max(1, Math.round(w / 4.5)), Math.max(1, Math.round(h / 12))); t.offset.set(rand(), rand()); }
       const side = STD(cols[(rand() * cols.length) | 0], { roughness: .8 });
-      const face = STD(0xffffff, { map: mt, emissiveMap: et, emissive: 0xffffff, emissiveIntensity: .75, roughness: .7 });
+      const face = STD(0xffffff, { map: mt, emissiveMap: et, emissive: 0xffffff, emissiveIntensity: .55, roughness: .45, metalness: .25 });
       const b = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), [side, side, side, side, face, side]);
       b.position.set(xx + w / 2, h / 2, row.z - d / 2 + rand() * 2); scene.add(b);
       if (row.z === -17) { b.castShadow = true; b.receiveShadow = true; }
@@ -136,94 +139,47 @@ const LAMPS = [];
   }
 }
 
-// ---------- the host: green sport bike #76 + helmeted rider (original 3D build) ----------
-const BIKE = new THREE.Group(); scene.add(BIKE); const BS = 1.25; BIKE.scale.setScalar(BS);
-const PAINT = new THREE.MeshPhysicalMaterial({ color: 0x5fd31a, roughness: .28, metalness: .2, clearcoat: 1, clearcoatRoughness: .08 });
-const BLACK = new THREE.MeshPhysicalMaterial({ color: 0x15161b, roughness: .45, metalness: .1, clearcoat: .6, clearcoatRoughness: .2 });
-const RUB = STD(0x0e0e10, { roughness: .92 });
-const CHR = new THREE.MeshStandardMaterial({ color: 0xc9ced8, metalness: 1, roughness: .22 });
-const LEATHER = new THREE.MeshPhysicalMaterial({ color: 0x1b1c22, roughness: .5, clearcoat: .5, clearcoatRoughness: .35 });
-const WHEELS = [];
-function extr(pts, depth, mat, bevel = .05) {
-  const s = new THREE.Shape(); s.moveTo(pts[0][0], pts[0][1]); for (const p of pts.slice(1)) s.lineTo(p[0], p[1]); s.closePath();
-  const g = new THREE.ExtrudeGeometry(s, { depth, bevelEnabled: true, bevelThickness: bevel, bevelSize: bevel * .8, bevelSegments: 4, curveSegments: 8 });
-  g.translate(0, 0, -depth / 2); const m = new THREE.Mesh(g, mat); m.castShadow = true; m.receiveShadow = true; return m;
-}
-function smoothPts(pts, n = 6) { const c = new THREE.SplineCurve(pts.map(p => new THREE.Vector2(p[0], p[1]))); c.closed = true; return c.getPoints(pts.length * n).map(v => [v.x, v.y]); }
-function limb(a, b, r, mat) {
-  const A = new THREE.Vector3(...a), B = new THREE.Vector3(...b), d = B.clone().sub(A), L = d.length();
-  const m = new THREE.Mesh(new THREE.CapsuleGeometry(r, Math.max(.01, L), 8, 16), mat);
-  m.position.copy(A).add(B).multiplyScalar(.5); m.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), d.normalize()); m.castShadow = true; return m;
-}
-function wheel(xp) {
-  const g = new THREE.Group(); g.position.set(xp, .34, 0);
-  const tyre = new THREE.Mesh(new THREE.TorusGeometry(.27, .075, 20, 64), RUB); tyre.castShadow = true;
-  const spin = new THREE.Group();
-  const rim = new THREE.Mesh(new THREE.TorusGeometry(.215, .022, 12, 64), PAINT);
-  for (let i = 0; i < 5; i++) { const sp = new THREE.Mesh(new THREE.BoxGeometry(.2, .035, .035), PAINT); sp.position.set(Math.cos(i * 1.2566) * .11, Math.sin(i * 1.2566) * .11, 0); sp.rotation.z = i * 1.2566; spin.add(sp); }
-  const hub = new THREE.Mesh(new THREE.CylinderGeometry(.045, .045, .16, 20), CHR); hub.rotation.x = Math.PI / 2;
-  const disc = new THREE.Mesh(new THREE.CylinderGeometry(.15, .15, .012, 40), CHR); disc.rotation.x = Math.PI / 2; disc.position.z = .07;
-  spin.add(rim, hub, disc); g.add(tyre, spin); BIKE.add(g); WHEELS.push(spin); return g;
-}
+// ---------- the host: realistic cafe-racer + rider (CC BY 4.0 model "Low Poly Male Biker" by novusod, Sketchfab) ----------
+// Loaded from assets/biker.glb (not committed — see NOTES.md). Rider texture repainted: bare skin -> black leather jacket.
+const BIKE = new THREE.Group(); scene.add(BIKE); const BS = 1.18, ZB = 3.0; // ZB: bike's lane (front lane, clear of the stations)
+const WHEELS = []; let WR = .33;
 {
-  wheel(1.0); wheel(-.74);
-  // main fairing + tank (green), tail, belly pan (black)
-  BIKE.add(extr(smoothPts([[-.36, .86], [.1, 1.04], [.52, 1.03], [.86, .95], [1.04, .8], [.98, .58], [.72, .42], [.3, .36], [-.05, .46], [-.34, .64]], 5), .42, PAINT, .06));
-  BIKE.add(extr(smoothPts([[-1.08, 1.0], [-.62, .95], [-.36, .84], [-.44, .72], [-.98, .84]], 5), .24, PAINT, .04));
-  BIKE.add(extr(smoothPts([[.66, .44], [.3, .22], [-.22, .24], [-.26, .44], [.1, .42]], 5), .36, BLACK, .04));
-  const seat = new THREE.Mesh(new RoundedBoxGeometry(.5, .08, .3, 4, .04), BLACK); seat.position.set(-.55, .93, 0); seat.rotation.z = .1; seat.castShadow = true; BIKE.add(seat);
-  const eng = new THREE.Mesh(new RoundedBoxGeometry(.5, .32, .3, 4, .05), STD(0x3a3d45, { metalness: .7, roughness: .35 })); eng.position.set(.05, .5, 0); BIKE.add(eng);
-  const scr = extr(smoothPts([[.56, 1.02], [.76, 1.2], [.93, 1.06], [.86, .95]], 4), .3, new THREE.MeshPhysicalMaterial({ color: 0x223322, roughness: .05, transmission: 0, transparent: true, opacity: .55, clearcoat: 1 }), .02);
-  BIKE.add(scr);
-  // forks, swingarm, exhaust, bars, lights
-  for (const z of [-.12, .12]) { const f = limb([.9, .92, z], [1.0, .34, z], .028, CHR); BIKE.add(f); }
-  BIKE.add(limb([-.74, .34, .1], [-.1, .44, .1], .035, BLACK), limb([-.74, .34, -.1], [-.1, .44, -.1], .035, BLACK));
-  const ex = limb([-.15, .3, .2], [-.78, .62, .2], .07, STD(0x222228, { metalness: .5, roughness: .35 })); BIKE.add(ex);
-  const tip = new THREE.Mesh(new THREE.CylinderGeometry(.072, .072, .06, 24), CHR); tip.position.set(-.8, .63, .2); tip.quaternion.copy(ex.quaternion); BIKE.add(tip);
-  BIKE.add(limb([.6, .99, -.3], [.62, .99, .3], .02, BLACK));
-  const hl = new THREE.Mesh(new THREE.BoxGeometry(.06, .07, .24), new THREE.MeshBasicMaterial({ color: 0xffffff })); hl.position.set(1.04, .78, 0); BIKE.add(hl);
-  const tl = new THREE.Mesh(new THREE.BoxGeometry(.05, .05, .16), new THREE.MeshBasicMaterial({ color: 0xff2a2a })); tl.position.set(-1.1, .99, 0); BIKE.add(tl);
-  // headlight beam glow
-  const beam = new THREE.Sprite(new THREE.SpriteMaterial({ map: glowT, color: 0xfff1d0, blending: THREE.AdditiveBlending, depthWrite: false, transparent: true, opacity: .55 })); beam.scale.set(1.1, 1.1, 1); beam.position.set(1.12, .78, 0); BIKE.add(beam);
-  // race number 76 + stripes (both sides)
-  const numT = ctex(512, 256, (g, w, h) => { g.clearRect(0, 0, w, h); g.fillStyle = "#ffffff"; rr(g, 60, 30, 392, 196, 90); g.fill(); g.lineWidth = 14; g.strokeStyle = "#111"; g.stroke();
-    g.fillStyle = "#111"; g.font = "900 170px IB"; g.textAlign = "center"; g.textBaseline = "middle"; g.fillText("76", w / 2, h / 2 + 8); });
-  const stripeT = ctex(512, 128, (g, w, h) => { g.clearRect(0, 0, w, h); g.fillStyle = "#111"; g.beginPath(); g.moveTo(0, 30); g.lineTo(w, 0); g.lineTo(w, 40); g.lineTo(0, 70); g.fill(); g.fillStyle = "#E23B3B"; g.beginPath(); g.moveTo(0, 80); g.lineTo(w, 50); g.lineTo(w, 64); g.lineTo(0, 94); g.fill(); });
-  for (const s of [1, -1]) {
-    const n = new THREE.Mesh(new THREE.PlaneGeometry(.34, .17), new THREE.MeshStandardMaterial({ map: numT, transparent: true, roughness: .4, polygonOffset: true, polygonOffsetFactor: -2 }));
-    n.position.set(.7, .66, s * .272); if (s < 0) n.rotation.y = Math.PI; BIKE.add(n);
-    const st = new THREE.Mesh(new THREE.PlaneGeometry(.9, .22), new THREE.MeshStandardMaterial({ map: stripeT, transparent: true, roughness: .35, polygonOffset: true, polygonOffsetFactor: -2 }));
-    st.position.set(.25, .5, s * .272); if (s < 0) st.rotation.y = Math.PI; BIKE.add(st);
+  const gl = await new GLTFLoader().loadAsync("../assets/biker.glb");
+  const M = gl.scene; M.rotation.y = Math.PI / 2; M.scale.setScalar(BS); M.updateMatrixWorld(true);
+  const jt = await new THREE.TextureLoader().loadAsync("../assets/rider_jacket.png"); jt.flipY = false; jt.colorSpace = THREE.SRGBColorSpace; jt.anisotropy = ANISO;
+  const meshes = []; M.traverse(o => { if (o.isMesh) meshes.push(o); });
+  for (const m of meshes) {
+    const old = m.material, isRider = old.name === "Rider";
+    const map = isRider ? jt : old.map; if (map) { map.anisotropy = ANISO; map.colorSpace = THREE.SRGBColorSpace; }
+    m.material = isRider
+      ? new THREE.MeshPhysicalMaterial({ map, roughness: .55, metalness: 0, sheen: .4, sheenRoughness: .6, sheenColor: new THREE.Color(0x404048) })
+      : new THREE.MeshPhysicalMaterial({ map, roughness: .32, metalness: .55, clearcoat: .7, clearcoatRoughness: .18, envMapIntensity: 1.4 });
+    m.castShadow = true; m.receiveShadow = true;
   }
-}
-const RIDER = new THREE.Group(); BIKE.add(RIDER);
-{
-  const GA = PAINT;
-  RIDER.add(limb([-.42, 1.02, 0], [.02, 1.36, 0], .19, LEATHER));          // torso, leaning forward
-  const hump = new THREE.Mesh(new THREE.SphereGeometry(.17, 24, 16), LEATHER); hump.scale.set(1.2, .8, 1); hump.position.set(-.18, 1.3, 0); RIDER.add(hump);
-  for (const s of [1, -1]) {
-    RIDER.add(limb([-.0, 1.34, s * .2], [.3, 1.13, s * .25], .065, LEATHER));   // upper arm
-    RIDER.add(limb([.3, 1.13, s * .25], [.6, 1.0, s * .28], .058, LEATHER));    // forearm
-    const glove = new THREE.Mesh(new THREE.SphereGeometry(.07, 16, 12), GA); glove.position.set(.62, 1.0, s * .28); RIDER.add(glove);
-    RIDER.add(limb([-.4, 1.0, s * .15], [.12, .84, s * .26], .095, LEATHER));   // thigh
-    RIDER.add(limb([.12, .84, s * .26], [-.12, .5, s * .24], .075, LEATHER));   // shin
-    const boot = new THREE.Mesh(new RoundedBoxGeometry(.24, .1, .11, 3, .04), GA); boot.position.set(-.08, .44, s * .25); RIDER.add(boot);
-    const knee = new THREE.Mesh(new THREE.SphereGeometry(.075, 16, 12), GA); knee.position.set(.13, .86, s * .27); RIDER.add(knee);
-    const shoulder = new THREE.Mesh(new THREE.SphereGeometry(.08, 16, 12), GA); shoulder.position.set(.0, 1.38, s * .2); RIDER.add(shoulder);
+  // wheels: separate meshes (tireShape*) -> re-pivot on their own centre so they can spin about the axle
+  for (const m of meshes) { if (!/Object_(8|10)$/.test(m.name) && !/tire/i.test(m.parent?.name || "")) continue;
+    const g = m.geometry; g.computeBoundingBox(); const c = g.boundingBox.getCenter(new THREE.Vector3());
+    const cp = c.clone().applyMatrix4(m.matrix); g.translate(-c.x, -c.y, -c.z); m.position.copy(cp); m.updateMatrix();
+    // axle direction in the mesh's parent space = world Z (bike's side) mapped back
+    const pq = m.parent.getWorldQuaternion(new THREE.Quaternion()).invert();
+    const axis = new THREE.Vector3(0, 0, 1).applyQuaternion(pq).normalize();
+    const sz = new THREE.Box3().setFromObject(m).getSize(new THREE.Vector3()); WR = Math.max(WR, sz.y / 2);
+    WHEELS.push({ m, q0: m.quaternion.clone(), axis });
   }
-  // helmet: green shell with black crown stripe + dark visor
-  const hT = ctex(1024, 512, (g, w, h) => { g.fillStyle = "#5fd31a"; g.fillRect(0, 0, w, h); g.fillStyle = "#121216"; g.fillRect(0, 0, w, 120);
-    for (const cx of [w * .25, w * .75]) { g.fillStyle = "#121216"; g.beginPath(); g.moveTo(cx - 150, 120); g.lineTo(cx + 150, 120); g.lineTo(cx, 300); g.fill(); }
-    g.fillStyle = "#fff"; g.font = "900 120px IB"; g.textAlign = "center"; g.fillText("76", w * .5, 360); g.fillText("76", w * 0.0 + 1, 360); g.fillText("76", w, 360); });
-  const helm = new THREE.Mesh(new THREE.SphereGeometry(.2, 48, 32), new THREE.MeshPhysicalMaterial({ map: hT, roughness: .25, clearcoat: 1, clearcoatRoughness: .05 }));
-  helm.scale.set(1.15, 1.0, .95); helm.position.set(.2, 1.56, 0); helm.rotation.y = Math.PI; helm.castShadow = true; RIDER.add(helm);
-  const visor = new THREE.Mesh(new THREE.SphereGeometry(.205, 48, 24, -Math.PI * .32, Math.PI * .64, Math.PI * .36, Math.PI * .26),
-    new THREE.MeshPhysicalMaterial({ color: 0x0b2a10, roughness: .05, metalness: .6, clearcoat: 1, envMapIntensity: 2 }));
-  visor.scale.set(1.16, 1.0, .96); visor.position.copy(helm.position); visor.rotation.y = Math.PI / 2; RIDER.add(visor);
-  const neck = new THREE.Mesh(new THREE.CylinderGeometry(.08, .09, .12, 16), LEATHER); neck.position.set(.12, 1.42, 0); RIDER.add(neck);
+  M.updateMatrixWorld(true); const bb = new THREE.Box3().setFromObject(M);
+  M.position.y -= bb.min.y; M.position.x -= (bb.min.x + bb.max.x) / 2; M.position.z -= (bb.min.z + bb.max.z) / 2;
+  BIKE.add(M);
+  M.updateMatrixWorld(true); BIKE.userData.box = new THREE.Box3().setFromObject(M); // local box (BIKE at origin)
 }
-BIKE.traverse(o => { if (o.isMesh) o.castShadow = true; });
-
+// soft contact shadow under the tyres (ambient occlusion blob) — keeps the bike planted on the road
+{ const ao = ctex(256, 128, (g, w, h) => { const r = g.createRadialGradient(w / 2, h / 2, 4, w / 2, h / 2, w / 2); r.addColorStop(0, "rgba(0,0,0,.75)"); r.addColorStop(.6, "rgba(0,0,0,.35)"); r.addColorStop(1, "rgba(0,0,0,0)");
+    g.setTransform(1, 0, 0, .5, 0, h / 4); g.fillStyle = r; g.fillRect(0, 0, w, w); });
+  const bb = BIKE.userData.box; const m = new THREE.Mesh(new THREE.PlaneGeometry((bb.max.x - bb.min.x) * 1.15, (bb.max.z - bb.min.z) * 1.6), new THREE.MeshBasicMaterial({ map: ao, transparent: true, depthWrite: false, opacity: .9 }));
+  m.rotation.x = -Math.PI / 2; m.position.y = .012; m.renderOrder = 1; BIKE.add(m); }
+// cool rim light from behind so the bike separates from the night city
+const rim = new THREE.DirectionalLight(0xa9b8ff, 1.6); scene.add(rim, rim.target);
+// headlight: real spot light on the road ahead
+const head = new THREE.SpotLight(0xfff0d0, 18, 22, .42, .6, 1.4); scene.add(head, head.target);
 // ---------- 3D text, cards, props ----------
 function text3d(str, size, depth, front, side, bevel = .04) {
   const g = new TextGeometry(str, { font: FONT, size, depth, curveSegments: 10, bevelEnabled: true, bevelThickness: bevel, bevelSize: bevel * .7, bevelSegments: 4 });
@@ -338,7 +294,7 @@ const CH = {};
 
 // ---------- motion: bike path + camera rig (Hermite through keyframes, C1 smooth) ----------
 // bike x(t) — monotone cubic so it never rolls backwards
-const BK = [[-1, -12], [0, -9.0], [1.05, -5.4], [2.7, 3.6], [3.75, 9.4], [4.6, 13.2], [5.7, 18.8], [6.7, 25.6], [7.55, 29.6], [8.7, 32.6], [9.8, 33.4], [10.6, 35.2], [11.7, 40.5], [13, 46]];
+const BK = [[-1, -1.4], [0, 0.0], [1.05, 1.7], [2.7, 5.6], [3.75, 9.8], [4.6, 13.2], [5.7, 18.8], [6.7, 25.6], [7.55, 29.6], [8.7, 32.6], [9.8, 33.4], [10.6, 35.2], [11.7, 40.5], [13, 46]];
 function mono(K, t) {
   if (t <= K[0][0]) return K[0][1]; const n = K.length; if (t >= K[n - 1][0]) return K[n - 1][1];
   const d = [], m = []; for (let i = 0; i < n - 1; i++) d.push((K[i + 1][1] - K[i][1]) / (K[i + 1][0] - K[i][0]));
@@ -352,13 +308,13 @@ function mono(K, t) {
 const shot = (t, tg, d, yaw, h, fov) => { const r = yaw * Math.PI / 180; return [t, [tg[0] + Math.sin(r) * d, tg[1] + h, tg[2] + Math.cos(r) * d], tg, fov]; };
 const BX = t => mono(BK, t), mix = (a, b, w) => a + (b - a) * w;
 const CK = [
-  shot(0.0, [1.0, 1.7, -2.6], 16.0, -4, 2.2, 40),              // hook: DAY 1 title, wide
-  shot(1.05, [0.9, 1.7, -3.2], 11.2, -2, 1.2, 33),              // ZOOM IN punch on "DAY 1"
+  shot(0.0, [1.0, 1.5, -1.4], 16.0, -4, 4.6, 40),              // hook: DAY 1 title, wide
+  shot(1.05, [1.0, 1.4, -1.6], 11.8, -2, 3.7, 34),              // ZOOM IN punch on "DAY 1"
   shot(2.7, [mix(6, BX(2.7), .4), 1.9, -1.0], 17.5, 9, 3.6, 46), // ZOOM OUT: road, bike, chalkboard
   shot(3.75, [10.4, 2.1, -1.4], 14.0, 3, 2.2, 36),             // push in on "ZERO SE", bike passing
   shot(4.6, [mix(21, BX(4.6), .45), 2.1, -1.2], 17.0, -12, 3.4, 46), // pull out: road ahead to the ? coin
-  shot(5.7, [mix(22, BX(5.7), .4), 2.2, -1.4], 13.5, -8, 1.0, 40),  // low angle onto the ? coin, bike passing
-  shot(6.7, [22.0, 2.95, -2.6], 12.6, -2, 1.4, 33),              // ZOOM IN on "?"
+  shot(5.7, [mix(22, BX(5.7), .4), 2.1, -1.2], 13.5, -8, 2.7, 40),  // low angle onto the ? coin, bike passing
+  shot(6.7, [22.0, 2.7, -2.2], 12.6, -2, 2.2, 34),              // ZOOM IN on "?"
   shot(7.55, [mix(36.5, BX(7.55), .72), 2.0, -.8], 18.5, 6, 4.0, 46), // ZOOM OUT: chart + bike
   shot(8.7, [mix(36.5, BX(8.7), .55), 2.5, -1.2], 15.5, 3, 2.4, 40),  // sell marker, bike in front
   shot(9.8, [37.0, 3.45, -3.2], 13.6, 2, 1.4, 34),              // ZOOM IN on the difference
@@ -376,6 +332,36 @@ function herm(K, t, get) {
   const h00 = 2 * s ** 3 - 3 * s ** 2 + 1, h10 = s ** 3 - 2 * s ** 2 + s, h01 = -2 * s ** 3 + 3 * s ** 2, h11 = s ** 3 - s ** 2;
   return p0.map((v, k) => h00 * v + h10 * h * m0[k] + h01 * p1[k] + h11 * h * m1[k]);
 }
+
+// ---------- framing guard: the whole bike + rider must stay inside the safe frame on EVERY frame ----------
+// For each frame we find the smallest "pull-back" s (blend toward a wider shot centred nearer the bike) that keeps the
+// projected bike box inside SAFE; then s(t) is max-filtered + gaussian-smoothed (still >= the raw need) so moves stay silky.
+const SAFE = { x0: 60, x1: W - 60, y0: 600, y1: 1395 };
+const camT = new THREE.PerspectiveCamera(40, W / H, .1, 400), cv = new THREE.Vector3();
+function baseCam(t) { return { p: herm(CK, t, k => k[1]), q: herm(CK, t, k => k[2]), f: herm(CK, t, k => [k[3]])[0] }; }
+function bikeC(t) { const bb = BIKE.userData.box; return [mono(BK, t) + (bb.min.x + bb.max.x) / 2, (bb.min.y + bb.max.y) / 2, ZB]; }
+function guardCam(t, s) {
+  const b = baseCam(t); if (s <= 0) return b; const c = bikeC(t), w = Math.min(1, s) * .55;
+  const q = b.q.map((v, i) => v + (c[i] - v) * w), d = b.p.map((v, i) => v - b.q[i]), L = Math.hypot(...d), k = (L * (1 + .45 * s)) / L;
+  return { p: q.map((v, i) => v + d[i] * k), q, f: b.f + 5 * Math.min(1, s) };
+}
+function bikeRect(t, cam) {
+  camT.position.set(...cam.p); camT.fov = cam.f; camT.updateProjectionMatrix(); camT.lookAt(...cam.q); camT.updateMatrixWorld();
+  const bb = BIKE.userData.box, bx = mono(BK, t); let X0 = 1e9, X1 = -1e9, Y0 = 1e9, Y1 = -1e9;
+  for (const xx of [bb.min.x, bb.max.x]) for (const yy of [bb.min.y, bb.max.y]) for (const zz of [bb.min.z, bb.max.z]) {
+    cv.set(bx + xx, yy, ZB + zz).project(camT); const X = (cv.x + 1) / 2 * W, Y = (1 - cv.y) / 2 * H;
+    X0 = Math.min(X0, X); X1 = Math.max(X1, X); Y0 = Math.min(Y0, Y); Y1 = Math.max(Y1, Y); }
+  return { X0, X1, Y0, Y1 };
+}
+const fitsSafe = r => r.X0 >= SAFE.x0 && r.X1 <= SAFE.x1 && r.Y0 >= SAFE.y0 && r.Y1 <= SAFE.y1;
+const NFR = Math.ceil(TL.duration * FPS) + 2, SRAW = new Float32Array(NFR), SG = new Float32Array(NFR);
+for (let f = 0; f < NFR; f++) { const t = f / FPS; if (fitsSafe(bikeRect(t, guardCam(t, 0)))) { SRAW[f] = 0; continue; }
+  let lo = 0, hi = 4; for (let i = 0; i < 18; i++) { const m = (lo + hi) / 2; if (fitsSafe(bikeRect(t, guardCam(t, m)))) hi = m; else lo = m; } SRAW[f] = hi * 1.04 + .01; }
+{ const R = 36, MX = new Float32Array(NFR); for (let f = 0; f < NFR; f++) { let m = 0; for (let j = Math.max(0, f - R); j <= Math.min(NFR - 1, f + R); j++) m = Math.max(m, SRAW[j]); MX[f] = m; }
+  const sg = 12; for (let f = 0; f < NFR; f++) { let a = 0, wsum = 0; for (let j = -R; j <= R; j++) { const k = Math.min(NFR - 1, Math.max(0, f + j)), w = Math.exp(-j * j / (2 * sg * sg)); a += MX[k] * w; wsum += w; } SG[f] = a / wsum; } }
+window.guardInfo = () => { let n = 0, mx = 0; const segs = []; for (let f = 0; f < NFR; f++) { if (SRAW[f] > 0) { n++; } mx = Math.max(mx, SRAW[f]); } 
+  for (let f = 0; f < 13 * FPS; f += 15) segs.push([+(f / FPS).toFixed(2), +SRAW[f].toFixed(2), +SG[f].toFixed(2)]); return { n, mx, segs }; };
+window.bikeBox = (frame) => { const t = frame / FPS; return bikeRect(t, guardCam(t, SG[Math.min(NFR - 1, frame)])); };
 
 // ---------- overlay (section tag, karaoke captions, watermark) ----------
 function words(str) { const out = []; let hi = false; for (const raw of str.split(/\s+/)) { let w = raw, h = hi; if (w.startsWith("*")) { h = true; w = w.slice(1); } let end = false; if (w.endsWith("*")) { end = true; w = w.slice(0, -1); } else if (/\*[.,:?!]$/.test(w)) { end = true; w = w.replace("*", ""); }
@@ -403,10 +389,9 @@ function captions(t) {
 function sectionTag(t) { const s = TL.sections.find(s => t >= s.a && t < s.b); if (!s) return; const p = eo(P(t, s.a, .35)); x.save(); x.globalAlpha *= p; x.translate(-30 * (1 - p), 0);
   x.fillStyle = RED; x.beginPath(); x.roundRect(60, 236, 12, 40, 3); x.fill(); T(s.title, 86, 266, 26, "rgba(255,253,247,.95)", { f: "AW", wt: 400, ls: 1.5, shadow: true }); x.restore(); }
 const v3 = new THREE.Vector3();
-function watermark() {
-  v3.set(BIKE.position.x + .3, 2.85, BIKE.position.z).project(camera);
-  let X = (v3.x + 1) / 2 * W, Y = (1 - v3.y) / 2 * H - 18; const vis = v3.z < 1 && X > 140 && X < W - 170 && Y > 560 && Y < 1430;
-  if (!vis) { X = 190; Y = 1420; }
+function watermark(frame) {
+  // sits on the empty road just under the bike's wheels (never on a station card), inside the safe zone
+  const r = window.bikeBox(frame); const X = cl((r.X0 + r.X1) / 2, 170, W - 170), Y = Math.min(1440, r.Y1 + 40);
   T("@arshad_76__", X, Y, 30, "rgba(255,255,255,.96)", { al: "center", shadow: true, wt: 700 });
 }
 
@@ -416,10 +401,12 @@ window.renderFrame = (frame) => {
   const t = frame / FPS;
   // bike
   const bx = mono(BK, t), v = (mono(BK, t + .01) - mono(BK, t - .01)) / .02;
-  BIKE.position.set(bx, .28 + .006 * Math.sin(t * 9.3), 1.7);
-  BIKE.rotation.z = -.012 * Math.sin(t * 2.1);
-  for (const w of WHEELS) w.rotation.z = -bx / (.345 * BS);
-  RIDER.position.y = .004 * Math.sin(t * 9.3 + .6);
+  BIKE.position.set(bx, .002 * Math.sin(t * 11.3), ZB);
+  BIKE.rotation.x = .008 * Math.sin(t * 1.7);                 // subtle lean (≈0.5°)
+  BIKE.rotation.z = -.004 * Math.sin(t * 2.3) - .006 * cl(v / 6);  // slight squat under acceleration
+  for (const w of WHEELS) w.m.quaternion.setFromAxisAngle(w.axis, -bx / WR).multiply(w.q0);
+  rim.position.set(bx - 8, 7, -14); rim.target.position.set(bx, 1, ZB); rim.target.updateMatrixWorld();
+  head.position.set(bx + BIKE.userData.box.max.x - .15, .95, ZB); head.target.position.set(bx + 9, 0, ZB); head.target.updateMatrixWorld();
   // pop-ins
   for (const o of POP) { const u = o.userData.pop, k = back(P(t, u.t0, u.d)); o.visible = k > 0.001; o.scale.copy(u.s).multiplyScalar(Math.max(.001, k)); }
   // ? coin: spin settles, floats
@@ -437,8 +424,8 @@ window.renderFrame = (frame) => {
     A.shaft.scale.y = Math.max(.001, half * 2); A.shaft.position.y = mid; A.headU.position.y = mid + half + .1; A.headD.position.y = mid - half - .1;
     const pk = back(P(t, 10.4, .45)); CH.profit.visible = pk > 0; CH.profit.scale.setScalar(Math.max(.001, pk)); }
   // camera
-  const p = herm(CK, t, k => k[1]), q = herm(CK, t, k => k[2]), f = herm(CK, t, k => [k[3]])[0];
-  camera.position.set(...p); camera.fov = f; camera.updateProjectionMatrix(); camera.lookAt(...q);
+  const G = guardCam(t, SG[Math.min(NFR - 1, frame)]);
+  camera.position.set(...G.p); camera.fov = G.f; camera.updateProjectionMatrix(); camera.lookAt(...G.q);
   // light follows the action
   moon.position.set(bx + 6, 18, 12); moon.target.position.set(bx + 4, 0, -2); moon.target.updateMatrixWorld();
   renderer.render(scene, camera);
@@ -446,7 +433,8 @@ window.renderFrame = (frame) => {
   x.clearRect(0, 0, W, H);
   // gentle vignette (no box)
   const vg = x.createRadialGradient(540, 960, 500, 540, 960, 1250); vg.addColorStop(0, "rgba(0,0,0,0)"); vg.addColorStop(1, "rgba(0,0,0,.35)"); x.fillStyle = vg; x.fillRect(0, 0, W, H);
-  sectionTag(t); captions(t); watermark();
+  sectionTag(t); captions(t); watermark(frame);
   return true;
 };
 window.READY = true;
+window.debugView = (frame, pos, tgt, fov) => { window.renderFrame(frame); camera.position.set(...pos); camera.fov = fov; camera.updateProjectionMatrix(); camera.lookAt(...tgt); renderer.render(scene, camera); x.clearRect(0, 0, W, H); return true; };
