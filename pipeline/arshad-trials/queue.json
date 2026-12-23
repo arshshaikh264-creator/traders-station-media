@@ -481,6 +481,48 @@
       "title": "22 December: Nifty ka din kaisa raha? · Trial F",
       "video": "reels/2026-12-22-arshad-nifty-recap/video/arshad_nifty_recap_F.mp4",
       "caption": "reels/2026-12-22-arshad-nifty-recap/captions/F.txt"
+    },
+    {
+      "id": "2026-12-23-gold-3-events-A",
+      "added": "2026-12-23",
+      "title": "Gold ki chaal: 3 events · Trial A",
+      "video": "reels/2026-12-23-arshad-gold-3-events/video/arshad_gold_3_events_A.mp4",
+      "caption": "reels/2026-12-23-arshad-gold-3-events/captions/A.txt"
+    },
+    {
+      "id": "2026-12-23-gold-3-events-B",
+      "added": "2026-12-23",
+      "title": "Gold ki chaal: 3 events · Trial B",
+      "video": "reels/2026-12-23-arshad-gold-3-events/video/arshad_gold_3_events_B.mp4",
+      "caption": "reels/2026-12-23-arshad-gold-3-events/captions/B.txt"
+    },
+    {
+      "id": "2026-12-23-gold-3-events-C",
+      "added": "2026-12-23",
+      "title": "Gold ki chaal: 3 events · Trial C",
+      "video": "reels/2026-12-23-arshad-gold-3-events/video/arshad_gold_3_events_C.mp4",
+      "caption": "reels/2026-12-23-arshad-gold-3-events/captions/C.txt"
+    },
+    {
+      "id": "2026-12-23-gold-3-events-D",
+      "added": "2026-12-23",
+      "title": "Gold ki chaal: 3 events · Trial D",
+      "video": "reels/2026-12-23-arshad-gold-3-events/video/arshad_gold_3_events_D.mp4",
+      "caption": "reels/2026-12-23-arshad-gold-3-events/captions/D.txt"
+    },
+    {
+      "id": "2026-12-23-gold-3-events-E",
+      "added": "2026-12-23",
+      "title": "Gold ki chaal: 3 events · Trial E",
+      "video": "reels/2026-12-23-arshad-gold-3-events/video/arshad_gold_3_events_E.mp4",
+      "caption": "reels/2026-12-23-arshad-gold-3-events/captions/E.txt"
+    },
+    {
+      "id": "2026-12-23-gold-3-events-F",
+      "added": "2026-12-23",
+      "title": "Gold ki chaal: 3 events · Trial F",
+      "video": "reels/2026-12-23-arshad-gold-3-events/video/arshad_gold_3_events_F.mp4",
+      "caption": "reels/2026-12-23-arshad-gold-3-events/captions/F.txt"
     }
   ],
   "posted": {
@@ -616,7 +658,13 @@
     "2026-12-22-nifty-recap-C": "scheduled Trial (MANUAL) 23 Dec 7:40 AM IST, allowDeferral on, vidIQ postId 353e562f-3363-4e65-8f05-656c137c19ef, uploadId 33ae5c53-dfe6-4491-9dc7-99f1185908f6",
     "2026-12-22-nifty-recap-D": "scheduled Trial (MANUAL) 23 Dec 8:00 AM IST, allowDeferral on, vidIQ postId 832794dd-c239-4d3c-a9c9-d07020157bda, uploadId f4287bae-d2fb-475d-8737-496bd172b237",
     "2026-12-22-nifty-recap-E": "scheduled Trial (MANUAL) 23 Dec 8:20 AM IST, allowDeferral on, vidIQ postId 4a175498-fdea-40e4-afce-ce352b2d0a64, uploadId 2b741108-e7e8-4b56-95c5-36b074343139",
-    "2026-12-22-nifty-recap-F": "scheduled Trial (MANUAL) 23 Dec 8:40 AM IST, allowDeferral on, vidIQ postId 79567c28-e993-40bb-a979-ede75e828be7, uploadId 8789c6c8-cee5-41f6-8a6c-08090d97ea73"
+    "2026-12-22-nifty-recap-F": "scheduled Trial (MANUAL) 23 Dec 8:40 AM IST, allowDeferral on, vidIQ postId 79567c28-e993-40bb-a979-ede75e828be7, uploadId 8789c6c8-cee5-41f6-8a6c-08090d97ea73",
+    "2026-12-23-gold-3-events-A": "scheduled Trial (MANUAL) 27 Dec 9:00 AM IST, allowDeferral on, vidIQ postId 306aadb8-b424-422b-9fb6-6755b44c7266, uploadId d2c49b79-41ac-4736-9376-03b852b645cb",
+    "2026-12-23-gold-3-events-B": "scheduled Trial (MANUAL) 27 Dec 10:00 AM IST, allowDeferral on, vidIQ postId 84986be9-8433-4787-aa82-0bb805e182e1, uploadId ec97d729-ca10-49a9-a016-a67159ca27a9",
+    "2026-12-23-gold-3-events-C": "scheduled Trial (MANUAL) 27 Dec 11:00 AM IST, allowDeferral on, vidIQ postId 14573627-c9bc-40da-bd29-42786c72cff8, uploadId a694440b-2333-4b4d-ae71-a3a06ac7a625",
+    "2026-12-23-gold-3-events-D": "scheduled Trial (MANUAL) 27 Dec 12:00 PM IST, allowDeferral on, vidIQ postId 7cd18814-95c3-4e1e-8dae-407c1f66f297, uploadId 9e15d905-5daa-4e2c-bada-463618ef8210",
+    "2026-12-23-gold-3-events-E": "scheduled Trial (MANUAL) 27 Dec 1:00 PM IST, allowDeferral on, vidIQ postId e807f5b1-66b9-48a4-bc54-d6adc52f0e11, uploadId 28afd079-b0dd-40d5-b54e-c206bf31fe55",
+    "2026-12-23-gold-3-events-F": "scheduled Trial (MANUAL) 27 Dec 2:00 PM IST, allowDeferral on, vidIQ postId 43c6e2fe-e729-4f88-b272-2dc9fe2bfecf, uploadId 353ac876-2c8a-4cb0-b228-f39e5643032c"
   },
   "hold": {},
   "_notes": [
@@ -626,7 +674,8 @@
     "2026-12-22 22:45 IST r51: A live DhQRipshpZk; B failed (pub 7d73d149-e430-45ca-a425-80669ff120ab, retry held); C/D reconciliationRequired; E/F submitted",
     "2026-12-22 22:50 IST: all pending Arshad trials spread to max 12/day hourly (user: 'ok spread it out'); see schedule_2026_12_22_spread",
     "2026-12-23 09:30 IST r56 A DhRc9fxBvdd, B DhRj2LZssOR live; r51 E->Sat 26 Dec 19:00 (pub 4366ee6e-6b8e-455d-be6f-d79857a59219), F->20:00 (pub ca046eff-2829-48bc-a1f5-1471eaf367a0)",
-    "2026-12-23 12:15 IST r56 A-F all live: DhRc9fxBvdd DhRj2LZssOR DhRqtQeToYl DhRxextoO8l DhR4Vrytf_j DhR_NwZJoeS"
+    "2026-12-23 12:15 IST r56 A-F all live: DhRc9fxBvdd DhRj2LZssOR DhRqtQeToYl DhRxextoO8l DhR4Vrytf_j DhR_NwZJoeS",
+    "2026-12-23 ~3:25 PM IST r58 gold 3 events A-F scheduled Sun 27 Dec 9 AM-2 PM IST hourly (Trial MANUAL, AI label, deferral). Check trig_012MLhtt5uihFpipZjq9dppF Sun 2:15 PM IST."
   ],
   "schedule_2026_12_22_spread": [
     {
@@ -950,6 +999,48 @@
       "publishAt_IST": "2026-12-26 18:00",
       "postId": "27921074-02c2-46f2-b84f-23103c218fc6",
       "publicationId": "59843436-efdd-4759-9448-f0bcf3df5f35"
+    },
+    {
+      "reel": "r58",
+      "ver": "A",
+      "publishAt_IST": "2026-12-27 09:00",
+      "postId": "306aadb8-b424-422b-9fb6-6755b44c7266",
+      "publicationId": "cbab40de-87d5-479d-a754-3f9f6fb536a1"
+    },
+    {
+      "reel": "r58",
+      "ver": "B",
+      "publishAt_IST": "2026-12-27 10:00",
+      "postId": "84986be9-8433-4787-aa82-0bb805e182e1",
+      "publicationId": "637e7b32-9881-4b79-b6ae-a3fc635bd722"
+    },
+    {
+      "reel": "r58",
+      "ver": "C",
+      "publishAt_IST": "2026-12-27 11:00",
+      "postId": "14573627-c9bc-40da-bd29-42786c72cff8",
+      "publicationId": "d34f48b4-be9a-497e-a7c6-6d69f38f3cdc"
+    },
+    {
+      "reel": "r58",
+      "ver": "D",
+      "publishAt_IST": "2026-12-27 12:00",
+      "postId": "7cd18814-95c3-4e1e-8dae-407c1f66f297",
+      "publicationId": "740bd3ad-5487-4bf6-b70e-db7395866327"
+    },
+    {
+      "reel": "r58",
+      "ver": "E",
+      "publishAt_IST": "2026-12-27 13:00",
+      "postId": "e807f5b1-66b9-48a4-bc54-d6adc52f0e11",
+      "publicationId": "e21192c4-7561-4f58-a7b8-213c07b3a566"
+    },
+    {
+      "reel": "r58",
+      "ver": "F",
+      "publishAt_IST": "2026-12-27 14:00",
+      "postId": "43c6e2fe-e729-4f88-b272-2dc9fe2bfecf",
+      "publicationId": "a4591323-3f74-497a-8b32-57948a943363"
     }
   ]
 }

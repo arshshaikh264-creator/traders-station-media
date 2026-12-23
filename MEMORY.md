@@ -640,3 +640,11 @@ All Trial, MANUAL, AI label on, allowDeferral true, @arshad_76__ only. Full tabl
 - D 10:00 AM https://www.instagram.com/reel/DhRxextoO8l/
 - E 11:00 AM https://www.instagram.com/reel/DhR4Vrytf_j/
 - F 12:00 PM https://www.instagram.com/reel/DhR_NwZJoeS/
+
+## Reel 58: gold, 3 events (built 23 Dec 2026 ~3:25 PM IST)
+- Reference DhSJcZLNh_2 (faceless gold-outlook reel). Folder reels/2026-12-23-arshad-gold-3-events/ (video A–F 56.1–57.3 s, −14.3/−14.4 LUFS, captions lead ~0.10 s). ts-v2 look, Speko Gemini hi-IN (same settings, ≈$0.022, balance ≈$3.73), medium pacing.
+- Verified (build/SOURCES.md): MCX gold Feb contract ~₹1.24 lakh/10 g (22–23 Dec); US CPI Nov 3.7% (BLS), Dec CPI out 13 Jan 2027; FOMC 26–27 Jan 2027; Fed hiked to 4.00–4.25% on 9 Dec (Chair Kevin Warsh); CME FedWatch Jan hike 80–85%; US 10-yr ~5%; ≥8 tankers attacked in 24 h (16–17 Dec); Brent $84.78 (14 Dec) → ~$90 (21 Dec); UBS $5,000 / Goldman $4,650 per oz end-2027 (labelled forecast, guarantee nahi).
+- Dropped: buy zone ₹1.18–1.20 lakh, ₹1.12 lakh / ₹1 lakh fall talk, "1–2 months pressure", Cleveland Fed 3.4% estimate, "13 ships", rupee targets.
+- Visuals: ref crops (MCX chart, US map + 13 Jan, news screenshot 85% FedWatch, bond-vs-gold, US vs Iran WAR, tanker map, war→gold chain; not committed) + own cards (CPI, 27 Jan, crude, UBS/Goldman, vote). No creator face; Fed chair only as a tiny thumbnail inside the ref chain card.
+- Hooks: A ❓ Gold ka agla move? · B 🔄 Jung chal rahi, phir bhi dabaav? · C 🤫 Chaal 3 dates mein chhupi · D ⚠️ Paisa lagane se pehle ye 3 dates · E 🎯 Gold/ETF rakhte ho? · F ⚖️ Jung ya Fed?
+- Scheduled Trials (MANUAL, AI label, deferral) Sun 27 Dec 9:00 AM–2:00 PM IST hourly; postIds in queue.json. Check Sun 2:15 PM IST (trig_012MLhtt5uihFpipZjq9dppF).
