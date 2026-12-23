@@ -1,0 +1,22 @@
+R['r59'] = dict(slug='msedcl-ipo', ref='DhQf76Lvwgj (MSEDCL / Mahavitaran IPO DRHP)', title='Sarkari bijli company ka IPO: MSEDCL samjho', LINES=[
+ ("IPO KI KHABAR", "Maharashtra ki bijli company *Mahavitaran*, yaani *MSEDCL*, IPO la rahi hai."),
+ (None, "*Do December* ko SEBI ke paas *das hazaar crore* ke draft papers file hue."),
+ (None, "List hui, to ye India ki *pehli sarkari bijli distribution company* hogi."),
+ ("KAMAI VS PROFIT", "Financial year *chhabbees* mein kamai lagbhag *ek lakh tees hazaar crore*,"),
+ (None, "par profit sirf *aath sau chauraanve crore*."),
+ ("KYUN ITNA KAM?", "Kyunki *sattar pratishat se zyada* kamai bijli *khareedne* mein jaati hai."),
+ ("IPO KA PAISA", "IPO ke *saadhe nau hazaar crore* tak *karz chukane* mein jaayenge."),
+ (None, "Par karz *assi hazaar crore* se zyada hai. Yaani sirf lagbhag *gyaarah pratishat*."),
+ ("BADI SAFAI", "Pehle *safai* bhi hui: sarkar ne *battees hazaar crore* se zyada karz *apne upar* liya,"),
+ (None, "aur *kheti wala bijli business* alag company mein gaya."),
+ ("BADA RISK", "Par bijli ka *rate* company nahi, *state regulator* tay karta hai."),
+ ("APNA RESEARCH", "Ye salah nahi hai. *DRHP padho*, apna research karo."),
+ (None, "Comment karo, aur *follow* karo Arshad ko."),
+], HOOKS=[
+ ("❓ SAWAAL", [["SARKARI BIJLI", 0], ["COMPANY KA IPO?", 1]], "Sarkari bijli company ka IPO aa raha hai? Simple mein samjho."),
+ ("🔄 ULTA", [["KAMAI ₹1 LAKH CR+", 0], ["PROFIT ITNA KAM?", 1]], "Kamai ek lakh crore se zyada, phir bhi profit itna kam? Kyun?"),
+ ("🤫 ANDAR KI BAAT", [["IPO KA PAISA", 0], ["KAHAN JAAYEGA?", 1]], "Is IPO ka zyaadatar paisa kahan jaayega? Draft papers mein likha hai."),
+ ("⚠️ WARNING", [["PAISA LAGANE SE PEHLE", 0], ["YE RISK JAANO", 1]], "Is IPO mein paisa lagane se pehle, ye risk zaroor jaano."),
+ ("🎯 AAPKE LIYE", [["IPO MEIN APPLY", 0], ["KARTE HO?", 1]], "IPO mein apply karte ho? Ye wala pehle samjho."),
+ ("⚖️ KAMAI VS PROFIT", [["KAMAI", 0], ["YA PROFIT?", 1]], "Kamai ya profit? Is IPO mein dono ka farak samjho."),
+], CAPTION=dict(kw='MSEDCL IPO', body="", ask="", tags=""))

@@ -1,0 +1,30 @@
+r59 · Sarkari bijli company ka IPO: MSEDCL samjho
+BODY CLOCK (seconds from body start; the hook plays before 0). Body length BD = 51.22 s (last 2.6 s = outro hold).
+
+
+== STATION: IPO KI KHABAR (starts 0)
+   0.00  Maharashtra ki bijli company *Mahavitaran*, yaani *MSEDCL*, IPO la rahi hai.
+   4.58  *Do December* ko SEBI ke paas *das hazaar crore* ke draft papers file hue.
+   8.57  List hui, to ye India ki *pehli sarkari bijli distribution company* hogi.
+
+== STATION: KAMAI VS PROFIT (starts 12.709)
+  12.71  Financial year *chhabbees* mein kamai lagbhag *ek lakh tees hazaar crore*,
+  16.51  par profit sirf *aath sau chauraanve crore*.
+
+== STATION: KYUN ITNA KAM? (starts 18.933)
+  18.93  Kyunki *sattar pratishat se zyada* kamai bijli *khareedne* mein jaati hai.
+
+== STATION: IPO KA PAISA (starts 23.356)
+  23.36  IPO ke *saadhe nau hazaar crore* tak *karz chukane* mein jaayenge.
+  26.90  Par karz *assi hazaar crore* se zyada hai. Yaani sirf lagbhag *gyaarah pratishat*.
+
+== STATION: BADI SAFAI (starts 31.681)
+  31.68  Pehle *safai* bhi hui: sarkar ne *battees hazaar crore* se zyada karz *apne upar* liya,
+  36.22  aur *kheti wala bijli business* alag company mein gaya.
+
+== STATION: BADA RISK (starts 39.226)
+  39.23  Par bijli ka *rate* company nahi, *state regulator* tay karta hai.
+
+== STATION: APNA RESEARCH (starts 43.209)
+  43.21  Ye salah nahi hai. *DRHP padho*, apna research karo.
+  46.73  Comment karo, aur *follow* karo Arshad ko.

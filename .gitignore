@@ -21,3 +21,5 @@ reels/2026-12-23-arshad-presenter-recap/build/cut/
 reels/2026-12-23-arshad-presenter-recap/build/photos/
 **/arshad_photos/
 __pycache__/
+# r59 reference crops (third-party, never commit)
+reels/2026-12-23-arshad-msedcl-ipo/build/img/
