@@ -1,1053 +1,1054 @@
 {
- "_about": "Trial Reel queue for @arshad_76__ ONLY (vidIQ platformAccountId 29437730042558335). Never post any of this to @traders_station____. Scheduled task 'Arshad Trial Reels daily' posts pending items OLDEST first (by 'added', then list order), 8 per day, 5:00 PM IST then every 45 min. 'posted' = done (never again); 'hold' = do not post (remove to release). To queue a new reel: append items at the end with today's date in 'added'.",
- "items": [
-  {
-   "id": "2026-12-21-day03-M",
-   "added": "2026-12-21",
-   "title": "Day 3 · Share price upar-neeche kyun · MAIN",
-   "video": "reels/2026-12-21-arshad-day03/video/arshad_day03_M.mp4",
-   "caption": "reels/2026-12-21-arshad-day03/captions/M.txt"
-  },
-  {
-   "id": "2026-12-21-day03-A",
-   "added": "2026-12-21",
-   "title": "Day 3 · Share price upar-neeche kyun · Trial A",
-   "video": "reels/2026-12-21-arshad-day03/video/arshad_day03_A.mp4",
-   "caption": "reels/2026-12-21-arshad-day03/captions/A.txt"
-  },
-  {
-   "id": "2026-12-21-day03-B",
-   "added": "2026-12-21",
-   "title": "Day 3 · Share price upar-neeche kyun · Trial B",
-   "video": "reels/2026-12-21-arshad-day03/video/arshad_day03_B.mp4",
-   "caption": "reels/2026-12-21-arshad-day03/captions/B.txt"
-  },
-  {
-   "id": "2026-12-21-day03-C",
-   "added": "2026-12-21",
-   "title": "Day 3 · Share price upar-neeche kyun · Trial C",
-   "video": "reels/2026-12-21-arshad-day03/video/arshad_day03_C.mp4",
-   "caption": "reels/2026-12-21-arshad-day03/captions/C.txt"
-  },
-  {
-   "id": "2026-12-21-day03-D",
-   "added": "2026-12-21",
-   "title": "Day 3 · Share price upar-neeche kyun · Trial D",
-   "video": "reels/2026-12-21-arshad-day03/video/arshad_day03_D.mp4",
-   "caption": "reels/2026-12-21-arshad-day03/captions/D.txt"
-  },
-  {
-   "id": "2026-12-21-day03-E",
-   "added": "2026-12-21",
-   "title": "Day 3 · Share price upar-neeche kyun · Trial E",
-   "video": "reels/2026-12-21-arshad-day03/video/arshad_day03_E.mp4",
-   "caption": "reels/2026-12-21-arshad-day03/captions/E.txt"
-  },
-  {
-   "id": "2026-12-21-day03-F",
-   "added": "2026-12-21",
-   "title": "Day 3 · Share price upar-neeche kyun · Trial F",
-   "video": "reels/2026-12-21-arshad-day03/video/arshad_day03_F.mp4",
-   "caption": "reels/2026-12-21-arshad-day03/captions/F.txt"
-  },
-  {
-   "id": "2026-12-21-whatsapp-cta-A",
-   "added": "2026-12-21",
-   "title": "WhatsApp CTA (number + comment WHATSAPP for group link) · Trial A",
-   "video": "reels/2026-12-21-arshad-whatsapp-cta/video/arshad_whatsapp_cta_A.mp4",
-   "caption": "reels/2026-12-21-arshad-whatsapp-cta/captions/A.txt"
-  },
-  {
-   "id": "2026-12-21-whatsapp-cta-B",
-   "added": "2026-12-21",
-   "title": "WhatsApp CTA (number + comment WHATSAPP for group link) · Trial B",
-   "video": "reels/2026-12-21-arshad-whatsapp-cta/video/arshad_whatsapp_cta_B.mp4",
-   "caption": "reels/2026-12-21-arshad-whatsapp-cta/captions/B.txt"
-  },
-  {
-   "id": "2026-12-21-whatsapp-cta-C",
-   "added": "2026-12-21",
-   "title": "WhatsApp CTA (number + comment WHATSAPP for group link) · Trial C",
-   "video": "reels/2026-12-21-arshad-whatsapp-cta/video/arshad_whatsapp_cta_C.mp4",
-   "caption": "reels/2026-12-21-arshad-whatsapp-cta/captions/C.txt"
-  },
-  {
-   "id": "2026-12-21-whatsapp-cta-D",
-   "added": "2026-12-21",
-   "title": "WhatsApp CTA (number + comment WHATSAPP for group link) · Trial D",
-   "video": "reels/2026-12-21-arshad-whatsapp-cta/video/arshad_whatsapp_cta_D.mp4",
-   "caption": "reels/2026-12-21-arshad-whatsapp-cta/captions/D.txt"
-  },
-  {
-   "id": "2026-12-21-whatsapp-cta-E",
-   "added": "2026-12-21",
-   "title": "WhatsApp CTA (number + comment WHATSAPP for group link) · Trial E",
-   "video": "reels/2026-12-21-arshad-whatsapp-cta/video/arshad_whatsapp_cta_E.mp4",
-   "caption": "reels/2026-12-21-arshad-whatsapp-cta/captions/E.txt"
-  },
-  {
-   "id": "2026-12-21-whatsapp-cta-F",
-   "added": "2026-12-21",
-   "title": "WhatsApp CTA (number + comment WHATSAPP for group link) · Trial F",
-   "video": "reels/2026-12-21-arshad-whatsapp-cta/video/arshad_whatsapp_cta_F.mp4",
-   "caption": "reels/2026-12-21-arshad-whatsapp-cta/captions/F.txt"
-  },
-  {
-   "id": "2026-12-21-trader-community-A",
-   "added": "2026-12-21",
-   "title": "Trader community (share setups, grow together, comment IN) · Trial A",
-   "video": "reels/2026-12-21-arshad-trader-community/video/arshad_trader_community_A.mp4",
-   "caption": "reels/2026-12-21-arshad-trader-community/captions/A.txt",
-   "status": "scheduled"
-  },
-  {
-   "id": "2026-12-21-trader-community-B",
-   "added": "2026-12-21",
-   "title": "Trader community (share setups, grow together, comment IN) · Trial B",
-   "video": "reels/2026-12-21-arshad-trader-community/video/arshad_trader_community_B.mp4",
-   "caption": "reels/2026-12-21-arshad-trader-community/captions/B.txt",
-   "status": "scheduled"
-  },
-  {
-   "id": "2026-12-21-trader-community-C",
-   "added": "2026-12-21",
-   "title": "Trader community (share setups, grow together, comment IN) · Trial C",
-   "video": "reels/2026-12-21-arshad-trader-community/video/arshad_trader_community_C.mp4",
-   "caption": "reels/2026-12-21-arshad-trader-community/captions/C.txt",
-   "status": "scheduled"
-  },
-  {
-   "id": "2026-12-21-trader-community-D",
-   "added": "2026-12-21",
-   "title": "Trader community (share setups, grow together, comment IN) · Trial D",
-   "video": "reels/2026-12-21-arshad-trader-community/video/arshad_trader_community_D.mp4",
-   "caption": "reels/2026-12-21-arshad-trader-community/captions/D.txt",
-   "status": "scheduled"
-  },
-  {
-   "id": "2026-12-21-trader-community-E",
-   "added": "2026-12-21",
-   "title": "Trader community (share setups, grow together, comment IN) · Trial E",
-   "video": "reels/2026-12-21-arshad-trader-community/video/arshad_trader_community_E.mp4",
-   "caption": "reels/2026-12-21-arshad-trader-community/captions/E.txt",
-   "status": "scheduled"
-  },
-  {
-   "id": "2026-12-21-trader-community-F",
-   "added": "2026-12-21",
-   "title": "Trader community (share setups, grow together, comment IN) · Trial F",
-   "video": "reels/2026-12-21-arshad-trader-community/video/arshad_trader_community_F.mp4",
-   "caption": "reels/2026-12-21-arshad-trader-community/captions/F.txt",
-   "status": "scheduled"
-  },
-  {
-   "id": "2026-12-21-eu-deal-cars-A",
-   "added": "2026-12-21",
-   "title": "India-EU deal: BMW, Mercedes kal se saste? (fine print) · Trial A",
-   "video": "reels/2026-12-21-arshad-eu-deal-cars/video/arshad_eu_deal_cars_A.mp4",
-   "caption": "reels/2026-12-21-arshad-eu-deal-cars/captions/A.txt",
-   "status": "scheduled"
-  },
-  {
-   "id": "2026-12-21-eu-deal-cars-B",
-   "added": "2026-12-21",
-   "title": "India-EU deal: BMW, Mercedes kal se saste? (fine print) · Trial B",
-   "video": "reels/2026-12-21-arshad-eu-deal-cars/video/arshad_eu_deal_cars_B.mp4",
-   "caption": "reels/2026-12-21-arshad-eu-deal-cars/captions/B.txt",
-   "status": "scheduled"
-  },
-  {
-   "id": "2026-12-21-eu-deal-cars-C",
-   "added": "2026-12-21",
-   "title": "India-EU deal: BMW, Mercedes kal se saste? (fine print) · Trial C",
-   "video": "reels/2026-12-21-arshad-eu-deal-cars/video/arshad_eu_deal_cars_C.mp4",
-   "caption": "reels/2026-12-21-arshad-eu-deal-cars/captions/C.txt",
-   "status": "scheduled"
-  },
-  {
-   "id": "2026-12-21-eu-deal-cars-D",
-   "added": "2026-12-21",
-   "title": "India-EU deal: BMW, Mercedes kal se saste? (fine print) · Trial D",
-   "video": "reels/2026-12-21-arshad-eu-deal-cars/video/arshad_eu_deal_cars_D.mp4",
-   "caption": "reels/2026-12-21-arshad-eu-deal-cars/captions/D.txt",
-   "status": "scheduled"
-  },
-  {
-   "id": "2026-12-21-eu-deal-cars-E",
-   "added": "2026-12-21",
-   "title": "India-EU deal: BMW, Mercedes kal se saste? (fine print) · Trial E",
-   "video": "reels/2026-12-21-arshad-eu-deal-cars/video/arshad_eu_deal_cars_E.mp4",
-   "caption": "reels/2026-12-21-arshad-eu-deal-cars/captions/E.txt",
-   "status": "scheduled"
-  },
-  {
-   "id": "2026-12-21-eu-deal-cars-F",
-   "added": "2026-12-21",
-   "title": "India-EU deal: BMW, Mercedes kal se saste? (fine print) · Trial F",
-   "video": "reels/2026-12-21-arshad-eu-deal-cars/video/arshad_eu_deal_cars_F.mp4",
-   "caption": "reels/2026-12-21-arshad-eu-deal-cars/captions/F.txt",
-   "status": "scheduled"
-  },
-  {
-   "id": "2026-12-21-us-week-events-A",
-   "added": "2026-12-21",
-   "title": "US week 21-25 Dec: 5 big data (IST) · Trial A",
-   "video": "reels/2026-12-21-arshad-us-week-events/video/arshad_us_week_events_A.mp4",
-   "caption": "reels/2026-12-21-arshad-us-week-events/captions/A.txt"
-  },
-  {
-   "id": "2026-12-21-us-week-events-B",
-   "added": "2026-12-21",
-   "title": "US week 21-25 Dec: 5 big data (IST) · Trial B",
-   "video": "reels/2026-12-21-arshad-us-week-events/video/arshad_us_week_events_B.mp4",
-   "caption": "reels/2026-12-21-arshad-us-week-events/captions/B.txt"
-  },
-  {
-   "id": "2026-12-21-us-week-events-C",
-   "added": "2026-12-21",
-   "title": "US week 21-25 Dec: 5 big data (IST) · Trial C",
-   "video": "reels/2026-12-21-arshad-us-week-events/video/arshad_us_week_events_C.mp4",
-   "caption": "reels/2026-12-21-arshad-us-week-events/captions/C.txt"
-  },
-  {
-   "id": "2026-12-21-us-week-events-D",
-   "added": "2026-12-21",
-   "title": "US week 21-25 Dec: 5 big data (IST) · Trial D",
-   "video": "reels/2026-12-21-arshad-us-week-events/video/arshad_us_week_events_D.mp4",
-   "caption": "reels/2026-12-21-arshad-us-week-events/captions/D.txt"
-  },
-  {
-   "id": "2026-12-21-us-week-events-E",
-   "added": "2026-12-21",
-   "title": "US week 21-25 Dec: 5 big data (IST) · Trial E",
-   "video": "reels/2026-12-21-arshad-us-week-events/video/arshad_us_week_events_E.mp4",
-   "caption": "reels/2026-12-21-arshad-us-week-events/captions/E.txt"
-  },
-  {
-   "id": "2026-12-21-us-week-events-F",
-   "added": "2026-12-21",
-   "title": "US week 21-25 Dec: 5 big data (IST) · Trial F",
-   "video": "reels/2026-12-21-arshad-us-week-events/video/arshad_us_week_events_F.mp4",
-   "caption": "reels/2026-12-21-arshad-us-week-events/captions/F.txt"
-  },
-  {
-   "id": "2026-12-21-rba-gold-sale-A",
-   "added": "2026-12-21",
-   "title": "Australia (RBA) sold ~half its gold: why · Trial A",
-   "video": "reels/2026-12-21-arshad-rba-gold-sale/video/arshad_rba_gold_sale_A.mp4",
-   "caption": "reels/2026-12-21-arshad-rba-gold-sale/captions/A.txt"
-  },
-  {
-   "id": "2026-12-21-rba-gold-sale-B",
-   "added": "2026-12-21",
-   "title": "Australia (RBA) sold ~half its gold: why · Trial B",
-   "video": "reels/2026-12-21-arshad-rba-gold-sale/video/arshad_rba_gold_sale_B.mp4",
-   "caption": "reels/2026-12-21-arshad-rba-gold-sale/captions/B.txt"
-  },
-  {
-   "id": "2026-12-21-rba-gold-sale-C",
-   "added": "2026-12-21",
-   "title": "Australia (RBA) sold ~half its gold: why · Trial C",
-   "video": "reels/2026-12-21-arshad-rba-gold-sale/video/arshad_rba_gold_sale_C.mp4",
-   "caption": "reels/2026-12-21-arshad-rba-gold-sale/captions/C.txt"
-  },
-  {
-   "id": "2026-12-21-rba-gold-sale-D",
-   "added": "2026-12-21",
-   "title": "Australia (RBA) sold ~half its gold: why · Trial D",
-   "video": "reels/2026-12-21-arshad-rba-gold-sale/video/arshad_rba_gold_sale_D.mp4",
-   "caption": "reels/2026-12-21-arshad-rba-gold-sale/captions/D.txt"
-  },
-  {
-   "id": "2026-12-21-rba-gold-sale-E",
-   "added": "2026-12-21",
-   "title": "Australia (RBA) sold ~half its gold: why · Trial E",
-   "video": "reels/2026-12-21-arshad-rba-gold-sale/video/arshad_rba_gold_sale_E.mp4",
-   "caption": "reels/2026-12-21-arshad-rba-gold-sale/captions/E.txt"
-  },
-  {
-   "id": "2026-12-21-rba-gold-sale-F",
-   "added": "2026-12-21",
-   "title": "Australia (RBA) sold ~half its gold: why · Trial F",
-   "video": "reels/2026-12-21-arshad-rba-gold-sale/video/arshad_rba_gold_sale_F.mp4",
-   "caption": "reels/2026-12-21-arshad-rba-gold-sale/captions/F.txt"
-  },
-  {
-   "id": "2026-12-22-gann-time-cycle-A",
-   "added": "2026-12-22",
-   "title": "21 December Gann time cycle: magic date ya hype? · Trial A",
-   "video": "reels/2026-12-22-arshad-gann-time-cycle/video/arshad_gann_time_cycle_A.mp4",
-   "caption": "reels/2026-12-22-arshad-gann-time-cycle/captions/A.txt"
-  },
-  {
-   "id": "2026-12-22-gann-time-cycle-B",
-   "added": "2026-12-22",
-   "title": "21 December Gann time cycle: magic date ya hype? · Trial B",
-   "video": "reels/2026-12-22-arshad-gann-time-cycle/video/arshad_gann_time_cycle_B.mp4",
-   "caption": "reels/2026-12-22-arshad-gann-time-cycle/captions/B.txt"
-  },
-  {
-   "id": "2026-12-22-gann-time-cycle-C",
-   "added": "2026-12-22",
-   "title": "21 December Gann time cycle: magic date ya hype? · Trial C",
-   "video": "reels/2026-12-22-arshad-gann-time-cycle/video/arshad_gann_time_cycle_C.mp4",
-   "caption": "reels/2026-12-22-arshad-gann-time-cycle/captions/C.txt"
-  },
-  {
-   "id": "2026-12-22-gann-time-cycle-D",
-   "added": "2026-12-22",
-   "title": "21 December Gann time cycle: magic date ya hype? · Trial D",
-   "video": "reels/2026-12-22-arshad-gann-time-cycle/video/arshad_gann_time_cycle_D.mp4",
-   "caption": "reels/2026-12-22-arshad-gann-time-cycle/captions/D.txt"
-  },
-  {
-   "id": "2026-12-22-gann-time-cycle-E",
-   "added": "2026-12-22",
-   "title": "21 December Gann time cycle: magic date ya hype? · Trial E",
-   "video": "reels/2026-12-22-arshad-gann-time-cycle/video/arshad_gann_time_cycle_E.mp4",
-   "caption": "reels/2026-12-22-arshad-gann-time-cycle/captions/E.txt"
-  },
-  {
-   "id": "2026-12-22-gann-time-cycle-F",
-   "added": "2026-12-22",
-   "title": "21 December Gann time cycle: magic date ya hype? · Trial F",
-   "video": "reels/2026-12-22-arshad-gann-time-cycle/video/arshad_gann_time_cycle_F.mp4",
-   "caption": "reels/2026-12-22-arshad-gann-time-cycle/captions/F.txt"
-  },
-  {
-   "id": "2026-12-22-sector-2027-A",
-   "added": "2026-12-22",
-   "title": "2027 mein kaunsa sector chalega? Planets ya data? · Trial A",
-   "video": "reels/2026-12-22-arshad-sector-2027/video/arshad_sector_2027_A.mp4",
-   "caption": "reels/2026-12-22-arshad-sector-2027/captions/A.txt"
-  },
-  {
-   "id": "2026-12-22-sector-2027-B",
-   "added": "2026-12-22",
-   "title": "2027 mein kaunsa sector chalega? Planets ya data? · Trial B",
-   "video": "reels/2026-12-22-arshad-sector-2027/video/arshad_sector_2027_B.mp4",
-   "caption": "reels/2026-12-22-arshad-sector-2027/captions/B.txt"
-  },
-  {
-   "id": "2026-12-22-sector-2027-C",
-   "added": "2026-12-22",
-   "title": "2027 mein kaunsa sector chalega? Planets ya data? · Trial C",
-   "video": "reels/2026-12-22-arshad-sector-2027/video/arshad_sector_2027_C.mp4",
-   "caption": "reels/2026-12-22-arshad-sector-2027/captions/C.txt"
-  },
-  {
-   "id": "2026-12-22-sector-2027-D",
-   "added": "2026-12-22",
-   "title": "2027 mein kaunsa sector chalega? Planets ya data? · Trial D",
-   "video": "reels/2026-12-22-arshad-sector-2027/video/arshad_sector_2027_D.mp4",
-   "caption": "reels/2026-12-22-arshad-sector-2027/captions/D.txt"
-  },
-  {
-   "id": "2026-12-22-sector-2027-E",
-   "added": "2026-12-22",
-   "title": "2027 mein kaunsa sector chalega? Planets ya data? · Trial E",
-   "video": "reels/2026-12-22-arshad-sector-2027/video/arshad_sector_2027_E.mp4",
-   "caption": "reels/2026-12-22-arshad-sector-2027/captions/E.txt"
-  },
-  {
-   "id": "2026-12-22-sector-2027-F",
-   "added": "2026-12-22",
-   "title": "2027 mein kaunsa sector chalega? Planets ya data? · Trial F",
-   "video": "reels/2026-12-22-arshad-sector-2027/video/arshad_sector_2027_F.mp4",
-   "caption": "reels/2026-12-22-arshad-sector-2027/captions/F.txt"
-  },
-  {
-   "id": "2026-12-22-iran-us-kuwait-A",
-   "added": "2026-12-22",
-   "title": "Kuwait airbase attack: traders ke liye kya matlab? · Trial A",
-   "video": "reels/2026-12-22-arshad-iran-us-kuwait/video/arshad_iran_us_kuwait_A.mp4",
-   "caption": "reels/2026-12-22-arshad-iran-us-kuwait/captions/A.txt"
-  },
-  {
-   "id": "2026-12-22-iran-us-kuwait-B",
-   "added": "2026-12-22",
-   "title": "Kuwait airbase attack: traders ke liye kya matlab? · Trial B",
-   "video": "reels/2026-12-22-arshad-iran-us-kuwait/video/arshad_iran_us_kuwait_B.mp4",
-   "caption": "reels/2026-12-22-arshad-iran-us-kuwait/captions/B.txt"
-  },
-  {
-   "id": "2026-12-22-iran-us-kuwait-C",
-   "added": "2026-12-22",
-   "title": "Kuwait airbase attack: traders ke liye kya matlab? · Trial C",
-   "video": "reels/2026-12-22-arshad-iran-us-kuwait/video/arshad_iran_us_kuwait_C.mp4",
-   "caption": "reels/2026-12-22-arshad-iran-us-kuwait/captions/C.txt"
-  },
-  {
-   "id": "2026-12-22-iran-us-kuwait-D",
-   "added": "2026-12-22",
-   "title": "Kuwait airbase attack: traders ke liye kya matlab? · Trial D",
-   "video": "reels/2026-12-22-arshad-iran-us-kuwait/video/arshad_iran_us_kuwait_D.mp4",
-   "caption": "reels/2026-12-22-arshad-iran-us-kuwait/captions/D.txt"
-  },
-  {
-   "id": "2026-12-22-iran-us-kuwait-E",
-   "added": "2026-12-22",
-   "title": "Kuwait airbase attack: traders ke liye kya matlab? · Trial E",
-   "video": "reels/2026-12-22-arshad-iran-us-kuwait/video/arshad_iran_us_kuwait_E.mp4",
-   "caption": "reels/2026-12-22-arshad-iran-us-kuwait/captions/E.txt"
-  },
-  {
-   "id": "2026-12-22-iran-us-kuwait-F",
-   "added": "2026-12-22",
-   "title": "Kuwait airbase attack: traders ke liye kya matlab? · Trial F",
-   "video": "reels/2026-12-22-arshad-iran-us-kuwait/video/arshad_iran_us_kuwait_F.mp4",
-   "caption": "reels/2026-12-22-arshad-iran-us-kuwait/captions/F.txt"
-  },
-  {
-   "id": "2026-12-22-echallan-scam-A",
-   "added": "2026-12-22",
-   "title": "Fake e-challan SMS scam: kaise bacho? · Trial A",
-   "video": "reels/2026-12-22-arshad-echallan-scam/video/arshad_echallan_scam_A.mp4",
-   "caption": "reels/2026-12-22-arshad-echallan-scam/captions/A.txt"
-  },
-  {
-   "id": "2026-12-22-echallan-scam-B",
-   "added": "2026-12-22",
-   "title": "Fake e-challan SMS scam: kaise bacho? · Trial B",
-   "video": "reels/2026-12-22-arshad-echallan-scam/video/arshad_echallan_scam_B.mp4",
-   "caption": "reels/2026-12-22-arshad-echallan-scam/captions/B.txt"
-  },
-  {
-   "id": "2026-12-22-echallan-scam-C",
-   "added": "2026-12-22",
-   "title": "Fake e-challan SMS scam: kaise bacho? · Trial C",
-   "video": "reels/2026-12-22-arshad-echallan-scam/video/arshad_echallan_scam_C.mp4",
-   "caption": "reels/2026-12-22-arshad-echallan-scam/captions/C.txt"
-  },
-  {
-   "id": "2026-12-22-echallan-scam-D",
-   "added": "2026-12-22",
-   "title": "Fake e-challan SMS scam: kaise bacho? · Trial D",
-   "video": "reels/2026-12-22-arshad-echallan-scam/video/arshad_echallan_scam_D.mp4",
-   "caption": "reels/2026-12-22-arshad-echallan-scam/captions/D.txt"
-  },
-  {
-   "id": "2026-12-22-echallan-scam-E",
-   "added": "2026-12-22",
-   "title": "Fake e-challan SMS scam: kaise bacho? · Trial E",
-   "video": "reels/2026-12-22-arshad-echallan-scam/video/arshad_echallan_scam_E.mp4",
-   "caption": "reels/2026-12-22-arshad-echallan-scam/captions/E.txt"
-  },
-  {
-   "id": "2026-12-22-echallan-scam-F",
-   "added": "2026-12-22",
-   "title": "Fake e-challan SMS scam: kaise bacho? · Trial F",
-   "video": "reels/2026-12-22-arshad-echallan-scam/video/arshad_echallan_scam_F.mp4",
-   "caption": "reels/2026-12-22-arshad-echallan-scam/captions/F.txt"
-  },
-  {
-   "id": "2026-12-22-nifty-recap-A",
-   "added": "2026-12-22",
-   "title": "22 December: Nifty ka din kaisa raha? · Trial A",
-   "video": "reels/2026-12-22-arshad-nifty-recap/video/arshad_nifty_recap_A.mp4",
-   "caption": "reels/2026-12-22-arshad-nifty-recap/captions/A.txt"
-  },
-  {
-   "id": "2026-12-22-nifty-recap-B",
-   "added": "2026-12-22",
-   "title": "22 December: Nifty ka din kaisa raha? · Trial B",
-   "video": "reels/2026-12-22-arshad-nifty-recap/video/arshad_nifty_recap_B.mp4",
-   "caption": "reels/2026-12-22-arshad-nifty-recap/captions/B.txt"
-  },
-  {
-   "id": "2026-12-22-nifty-recap-C",
-   "added": "2026-12-22",
-   "title": "22 December: Nifty ka din kaisa raha? · Trial C",
-   "video": "reels/2026-12-22-arshad-nifty-recap/video/arshad_nifty_recap_C.mp4",
-   "caption": "reels/2026-12-22-arshad-nifty-recap/captions/C.txt"
-  },
-  {
-   "id": "2026-12-22-nifty-recap-D",
-   "added": "2026-12-22",
-   "title": "22 December: Nifty ka din kaisa raha? · Trial D",
-   "video": "reels/2026-12-22-arshad-nifty-recap/video/arshad_nifty_recap_D.mp4",
-   "caption": "reels/2026-12-22-arshad-nifty-recap/captions/D.txt"
-  },
-  {
-   "id": "2026-12-22-nifty-recap-E",
-   "added": "2026-12-22",
-   "title": "22 December: Nifty ka din kaisa raha? · Trial E",
-   "video": "reels/2026-12-22-arshad-nifty-recap/video/arshad_nifty_recap_E.mp4",
-   "caption": "reels/2026-12-22-arshad-nifty-recap/captions/E.txt"
-  },
-  {
-   "id": "2026-12-22-nifty-recap-F",
-   "added": "2026-12-22",
-   "title": "22 December: Nifty ka din kaisa raha? · Trial F",
-   "video": "reels/2026-12-22-arshad-nifty-recap/video/arshad_nifty_recap_F.mp4",
-   "caption": "reels/2026-12-22-arshad-nifty-recap/captions/F.txt"
-  },
-  {
-   "id": "2026-12-23-gold-3-events-A",
-   "added": "2026-12-23",
-   "title": "Gold ki chaal: 3 events · Trial A",
-   "video": "reels/2026-12-23-arshad-gold-3-events/video/arshad_gold_3_events_A.mp4",
-   "caption": "reels/2026-12-23-arshad-gold-3-events/captions/A.txt"
-  },
-  {
-   "id": "2026-12-23-gold-3-events-B",
-   "added": "2026-12-23",
-   "title": "Gold ki chaal: 3 events · Trial B",
-   "video": "reels/2026-12-23-arshad-gold-3-events/video/arshad_gold_3_events_B.mp4",
-   "caption": "reels/2026-12-23-arshad-gold-3-events/captions/B.txt"
-  },
-  {
-   "id": "2026-12-23-gold-3-events-C",
-   "added": "2026-12-23",
-   "title": "Gold ki chaal: 3 events · Trial C",
-   "video": "reels/2026-12-23-arshad-gold-3-events/video/arshad_gold_3_events_C.mp4",
-   "caption": "reels/2026-12-23-arshad-gold-3-events/captions/C.txt"
-  },
-  {
-   "id": "2026-12-23-gold-3-events-D",
-   "added": "2026-12-23",
-   "title": "Gold ki chaal: 3 events · Trial D",
-   "video": "reels/2026-12-23-arshad-gold-3-events/video/arshad_gold_3_events_D.mp4",
-   "caption": "reels/2026-12-23-arshad-gold-3-events/captions/D.txt"
-  },
-  {
-   "id": "2026-12-23-gold-3-events-E",
-   "added": "2026-12-23",
-   "title": "Gold ki chaal: 3 events · Trial E",
-   "video": "reels/2026-12-23-arshad-gold-3-events/video/arshad_gold_3_events_E.mp4",
-   "caption": "reels/2026-12-23-arshad-gold-3-events/captions/E.txt"
-  },
-  {
-   "id": "2026-12-23-gold-3-events-F",
-   "added": "2026-12-23",
-   "title": "Gold ki chaal: 3 events · Trial F",
-   "video": "reels/2026-12-23-arshad-gold-3-events/video/arshad_gold_3_events_F.mp4",
-   "caption": "reels/2026-12-23-arshad-gold-3-events/captions/F.txt"
-  }
- ],
- "posted": {
-  "2026-12-21-day03-M": "scheduled via vidIQ for Tue 22 Dec 8:00 AM FEED IST, postId 6d9fa86f-d635-47fa-885b-025c13058eaa | CHANGED: user asked to post all Day 3 as Trials now; sent 21 Dec ~9:25 PM IST as Trial (MANUAL), allowDeferral on; 22 Dec schedule cancelled | LIVE 22 Dec ~7:45 AM IST (Trial) https://www.instagram.com/reel/DhO8Mw6s-tu/",
-  "2026-12-21-day03-A": "scheduled via vidIQ for Tue 22 Dec 8:15 AM IST, postId a2b03af6-319c-4fa4-a0e7-832abf73f8ff | CHANGED: user asked to post all Day 3 as Trials now; sent 21 Dec ~9:25 PM IST as Trial (MANUAL), allowDeferral on; 22 Dec schedule cancelled | LIVE 22 Dec ~7:45 AM IST (Trial) https://www.instagram.com/reel/DhO8NHONfzd/",
-  "2026-12-21-day03-B": "scheduled via vidIQ for Tue 22 Dec 8:30 AM IST, postId 207b99a2-2f92-4457-a254-8e0d36bd9706 | CHANGED: user asked to post all Day 3 as Trials now; sent 21 Dec ~9:25 PM IST as Trial (MANUAL), allowDeferral on; 22 Dec schedule cancelled | LIVE 22 Dec ~7:45 AM IST (Trial) https://www.instagram.com/reel/DhO8UK9KHsj/",
-  "2026-12-21-day03-C": "scheduled via vidIQ for Tue 22 Dec 8:45 AM IST, postId e6a8e9fa-ed54-4fa6-b878-a93629b554fa | CHANGED: user asked to post all Day 3 as Trials now; sent 21 Dec ~9:25 PM IST as Trial (MANUAL), allowDeferral on; 22 Dec schedule cancelled | LIVE 22 Dec ~7:45 AM IST (Trial) https://www.instagram.com/reel/DhO8N2Ph-CO/",
-  "2026-12-21-day03-D": "scheduled via vidIQ for Tue 22 Dec 9:00 AM IST, postId 82fa9c00-5bf9-4c16-a589-7a149b8f0ad0 | CHANGED: user asked to post all Day 3 as Trials now; sent 21 Dec ~9:25 PM IST as Trial (MANUAL), allowDeferral on; 22 Dec schedule cancelled | LIVE 22 Dec ~7:45 AM IST (Trial) https://www.instagram.com/reel/DhO8OYhsa5t/",
-  "2026-12-21-day03-E": "scheduled via vidIQ for Tue 22 Dec 9:15 AM IST, postId 1f22898c-1384-4ff4-b3eb-5b2a4c06095f | CHANGED: user asked to post all Day 3 as Trials now; sent 21 Dec ~9:25 PM IST as Trial (MANUAL), allowDeferral on; 22 Dec schedule cancelled | LIVE 22 Dec ~7:45 AM IST (Trial) https://www.instagram.com/reel/DhO8O9AqyQC/",
-  "2026-12-21-day03-F": "scheduled via vidIQ for Tue 22 Dec 9:30 AM IST, postId efe7e9fc-8deb-4606-afae-0bec03f83021 | CHANGED: user asked to post all Day 3 as Trials now; sent 21 Dec ~9:25 PM IST as Trial (MANUAL), allowDeferral on; 22 Dec schedule cancelled | LIVE 22 Dec ~7:45 AM IST (Trial) https://www.instagram.com/reel/DhO8PO4NIZg/",
-  "2026-12-21-whatsapp-cta-A": "21 Dec send failed (retriesExhausted, user confirmed not live). Rescheduled Trial (MANUAL) 23 Dec 1:00 PM IST, vidIQ postId 1dd23e0c-3702-4ace-8d92-3d246406980d",
-  "2026-12-21-whatsapp-cta-B": "sent NOW 21 Dec 3:41 PM IST (user \"post right now\"), Trial MANUAL LIVE https://www.instagram.com/reel/DhNO-o0Brm_/",
-  "2026-12-21-whatsapp-cta-C": "sent NOW 21 Dec 3:41 PM IST (user \"post right now\"), Trial MANUAL LIVE https://www.instagram.com/reel/DhNO-vUBWHO/",
-  "2026-12-21-whatsapp-cta-D": "21 Dec send failed (retriesExhausted, user confirmed not live). Rescheduled Trial (MANUAL) 23 Dec 1:30 PM IST, vidIQ postId b1c578a2-2e18-4a04-b51c-860a3e7831c0",
-  "2026-12-21-whatsapp-cta-E": "21 Dec send failed (retriesExhausted, user confirmed not live). Rescheduled Trial (MANUAL) 23 Dec 2:00 PM IST, vidIQ postId 77495c4a-5ece-475e-907f-aed5cbce2305",
-  "2026-12-21-whatsapp-cta-F": "21 Dec send failed (retriesExhausted, user confirmed not live). Rescheduled Trial (MANUAL) 23 Dec 2:30 PM IST, vidIQ postId 82e3eba7-e49c-4b15-86d0-9e146f85df5a",
-  "2026-12-21-trader-community-A": "scheduled Trial (MANUAL) 21 Dec 6:00 PM IST, allowDeferral on, vidIQ postId 3773b653-0a56-456f-ba03-b2c8e446ae96 | LIVE https://www.instagram.com/reel/DhNe5TDA5yO/",
-  "2026-12-21-trader-community-B": "scheduled Trial (MANUAL) 21 Dec 6:15 PM IST, allowDeferral on, vidIQ postId fa492a1e-5692-4d54-ac87-c07a1de8790f | LIVE https://www.instagram.com/reel/DhNghxHuYvd/",
-  "2026-12-21-trader-community-C": "rescheduled Trial (MANUAL) 23 Dec 12:00 PM IST after retriesExhausted, vidIQ postId a8c38cab-32fb-4cf0-ac02-9c090c4ba169",
-  "2026-12-21-trader-community-D": "scheduled Trial (MANUAL) 21 Dec 6:45 PM IST, allowDeferral on, vidIQ postId 01a5df15-dfe4-46ad-8ee9-c3b3c5508174 | FAILED reconnectRequired (IG connection expired ~6:30 PM IST); retry free via publicationId after reconnect | retry LIVE https://www.instagram.com/reel/DhN1Bervl9Z/",
-  "2026-12-21-trader-community-E": "scheduled Trial (MANUAL) 21 Dec 7:00 PM IST, allowDeferral on, vidIQ postId e7343bc7-b0d7-4f4d-aa79-ddf8145dfc6c | FAILED reconnectRequired (IG connection expired ~6:30 PM IST); retry free via publicationId after reconnect | retry LIVE https://www.instagram.com/reel/DhN1BoqNcl5/",
-  "2026-12-21-trader-community-F": "rescheduled Trial (MANUAL) 23 Dec 12:30 PM IST after retriesExhausted, vidIQ postId 7467a5bb-a52a-4a54-9054-8ac16b359951",
-  "2026-12-21-eu-deal-cars-A": "scheduled Trial (MANUAL) 22 Dec 4:00 PM IST, allowDeferral on, vidIQ postId e8ceadee-0719-4320-80a0-912eaf05e2c3",
-  "2026-12-21-eu-deal-cars-B": "scheduled Trial (MANUAL) 22 Dec 4:30 PM IST, allowDeferral on, vidIQ postId 2101d48f-5705-4f34-830d-217069d05a82",
-  "2026-12-21-eu-deal-cars-C": "scheduled Trial (MANUAL) 22 Dec 5:00 PM IST, allowDeferral on, vidIQ postId a38d8cc2-d5a5-4431-b7c2-30a2f2f87b24",
-  "2026-12-21-eu-deal-cars-D": "scheduled Trial (MANUAL) 22 Dec 5:30 PM IST, allowDeferral on, vidIQ postId 70ba8e2d-5572-4629-882f-236dcf60e380",
-  "2026-12-21-eu-deal-cars-E": "scheduled Trial (MANUAL) 22 Dec 6:00 PM IST, allowDeferral on, vidIQ postId 318d3417-0789-4bbb-9ebe-d228d988f905",
-  "2026-12-21-eu-deal-cars-F": "scheduled Trial (MANUAL) 22 Dec 6:30 PM IST, allowDeferral on, vidIQ postId d2561a1d-1b81-4247-942a-cb700f548332",
-  "2026-12-21-us-week-events-A": "scheduled Trial (MANUAL) 22 Dec 11:00 AM IST, allowDeferral on, vidIQ postId d5291ddd-565a-490f-8dd0-e763f105a5fd | LIVE 22 Dec 11:00 AM IST https://www.instagram.com/reel/DhPTjN_qw4D/",
-  "2026-12-21-us-week-events-B": "scheduled Trial (MANUAL) 22 Dec 11:30 AM IST, allowDeferral on, vidIQ postId 3f1e77a5-7c0a-428a-8f39-38eef9182dfa | LIVE 22 Dec 11:30 AM IST https://www.instagram.com/reel/DhPXA6MIIU3/",
-  "2026-12-21-us-week-events-C": "scheduled Trial (MANUAL) 22 Dec 12:00 PM IST, allowDeferral on, vidIQ postId aed11e36-5b11-4f67-9cea-67d146d030ee | LIVE 22 Dec 12:00 PM IST https://www.instagram.com/reel/DhPaajYhoLw/",
-  "2026-12-21-us-week-events-D": "scheduled Trial (MANUAL) 22 Dec 12:30 PM IST, allowDeferral on, vidIQ postId fa82e59c-e415-45c2-a5f0-4aefef5e0660 | LIVE 22 Dec 12:31 PM IST https://www.instagram.com/reel/DhPeFr2ByRG/",
-  "2026-12-21-us-week-events-E": "scheduled Trial (MANUAL) 22 Dec 1:00 PM IST, allowDeferral on, vidIQ postId f7cb9dba-616d-4fe2-a243-541df6313861 | LIVE 22 Dec 1:00 PM IST https://www.instagram.com/reel/DhPhSk8B5Ax/",
-  "2026-12-21-us-week-events-F": "scheduled Trial (MANUAL) 22 Dec 1:30 PM IST, allowDeferral on, vidIQ postId 18763bf9-d288-4adf-9d40-90bccf5305fb | LIVE 22 Dec 1:31 PM IST https://www.instagram.com/reel/DhPk0OlvQmT/",
-  "2026-12-22-gann-time-cycle-A": "scheduled Trial (MANUAL) 22 Dec 8:00 PM IST, allowDeferral on, vidIQ postId 0890a2c5-c9cf-473a-87df-fd19cde88a5b",
-  "2026-12-22-gann-time-cycle-B": "scheduled Trial (MANUAL) 22 Dec 8:30 PM IST, allowDeferral on, vidIQ postId 27921074-02c2-46f2-b84f-23103c218fc6",
-  "2026-12-22-gann-time-cycle-C": "scheduled Trial (MANUAL) 22 Dec 9:00 PM IST, allowDeferral on, vidIQ postId b9e90978-3394-43bb-b06e-c90c68b6dcc5",
-  "2026-12-22-gann-time-cycle-D": "scheduled Trial (MANUAL) 22 Dec 9:30 PM IST, allowDeferral on, vidIQ postId d22dc963-d16d-4259-a95e-a4d3f2a5e42e",
-  "2026-12-22-gann-time-cycle-E": "scheduled Trial (MANUAL) 22 Dec 10:00 PM IST, allowDeferral on, vidIQ postId 1a7046b7-3185-4350-b721-f31a5c43601e",
-  "2026-12-22-gann-time-cycle-F": "scheduled Trial (MANUAL) 22 Dec 10:30 PM IST, allowDeferral on, vidIQ postId 712a205c-e1d2-4b7d-baae-65963798616b",
-  "2026-12-21-rba-gold-sale-A": "scheduled Trial (MANUAL) 23 Dec 9:00 AM IST, allowDeferral on, vidIQ postId 4d025bf2-d609-4705-9232-846dba5b5a99",
-  "2026-12-21-rba-gold-sale-B": "scheduled Trial (MANUAL) 23 Dec 9:30 AM IST, allowDeferral on, vidIQ postId a564f6eb-1bc1-4608-8f4b-1596e869864f",
-  "2026-12-21-rba-gold-sale-C": "scheduled Trial (MANUAL) 23 Dec 10:00 AM IST, allowDeferral on, vidIQ postId d6e92050-53ab-4989-b3c5-a6f14c317ff6",
-  "2026-12-21-rba-gold-sale-D": "scheduled Trial (MANUAL) 23 Dec 10:30 AM IST, allowDeferral on, vidIQ postId 3b78d341-06d1-4afa-9ccd-4ac0b75f99b5",
-  "2026-12-21-rba-gold-sale-E": "scheduled Trial (MANUAL) 23 Dec 11:00 AM IST, allowDeferral on, vidIQ postId 115b178a-77b5-4776-b623-9f2643c25367",
-  "2026-12-21-rba-gold-sale-F": "scheduled Trial (MANUAL) 23 Dec 11:30 AM IST, allowDeferral on, vidIQ postId 4e483766-830c-4e81-a960-a28d25747c08",
-  "2026-12-22-sector-2027-A": "scheduled Trial (MANUAL) 24 Dec 9:00 AM IST (moved from 23 Dec 4-6:30 PM for news reel 53), allowDeferral on, vidIQ postId c2f15db4-d49d-439f-9696-ef55244607e5 | v2 22 Dec: re-rendered with reference-video images, media swapped (uploadId fdb70cbe...), rescheduled same time",
-  "2026-12-22-sector-2027-B": "scheduled Trial (MANUAL) 24 Dec 9:30 AM IST (moved from 23 Dec 4-6:30 PM for news reel 53), allowDeferral on, vidIQ postId e4150a12-bf1a-4846-8458-d0b942d28519 | v2 22 Dec: re-rendered with reference-video images, media swapped (uploadId 625642dd...), rescheduled same time",
-  "2026-12-22-sector-2027-C": "scheduled Trial (MANUAL) 24 Dec 10:00 AM IST (moved from 23 Dec 4-6:30 PM for news reel 53), allowDeferral on, vidIQ postId 98910955-bdbd-47ab-9543-24a7a101e5a0 | v2 22 Dec: re-rendered with reference-video images, media swapped (uploadId b6674d2b...), rescheduled same time",
-  "2026-12-22-sector-2027-D": "scheduled Trial (MANUAL) 24 Dec 10:30 AM IST (moved from 23 Dec 4-6:30 PM for news reel 53), allowDeferral on, vidIQ postId 48348207-f768-43d2-ba41-fb50c5324bd5 | v2 22 Dec: re-rendered with reference-video images, media swapped (uploadId f6d9d2a2...), rescheduled same time",
-  "2026-12-22-sector-2027-E": "scheduled Trial (MANUAL) 24 Dec 11:00 AM IST (moved from 23 Dec 4-6:30 PM for news reel 53), allowDeferral on, vidIQ postId 2a8f8688-533b-4bdd-ba94-0b1b88d279f1 | v2 22 Dec: re-rendered with reference-video images, media swapped (uploadId 46ffe2aa...), rescheduled same time",
-  "2026-12-22-sector-2027-F": "scheduled Trial (MANUAL) 24 Dec 11:30 AM IST (moved from 23 Dec 4-6:30 PM for news reel 53), allowDeferral on, vidIQ postId a82b7019-2b50-40a6-a359-c9f4a739b89f | v2 22 Dec: re-rendered with reference-video images, media swapped (uploadId 708e81b4...), rescheduled same time",
-  "2026-12-22-iran-us-kuwait-A": "scheduled Trial (MANUAL) 23 Dec 4:00 PM IST, allowDeferral on, vidIQ postId 54cdbf7d-3f4e-4c11-b63c-35fc670e0577 | v2 22 Dec: re-rendered with reference-video images, media swapped (uploadId 00f7d66b...), rescheduled same time",
-  "2026-12-22-iran-us-kuwait-B": "scheduled Trial (MANUAL) 23 Dec 4:30 PM IST, allowDeferral on, vidIQ postId 30ca23a5-2bb4-4c80-ad5c-fa130d59cd76 | v2 22 Dec: re-rendered with reference-video images, media swapped (uploadId 366b33d8...), rescheduled same time",
-  "2026-12-22-iran-us-kuwait-C": "scheduled Trial (MANUAL) 23 Dec 5:00 PM IST, allowDeferral on, vidIQ postId 8a173722-e874-49ea-970b-546bb158d63e | v2 22 Dec: re-rendered with reference-video images, media swapped (uploadId 0059d896...), rescheduled same time",
-  "2026-12-22-iran-us-kuwait-D": "scheduled Trial (MANUAL) 23 Dec 5:30 PM IST, allowDeferral on, vidIQ postId 653bbc85-de24-4e36-b9ad-3a5875cb0113 | v2 22 Dec: re-rendered with reference-video images, media swapped (uploadId ce3f7156...), rescheduled same time",
-  "2026-12-22-iran-us-kuwait-E": "scheduled Trial (MANUAL) 23 Dec 6:00 PM IST, allowDeferral on, vidIQ postId 62ea8b65-b2b5-4b8f-b2ce-5114b9e75c54 | v2 22 Dec: re-rendered with reference-video images, media swapped (uploadId 5742123f...), rescheduled same time",
-  "2026-12-22-iran-us-kuwait-F": "scheduled Trial (MANUAL) 23 Dec 6:30 PM IST, allowDeferral on, vidIQ postId 848c8192-3957-4b8f-b847-8921fc0992b9 | v2 22 Dec: re-rendered with reference-video images, media swapped (uploadId 2d7a4da5...), rescheduled same time",
-  "2026-12-22-echallan-scam-A": "scheduled Trial (MANUAL) 24 Dec 1:00 PM IST, allowDeferral on, vidIQ postId aa35fdc0-4d5c-4377-b78d-c75996e3105b, uploadId 7ba71d8c-2994-4065-b7c0-2c1fdbf57700",
-  "2026-12-22-echallan-scam-B": "scheduled Trial (MANUAL) 24 Dec 1:30 PM IST, allowDeferral on, vidIQ postId 5d5ff439-e5c3-4a27-a153-35a3d3a3b936, uploadId 6d0dba39-8ffd-4977-9961-0a40d37dc59b",
-  "2026-12-22-echallan-scam-C": "scheduled Trial (MANUAL) 24 Dec 2:00 PM IST, allowDeferral on, vidIQ postId 6daf5fb6-693c-4d3e-97f3-5f1b870a1c7d, uploadId d05e3667-89d0-4cf2-bcc8-46d9f5fc423b",
-  "2026-12-22-echallan-scam-D": "scheduled Trial (MANUAL) 24 Dec 2:30 PM IST, allowDeferral on, vidIQ postId d97dbf8b-b600-4534-9fd9-a8594fae414d, uploadId ba75fb64-8cd7-45be-b7fd-2659228769ca",
-  "2026-12-22-echallan-scam-E": "scheduled Trial (MANUAL) 24 Dec 3:00 PM IST, allowDeferral on, vidIQ postId 667a6f2a-7ec5-46e5-8ea0-9655ca380747, uploadId d68486ac-1ca5-42b0-8e7f-0b904644a8ce",
-  "2026-12-22-echallan-scam-F": "scheduled Trial (MANUAL) 24 Dec 3:30 PM IST, allowDeferral on, vidIQ postId 7e0b0f25-af4b-493a-a918-4f3e8839e831, uploadId 1d59a681-f8be-4b5e-b96e-89460ed838e8",
-  "2026-12-22-commodity-evening-A": {
-   "id": "2026-12-22-commodity-evening-A",
-   "video": "reels/2026-12-22-arshad-commodity-evening/video/arshad_commodity_evening_A.mp4",
-   "scheduled": "Thu 24 Dec 2026 6:00 PM IST",
-   "trial": "MANUAL",
-   "postId": "0af878a0-4813-4532-8766-14d8a918bf78",
-   "uploadId": "a53f4431-767f-4dfe-ac82-abca57544332",
-   "publishAt_IST": "2026-12-25 15:00",
-   "publicationId": "b85af4c5-e3c2-478f-9685-930ae6a37c7f",
-   "rescheduled": "2026-12-22 spread-out (max 12/day, hourly)"
-  },
-  "2026-12-22-commodity-evening-B": {
-   "id": "2026-12-22-commodity-evening-B",
-   "video": "reels/2026-12-22-arshad-commodity-evening/video/arshad_commodity_evening_B.mp4",
-   "scheduled": "Thu 24 Dec 2026 6:30 PM IST",
-   "trial": "MANUAL",
-   "postId": "907861c1-fefc-49aa-8af4-5a6c30025121",
-   "uploadId": "a51b2ee9-fa1f-43c3-8682-e2b9d7e04413",
-   "publishAt_IST": "2026-12-25 16:00",
-   "publicationId": "806d1f0f-abe1-4dc0-8d5f-89dcba64b977",
-   "rescheduled": "2026-12-22 spread-out (max 12/day, hourly)"
-  },
-  "2026-12-22-commodity-evening-C": {
-   "id": "2026-12-22-commodity-evening-C",
-   "video": "reels/2026-12-22-arshad-commodity-evening/video/arshad_commodity_evening_C.mp4",
-   "scheduled": "Thu 24 Dec 2026 7:00 PM IST",
-   "trial": "MANUAL",
-   "postId": "ed6979a2-aa85-42fc-a812-c437e49d4e16",
-   "uploadId": "1c1d8716-94f1-463f-af4e-d3a0d742874a",
-   "publishAt_IST": "2026-12-25 17:00",
-   "publicationId": "6b5697cc-5300-44bd-85b0-1bb04fea6c2b",
-   "rescheduled": "2026-12-22 spread-out (max 12/day, hourly)"
-  },
-  "2026-12-22-commodity-evening-D": {
-   "id": "2026-12-22-commodity-evening-D",
-   "video": "reels/2026-12-22-arshad-commodity-evening/video/arshad_commodity_evening_D.mp4",
-   "scheduled": "Thu 24 Dec 2026 7:30 PM IST",
-   "trial": "MANUAL",
-   "postId": "50203fb1-38b3-4485-8b62-a35ff2ca63d1",
-   "uploadId": "d47db3be-35f5-49d2-a1c0-b2997e733167",
-   "publishAt_IST": "2026-12-25 18:00",
-   "publicationId": "610afeb6-9f32-490d-be60-58e42ecdad61",
-   "rescheduled": "2026-12-22 spread-out (max 12/day, hourly)"
-  },
-  "2026-12-22-commodity-evening-E": {
-   "id": "2026-12-22-commodity-evening-E",
-   "video": "reels/2026-12-22-arshad-commodity-evening/video/arshad_commodity_evening_E.mp4",
-   "scheduled": "Thu 24 Dec 2026 8:00 PM IST",
-   "trial": "MANUAL",
-   "postId": "9527ae1c-6a13-4ed9-a1f6-47eb5221e31f",
-   "uploadId": "5f0bb465-fcb1-4b0c-b49a-e36d794e9ab9",
-   "publishAt_IST": "2026-12-25 19:00",
-   "publicationId": "6d4ff219-d380-46e6-8adb-acc34b7bc5a1",
-   "rescheduled": "2026-12-22 spread-out (max 12/day, hourly)"
-  },
-  "2026-12-22-commodity-evening-F": {
-   "id": "2026-12-22-commodity-evening-F",
-   "video": "reels/2026-12-22-arshad-commodity-evening/video/arshad_commodity_evening_F.mp4",
-   "scheduled": "Thu 24 Dec 2026 8:30 PM IST",
-   "trial": "MANUAL",
-   "postId": "1ef3d59e-3311-4262-9b9e-db65e6bc89ca",
-   "uploadId": "bd320cdd-71bf-4fef-b620-a5c4862fbb09",
-   "publishAt_IST": "2026-12-25 20:00",
-   "publicationId": "ed1b7493-3f59-4d89-9935-0ee38d7c1064",
-   "rescheduled": "2026-12-22 spread-out (max 12/day, hourly)"
-  },
-  "2026-12-22-nifty-recap-A": "scheduled Trial (MANUAL) 23 Dec 7:00 AM IST, allowDeferral on, vidIQ postId 9a40ea37-4bd3-4568-8798-0b31d5c52ca1, uploadId cf5fa6aa-58f6-4c44-9d44-fb6a744bd299",
-  "2026-12-22-nifty-recap-B": "scheduled Trial (MANUAL) 23 Dec 7:20 AM IST, allowDeferral on, vidIQ postId cf4794f3-6f64-41d7-b7cd-f745a1175708, uploadId df7b00b8-611c-44fe-b8b3-c3968f0adbd0",
-  "2026-12-22-nifty-recap-C": "scheduled Trial (MANUAL) 23 Dec 7:40 AM IST, allowDeferral on, vidIQ postId 353e562f-3363-4e65-8f05-656c137c19ef, uploadId 33ae5c53-dfe6-4491-9dc7-99f1185908f6",
-  "2026-12-22-nifty-recap-D": "scheduled Trial (MANUAL) 23 Dec 8:00 AM IST, allowDeferral on, vidIQ postId 832794dd-c239-4d3c-a9c9-d07020157bda, uploadId f4287bae-d2fb-475d-8737-496bd172b237",
-  "2026-12-22-nifty-recap-E": "scheduled Trial (MANUAL) 23 Dec 8:20 AM IST, allowDeferral on, vidIQ postId 4a175498-fdea-40e4-afce-ce352b2d0a64, uploadId 2b741108-e7e8-4b56-95c5-36b074343139",
-  "2026-12-22-nifty-recap-F": "scheduled Trial (MANUAL) 23 Dec 8:40 AM IST, allowDeferral on, vidIQ postId 79567c28-e993-40bb-a979-ede75e828be7, uploadId 8789c6c8-cee5-41f6-8a6c-08090d97ea73",
-  "2026-12-23-gold-3-events-A": "scheduled Trial (MANUAL) 27 Dec 9:00 AM IST, allowDeferral on, vidIQ postId 306aadb8-b424-422b-9fb6-6755b44c7266, uploadId d2c49b79-41ac-4736-9376-03b852b645cb",
-  "2026-12-23-gold-3-events-B": "scheduled Trial (MANUAL) 27 Dec 10:00 AM IST, allowDeferral on, vidIQ postId 84986be9-8433-4787-aa82-0bb805e182e1, uploadId ec97d729-ca10-49a9-a016-a67159ca27a9",
-  "2026-12-23-gold-3-events-C": "scheduled Trial (MANUAL) 27 Dec 11:00 AM IST, allowDeferral on, vidIQ postId 14573627-c9bc-40da-bd29-42786c72cff8, uploadId a694440b-2333-4b4d-ae71-a3a06ac7a625",
-  "2026-12-23-gold-3-events-D": "scheduled Trial (MANUAL) 27 Dec 12:00 PM IST, allowDeferral on, vidIQ postId 7cd18814-95c3-4e1e-8dae-407c1f66f297, uploadId 9e15d905-5daa-4e2c-bada-463618ef8210",
-  "2026-12-23-gold-3-events-E": "scheduled Trial (MANUAL) 27 Dec 1:00 PM IST, allowDeferral on, vidIQ postId e807f5b1-66b9-48a4-bc54-d6adc52f0e11, uploadId 28afd079-b0dd-40d5-b54e-c206bf31fe55",
-  "2026-12-23-gold-3-events-F": "scheduled Trial (MANUAL) 27 Dec 2:00 PM IST, allowDeferral on, vidIQ postId 43c6e2fe-e729-4f88-b272-2dc9fe2bfecf, uploadId 353ac876-2c8a-4cb0-b228-f39e5643032c",
-  "2026-12-23-msedcl-ipo-A": "scheduled Trial (MANUAL) Sun 27 Dec 3:00 PM IST, AI label on, allowDeferral on, vidIQ postId 1e1a0371-a710-4f43-8223-d9f9ccf6536f, publicationId a0d635c6-ebea-4321-887c-59f9fe5757b7, uploadId 5eb8ac6d-15e8-4c87-8e23-50c514035c38",
-  "2026-12-23-msedcl-ipo-B": "scheduled Trial (MANUAL) Sun 27 Dec 4:00 PM IST, AI label on, allowDeferral on, vidIQ postId a6a64857-c543-470f-b5f8-0b5fa4f47131, publicationId 2c53f244-e174-455f-a696-c2b5d95a3eaf, uploadId 49e3e67c-cad0-4961-9377-b417d5e96a27",
-  "2026-12-23-msedcl-ipo-C": "scheduled Trial (MANUAL) Sun 27 Dec 5:00 PM IST, AI label on, allowDeferral on, vidIQ postId 1b939884-4e63-42d0-9888-4cca17521689, publicationId b3fe9239-52c4-44b5-823d-9e620debdc35, uploadId 7fdb643c-ea8f-4bc2-93e2-a82cd51fec0d",
-  "2026-12-23-msedcl-ipo-D": "scheduled Trial (MANUAL) Sun 27 Dec 6:00 PM IST, AI label on, allowDeferral on, vidIQ postId 0a708d51-6ef8-4dde-9d9a-d3141d84eed7, publicationId 4fbecc7d-d7e2-4eac-9df5-0fc7b63ccc4f, uploadId 04342399-6a89-4864-8e88-12fbbeb7c62c",
-  "2026-12-23-msedcl-ipo-E": "scheduled Trial (MANUAL) Sun 27 Dec 7:00 PM IST, AI label on, allowDeferral on, vidIQ postId 12e32c90-6e07-4cdf-9ffe-9f1f10a39b59, publicationId 4b5b8c18-3be0-40f3-8399-5ce990834e66, uploadId b49e295e-74cb-4601-b2a0-de4e017d3c3d",
-  "2026-12-23-msedcl-ipo-F": "scheduled Trial (MANUAL) Sun 27 Dec 8:00 PM IST, AI label on, allowDeferral on, vidIQ postId e411fb1f-412c-481e-8337-3aa23d619b12, publicationId 059538ba-5aa8-40ce-8304-b4ed37db2593, uploadId 0f4ef33f-94a9-4cff-9455-0873b32cfb47"
- },
- "hold": {},
- "_notes": [
-  "2026-12-22 18:45 IST r48: A/B/C live; D reconciliationRequired (don't republish); E/F submitted, recheck 19:30 IST",
-  "2026-12-22 19:30 IST r48: D failed->rescheduled Thu 24 Dec 16:00 IST (pub 52cd9263-9fdf-4c4f-b20e-ed4f42db4d4d); E reconciliationRequired; F submitted",
-  "2026-12-22 21:00 IST r48 E->Thu 24 Dec 16:30 (pub 977cb41a-8b88-4041-a9e1-8390a31595b9), F->17:00 (pub a59a5ffd-ccac-46f7-afa0-13f14165ef1d)",
-  "2026-12-22 22:45 IST r51: A live DhQRipshpZk; B failed (pub 7d73d149-e430-45ca-a425-80669ff120ab, retry held); C/D reconciliationRequired; E/F submitted",
-  "2026-12-22 22:50 IST: all pending Arshad trials spread to max 12/day hourly (user: 'ok spread it out'); see schedule_2026_12_22_spread",
-  "2026-12-23 09:30 IST r56 A DhRc9fxBvdd, B DhRj2LZssOR live; r51 E->Sat 26 Dec 19:00 (pub 4366ee6e-6b8e-455d-be6f-d79857a59219), F->20:00 (pub ca046eff-2829-48bc-a1f5-1471eaf367a0)",
-  "2026-12-23 12:15 IST r56 A-F all live: DhRc9fxBvdd DhRj2LZssOR DhRqtQeToYl DhRxextoO8l DhR4Vrytf_j DhR_NwZJoeS",
-  "2026-12-23 ~3:25 PM IST r58 gold 3 events A-F scheduled Sun 27 Dec 9 AM-2 PM IST hourly (Trial MANUAL, AI label, deferral). Check trig_012MLhtt5uihFpipZjq9dppF Sun 2:15 PM IST.",
-  "r59 MSEDCL IPO A-F scheduled Sun 27 Dec 3:00-8:00 PM IST hourly (Trial MANUAL). Check trig_018q2KnMbQ5q99A1mjJZudWU Sun 27 Dec 8:15 PM IST."
- ],
- "schedule_2026_12_22_spread": [
-  {
-   "reel": "r56",
-   "ver": "A",
-   "publishAt_IST": "2026-12-23 07:00",
-   "postId": "9a40ea37-4bd3-4568-8798-0b31d5c52ca1",
-   "publicationId": "7a19f41d-8f59-40ab-a631-dec557df2e64"
-  },
-  {
-   "reel": "r56",
-   "ver": "B",
-   "publishAt_IST": "2026-12-23 08:00",
-   "postId": "cf4794f3-6f64-41d7-b7cd-f745a1175708",
-   "publicationId": "4a65fdd7-dfd0-4f87-afea-0d4067144f37"
-  },
-  {
-   "reel": "r56",
-   "ver": "C",
-   "publishAt_IST": "2026-12-23 09:00",
-   "postId": "353e562f-3363-4e65-8f05-656c137c19ef",
-   "publicationId": "132551a9-602a-4968-9f32-08f16ba2f7c6"
-  },
-  {
-   "reel": "r56",
-   "ver": "D",
-   "publishAt_IST": "2026-12-23 10:00",
-   "postId": "832794dd-c239-4d3c-a9c9-d07020157bda",
-   "publicationId": "f7f5392e-a3f7-46d7-b4a2-42c9e25bfdcb"
-  },
-  {
-   "reel": "r56",
-   "ver": "E",
-   "publishAt_IST": "2026-12-23 11:00",
-   "postId": "4a175498-fdea-40e4-afce-ce352b2d0a64",
-   "publicationId": "da7c64bd-5fca-43e4-8371-458824db241d"
-  },
-  {
-   "reel": "r56",
-   "ver": "F",
-   "publishAt_IST": "2026-12-23 12:00",
-   "postId": "79567c28-e993-40bb-a979-ede75e828be7",
-   "publicationId": "a02b1c5b-e50f-48d9-ad29-ad4e7e291d2a"
-  },
-  {
-   "reel": "r53",
-   "ver": "A",
-   "publishAt_IST": "2026-12-23 13:00",
-   "postId": "54cdbf7d-3f4e-4c11-b63c-35fc670e0577",
-   "publicationId": "f0f80177-96b2-46fb-a05e-7cc3048db987"
-  },
-  {
-   "reel": "r53",
-   "ver": "B",
-   "publishAt_IST": "2026-12-23 14:00",
-   "postId": "30ca23a5-2bb4-4c80-ad5c-fa130d59cd76",
-   "publicationId": "2b900ae0-8b6b-40eb-b973-0eb6383dd48b"
-  },
-  {
-   "reel": "r53",
-   "ver": "C",
-   "publishAt_IST": "2026-12-23 15:00",
-   "postId": "8a173722-e874-49ea-970b-546bb158d63e",
-   "publicationId": "7dac93fe-e328-42c9-b48c-69141df104a3"
-  },
-  {
-   "reel": "r53",
-   "ver": "D",
-   "publishAt_IST": "2026-12-23 16:00",
-   "postId": "653bbc85-de24-4e36-b9ad-3a5875cb0113",
-   "publicationId": "e033afa8-255e-4c0a-a6fc-038a977fb8cc"
-  },
-  {
-   "reel": "r53",
-   "ver": "E",
-   "publishAt_IST": "2026-12-23 17:00",
-   "postId": "62ea8b65-b2b5-4b8f-b2ce-5114b9e75c54",
-   "publicationId": "81b8c7bf-fb50-4ee8-aa8b-3bbe75c5ef8b"
-  },
-  {
-   "reel": "r53",
-   "ver": "F",
-   "publishAt_IST": "2026-12-23 18:00",
-   "postId": "848c8192-3957-4b8f-b847-8921fc0992b9",
-   "publicationId": "60c91834-2166-49b8-8f06-7268adc3f747"
-  },
-  {
-   "reel": "r50",
-   "ver": "A",
-   "publishAt_IST": "2026-12-24 09:00",
-   "postId": "4d025bf2-d609-4705-9232-846dba5b5a99",
-   "publicationId": "63fbfec0-13cd-46db-a44d-8ae07c814179"
-  },
-  {
-   "reel": "r50",
-   "ver": "B",
-   "publishAt_IST": "2026-12-24 10:00",
-   "postId": "a564f6eb-1bc1-4608-8f4b-1596e869864f",
-   "publicationId": "eab947f8-f349-45b7-aeac-247c38bf1927"
-  },
-  {
-   "reel": "r50",
-   "ver": "C",
-   "publishAt_IST": "2026-12-24 11:00",
-   "postId": "d6e92050-53ab-4989-b3c5-a6f14c317ff6",
-   "publicationId": "382a95c5-f059-4ae6-b0ee-476e1db20172"
-  },
-  {
-   "reel": "r50",
-   "ver": "D",
-   "publishAt_IST": "2026-12-24 12:00",
-   "postId": "3b78d341-06d1-4afa-9ccd-4ac0b75f99b5",
-   "publicationId": "afca190e-dae6-4d7b-8d83-7b533c668481"
-  },
-  {
-   "reel": "r50",
-   "ver": "E",
-   "publishAt_IST": "2026-12-24 13:00",
-   "postId": "115b178a-77b5-4776-b623-9f2643c25367",
-   "publicationId": "689e6893-1538-41bc-8b1e-4354c08cd8d8"
-  },
-  {
-   "reel": "r50",
-   "ver": "F",
-   "publishAt_IST": "2026-12-24 14:00",
-   "postId": "4e483766-830c-4e81-a960-a28d25747c08",
-   "publicationId": "a43cca3e-92b8-49f9-b154-b7d2cbf69315"
-  },
-  {
-   "reel": "r52",
-   "ver": "A",
-   "publishAt_IST": "2026-12-24 15:00",
-   "postId": "c2f15db4-d49d-439f-9696-ef55244607e5",
-   "publicationId": "a188f612-4e96-4d64-ace3-2ece11a7822c"
-  },
-  {
-   "reel": "r52",
-   "ver": "B",
-   "publishAt_IST": "2026-12-24 16:00",
-   "postId": "e4150a12-bf1a-4846-8458-d0b942d28519",
-   "publicationId": "8f404f61-b80e-41b9-b091-66fbf7d2f871"
-  },
-  {
-   "reel": "r52",
-   "ver": "C",
-   "publishAt_IST": "2026-12-24 17:00",
-   "postId": "98910955-bdbd-47ab-9543-24a7a101e5a0",
-   "publicationId": "5c4d90d6-e6fe-4c0d-aea5-fb29844cd734"
-  },
-  {
-   "reel": "r52",
-   "ver": "D",
-   "publishAt_IST": "2026-12-24 18:00",
-   "postId": "48348207-f768-43d2-ba41-fb50c5324bd5",
-   "publicationId": "6345bf06-07cc-4947-96ef-5919ce1fbb54"
-  },
-  {
-   "reel": "r52",
-   "ver": "E",
-   "publishAt_IST": "2026-12-24 19:00",
-   "postId": "2a8f8688-533b-4bdd-ba94-0b1b88d279f1",
-   "publicationId": "53f26c12-9870-42f9-986b-f981beb2e2b9"
-  },
-  {
-   "reel": "r52",
-   "ver": "F",
-   "publishAt_IST": "2026-12-24 20:00",
-   "postId": "a82b7019-2b50-40a6-a359-c9f4a739b89f",
-   "publicationId": "83f481d0-5c75-4a0d-a4fe-2daf695f8050"
-  },
-  {
-   "reel": "r54",
-   "ver": "A",
-   "publishAt_IST": "2026-12-25 09:00",
-   "postId": "aa35fdc0-4d5c-4377-b78d-c75996e3105b",
-   "publicationId": "ebd08b31-7253-4a2e-95fc-4ee42741304e"
-  },
-  {
-   "reel": "r54",
-   "ver": "B",
-   "publishAt_IST": "2026-12-25 10:00",
-   "postId": "5d5ff439-e5c3-4a27-a153-35a3d3a3b936",
-   "publicationId": "edcb0e61-6c86-4176-ab25-dbc981cb46fe"
-  },
-  {
-   "reel": "r54",
-   "ver": "C",
-   "publishAt_IST": "2026-12-25 11:00",
-   "postId": "6daf5fb6-693c-4d3e-97f3-5f1b870a1c7d",
-   "publicationId": "e01c3e09-aef6-46a5-9ba3-8d36fda7c66f"
-  },
-  {
-   "reel": "r54",
-   "ver": "D",
-   "publishAt_IST": "2026-12-25 12:00",
-   "postId": "d97dbf8b-b600-4534-9fd9-a8594fae414d",
-   "publicationId": "0c93950f-81a0-40d9-a732-bcf302a72c5a"
-  },
-  {
-   "reel": "r54",
-   "ver": "E",
-   "publishAt_IST": "2026-12-25 13:00",
-   "postId": "667a6f2a-7ec5-46e5-8ea0-9655ca380747",
-   "publicationId": "3e11e483-c774-489c-9ee6-c68f3f227591"
-  },
-  {
-   "reel": "r54",
-   "ver": "F",
-   "publishAt_IST": "2026-12-25 14:00",
-   "postId": "7e0b0f25-af4b-493a-a918-4f3e8839e831",
-   "publicationId": "859d6c07-d897-4a2d-bc96-93b6226ac1af"
-  },
-  {
-   "reel": "r55",
-   "ver": "A",
-   "publishAt_IST": "2026-12-25 15:00",
-   "postId": "0af878a0-4813-4532-8766-14d8a918bf78",
-   "publicationId": "b85af4c5-e3c2-478f-9685-930ae6a37c7f"
-  },
-  {
-   "reel": "r55",
-   "ver": "B",
-   "publishAt_IST": "2026-12-25 16:00",
-   "postId": "907861c1-fefc-49aa-8af4-5a6c30025121",
-   "publicationId": "806d1f0f-abe1-4dc0-8d5f-89dcba64b977"
-  },
-  {
-   "reel": "r55",
-   "ver": "C",
-   "publishAt_IST": "2026-12-25 17:00",
-   "postId": "ed6979a2-aa85-42fc-a812-c437e49d4e16",
-   "publicationId": "6b5697cc-5300-44bd-85b0-1bb04fea6c2b"
-  },
-  {
-   "reel": "r55",
-   "ver": "D",
-   "publishAt_IST": "2026-12-25 18:00",
-   "postId": "50203fb1-38b3-4485-8b62-a35ff2ca63d1",
-   "publicationId": "610afeb6-9f32-490d-be60-58e42ecdad61"
-  },
-  {
-   "reel": "r55",
-   "ver": "E",
-   "publishAt_IST": "2026-12-25 19:00",
-   "postId": "9527ae1c-6a13-4ed9-a1f6-47eb5221e31f",
-   "publicationId": "6d4ff219-d380-46e6-8adb-acc34b7bc5a1"
-  },
-  {
-   "reel": "r55",
-   "ver": "F",
-   "publishAt_IST": "2026-12-25 20:00",
-   "postId": "1ef3d59e-3311-4262-9b9e-db65e6bc89ca",
-   "publicationId": "ed1b7493-3f59-4d89-9935-0ee38d7c1064"
-  },
-  {
-   "reel": "r48",
-   "ver": "D",
-   "publishAt_IST": "2026-12-26 09:00",
-   "postId": "70ba8e2d-5572-4629-882f-236dcf60e380",
-   "publicationId": "a3a0cb96-a267-4f59-922d-3df95fba03e0"
-  },
-  {
-   "reel": "r48",
-   "ver": "E",
-   "publishAt_IST": "2026-12-26 10:00",
-   "postId": "318d3417-0789-4bbb-9ebe-d228d988f905",
-   "publicationId": "42f755a0-ed67-4056-96c8-740d055ffb83"
-  },
-  {
-   "reel": "r48",
-   "ver": "F",
-   "publishAt_IST": "2026-12-26 11:00",
-   "postId": "d2561a1d-1b81-4247-942a-cb700f548332",
-   "publicationId": "1b213309-62cc-4449-979a-c7fa03418f86"
-  },
-  {
-   "reel": "r47",
-   "ver": "C",
-   "publishAt_IST": "2026-12-26 12:00",
-   "postId": "a8c38cab-32fb-4cf0-ac02-9c090c4ba169",
-   "publicationId": "790c02d0-a0a5-4c9e-9d5c-d2ffb09acb72"
-  },
-  {
-   "reel": "r47",
-   "ver": "F",
-   "publishAt_IST": "2026-12-26 13:00",
-   "postId": "7467a5bb-a52a-4a54-9054-8ac16b359951",
-   "publicationId": "9f9a008b-2894-43a9-a297-788c706fbb7d"
-  },
-  {
-   "reel": "r46",
-   "ver": "A",
-   "publishAt_IST": "2026-12-26 14:00",
-   "postId": "1dd23e0c-3702-4ace-8d92-3d246406980d",
-   "publicationId": "dc0657d2-d3d1-4042-89b1-0ced3702ed00"
-  },
-  {
-   "reel": "r46",
-   "ver": "D",
-   "publishAt_IST": "2026-12-26 15:00",
-   "postId": "b1c578a2-2e18-4a04-b51c-860a3e7831c0",
-   "publicationId": "33d9b0b8-27e1-4992-9748-8ac93c762285"
-  },
-  {
-   "reel": "r46",
-   "ver": "E",
-   "publishAt_IST": "2026-12-26 16:00",
-   "postId": "77495c4a-5ece-475e-907f-aed5cbce2305",
-   "publicationId": "600fac4c-a52e-42c5-8c89-4b62f053d04a"
-  },
-  {
-   "reel": "r46",
-   "ver": "F",
-   "publishAt_IST": "2026-12-26 17:00",
-   "postId": "82e3eba7-e49c-4b15-86d0-9e146f85df5a",
-   "publicationId": "6881628a-b67c-4a2f-a565-ba50d609ae16"
-  },
-  {
-   "reel": "r51",
-   "ver": "B",
-   "publishAt_IST": "2026-12-26 18:00",
-   "postId": "27921074-02c2-46f2-b84f-23103c218fc6",
-   "publicationId": "59843436-efdd-4759-9448-f0bcf3df5f35"
-  },
-  {
-   "reel": "r58",
-   "ver": "A",
-   "publishAt_IST": "2026-12-27 09:00",
-   "postId": "306aadb8-b424-422b-9fb6-6755b44c7266",
-   "publicationId": "cbab40de-87d5-479d-a754-3f9f6fb536a1"
-  },
-  {
-   "reel": "r58",
-   "ver": "B",
-   "publishAt_IST": "2026-12-27 10:00",
-   "postId": "84986be9-8433-4787-aa82-0bb805e182e1",
-   "publicationId": "637e7b32-9881-4b79-b6ae-a3fc635bd722"
-  },
-  {
-   "reel": "r58",
-   "ver": "C",
-   "publishAt_IST": "2026-12-27 11:00",
-   "postId": "14573627-c9bc-40da-bd29-42786c72cff8",
-   "publicationId": "d34f48b4-be9a-497e-a7c6-6d69f38f3cdc"
-  },
-  {
-   "reel": "r58",
-   "ver": "D",
-   "publishAt_IST": "2026-12-27 12:00",
-   "postId": "7cd18814-95c3-4e1e-8dae-407c1f66f297",
-   "publicationId": "740bd3ad-5487-4bf6-b70e-db7395866327"
-  },
-  {
-   "reel": "r58",
-   "ver": "E",
-   "publishAt_IST": "2026-12-27 13:00",
-   "postId": "e807f5b1-66b9-48a4-bc54-d6adc52f0e11",
-   "publicationId": "e21192c4-7561-4f58-a7b8-213c07b3a566"
-  },
-  {
-   "reel": "r58",
-   "ver": "F",
-   "publishAt_IST": "2026-12-27 14:00",
-   "postId": "43c6e2fe-e729-4f88-b272-2dc9fe2bfecf",
-   "publicationId": "a4591323-3f74-497a-8b32-57948a943363"
-  }
- ]
+  "_about": "Trial Reel queue for @arshad_76__ ONLY (vidIQ platformAccountId 29437730042558335). Never post any of this to @traders_station____. Scheduled task 'Arshad Trial Reels daily' posts pending items OLDEST first (by 'added', then list order), 8 per day, 5:00 PM IST then every 45 min. 'posted' = done (never again); 'hold' = do not post (remove to release). To queue a new reel: append items at the end with today's date in 'added'.",
+  "items": [
+    {
+      "id": "2026-12-21-day03-M",
+      "added": "2026-12-21",
+      "title": "Day 3 · Share price upar-neeche kyun · MAIN",
+      "video": "reels/2026-12-21-arshad-day03/video/arshad_day03_M.mp4",
+      "caption": "reels/2026-12-21-arshad-day03/captions/M.txt"
+    },
+    {
+      "id": "2026-12-21-day03-A",
+      "added": "2026-12-21",
+      "title": "Day 3 · Share price upar-neeche kyun · Trial A",
+      "video": "reels/2026-12-21-arshad-day03/video/arshad_day03_A.mp4",
+      "caption": "reels/2026-12-21-arshad-day03/captions/A.txt"
+    },
+    {
+      "id": "2026-12-21-day03-B",
+      "added": "2026-12-21",
+      "title": "Day 3 · Share price upar-neeche kyun · Trial B",
+      "video": "reels/2026-12-21-arshad-day03/video/arshad_day03_B.mp4",
+      "caption": "reels/2026-12-21-arshad-day03/captions/B.txt"
+    },
+    {
+      "id": "2026-12-21-day03-C",
+      "added": "2026-12-21",
+      "title": "Day 3 · Share price upar-neeche kyun · Trial C",
+      "video": "reels/2026-12-21-arshad-day03/video/arshad_day03_C.mp4",
+      "caption": "reels/2026-12-21-arshad-day03/captions/C.txt"
+    },
+    {
+      "id": "2026-12-21-day03-D",
+      "added": "2026-12-21",
+      "title": "Day 3 · Share price upar-neeche kyun · Trial D",
+      "video": "reels/2026-12-21-arshad-day03/video/arshad_day03_D.mp4",
+      "caption": "reels/2026-12-21-arshad-day03/captions/D.txt"
+    },
+    {
+      "id": "2026-12-21-day03-E",
+      "added": "2026-12-21",
+      "title": "Day 3 · Share price upar-neeche kyun · Trial E",
+      "video": "reels/2026-12-21-arshad-day03/video/arshad_day03_E.mp4",
+      "caption": "reels/2026-12-21-arshad-day03/captions/E.txt"
+    },
+    {
+      "id": "2026-12-21-day03-F",
+      "added": "2026-12-21",
+      "title": "Day 3 · Share price upar-neeche kyun · Trial F",
+      "video": "reels/2026-12-21-arshad-day03/video/arshad_day03_F.mp4",
+      "caption": "reels/2026-12-21-arshad-day03/captions/F.txt"
+    },
+    {
+      "id": "2026-12-21-whatsapp-cta-A",
+      "added": "2026-12-21",
+      "title": "WhatsApp CTA (number + comment WHATSAPP for group link) · Trial A",
+      "video": "reels/2026-12-21-arshad-whatsapp-cta/video/arshad_whatsapp_cta_A.mp4",
+      "caption": "reels/2026-12-21-arshad-whatsapp-cta/captions/A.txt"
+    },
+    {
+      "id": "2026-12-21-whatsapp-cta-B",
+      "added": "2026-12-21",
+      "title": "WhatsApp CTA (number + comment WHATSAPP for group link) · Trial B",
+      "video": "reels/2026-12-21-arshad-whatsapp-cta/video/arshad_whatsapp_cta_B.mp4",
+      "caption": "reels/2026-12-21-arshad-whatsapp-cta/captions/B.txt"
+    },
+    {
+      "id": "2026-12-21-whatsapp-cta-C",
+      "added": "2026-12-21",
+      "title": "WhatsApp CTA (number + comment WHATSAPP for group link) · Trial C",
+      "video": "reels/2026-12-21-arshad-whatsapp-cta/video/arshad_whatsapp_cta_C.mp4",
+      "caption": "reels/2026-12-21-arshad-whatsapp-cta/captions/C.txt"
+    },
+    {
+      "id": "2026-12-21-whatsapp-cta-D",
+      "added": "2026-12-21",
+      "title": "WhatsApp CTA (number + comment WHATSAPP for group link) · Trial D",
+      "video": "reels/2026-12-21-arshad-whatsapp-cta/video/arshad_whatsapp_cta_D.mp4",
+      "caption": "reels/2026-12-21-arshad-whatsapp-cta/captions/D.txt"
+    },
+    {
+      "id": "2026-12-21-whatsapp-cta-E",
+      "added": "2026-12-21",
+      "title": "WhatsApp CTA (number + comment WHATSAPP for group link) · Trial E",
+      "video": "reels/2026-12-21-arshad-whatsapp-cta/video/arshad_whatsapp_cta_E.mp4",
+      "caption": "reels/2026-12-21-arshad-whatsapp-cta/captions/E.txt"
+    },
+    {
+      "id": "2026-12-21-whatsapp-cta-F",
+      "added": "2026-12-21",
+      "title": "WhatsApp CTA (number + comment WHATSAPP for group link) · Trial F",
+      "video": "reels/2026-12-21-arshad-whatsapp-cta/video/arshad_whatsapp_cta_F.mp4",
+      "caption": "reels/2026-12-21-arshad-whatsapp-cta/captions/F.txt"
+    },
+    {
+      "id": "2026-12-21-trader-community-A",
+      "added": "2026-12-21",
+      "title": "Trader community (share setups, grow together, comment IN) · Trial A",
+      "video": "reels/2026-12-21-arshad-trader-community/video/arshad_trader_community_A.mp4",
+      "caption": "reels/2026-12-21-arshad-trader-community/captions/A.txt",
+      "status": "scheduled"
+    },
+    {
+      "id": "2026-12-21-trader-community-B",
+      "added": "2026-12-21",
+      "title": "Trader community (share setups, grow together, comment IN) · Trial B",
+      "video": "reels/2026-12-21-arshad-trader-community/video/arshad_trader_community_B.mp4",
+      "caption": "reels/2026-12-21-arshad-trader-community/captions/B.txt",
+      "status": "scheduled"
+    },
+    {
+      "id": "2026-12-21-trader-community-C",
+      "added": "2026-12-21",
+      "title": "Trader community (share setups, grow together, comment IN) · Trial C",
+      "video": "reels/2026-12-21-arshad-trader-community/video/arshad_trader_community_C.mp4",
+      "caption": "reels/2026-12-21-arshad-trader-community/captions/C.txt",
+      "status": "scheduled"
+    },
+    {
+      "id": "2026-12-21-trader-community-D",
+      "added": "2026-12-21",
+      "title": "Trader community (share setups, grow together, comment IN) · Trial D",
+      "video": "reels/2026-12-21-arshad-trader-community/video/arshad_trader_community_D.mp4",
+      "caption": "reels/2026-12-21-arshad-trader-community/captions/D.txt",
+      "status": "scheduled"
+    },
+    {
+      "id": "2026-12-21-trader-community-E",
+      "added": "2026-12-21",
+      "title": "Trader community (share setups, grow together, comment IN) · Trial E",
+      "video": "reels/2026-12-21-arshad-trader-community/video/arshad_trader_community_E.mp4",
+      "caption": "reels/2026-12-21-arshad-trader-community/captions/E.txt",
+      "status": "scheduled"
+    },
+    {
+      "id": "2026-12-21-trader-community-F",
+      "added": "2026-12-21",
+      "title": "Trader community (share setups, grow together, comment IN) · Trial F",
+      "video": "reels/2026-12-21-arshad-trader-community/video/arshad_trader_community_F.mp4",
+      "caption": "reels/2026-12-21-arshad-trader-community/captions/F.txt",
+      "status": "scheduled"
+    },
+    {
+      "id": "2026-12-21-eu-deal-cars-A",
+      "added": "2026-12-21",
+      "title": "India-EU deal: BMW, Mercedes kal se saste? (fine print) · Trial A",
+      "video": "reels/2026-12-21-arshad-eu-deal-cars/video/arshad_eu_deal_cars_A.mp4",
+      "caption": "reels/2026-12-21-arshad-eu-deal-cars/captions/A.txt",
+      "status": "scheduled"
+    },
+    {
+      "id": "2026-12-21-eu-deal-cars-B",
+      "added": "2026-12-21",
+      "title": "India-EU deal: BMW, Mercedes kal se saste? (fine print) · Trial B",
+      "video": "reels/2026-12-21-arshad-eu-deal-cars/video/arshad_eu_deal_cars_B.mp4",
+      "caption": "reels/2026-12-21-arshad-eu-deal-cars/captions/B.txt",
+      "status": "scheduled"
+    },
+    {
+      "id": "2026-12-21-eu-deal-cars-C",
+      "added": "2026-12-21",
+      "title": "India-EU deal: BMW, Mercedes kal se saste? (fine print) · Trial C",
+      "video": "reels/2026-12-21-arshad-eu-deal-cars/video/arshad_eu_deal_cars_C.mp4",
+      "caption": "reels/2026-12-21-arshad-eu-deal-cars/captions/C.txt",
+      "status": "scheduled"
+    },
+    {
+      "id": "2026-12-21-eu-deal-cars-D",
+      "added": "2026-12-21",
+      "title": "India-EU deal: BMW, Mercedes kal se saste? (fine print) · Trial D",
+      "video": "reels/2026-12-21-arshad-eu-deal-cars/video/arshad_eu_deal_cars_D.mp4",
+      "caption": "reels/2026-12-21-arshad-eu-deal-cars/captions/D.txt",
+      "status": "scheduled"
+    },
+    {
+      "id": "2026-12-21-eu-deal-cars-E",
+      "added": "2026-12-21",
+      "title": "India-EU deal: BMW, Mercedes kal se saste? (fine print) · Trial E",
+      "video": "reels/2026-12-21-arshad-eu-deal-cars/video/arshad_eu_deal_cars_E.mp4",
+      "caption": "reels/2026-12-21-arshad-eu-deal-cars/captions/E.txt",
+      "status": "scheduled"
+    },
+    {
+      "id": "2026-12-21-eu-deal-cars-F",
+      "added": "2026-12-21",
+      "title": "India-EU deal: BMW, Mercedes kal se saste? (fine print) · Trial F",
+      "video": "reels/2026-12-21-arshad-eu-deal-cars/video/arshad_eu_deal_cars_F.mp4",
+      "caption": "reels/2026-12-21-arshad-eu-deal-cars/captions/F.txt",
+      "status": "scheduled"
+    },
+    {
+      "id": "2026-12-21-us-week-events-A",
+      "added": "2026-12-21",
+      "title": "US week 21-25 Dec: 5 big data (IST) · Trial A",
+      "video": "reels/2026-12-21-arshad-us-week-events/video/arshad_us_week_events_A.mp4",
+      "caption": "reels/2026-12-21-arshad-us-week-events/captions/A.txt"
+    },
+    {
+      "id": "2026-12-21-us-week-events-B",
+      "added": "2026-12-21",
+      "title": "US week 21-25 Dec: 5 big data (IST) · Trial B",
+      "video": "reels/2026-12-21-arshad-us-week-events/video/arshad_us_week_events_B.mp4",
+      "caption": "reels/2026-12-21-arshad-us-week-events/captions/B.txt"
+    },
+    {
+      "id": "2026-12-21-us-week-events-C",
+      "added": "2026-12-21",
+      "title": "US week 21-25 Dec: 5 big data (IST) · Trial C",
+      "video": "reels/2026-12-21-arshad-us-week-events/video/arshad_us_week_events_C.mp4",
+      "caption": "reels/2026-12-21-arshad-us-week-events/captions/C.txt"
+    },
+    {
+      "id": "2026-12-21-us-week-events-D",
+      "added": "2026-12-21",
+      "title": "US week 21-25 Dec: 5 big data (IST) · Trial D",
+      "video": "reels/2026-12-21-arshad-us-week-events/video/arshad_us_week_events_D.mp4",
+      "caption": "reels/2026-12-21-arshad-us-week-events/captions/D.txt"
+    },
+    {
+      "id": "2026-12-21-us-week-events-E",
+      "added": "2026-12-21",
+      "title": "US week 21-25 Dec: 5 big data (IST) · Trial E",
+      "video": "reels/2026-12-21-arshad-us-week-events/video/arshad_us_week_events_E.mp4",
+      "caption": "reels/2026-12-21-arshad-us-week-events/captions/E.txt"
+    },
+    {
+      "id": "2026-12-21-us-week-events-F",
+      "added": "2026-12-21",
+      "title": "US week 21-25 Dec: 5 big data (IST) · Trial F",
+      "video": "reels/2026-12-21-arshad-us-week-events/video/arshad_us_week_events_F.mp4",
+      "caption": "reels/2026-12-21-arshad-us-week-events/captions/F.txt"
+    },
+    {
+      "id": "2026-12-21-rba-gold-sale-A",
+      "added": "2026-12-21",
+      "title": "Australia (RBA) sold ~half its gold: why · Trial A",
+      "video": "reels/2026-12-21-arshad-rba-gold-sale/video/arshad_rba_gold_sale_A.mp4",
+      "caption": "reels/2026-12-21-arshad-rba-gold-sale/captions/A.txt"
+    },
+    {
+      "id": "2026-12-21-rba-gold-sale-B",
+      "added": "2026-12-21",
+      "title": "Australia (RBA) sold ~half its gold: why · Trial B",
+      "video": "reels/2026-12-21-arshad-rba-gold-sale/video/arshad_rba_gold_sale_B.mp4",
+      "caption": "reels/2026-12-21-arshad-rba-gold-sale/captions/B.txt"
+    },
+    {
+      "id": "2026-12-21-rba-gold-sale-C",
+      "added": "2026-12-21",
+      "title": "Australia (RBA) sold ~half its gold: why · Trial C",
+      "video": "reels/2026-12-21-arshad-rba-gold-sale/video/arshad_rba_gold_sale_C.mp4",
+      "caption": "reels/2026-12-21-arshad-rba-gold-sale/captions/C.txt"
+    },
+    {
+      "id": "2026-12-21-rba-gold-sale-D",
+      "added": "2026-12-21",
+      "title": "Australia (RBA) sold ~half its gold: why · Trial D",
+      "video": "reels/2026-12-21-arshad-rba-gold-sale/video/arshad_rba_gold_sale_D.mp4",
+      "caption": "reels/2026-12-21-arshad-rba-gold-sale/captions/D.txt"
+    },
+    {
+      "id": "2026-12-21-rba-gold-sale-E",
+      "added": "2026-12-21",
+      "title": "Australia (RBA) sold ~half its gold: why · Trial E",
+      "video": "reels/2026-12-21-arshad-rba-gold-sale/video/arshad_rba_gold_sale_E.mp4",
+      "caption": "reels/2026-12-21-arshad-rba-gold-sale/captions/E.txt"
+    },
+    {
+      "id": "2026-12-21-rba-gold-sale-F",
+      "added": "2026-12-21",
+      "title": "Australia (RBA) sold ~half its gold: why · Trial F",
+      "video": "reels/2026-12-21-arshad-rba-gold-sale/video/arshad_rba_gold_sale_F.mp4",
+      "caption": "reels/2026-12-21-arshad-rba-gold-sale/captions/F.txt"
+    },
+    {
+      "id": "2026-12-22-gann-time-cycle-A",
+      "added": "2026-12-22",
+      "title": "21 December Gann time cycle: magic date ya hype? · Trial A",
+      "video": "reels/2026-12-22-arshad-gann-time-cycle/video/arshad_gann_time_cycle_A.mp4",
+      "caption": "reels/2026-12-22-arshad-gann-time-cycle/captions/A.txt"
+    },
+    {
+      "id": "2026-12-22-gann-time-cycle-B",
+      "added": "2026-12-22",
+      "title": "21 December Gann time cycle: magic date ya hype? · Trial B",
+      "video": "reels/2026-12-22-arshad-gann-time-cycle/video/arshad_gann_time_cycle_B.mp4",
+      "caption": "reels/2026-12-22-arshad-gann-time-cycle/captions/B.txt"
+    },
+    {
+      "id": "2026-12-22-gann-time-cycle-C",
+      "added": "2026-12-22",
+      "title": "21 December Gann time cycle: magic date ya hype? · Trial C",
+      "video": "reels/2026-12-22-arshad-gann-time-cycle/video/arshad_gann_time_cycle_C.mp4",
+      "caption": "reels/2026-12-22-arshad-gann-time-cycle/captions/C.txt"
+    },
+    {
+      "id": "2026-12-22-gann-time-cycle-D",
+      "added": "2026-12-22",
+      "title": "21 December Gann time cycle: magic date ya hype? · Trial D",
+      "video": "reels/2026-12-22-arshad-gann-time-cycle/video/arshad_gann_time_cycle_D.mp4",
+      "caption": "reels/2026-12-22-arshad-gann-time-cycle/captions/D.txt"
+    },
+    {
+      "id": "2026-12-22-gann-time-cycle-E",
+      "added": "2026-12-22",
+      "title": "21 December Gann time cycle: magic date ya hype? · Trial E",
+      "video": "reels/2026-12-22-arshad-gann-time-cycle/video/arshad_gann_time_cycle_E.mp4",
+      "caption": "reels/2026-12-22-arshad-gann-time-cycle/captions/E.txt"
+    },
+    {
+      "id": "2026-12-22-gann-time-cycle-F",
+      "added": "2026-12-22",
+      "title": "21 December Gann time cycle: magic date ya hype? · Trial F",
+      "video": "reels/2026-12-22-arshad-gann-time-cycle/video/arshad_gann_time_cycle_F.mp4",
+      "caption": "reels/2026-12-22-arshad-gann-time-cycle/captions/F.txt"
+    },
+    {
+      "id": "2026-12-22-sector-2027-A",
+      "added": "2026-12-22",
+      "title": "2027 mein kaunsa sector chalega? Planets ya data? · Trial A",
+      "video": "reels/2026-12-22-arshad-sector-2027/video/arshad_sector_2027_A.mp4",
+      "caption": "reels/2026-12-22-arshad-sector-2027/captions/A.txt"
+    },
+    {
+      "id": "2026-12-22-sector-2027-B",
+      "added": "2026-12-22",
+      "title": "2027 mein kaunsa sector chalega? Planets ya data? · Trial B",
+      "video": "reels/2026-12-22-arshad-sector-2027/video/arshad_sector_2027_B.mp4",
+      "caption": "reels/2026-12-22-arshad-sector-2027/captions/B.txt"
+    },
+    {
+      "id": "2026-12-22-sector-2027-C",
+      "added": "2026-12-22",
+      "title": "2027 mein kaunsa sector chalega? Planets ya data? · Trial C",
+      "video": "reels/2026-12-22-arshad-sector-2027/video/arshad_sector_2027_C.mp4",
+      "caption": "reels/2026-12-22-arshad-sector-2027/captions/C.txt"
+    },
+    {
+      "id": "2026-12-22-sector-2027-D",
+      "added": "2026-12-22",
+      "title": "2027 mein kaunsa sector chalega? Planets ya data? · Trial D",
+      "video": "reels/2026-12-22-arshad-sector-2027/video/arshad_sector_2027_D.mp4",
+      "caption": "reels/2026-12-22-arshad-sector-2027/captions/D.txt"
+    },
+    {
+      "id": "2026-12-22-sector-2027-E",
+      "added": "2026-12-22",
+      "title": "2027 mein kaunsa sector chalega? Planets ya data? · Trial E",
+      "video": "reels/2026-12-22-arshad-sector-2027/video/arshad_sector_2027_E.mp4",
+      "caption": "reels/2026-12-22-arshad-sector-2027/captions/E.txt"
+    },
+    {
+      "id": "2026-12-22-sector-2027-F",
+      "added": "2026-12-22",
+      "title": "2027 mein kaunsa sector chalega? Planets ya data? · Trial F",
+      "video": "reels/2026-12-22-arshad-sector-2027/video/arshad_sector_2027_F.mp4",
+      "caption": "reels/2026-12-22-arshad-sector-2027/captions/F.txt"
+    },
+    {
+      "id": "2026-12-22-iran-us-kuwait-A",
+      "added": "2026-12-22",
+      "title": "Kuwait airbase attack: traders ke liye kya matlab? · Trial A",
+      "video": "reels/2026-12-22-arshad-iran-us-kuwait/video/arshad_iran_us_kuwait_A.mp4",
+      "caption": "reels/2026-12-22-arshad-iran-us-kuwait/captions/A.txt"
+    },
+    {
+      "id": "2026-12-22-iran-us-kuwait-B",
+      "added": "2026-12-22",
+      "title": "Kuwait airbase attack: traders ke liye kya matlab? · Trial B",
+      "video": "reels/2026-12-22-arshad-iran-us-kuwait/video/arshad_iran_us_kuwait_B.mp4",
+      "caption": "reels/2026-12-22-arshad-iran-us-kuwait/captions/B.txt"
+    },
+    {
+      "id": "2026-12-22-iran-us-kuwait-C",
+      "added": "2026-12-22",
+      "title": "Kuwait airbase attack: traders ke liye kya matlab? · Trial C",
+      "video": "reels/2026-12-22-arshad-iran-us-kuwait/video/arshad_iran_us_kuwait_C.mp4",
+      "caption": "reels/2026-12-22-arshad-iran-us-kuwait/captions/C.txt"
+    },
+    {
+      "id": "2026-12-22-iran-us-kuwait-D",
+      "added": "2026-12-22",
+      "title": "Kuwait airbase attack: traders ke liye kya matlab? · Trial D",
+      "video": "reels/2026-12-22-arshad-iran-us-kuwait/video/arshad_iran_us_kuwait_D.mp4",
+      "caption": "reels/2026-12-22-arshad-iran-us-kuwait/captions/D.txt"
+    },
+    {
+      "id": "2026-12-22-iran-us-kuwait-E",
+      "added": "2026-12-22",
+      "title": "Kuwait airbase attack: traders ke liye kya matlab? · Trial E",
+      "video": "reels/2026-12-22-arshad-iran-us-kuwait/video/arshad_iran_us_kuwait_E.mp4",
+      "caption": "reels/2026-12-22-arshad-iran-us-kuwait/captions/E.txt"
+    },
+    {
+      "id": "2026-12-22-iran-us-kuwait-F",
+      "added": "2026-12-22",
+      "title": "Kuwait airbase attack: traders ke liye kya matlab? · Trial F",
+      "video": "reels/2026-12-22-arshad-iran-us-kuwait/video/arshad_iran_us_kuwait_F.mp4",
+      "caption": "reels/2026-12-22-arshad-iran-us-kuwait/captions/F.txt"
+    },
+    {
+      "id": "2026-12-22-echallan-scam-A",
+      "added": "2026-12-22",
+      "title": "Fake e-challan SMS scam: kaise bacho? · Trial A",
+      "video": "reels/2026-12-22-arshad-echallan-scam/video/arshad_echallan_scam_A.mp4",
+      "caption": "reels/2026-12-22-arshad-echallan-scam/captions/A.txt"
+    },
+    {
+      "id": "2026-12-22-echallan-scam-B",
+      "added": "2026-12-22",
+      "title": "Fake e-challan SMS scam: kaise bacho? · Trial B",
+      "video": "reels/2026-12-22-arshad-echallan-scam/video/arshad_echallan_scam_B.mp4",
+      "caption": "reels/2026-12-22-arshad-echallan-scam/captions/B.txt"
+    },
+    {
+      "id": "2026-12-22-echallan-scam-C",
+      "added": "2026-12-22",
+      "title": "Fake e-challan SMS scam: kaise bacho? · Trial C",
+      "video": "reels/2026-12-22-arshad-echallan-scam/video/arshad_echallan_scam_C.mp4",
+      "caption": "reels/2026-12-22-arshad-echallan-scam/captions/C.txt"
+    },
+    {
+      "id": "2026-12-22-echallan-scam-D",
+      "added": "2026-12-22",
+      "title": "Fake e-challan SMS scam: kaise bacho? · Trial D",
+      "video": "reels/2026-12-22-arshad-echallan-scam/video/arshad_echallan_scam_D.mp4",
+      "caption": "reels/2026-12-22-arshad-echallan-scam/captions/D.txt"
+    },
+    {
+      "id": "2026-12-22-echallan-scam-E",
+      "added": "2026-12-22",
+      "title": "Fake e-challan SMS scam: kaise bacho? · Trial E",
+      "video": "reels/2026-12-22-arshad-echallan-scam/video/arshad_echallan_scam_E.mp4",
+      "caption": "reels/2026-12-22-arshad-echallan-scam/captions/E.txt"
+    },
+    {
+      "id": "2026-12-22-echallan-scam-F",
+      "added": "2026-12-22",
+      "title": "Fake e-challan SMS scam: kaise bacho? · Trial F",
+      "video": "reels/2026-12-22-arshad-echallan-scam/video/arshad_echallan_scam_F.mp4",
+      "caption": "reels/2026-12-22-arshad-echallan-scam/captions/F.txt"
+    },
+    {
+      "id": "2026-12-22-nifty-recap-A",
+      "added": "2026-12-22",
+      "title": "22 December: Nifty ka din kaisa raha? · Trial A",
+      "video": "reels/2026-12-22-arshad-nifty-recap/video/arshad_nifty_recap_A.mp4",
+      "caption": "reels/2026-12-22-arshad-nifty-recap/captions/A.txt"
+    },
+    {
+      "id": "2026-12-22-nifty-recap-B",
+      "added": "2026-12-22",
+      "title": "22 December: Nifty ka din kaisa raha? · Trial B",
+      "video": "reels/2026-12-22-arshad-nifty-recap/video/arshad_nifty_recap_B.mp4",
+      "caption": "reels/2026-12-22-arshad-nifty-recap/captions/B.txt"
+    },
+    {
+      "id": "2026-12-22-nifty-recap-C",
+      "added": "2026-12-22",
+      "title": "22 December: Nifty ka din kaisa raha? · Trial C",
+      "video": "reels/2026-12-22-arshad-nifty-recap/video/arshad_nifty_recap_C.mp4",
+      "caption": "reels/2026-12-22-arshad-nifty-recap/captions/C.txt"
+    },
+    {
+      "id": "2026-12-22-nifty-recap-D",
+      "added": "2026-12-22",
+      "title": "22 December: Nifty ka din kaisa raha? · Trial D",
+      "video": "reels/2026-12-22-arshad-nifty-recap/video/arshad_nifty_recap_D.mp4",
+      "caption": "reels/2026-12-22-arshad-nifty-recap/captions/D.txt"
+    },
+    {
+      "id": "2026-12-22-nifty-recap-E",
+      "added": "2026-12-22",
+      "title": "22 December: Nifty ka din kaisa raha? · Trial E",
+      "video": "reels/2026-12-22-arshad-nifty-recap/video/arshad_nifty_recap_E.mp4",
+      "caption": "reels/2026-12-22-arshad-nifty-recap/captions/E.txt"
+    },
+    {
+      "id": "2026-12-22-nifty-recap-F",
+      "added": "2026-12-22",
+      "title": "22 December: Nifty ka din kaisa raha? · Trial F",
+      "video": "reels/2026-12-22-arshad-nifty-recap/video/arshad_nifty_recap_F.mp4",
+      "caption": "reels/2026-12-22-arshad-nifty-recap/captions/F.txt"
+    },
+    {
+      "id": "2026-12-23-gold-3-events-A",
+      "added": "2026-12-23",
+      "title": "Gold ki chaal: 3 events · Trial A",
+      "video": "reels/2026-12-23-arshad-gold-3-events/video/arshad_gold_3_events_A.mp4",
+      "caption": "reels/2026-12-23-arshad-gold-3-events/captions/A.txt"
+    },
+    {
+      "id": "2026-12-23-gold-3-events-B",
+      "added": "2026-12-23",
+      "title": "Gold ki chaal: 3 events · Trial B",
+      "video": "reels/2026-12-23-arshad-gold-3-events/video/arshad_gold_3_events_B.mp4",
+      "caption": "reels/2026-12-23-arshad-gold-3-events/captions/B.txt"
+    },
+    {
+      "id": "2026-12-23-gold-3-events-C",
+      "added": "2026-12-23",
+      "title": "Gold ki chaal: 3 events · Trial C",
+      "video": "reels/2026-12-23-arshad-gold-3-events/video/arshad_gold_3_events_C.mp4",
+      "caption": "reels/2026-12-23-arshad-gold-3-events/captions/C.txt"
+    },
+    {
+      "id": "2026-12-23-gold-3-events-D",
+      "added": "2026-12-23",
+      "title": "Gold ki chaal: 3 events · Trial D",
+      "video": "reels/2026-12-23-arshad-gold-3-events/video/arshad_gold_3_events_D.mp4",
+      "caption": "reels/2026-12-23-arshad-gold-3-events/captions/D.txt"
+    },
+    {
+      "id": "2026-12-23-gold-3-events-E",
+      "added": "2026-12-23",
+      "title": "Gold ki chaal: 3 events · Trial E",
+      "video": "reels/2026-12-23-arshad-gold-3-events/video/arshad_gold_3_events_E.mp4",
+      "caption": "reels/2026-12-23-arshad-gold-3-events/captions/E.txt"
+    },
+    {
+      "id": "2026-12-23-gold-3-events-F",
+      "added": "2026-12-23",
+      "title": "Gold ki chaal: 3 events · Trial F",
+      "video": "reels/2026-12-23-arshad-gold-3-events/video/arshad_gold_3_events_F.mp4",
+      "caption": "reels/2026-12-23-arshad-gold-3-events/captions/F.txt"
+    }
+  ],
+  "posted": {
+    "2026-12-21-day03-M": "scheduled via vidIQ for Tue 22 Dec 8:00 AM FEED IST, postId 6d9fa86f-d635-47fa-885b-025c13058eaa | CHANGED: user asked to post all Day 3 as Trials now; sent 21 Dec ~9:25 PM IST as Trial (MANUAL), allowDeferral on; 22 Dec schedule cancelled | LIVE 22 Dec ~7:45 AM IST (Trial) https://www.instagram.com/reel/DhO8Mw6s-tu/",
+    "2026-12-21-day03-A": "scheduled via vidIQ for Tue 22 Dec 8:15 AM IST, postId a2b03af6-319c-4fa4-a0e7-832abf73f8ff | CHANGED: user asked to post all Day 3 as Trials now; sent 21 Dec ~9:25 PM IST as Trial (MANUAL), allowDeferral on; 22 Dec schedule cancelled | LIVE 22 Dec ~7:45 AM IST (Trial) https://www.instagram.com/reel/DhO8NHONfzd/",
+    "2026-12-21-day03-B": "scheduled via vidIQ for Tue 22 Dec 8:30 AM IST, postId 207b99a2-2f92-4457-a254-8e0d36bd9706 | CHANGED: user asked to post all Day 3 as Trials now; sent 21 Dec ~9:25 PM IST as Trial (MANUAL), allowDeferral on; 22 Dec schedule cancelled | LIVE 22 Dec ~7:45 AM IST (Trial) https://www.instagram.com/reel/DhO8UK9KHsj/",
+    "2026-12-21-day03-C": "scheduled via vidIQ for Tue 22 Dec 8:45 AM IST, postId e6a8e9fa-ed54-4fa6-b878-a93629b554fa | CHANGED: user asked to post all Day 3 as Trials now; sent 21 Dec ~9:25 PM IST as Trial (MANUAL), allowDeferral on; 22 Dec schedule cancelled | LIVE 22 Dec ~7:45 AM IST (Trial) https://www.instagram.com/reel/DhO8N2Ph-CO/",
+    "2026-12-21-day03-D": "scheduled via vidIQ for Tue 22 Dec 9:00 AM IST, postId 82fa9c00-5bf9-4c16-a589-7a149b8f0ad0 | CHANGED: user asked to post all Day 3 as Trials now; sent 21 Dec ~9:25 PM IST as Trial (MANUAL), allowDeferral on; 22 Dec schedule cancelled | LIVE 22 Dec ~7:45 AM IST (Trial) https://www.instagram.com/reel/DhO8OYhsa5t/",
+    "2026-12-21-day03-E": "scheduled via vidIQ for Tue 22 Dec 9:15 AM IST, postId 1f22898c-1384-4ff4-b3eb-5b2a4c06095f | CHANGED: user asked to post all Day 3 as Trials now; sent 21 Dec ~9:25 PM IST as Trial (MANUAL), allowDeferral on; 22 Dec schedule cancelled | LIVE 22 Dec ~7:45 AM IST (Trial) https://www.instagram.com/reel/DhO8O9AqyQC/",
+    "2026-12-21-day03-F": "scheduled via vidIQ for Tue 22 Dec 9:30 AM IST, postId efe7e9fc-8deb-4606-afae-0bec03f83021 | CHANGED: user asked to post all Day 3 as Trials now; sent 21 Dec ~9:25 PM IST as Trial (MANUAL), allowDeferral on; 22 Dec schedule cancelled | LIVE 22 Dec ~7:45 AM IST (Trial) https://www.instagram.com/reel/DhO8PO4NIZg/",
+    "2026-12-21-whatsapp-cta-A": "21 Dec send failed (retriesExhausted, user confirmed not live). Rescheduled Trial (MANUAL) 23 Dec 1:00 PM IST, vidIQ postId 1dd23e0c-3702-4ace-8d92-3d246406980d",
+    "2026-12-21-whatsapp-cta-B": "sent NOW 21 Dec 3:41 PM IST (user \"post right now\"), Trial MANUAL LIVE https://www.instagram.com/reel/DhNO-o0Brm_/",
+    "2026-12-21-whatsapp-cta-C": "sent NOW 21 Dec 3:41 PM IST (user \"post right now\"), Trial MANUAL LIVE https://www.instagram.com/reel/DhNO-vUBWHO/",
+    "2026-12-21-whatsapp-cta-D": "21 Dec send failed (retriesExhausted, user confirmed not live). Rescheduled Trial (MANUAL) 23 Dec 1:30 PM IST, vidIQ postId b1c578a2-2e18-4a04-b51c-860a3e7831c0",
+    "2026-12-21-whatsapp-cta-E": "21 Dec send failed (retriesExhausted, user confirmed not live). Rescheduled Trial (MANUAL) 23 Dec 2:00 PM IST, vidIQ postId 77495c4a-5ece-475e-907f-aed5cbce2305",
+    "2026-12-21-whatsapp-cta-F": "21 Dec send failed (retriesExhausted, user confirmed not live). Rescheduled Trial (MANUAL) 23 Dec 2:30 PM IST, vidIQ postId 82e3eba7-e49c-4b15-86d0-9e146f85df5a",
+    "2026-12-21-trader-community-A": "scheduled Trial (MANUAL) 21 Dec 6:00 PM IST, allowDeferral on, vidIQ postId 3773b653-0a56-456f-ba03-b2c8e446ae96 | LIVE https://www.instagram.com/reel/DhNe5TDA5yO/",
+    "2026-12-21-trader-community-B": "scheduled Trial (MANUAL) 21 Dec 6:15 PM IST, allowDeferral on, vidIQ postId fa492a1e-5692-4d54-ac87-c07a1de8790f | LIVE https://www.instagram.com/reel/DhNghxHuYvd/",
+    "2026-12-21-trader-community-C": "rescheduled Trial (MANUAL) 23 Dec 12:00 PM IST after retriesExhausted, vidIQ postId a8c38cab-32fb-4cf0-ac02-9c090c4ba169",
+    "2026-12-21-trader-community-D": "scheduled Trial (MANUAL) 21 Dec 6:45 PM IST, allowDeferral on, vidIQ postId 01a5df15-dfe4-46ad-8ee9-c3b3c5508174 | FAILED reconnectRequired (IG connection expired ~6:30 PM IST); retry free via publicationId after reconnect | retry LIVE https://www.instagram.com/reel/DhN1Bervl9Z/",
+    "2026-12-21-trader-community-E": "scheduled Trial (MANUAL) 21 Dec 7:00 PM IST, allowDeferral on, vidIQ postId e7343bc7-b0d7-4f4d-aa79-ddf8145dfc6c | FAILED reconnectRequired (IG connection expired ~6:30 PM IST); retry free via publicationId after reconnect | retry LIVE https://www.instagram.com/reel/DhN1BoqNcl5/",
+    "2026-12-21-trader-community-F": "rescheduled Trial (MANUAL) 23 Dec 12:30 PM IST after retriesExhausted, vidIQ postId 7467a5bb-a52a-4a54-9054-8ac16b359951",
+    "2026-12-21-eu-deal-cars-A": "scheduled Trial (MANUAL) 22 Dec 4:00 PM IST, allowDeferral on, vidIQ postId e8ceadee-0719-4320-80a0-912eaf05e2c3",
+    "2026-12-21-eu-deal-cars-B": "scheduled Trial (MANUAL) 22 Dec 4:30 PM IST, allowDeferral on, vidIQ postId 2101d48f-5705-4f34-830d-217069d05a82",
+    "2026-12-21-eu-deal-cars-C": "scheduled Trial (MANUAL) 22 Dec 5:00 PM IST, allowDeferral on, vidIQ postId a38d8cc2-d5a5-4431-b7c2-30a2f2f87b24",
+    "2026-12-21-eu-deal-cars-D": "scheduled Trial (MANUAL) 22 Dec 5:30 PM IST, allowDeferral on, vidIQ postId 70ba8e2d-5572-4629-882f-236dcf60e380",
+    "2026-12-21-eu-deal-cars-E": "scheduled Trial (MANUAL) 22 Dec 6:00 PM IST, allowDeferral on, vidIQ postId 318d3417-0789-4bbb-9ebe-d228d988f905",
+    "2026-12-21-eu-deal-cars-F": "scheduled Trial (MANUAL) 22 Dec 6:30 PM IST, allowDeferral on, vidIQ postId d2561a1d-1b81-4247-942a-cb700f548332",
+    "2026-12-21-us-week-events-A": "scheduled Trial (MANUAL) 22 Dec 11:00 AM IST, allowDeferral on, vidIQ postId d5291ddd-565a-490f-8dd0-e763f105a5fd | LIVE 22 Dec 11:00 AM IST https://www.instagram.com/reel/DhPTjN_qw4D/",
+    "2026-12-21-us-week-events-B": "scheduled Trial (MANUAL) 22 Dec 11:30 AM IST, allowDeferral on, vidIQ postId 3f1e77a5-7c0a-428a-8f39-38eef9182dfa | LIVE 22 Dec 11:30 AM IST https://www.instagram.com/reel/DhPXA6MIIU3/",
+    "2026-12-21-us-week-events-C": "scheduled Trial (MANUAL) 22 Dec 12:00 PM IST, allowDeferral on, vidIQ postId aed11e36-5b11-4f67-9cea-67d146d030ee | LIVE 22 Dec 12:00 PM IST https://www.instagram.com/reel/DhPaajYhoLw/",
+    "2026-12-21-us-week-events-D": "scheduled Trial (MANUAL) 22 Dec 12:30 PM IST, allowDeferral on, vidIQ postId fa82e59c-e415-45c2-a5f0-4aefef5e0660 | LIVE 22 Dec 12:31 PM IST https://www.instagram.com/reel/DhPeFr2ByRG/",
+    "2026-12-21-us-week-events-E": "scheduled Trial (MANUAL) 22 Dec 1:00 PM IST, allowDeferral on, vidIQ postId f7cb9dba-616d-4fe2-a243-541df6313861 | LIVE 22 Dec 1:00 PM IST https://www.instagram.com/reel/DhPhSk8B5Ax/",
+    "2026-12-21-us-week-events-F": "scheduled Trial (MANUAL) 22 Dec 1:30 PM IST, allowDeferral on, vidIQ postId 18763bf9-d288-4adf-9d40-90bccf5305fb | LIVE 22 Dec 1:31 PM IST https://www.instagram.com/reel/DhPk0OlvQmT/",
+    "2026-12-22-gann-time-cycle-A": "scheduled Trial (MANUAL) 22 Dec 8:00 PM IST, allowDeferral on, vidIQ postId 0890a2c5-c9cf-473a-87df-fd19cde88a5b",
+    "2026-12-22-gann-time-cycle-B": "scheduled Trial (MANUAL) 22 Dec 8:30 PM IST, allowDeferral on, vidIQ postId 27921074-02c2-46f2-b84f-23103c218fc6",
+    "2026-12-22-gann-time-cycle-C": "scheduled Trial (MANUAL) 22 Dec 9:00 PM IST, allowDeferral on, vidIQ postId b9e90978-3394-43bb-b06e-c90c68b6dcc5",
+    "2026-12-22-gann-time-cycle-D": "scheduled Trial (MANUAL) 22 Dec 9:30 PM IST, allowDeferral on, vidIQ postId d22dc963-d16d-4259-a95e-a4d3f2a5e42e",
+    "2026-12-22-gann-time-cycle-E": "scheduled Trial (MANUAL) 22 Dec 10:00 PM IST, allowDeferral on, vidIQ postId 1a7046b7-3185-4350-b721-f31a5c43601e",
+    "2026-12-22-gann-time-cycle-F": "scheduled Trial (MANUAL) 22 Dec 10:30 PM IST, allowDeferral on, vidIQ postId 712a205c-e1d2-4b7d-baae-65963798616b",
+    "2026-12-21-rba-gold-sale-A": "scheduled Trial (MANUAL) 23 Dec 9:00 AM IST, allowDeferral on, vidIQ postId 4d025bf2-d609-4705-9232-846dba5b5a99",
+    "2026-12-21-rba-gold-sale-B": "scheduled Trial (MANUAL) 23 Dec 9:30 AM IST, allowDeferral on, vidIQ postId a564f6eb-1bc1-4608-8f4b-1596e869864f",
+    "2026-12-21-rba-gold-sale-C": "scheduled Trial (MANUAL) 23 Dec 10:00 AM IST, allowDeferral on, vidIQ postId d6e92050-53ab-4989-b3c5-a6f14c317ff6",
+    "2026-12-21-rba-gold-sale-D": "scheduled Trial (MANUAL) 23 Dec 10:30 AM IST, allowDeferral on, vidIQ postId 3b78d341-06d1-4afa-9ccd-4ac0b75f99b5",
+    "2026-12-21-rba-gold-sale-E": "scheduled Trial (MANUAL) 23 Dec 11:00 AM IST, allowDeferral on, vidIQ postId 115b178a-77b5-4776-b623-9f2643c25367",
+    "2026-12-21-rba-gold-sale-F": "scheduled Trial (MANUAL) 23 Dec 11:30 AM IST, allowDeferral on, vidIQ postId 4e483766-830c-4e81-a960-a28d25747c08",
+    "2026-12-22-sector-2027-A": "scheduled Trial (MANUAL) 24 Dec 9:00 AM IST (moved from 23 Dec 4-6:30 PM for news reel 53), allowDeferral on, vidIQ postId c2f15db4-d49d-439f-9696-ef55244607e5 | v2 22 Dec: re-rendered with reference-video images, media swapped (uploadId fdb70cbe...), rescheduled same time",
+    "2026-12-22-sector-2027-B": "scheduled Trial (MANUAL) 24 Dec 9:30 AM IST (moved from 23 Dec 4-6:30 PM for news reel 53), allowDeferral on, vidIQ postId e4150a12-bf1a-4846-8458-d0b942d28519 | v2 22 Dec: re-rendered with reference-video images, media swapped (uploadId 625642dd...), rescheduled same time",
+    "2026-12-22-sector-2027-C": "scheduled Trial (MANUAL) 24 Dec 10:00 AM IST (moved from 23 Dec 4-6:30 PM for news reel 53), allowDeferral on, vidIQ postId 98910955-bdbd-47ab-9543-24a7a101e5a0 | v2 22 Dec: re-rendered with reference-video images, media swapped (uploadId b6674d2b...), rescheduled same time",
+    "2026-12-22-sector-2027-D": "scheduled Trial (MANUAL) 24 Dec 10:30 AM IST (moved from 23 Dec 4-6:30 PM for news reel 53), allowDeferral on, vidIQ postId 48348207-f768-43d2-ba41-fb50c5324bd5 | v2 22 Dec: re-rendered with reference-video images, media swapped (uploadId f6d9d2a2...), rescheduled same time",
+    "2026-12-22-sector-2027-E": "scheduled Trial (MANUAL) 24 Dec 11:00 AM IST (moved from 23 Dec 4-6:30 PM for news reel 53), allowDeferral on, vidIQ postId 2a8f8688-533b-4bdd-ba94-0b1b88d279f1 | v2 22 Dec: re-rendered with reference-video images, media swapped (uploadId 46ffe2aa...), rescheduled same time",
+    "2026-12-22-sector-2027-F": "scheduled Trial (MANUAL) 24 Dec 11:30 AM IST (moved from 23 Dec 4-6:30 PM for news reel 53), allowDeferral on, vidIQ postId a82b7019-2b50-40a6-a359-c9f4a739b89f | v2 22 Dec: re-rendered with reference-video images, media swapped (uploadId 708e81b4...), rescheduled same time",
+    "2026-12-22-iran-us-kuwait-A": "scheduled Trial (MANUAL) 23 Dec 4:00 PM IST, allowDeferral on, vidIQ postId 54cdbf7d-3f4e-4c11-b63c-35fc670e0577 | v2 22 Dec: re-rendered with reference-video images, media swapped (uploadId 00f7d66b...), rescheduled same time",
+    "2026-12-22-iran-us-kuwait-B": "scheduled Trial (MANUAL) 23 Dec 4:30 PM IST, allowDeferral on, vidIQ postId 30ca23a5-2bb4-4c80-ad5c-fa130d59cd76 | v2 22 Dec: re-rendered with reference-video images, media swapped (uploadId 366b33d8...), rescheduled same time",
+    "2026-12-22-iran-us-kuwait-C": "scheduled Trial (MANUAL) 23 Dec 5:00 PM IST, allowDeferral on, vidIQ postId 8a173722-e874-49ea-970b-546bb158d63e | v2 22 Dec: re-rendered with reference-video images, media swapped (uploadId 0059d896...), rescheduled same time",
+    "2026-12-22-iran-us-kuwait-D": "scheduled Trial (MANUAL) 23 Dec 5:30 PM IST, allowDeferral on, vidIQ postId 653bbc85-de24-4e36-b9ad-3a5875cb0113 | v2 22 Dec: re-rendered with reference-video images, media swapped (uploadId ce3f7156...), rescheduled same time",
+    "2026-12-22-iran-us-kuwait-E": "scheduled Trial (MANUAL) 23 Dec 6:00 PM IST, allowDeferral on, vidIQ postId 62ea8b65-b2b5-4b8f-b2ce-5114b9e75c54 | v2 22 Dec: re-rendered with reference-video images, media swapped (uploadId 5742123f...), rescheduled same time",
+    "2026-12-22-iran-us-kuwait-F": "scheduled Trial (MANUAL) 23 Dec 6:30 PM IST, allowDeferral on, vidIQ postId 848c8192-3957-4b8f-b847-8921fc0992b9 | v2 22 Dec: re-rendered with reference-video images, media swapped (uploadId 2d7a4da5...), rescheduled same time",
+    "2026-12-22-echallan-scam-A": "scheduled Trial (MANUAL) 24 Dec 1:00 PM IST, allowDeferral on, vidIQ postId aa35fdc0-4d5c-4377-b78d-c75996e3105b, uploadId 7ba71d8c-2994-4065-b7c0-2c1fdbf57700",
+    "2026-12-22-echallan-scam-B": "scheduled Trial (MANUAL) 24 Dec 1:30 PM IST, allowDeferral on, vidIQ postId 5d5ff439-e5c3-4a27-a153-35a3d3a3b936, uploadId 6d0dba39-8ffd-4977-9961-0a40d37dc59b",
+    "2026-12-22-echallan-scam-C": "scheduled Trial (MANUAL) 24 Dec 2:00 PM IST, allowDeferral on, vidIQ postId 6daf5fb6-693c-4d3e-97f3-5f1b870a1c7d, uploadId d05e3667-89d0-4cf2-bcc8-46d9f5fc423b",
+    "2026-12-22-echallan-scam-D": "scheduled Trial (MANUAL) 24 Dec 2:30 PM IST, allowDeferral on, vidIQ postId d97dbf8b-b600-4534-9fd9-a8594fae414d, uploadId ba75fb64-8cd7-45be-b7fd-2659228769ca",
+    "2026-12-22-echallan-scam-E": "scheduled Trial (MANUAL) 24 Dec 3:00 PM IST, allowDeferral on, vidIQ postId 667a6f2a-7ec5-46e5-8ea0-9655ca380747, uploadId d68486ac-1ca5-42b0-8e7f-0b904644a8ce",
+    "2026-12-22-echallan-scam-F": "scheduled Trial (MANUAL) 24 Dec 3:30 PM IST, allowDeferral on, vidIQ postId 7e0b0f25-af4b-493a-a918-4f3e8839e831, uploadId 1d59a681-f8be-4b5e-b96e-89460ed838e8",
+    "2026-12-22-commodity-evening-A": {
+      "id": "2026-12-22-commodity-evening-A",
+      "video": "reels/2026-12-22-arshad-commodity-evening/video/arshad_commodity_evening_A.mp4",
+      "scheduled": "Thu 24 Dec 2026 6:00 PM IST",
+      "trial": "MANUAL",
+      "postId": "0af878a0-4813-4532-8766-14d8a918bf78",
+      "uploadId": "a53f4431-767f-4dfe-ac82-abca57544332",
+      "publishAt_IST": "2026-12-25 15:00",
+      "publicationId": "b85af4c5-e3c2-478f-9685-930ae6a37c7f",
+      "rescheduled": "2026-12-22 spread-out (max 12/day, hourly)"
+    },
+    "2026-12-22-commodity-evening-B": {
+      "id": "2026-12-22-commodity-evening-B",
+      "video": "reels/2026-12-22-arshad-commodity-evening/video/arshad_commodity_evening_B.mp4",
+      "scheduled": "Thu 24 Dec 2026 6:30 PM IST",
+      "trial": "MANUAL",
+      "postId": "907861c1-fefc-49aa-8af4-5a6c30025121",
+      "uploadId": "a51b2ee9-fa1f-43c3-8682-e2b9d7e04413",
+      "publishAt_IST": "2026-12-25 16:00",
+      "publicationId": "806d1f0f-abe1-4dc0-8d5f-89dcba64b977",
+      "rescheduled": "2026-12-22 spread-out (max 12/day, hourly)"
+    },
+    "2026-12-22-commodity-evening-C": {
+      "id": "2026-12-22-commodity-evening-C",
+      "video": "reels/2026-12-22-arshad-commodity-evening/video/arshad_commodity_evening_C.mp4",
+      "scheduled": "Thu 24 Dec 2026 7:00 PM IST",
+      "trial": "MANUAL",
+      "postId": "ed6979a2-aa85-42fc-a812-c437e49d4e16",
+      "uploadId": "1c1d8716-94f1-463f-af4e-d3a0d742874a",
+      "publishAt_IST": "2026-12-25 17:00",
+      "publicationId": "6b5697cc-5300-44bd-85b0-1bb04fea6c2b",
+      "rescheduled": "2026-12-22 spread-out (max 12/day, hourly)"
+    },
+    "2026-12-22-commodity-evening-D": {
+      "id": "2026-12-22-commodity-evening-D",
+      "video": "reels/2026-12-22-arshad-commodity-evening/video/arshad_commodity_evening_D.mp4",
+      "scheduled": "Thu 24 Dec 2026 7:30 PM IST",
+      "trial": "MANUAL",
+      "postId": "50203fb1-38b3-4485-8b62-a35ff2ca63d1",
+      "uploadId": "d47db3be-35f5-49d2-a1c0-b2997e733167",
+      "publishAt_IST": "2026-12-25 18:00",
+      "publicationId": "610afeb6-9f32-490d-be60-58e42ecdad61",
+      "rescheduled": "2026-12-22 spread-out (max 12/day, hourly)"
+    },
+    "2026-12-22-commodity-evening-E": {
+      "id": "2026-12-22-commodity-evening-E",
+      "video": "reels/2026-12-22-arshad-commodity-evening/video/arshad_commodity_evening_E.mp4",
+      "scheduled": "Thu 24 Dec 2026 8:00 PM IST",
+      "trial": "MANUAL",
+      "postId": "9527ae1c-6a13-4ed9-a1f6-47eb5221e31f",
+      "uploadId": "5f0bb465-fcb1-4b0c-b49a-e36d794e9ab9",
+      "publishAt_IST": "2026-12-25 19:00",
+      "publicationId": "6d4ff219-d380-46e6-8adb-acc34b7bc5a1",
+      "rescheduled": "2026-12-22 spread-out (max 12/day, hourly)"
+    },
+    "2026-12-22-commodity-evening-F": {
+      "id": "2026-12-22-commodity-evening-F",
+      "video": "reels/2026-12-22-arshad-commodity-evening/video/arshad_commodity_evening_F.mp4",
+      "scheduled": "Thu 24 Dec 2026 8:30 PM IST",
+      "trial": "MANUAL",
+      "postId": "1ef3d59e-3311-4262-9b9e-db65e6bc89ca",
+      "uploadId": "bd320cdd-71bf-4fef-b620-a5c4862fbb09",
+      "publishAt_IST": "2026-12-25 20:00",
+      "publicationId": "ed1b7493-3f59-4d89-9935-0ee38d7c1064",
+      "rescheduled": "2026-12-22 spread-out (max 12/day, hourly)"
+    },
+    "2026-12-22-nifty-recap-A": "scheduled Trial (MANUAL) 23 Dec 7:00 AM IST, allowDeferral on, vidIQ postId 9a40ea37-4bd3-4568-8798-0b31d5c52ca1, uploadId cf5fa6aa-58f6-4c44-9d44-fb6a744bd299",
+    "2026-12-22-nifty-recap-B": "scheduled Trial (MANUAL) 23 Dec 7:20 AM IST, allowDeferral on, vidIQ postId cf4794f3-6f64-41d7-b7cd-f745a1175708, uploadId df7b00b8-611c-44fe-b8b3-c3968f0adbd0",
+    "2026-12-22-nifty-recap-C": "scheduled Trial (MANUAL) 23 Dec 7:40 AM IST, allowDeferral on, vidIQ postId 353e562f-3363-4e65-8f05-656c137c19ef, uploadId 33ae5c53-dfe6-4491-9dc7-99f1185908f6",
+    "2026-12-22-nifty-recap-D": "scheduled Trial (MANUAL) 23 Dec 8:00 AM IST, allowDeferral on, vidIQ postId 832794dd-c239-4d3c-a9c9-d07020157bda, uploadId f4287bae-d2fb-475d-8737-496bd172b237",
+    "2026-12-22-nifty-recap-E": "scheduled Trial (MANUAL) 23 Dec 8:20 AM IST, allowDeferral on, vidIQ postId 4a175498-fdea-40e4-afce-ce352b2d0a64, uploadId 2b741108-e7e8-4b56-95c5-36b074343139",
+    "2026-12-22-nifty-recap-F": "scheduled Trial (MANUAL) 23 Dec 8:40 AM IST, allowDeferral on, vidIQ postId 79567c28-e993-40bb-a979-ede75e828be7, uploadId 8789c6c8-cee5-41f6-8a6c-08090d97ea73",
+    "2026-12-23-gold-3-events-A": "scheduled Trial (MANUAL) 27 Dec 9:00 AM IST, allowDeferral on, vidIQ postId 306aadb8-b424-422b-9fb6-6755b44c7266, uploadId d2c49b79-41ac-4736-9376-03b852b645cb",
+    "2026-12-23-gold-3-events-B": "scheduled Trial (MANUAL) 27 Dec 10:00 AM IST, allowDeferral on, vidIQ postId 84986be9-8433-4787-aa82-0bb805e182e1, uploadId ec97d729-ca10-49a9-a016-a67159ca27a9",
+    "2026-12-23-gold-3-events-C": "scheduled Trial (MANUAL) 27 Dec 11:00 AM IST, allowDeferral on, vidIQ postId 14573627-c9bc-40da-bd29-42786c72cff8, uploadId a694440b-2333-4b4d-ae71-a3a06ac7a625",
+    "2026-12-23-gold-3-events-D": "scheduled Trial (MANUAL) 27 Dec 12:00 PM IST, allowDeferral on, vidIQ postId 7cd18814-95c3-4e1e-8dae-407c1f66f297, uploadId 9e15d905-5daa-4e2c-bada-463618ef8210",
+    "2026-12-23-gold-3-events-E": "scheduled Trial (MANUAL) 27 Dec 1:00 PM IST, allowDeferral on, vidIQ postId e807f5b1-66b9-48a4-bc54-d6adc52f0e11, uploadId 28afd079-b0dd-40d5-b54e-c206bf31fe55",
+    "2026-12-23-gold-3-events-F": "scheduled Trial (MANUAL) 27 Dec 2:00 PM IST, allowDeferral on, vidIQ postId 43c6e2fe-e729-4f88-b272-2dc9fe2bfecf, uploadId 353ac876-2c8a-4cb0-b228-f39e5643032c",
+    "2026-12-23-msedcl-ipo-A": "scheduled Trial (MANUAL) Sun 27 Dec 3:00 PM IST, AI label on, allowDeferral on, vidIQ postId 1e1a0371-a710-4f43-8223-d9f9ccf6536f, publicationId a0d635c6-ebea-4321-887c-59f9fe5757b7, uploadId 5eb8ac6d-15e8-4c87-8e23-50c514035c38",
+    "2026-12-23-msedcl-ipo-B": "scheduled Trial (MANUAL) Sun 27 Dec 4:00 PM IST, AI label on, allowDeferral on, vidIQ postId a6a64857-c543-470f-b5f8-0b5fa4f47131, publicationId 2c53f244-e174-455f-a696-c2b5d95a3eaf, uploadId 49e3e67c-cad0-4961-9377-b417d5e96a27",
+    "2026-12-23-msedcl-ipo-C": "scheduled Trial (MANUAL) Sun 27 Dec 5:00 PM IST, AI label on, allowDeferral on, vidIQ postId 1b939884-4e63-42d0-9888-4cca17521689, publicationId b3fe9239-52c4-44b5-823d-9e620debdc35, uploadId 7fdb643c-ea8f-4bc2-93e2-a82cd51fec0d",
+    "2026-12-23-msedcl-ipo-D": "scheduled Trial (MANUAL) Sun 27 Dec 6:00 PM IST, AI label on, allowDeferral on, vidIQ postId 0a708d51-6ef8-4dde-9d9a-d3141d84eed7, publicationId 4fbecc7d-d7e2-4eac-9df5-0fc7b63ccc4f, uploadId 04342399-6a89-4864-8e88-12fbbeb7c62c",
+    "2026-12-23-msedcl-ipo-E": "scheduled Trial (MANUAL) Sun 27 Dec 7:00 PM IST, AI label on, allowDeferral on, vidIQ postId 12e32c90-6e07-4cdf-9ffe-9f1f10a39b59, publicationId 4b5b8c18-3be0-40f3-8399-5ce990834e66, uploadId b49e295e-74cb-4601-b2a0-de4e017d3c3d",
+    "2026-12-23-msedcl-ipo-F": "scheduled Trial (MANUAL) Sun 27 Dec 8:00 PM IST, AI label on, allowDeferral on, vidIQ postId e411fb1f-412c-481e-8337-3aa23d619b12, publicationId 059538ba-5aa8-40ce-8304-b4ed37db2593, uploadId 0f4ef33f-94a9-4cff-9455-0873b32cfb47"
+  },
+  "hold": {},
+  "_notes": [
+    "2026-12-22 18:45 IST r48: A/B/C live; D reconciliationRequired (don't republish); E/F submitted, recheck 19:30 IST",
+    "2026-12-22 19:30 IST r48: D failed->rescheduled Thu 24 Dec 16:00 IST (pub 52cd9263-9fdf-4c4f-b20e-ed4f42db4d4d); E reconciliationRequired; F submitted",
+    "2026-12-22 21:00 IST r48 E->Thu 24 Dec 16:30 (pub 977cb41a-8b88-4041-a9e1-8390a31595b9), F->17:00 (pub a59a5ffd-ccac-46f7-afa0-13f14165ef1d)",
+    "2026-12-22 22:45 IST r51: A live DhQRipshpZk; B failed (pub 7d73d149-e430-45ca-a425-80669ff120ab, retry held); C/D reconciliationRequired; E/F submitted",
+    "2026-12-22 22:50 IST: all pending Arshad trials spread to max 12/day hourly (user: 'ok spread it out'); see schedule_2026_12_22_spread",
+    "2026-12-23 09:30 IST r56 A DhRc9fxBvdd, B DhRj2LZssOR live; r51 E->Sat 26 Dec 19:00 (pub 4366ee6e-6b8e-455d-be6f-d79857a59219), F->20:00 (pub ca046eff-2829-48bc-a1f5-1471eaf367a0)",
+    "2026-12-23 12:15 IST r56 A-F all live: DhRc9fxBvdd DhRj2LZssOR DhRqtQeToYl DhRxextoO8l DhR4Vrytf_j DhR_NwZJoeS",
+    "2026-12-23 ~3:25 PM IST r58 gold 3 events A-F scheduled Sun 27 Dec 9 AM-2 PM IST hourly (Trial MANUAL, AI label, deferral). Check trig_012MLhtt5uihFpipZjq9dppF Sun 2:15 PM IST.",
+    "r59 MSEDCL IPO A-F scheduled Sun 27 Dec 3:00-8:00 PM IST hourly (Trial MANUAL). Check trig_018q2KnMbQ5q99A1mjJZudWU Sun 27 Dec 8:15 PM IST.",
+    "2026-12-23 r59 C re-rendered (DRAFT PAPERS MEIN stamp moved off hook caption, y 1215->900); post 1b939884 rescheduled with new upload 04171b41, publicationId 33825527-542b-434a-949d-3f944bf92049, Sun 27 Dec 5:00 PM IST"
+  ],
+  "schedule_2026_12_22_spread": [
+    {
+      "reel": "r56",
+      "ver": "A",
+      "publishAt_IST": "2026-12-23 07:00",
+      "postId": "9a40ea37-4bd3-4568-8798-0b31d5c52ca1",
+      "publicationId": "7a19f41d-8f59-40ab-a631-dec557df2e64"
+    },
+    {
+      "reel": "r56",
+      "ver": "B",
+      "publishAt_IST": "2026-12-23 08:00",
+      "postId": "cf4794f3-6f64-41d7-b7cd-f745a1175708",
+      "publicationId": "4a65fdd7-dfd0-4f87-afea-0d4067144f37"
+    },
+    {
+      "reel": "r56",
+      "ver": "C",
+      "publishAt_IST": "2026-12-23 09:00",
+      "postId": "353e562f-3363-4e65-8f05-656c137c19ef",
+      "publicationId": "132551a9-602a-4968-9f32-08f16ba2f7c6"
+    },
+    {
+      "reel": "r56",
+      "ver": "D",
+      "publishAt_IST": "2026-12-23 10:00",
+      "postId": "832794dd-c239-4d3c-a9c9-d07020157bda",
+      "publicationId": "f7f5392e-a3f7-46d7-b4a2-42c9e25bfdcb"
+    },
+    {
+      "reel": "r56",
+      "ver": "E",
+      "publishAt_IST": "2026-12-23 11:00",
+      "postId": "4a175498-fdea-40e4-afce-ce352b2d0a64",
+      "publicationId": "da7c64bd-5fca-43e4-8371-458824db241d"
+    },
+    {
+      "reel": "r56",
+      "ver": "F",
+      "publishAt_IST": "2026-12-23 12:00",
+      "postId": "79567c28-e993-40bb-a979-ede75e828be7",
+      "publicationId": "a02b1c5b-e50f-48d9-ad29-ad4e7e291d2a"
+    },
+    {
+      "reel": "r53",
+      "ver": "A",
+      "publishAt_IST": "2026-12-23 13:00",
+      "postId": "54cdbf7d-3f4e-4c11-b63c-35fc670e0577",
+      "publicationId": "f0f80177-96b2-46fb-a05e-7cc3048db987"
+    },
+    {
+      "reel": "r53",
+      "ver": "B",
+      "publishAt_IST": "2026-12-23 14:00",
+      "postId": "30ca23a5-2bb4-4c80-ad5c-fa130d59cd76",
+      "publicationId": "2b900ae0-8b6b-40eb-b973-0eb6383dd48b"
+    },
+    {
+      "reel": "r53",
+      "ver": "C",
+      "publishAt_IST": "2026-12-23 15:00",
+      "postId": "8a173722-e874-49ea-970b-546bb158d63e",
+      "publicationId": "7dac93fe-e328-42c9-b48c-69141df104a3"
+    },
+    {
+      "reel": "r53",
+      "ver": "D",
+      "publishAt_IST": "2026-12-23 16:00",
+      "postId": "653bbc85-de24-4e36-b9ad-3a5875cb0113",
+      "publicationId": "e033afa8-255e-4c0a-a6fc-038a977fb8cc"
+    },
+    {
+      "reel": "r53",
+      "ver": "E",
+      "publishAt_IST": "2026-12-23 17:00",
+      "postId": "62ea8b65-b2b5-4b8f-b2ce-5114b9e75c54",
+      "publicationId": "81b8c7bf-fb50-4ee8-aa8b-3bbe75c5ef8b"
+    },
+    {
+      "reel": "r53",
+      "ver": "F",
+      "publishAt_IST": "2026-12-23 18:00",
+      "postId": "848c8192-3957-4b8f-b847-8921fc0992b9",
+      "publicationId": "60c91834-2166-49b8-8f06-7268adc3f747"
+    },
+    {
+      "reel": "r50",
+      "ver": "A",
+      "publishAt_IST": "2026-12-24 09:00",
+      "postId": "4d025bf2-d609-4705-9232-846dba5b5a99",
+      "publicationId": "63fbfec0-13cd-46db-a44d-8ae07c814179"
+    },
+    {
+      "reel": "r50",
+      "ver": "B",
+      "publishAt_IST": "2026-12-24 10:00",
+      "postId": "a564f6eb-1bc1-4608-8f4b-1596e869864f",
+      "publicationId": "eab947f8-f349-45b7-aeac-247c38bf1927"
+    },
+    {
+      "reel": "r50",
+      "ver": "C",
+      "publishAt_IST": "2026-12-24 11:00",
+      "postId": "d6e92050-53ab-4989-b3c5-a6f14c317ff6",
+      "publicationId": "382a95c5-f059-4ae6-b0ee-476e1db20172"
+    },
+    {
+      "reel": "r50",
+      "ver": "D",
+      "publishAt_IST": "2026-12-24 12:00",
+      "postId": "3b78d341-06d1-4afa-9ccd-4ac0b75f99b5",
+      "publicationId": "afca190e-dae6-4d7b-8d83-7b533c668481"
+    },
+    {
+      "reel": "r50",
+      "ver": "E",
+      "publishAt_IST": "2026-12-24 13:00",
+      "postId": "115b178a-77b5-4776-b623-9f2643c25367",
+      "publicationId": "689e6893-1538-41bc-8b1e-4354c08cd8d8"
+    },
+    {
+      "reel": "r50",
+      "ver": "F",
+      "publishAt_IST": "2026-12-24 14:00",
+      "postId": "4e483766-830c-4e81-a960-a28d25747c08",
+      "publicationId": "a43cca3e-92b8-49f9-b154-b7d2cbf69315"
+    },
+    {
+      "reel": "r52",
+      "ver": "A",
+      "publishAt_IST": "2026-12-24 15:00",
+      "postId": "c2f15db4-d49d-439f-9696-ef55244607e5",
+      "publicationId": "a188f612-4e96-4d64-ace3-2ece11a7822c"
+    },
+    {
+      "reel": "r52",
+      "ver": "B",
+      "publishAt_IST": "2026-12-24 16:00",
+      "postId": "e4150a12-bf1a-4846-8458-d0b942d28519",
+      "publicationId": "8f404f61-b80e-41b9-b091-66fbf7d2f871"
+    },
+    {
+      "reel": "r52",
+      "ver": "C",
+      "publishAt_IST": "2026-12-24 17:00",
+      "postId": "98910955-bdbd-47ab-9543-24a7a101e5a0",
+      "publicationId": "5c4d90d6-e6fe-4c0d-aea5-fb29844cd734"
+    },
+    {
+      "reel": "r52",
+      "ver": "D",
+      "publishAt_IST": "2026-12-24 18:00",
+      "postId": "48348207-f768-43d2-ba41-fb50c5324bd5",
+      "publicationId": "6345bf06-07cc-4947-96ef-5919ce1fbb54"
+    },
+    {
+      "reel": "r52",
+      "ver": "E",
+      "publishAt_IST": "2026-12-24 19:00",
+      "postId": "2a8f8688-533b-4bdd-ba94-0b1b88d279f1",
+      "publicationId": "53f26c12-9870-42f9-986b-f981beb2e2b9"
+    },
+    {
+      "reel": "r52",
+      "ver": "F",
+      "publishAt_IST": "2026-12-24 20:00",
+      "postId": "a82b7019-2b50-40a6-a359-c9f4a739b89f",
+      "publicationId": "83f481d0-5c75-4a0d-a4fe-2daf695f8050"
+    },
+    {
+      "reel": "r54",
+      "ver": "A",
+      "publishAt_IST": "2026-12-25 09:00",
+      "postId": "aa35fdc0-4d5c-4377-b78d-c75996e3105b",
+      "publicationId": "ebd08b31-7253-4a2e-95fc-4ee42741304e"
+    },
+    {
+      "reel": "r54",
+      "ver": "B",
+      "publishAt_IST": "2026-12-25 10:00",
+      "postId": "5d5ff439-e5c3-4a27-a153-35a3d3a3b936",
+      "publicationId": "edcb0e61-6c86-4176-ab25-dbc981cb46fe"
+    },
+    {
+      "reel": "r54",
+      "ver": "C",
+      "publishAt_IST": "2026-12-25 11:00",
+      "postId": "6daf5fb6-693c-4d3e-97f3-5f1b870a1c7d",
+      "publicationId": "e01c3e09-aef6-46a5-9ba3-8d36fda7c66f"
+    },
+    {
+      "reel": "r54",
+      "ver": "D",
+      "publishAt_IST": "2026-12-25 12:00",
+      "postId": "d97dbf8b-b600-4534-9fd9-a8594fae414d",
+      "publicationId": "0c93950f-81a0-40d9-a732-bcf302a72c5a"
+    },
+    {
+      "reel": "r54",
+      "ver": "E",
+      "publishAt_IST": "2026-12-25 13:00",
+      "postId": "667a6f2a-7ec5-46e5-8ea0-9655ca380747",
+      "publicationId": "3e11e483-c774-489c-9ee6-c68f3f227591"
+    },
+    {
+      "reel": "r54",
+      "ver": "F",
+      "publishAt_IST": "2026-12-25 14:00",
+      "postId": "7e0b0f25-af4b-493a-a918-4f3e8839e831",
+      "publicationId": "859d6c07-d897-4a2d-bc96-93b6226ac1af"
+    },
+    {
+      "reel": "r55",
+      "ver": "A",
+      "publishAt_IST": "2026-12-25 15:00",
+      "postId": "0af878a0-4813-4532-8766-14d8a918bf78",
+      "publicationId": "b85af4c5-e3c2-478f-9685-930ae6a37c7f"
+    },
+    {
+      "reel": "r55",
+      "ver": "B",
+      "publishAt_IST": "2026-12-25 16:00",
+      "postId": "907861c1-fefc-49aa-8af4-5a6c30025121",
+      "publicationId": "806d1f0f-abe1-4dc0-8d5f-89dcba64b977"
+    },
+    {
+      "reel": "r55",
+      "ver": "C",
+      "publishAt_IST": "2026-12-25 17:00",
+      "postId": "ed6979a2-aa85-42fc-a812-c437e49d4e16",
+      "publicationId": "6b5697cc-5300-44bd-85b0-1bb04fea6c2b"
+    },
+    {
+      "reel": "r55",
+      "ver": "D",
+      "publishAt_IST": "2026-12-25 18:00",
+      "postId": "50203fb1-38b3-4485-8b62-a35ff2ca63d1",
+      "publicationId": "610afeb6-9f32-490d-be60-58e42ecdad61"
+    },
+    {
+      "reel": "r55",
+      "ver": "E",
+      "publishAt_IST": "2026-12-25 19:00",
+      "postId": "9527ae1c-6a13-4ed9-a1f6-47eb5221e31f",
+      "publicationId": "6d4ff219-d380-46e6-8adb-acc34b7bc5a1"
+    },
+    {
+      "reel": "r55",
+      "ver": "F",
+      "publishAt_IST": "2026-12-25 20:00",
+      "postId": "1ef3d59e-3311-4262-9b9e-db65e6bc89ca",
+      "publicationId": "ed1b7493-3f59-4d89-9935-0ee38d7c1064"
+    },
+    {
+      "reel": "r48",
+      "ver": "D",
+      "publishAt_IST": "2026-12-26 09:00",
+      "postId": "70ba8e2d-5572-4629-882f-236dcf60e380",
+      "publicationId": "a3a0cb96-a267-4f59-922d-3df95fba03e0"
+    },
+    {
+      "reel": "r48",
+      "ver": "E",
+      "publishAt_IST": "2026-12-26 10:00",
+      "postId": "318d3417-0789-4bbb-9ebe-d228d988f905",
+      "publicationId": "42f755a0-ed67-4056-96c8-740d055ffb83"
+    },
+    {
+      "reel": "r48",
+      "ver": "F",
+      "publishAt_IST": "2026-12-26 11:00",
+      "postId": "d2561a1d-1b81-4247-942a-cb700f548332",
+      "publicationId": "1b213309-62cc-4449-979a-c7fa03418f86"
+    },
+    {
+      "reel": "r47",
+      "ver": "C",
+      "publishAt_IST": "2026-12-26 12:00",
+      "postId": "a8c38cab-32fb-4cf0-ac02-9c090c4ba169",
+      "publicationId": "790c02d0-a0a5-4c9e-9d5c-d2ffb09acb72"
+    },
+    {
+      "reel": "r47",
+      "ver": "F",
+      "publishAt_IST": "2026-12-26 13:00",
+      "postId": "7467a5bb-a52a-4a54-9054-8ac16b359951",
+      "publicationId": "9f9a008b-2894-43a9-a297-788c706fbb7d"
+    },
+    {
+      "reel": "r46",
+      "ver": "A",
+      "publishAt_IST": "2026-12-26 14:00",
+      "postId": "1dd23e0c-3702-4ace-8d92-3d246406980d",
+      "publicationId": "dc0657d2-d3d1-4042-89b1-0ced3702ed00"
+    },
+    {
+      "reel": "r46",
+      "ver": "D",
+      "publishAt_IST": "2026-12-26 15:00",
+      "postId": "b1c578a2-2e18-4a04-b51c-860a3e7831c0",
+      "publicationId": "33d9b0b8-27e1-4992-9748-8ac93c762285"
+    },
+    {
+      "reel": "r46",
+      "ver": "E",
+      "publishAt_IST": "2026-12-26 16:00",
+      "postId": "77495c4a-5ece-475e-907f-aed5cbce2305",
+      "publicationId": "600fac4c-a52e-42c5-8c89-4b62f053d04a"
+    },
+    {
+      "reel": "r46",
+      "ver": "F",
+      "publishAt_IST": "2026-12-26 17:00",
+      "postId": "82e3eba7-e49c-4b15-86d0-9e146f85df5a",
+      "publicationId": "6881628a-b67c-4a2f-a565-ba50d609ae16"
+    },
+    {
+      "reel": "r51",
+      "ver": "B",
+      "publishAt_IST": "2026-12-26 18:00",
+      "postId": "27921074-02c2-46f2-b84f-23103c218fc6",
+      "publicationId": "59843436-efdd-4759-9448-f0bcf3df5f35"
+    },
+    {
+      "reel": "r58",
+      "ver": "A",
+      "publishAt_IST": "2026-12-27 09:00",
+      "postId": "306aadb8-b424-422b-9fb6-6755b44c7266",
+      "publicationId": "cbab40de-87d5-479d-a754-3f9f6fb536a1"
+    },
+    {
+      "reel": "r58",
+      "ver": "B",
+      "publishAt_IST": "2026-12-27 10:00",
+      "postId": "84986be9-8433-4787-aa82-0bb805e182e1",
+      "publicationId": "637e7b32-9881-4b79-b6ae-a3fc635bd722"
+    },
+    {
+      "reel": "r58",
+      "ver": "C",
+      "publishAt_IST": "2026-12-27 11:00",
+      "postId": "14573627-c9bc-40da-bd29-42786c72cff8",
+      "publicationId": "d34f48b4-be9a-497e-a7c6-6d69f38f3cdc"
+    },
+    {
+      "reel": "r58",
+      "ver": "D",
+      "publishAt_IST": "2026-12-27 12:00",
+      "postId": "7cd18814-95c3-4e1e-8dae-407c1f66f297",
+      "publicationId": "740bd3ad-5487-4bf6-b70e-db7395866327"
+    },
+    {
+      "reel": "r58",
+      "ver": "E",
+      "publishAt_IST": "2026-12-27 13:00",
+      "postId": "e807f5b1-66b9-48a4-bc54-d6adc52f0e11",
+      "publicationId": "e21192c4-7561-4f58-a7b8-213c07b3a566"
+    },
+    {
+      "reel": "r58",
+      "ver": "F",
+      "publishAt_IST": "2026-12-27 14:00",
+      "postId": "43c6e2fe-e729-4f88-b272-2dc9fe2bfecf",
+      "publicationId": "a4591323-3f74-497a-8b32-57948a943363"
+    }
+  ]
 }

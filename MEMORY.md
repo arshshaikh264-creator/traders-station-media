@@ -672,3 +672,4 @@ All Trial, MANUAL, AI label on, allowDeferral true, @arshad_76__ only. Full tabl
 - Folder reels/2026-12-23-arshad-msedcl-ipo/.
 - Scheduled Trials (MANUAL, AI label on, deferral on): Sun 27 Dec 3:00, 4:00, 5:00, 6:00, 7:00, 8:00 PM IST. postIds are in queue.json.
 - Check: Sun 27 Dec 8:15 PM IST (trig_018q2KnMbQ5q99A1mjJZudWU).
+- 23 Dec: r59 C stamp fix (moved into card, y 900), re-uploaded and rescheduled Sun 27 Dec 5:00 PM IST; new publicationId 33825527-542b-434a-949d-3f944bf92049.
