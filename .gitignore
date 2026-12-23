@@ -14,3 +14,9 @@ reels/2026-12-22-arshad-sector-2027/build/img/stress.jpg
 reels/2026-12-22-arshad-sector-2027/build/img/dollar.jpg
 reels/2026-12-22-arshad-sector-2027/build/img/rupee.jpg
 reels/2026-12-22-arshad-echallan-scam/build/img/
+# r57 presenter reel: Arshad's private photos / cut-outs / any photo-derived build files (never commit)
+reels/2026-12-23-arshad-presenter-recap/build/*.png
+reels/2026-12-23-arshad-presenter-recap/build/*.jpg
+reels/2026-12-23-arshad-presenter-recap/build/cut/
+reels/2026-12-23-arshad-presenter-recap/build/photos/
+**/arshad_photos/
