@@ -648,3 +648,25 @@ All Trial, MANUAL, AI label on, allowDeferral true, @arshad_76__ only. Full tabl
 - Visuals: ref crops (MCX chart, US map + 13 Jan, news screenshot 85% FedWatch, bond-vs-gold, US vs Iran WAR, tanker map, war→gold chain; not committed) + own cards (CPI, 27 Jan, crude, UBS/Goldman, vote). No creator face; Fed chair only as a tiny thumbnail inside the ref chain card.
 - Hooks: A ❓ Gold ka agla move? · B 🔄 Jung chal rahi, phir bhi dabaav? · C 🤫 Chaal 3 dates mein chhupi · D ⚠️ Paisa lagane se pehle ye 3 dates · E 🎯 Gold/ETF rakhte ho? · F ⚖️ Jung ya Fed?
 - Scheduled Trials (MANUAL, AI label, deferral) Sun 27 Dec 9:00 AM–2:00 PM IST hourly; postIds in queue.json. Check Sun 2:15 PM IST (trig_012MLhtt5uihFpipZjq9dppF).
+
+## Arshad r59: MSEDCL (Mahavitaran) IPO explainer (23 Dec 2026)
+- Reference DhQf76Lvwgj (MSEDCL IPO). Retold in our words, ts-v2 look, faceless. Creator face/mic shots not used. Reference graphics were cropped and are gitignored: pylon, money, ₹10,000 CR, DEC 2, Punjab Kesari clipping, ₹894 CR profit, IPO-vs-loan, 11% blocks, clean-up, ₹32,679 CR loan, farm pump, separate company, rate bulb, regulator dial. 74% ring and Mahavitaran logo card not used. "70%+" is our own number card.
+- Verified (build/SOURCES.md):
+  - DRHP filed with SEBI on 2 Dec 2026 for up to ₹10,000 cr; entirely fresh issue, no OFS; up to ₹9,500 cr goes to repaying loans; would be the first state discom to list.
+  - FY26 revenue ₹1,29,721 cr; restated PAT ₹893.68 cr.
+  - Power purchase is more than 70% of revenue.
+  - Borrowings over ₹80,000 cr (₹82,604 cr at 30 Jun 2026), so ~11% gets repaid from the IPO.
+  - State took over ₹32,679 cr of guaranteed loans; farm supply moved to MSEB Solar Agro Power from 1 Apr 2026.
+  - Tariffs are set by MERC.
+- Dropped: "86% of Maharashtra supply", "74%", "₹844 cr", pro forma ₹3,800 cr profit.
+- Hooks:
+  - A ❓ Sarkari bijli company ka IPO?
+  - B 🔄 Kamai ₹1 lakh cr+, profit itna kam?
+  - C 🤫 IPO ka paisa kahan jaayega?
+  - D ⚠️ Paisa lagane se pehle ye risk
+  - E 🎯 IPO mein apply karte ho?
+  - F ⚖️ Kamai ya profit?
+- Durations 54.9–56.7 s, −14.2/−14.4 LUFS, captions lead ~0.10 s. Speko ≈ $0.028 (incl. transcribe), balance ≈ $3.62. Hook F was spoken twice in the TTS take; the second copy was cut. Line "har ₹100 pe 69 paise" was cut from the body for length (kept in the caption).
+- Folder reels/2026-12-23-arshad-msedcl-ipo/.
+- Scheduled Trials (MANUAL, AI label on, deferral on): Sun 27 Dec 3:00, 4:00, 5:00, 6:00, 7:00, 8:00 PM IST. postIds are in queue.json.
+- Check: Sun 27 Dec 8:15 PM IST (trig_018q2KnMbQ5q99A1mjJZudWU).
