@@ -630,3 +630,5 @@ All Trial, MANUAL, AI label on, allowDeferral true, @arshad_76__ only. Full tabl
 - reels/2026-12-23-arshad-presenter-recap/: r56 Nifty recap (hook A voice, same numbers) with Arshad on screen, copying the user's founder-intro style video (red kinetic type, text behind subject, pixel squares, sparkles, red-framed cards, punch zooms, zoom-blur/star wipes). 48.7 s. NOT posted/scheduled (style preview).
 - Arshad's photos are PRIVATE: scratchpad only (arshad_photos/, r57/cut/), gitignored; never commit photos or cut-outs. Finished video + cover only.
 - Motion is our own free 2D puppet rig on the still photo (breathing, sway, head nods, small hand lifts, voice-driven procedural mouth). User overrode "no hand movement" for this presenter reel only. Wav2Lip run was blocked by auto mode (needs user approval if real lip-sync is wanted).
+
+### r57 v2 (23 Dec): Wav2Lip lip-sync (user approved). Free/local CPU. Weights via HF with HF_HUB_DISABLE_XET=1 (xethub host blocked). Patched Wav2Lip for librosa 1.x / torch 2.x. Close-up dropped (too soft). video/arshad_presenter_recap_lipsync.mp4. Not posted.

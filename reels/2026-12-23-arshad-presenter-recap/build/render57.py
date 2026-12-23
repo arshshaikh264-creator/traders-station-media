@@ -247,9 +247,10 @@ def build_elements():
     return E
 
 # shots / camera
-SHOTS = [(0.0, 13.7, 'A'), (13.7, 17.25, 'C'), (17.25, 40.4, 'A'), (40.4, 43.5, 'C'), (43.5, 45.1, 'A'), (45.1, 47.0, 'C'), (47.0, 99, 'A')]
-AKEYS = [(0, 1.24), (1.32, 1.0), (5.70, 1.16), (7.25, 1.0), (7.3, 1.08), (10.0, 1.24), (12.0, 1.0), (17.25, 1.1), (19.55, 1.26), (21.6, 1.0),
-         (24.15, 1.0), (27.3, 1.15), (29.1, 1.0), (43.5, 1.3), (47.0, 1.0)]
+# Close-up photo dropped: Wav2Lip mouth is too soft at close-up size, so punch-ins use the wide (lip-synced) shot
+SHOTS = [(0.0, 99, 'A')]
+AKEYS = [(0, 1.24), (1.32, 1.0), (5.70, 1.16), (7.25, 1.0), (7.3, 1.08), (10.0, 1.24), (12.0, 1.0), (13.7, 1.42), (17.25, 1.1), (19.55, 1.26), (21.6, 1.0),
+         (24.15, 1.0), (27.3, 1.15), (29.1, 1.0), (40.4, 1.42), (43.5, 1.3), (45.1, 1.45), (47.0, 1.0)]
 CUTS = [2.70, 13.7, 17.25, 24.15, 40.4, 43.5, 45.1, 47.0]   # zoom-blur hits
 STAR = 31.7
 def shot_at(t):
@@ -306,6 +307,7 @@ def pose(t, fi):
         if side in 'RB': P['handR'] = P.get('handR', 0) + 8 * e * k; P['liftR'] = P.get('liftR', 0) - 7 * e * k; P['foreR'] = P.get('foreR', 0) - 1.5 * e * k
         P['lean'] += 0.5 * e
     P['mouth'] = float(MOUTHC[min(fi, len(MOUTHC) - 1)]) if MOUTHC is not None else 0
+    if os.environ.get('R57_LIP', '1') == '1': P['lipf'] = fi - 3  # voice is delayed 0.1 s in the mix
     return P
 
 # ---------------------------------------------------------------- background / transitions

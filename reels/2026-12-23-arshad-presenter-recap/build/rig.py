@@ -59,7 +59,7 @@ class Arm:
         # backward map (first-order inverse of a small forward displacement)
         DX = cv2.resize(DX, (self.W, self.H)); DY = cv2.resize(DY, (self.W, self.H))
         mx = self.FX - DX; my = self.FY - DY
-        src = apply_mouth(self.img, MOUTH['arm'], P.get('mouth', 0))
+        src = apply_lip(self.img, 'arm', P) if 'lipf' in P else apply_mouth(self.img, MOUTH['arm'], P.get('mouth', 0))
         return cv2.remap(src, mx, my, cv2.INTER_LINEAR, borderMode=cv2.BORDER_CONSTANT, borderValue=(0, 0, 0, 0))
 
 class Close:
@@ -73,7 +73,7 @@ class Close:
         a = math.radians(P.get('head', 0) * 1.3); c, s = math.cos(a), math.sin(a); dx, dy = xx - 640, yy - 640
         DX = self.w_head * ((640 + c * dx - s * dy + P.get('hx', 0)) - xx); DY = self.w_head * ((640 + s * dx + c * dy + P.get('hy', 0)) - yy)
         b = P.get('breath', 0); DY += self.w_body * (yy - 1254) * b * .8; DX += self.w_body * (xx - 640) * b * .5
-        src = apply_mouth(self.img, MOUTH['close'], P.get('mouth', 0))
+        src = apply_lip(self.img, 'close', P) if 'lipf' in P else apply_mouth(self.img, MOUTH['close'], P.get('mouth', 0))
         return cv2.remap(src, xx - DX, yy - DY, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
 
 # ---- procedural mouth (own code): jaw drop below the lip line + dark mouth interior + hint of teeth ----
@@ -105,3 +105,29 @@ def apply_mouth(img, M, m, cache={}):
     teeth = np.clip((1 - t2) / 0.6, 0, 1) * np.clip((m - .4) * 1.8, 0, 1) * .42
     out[:, :, :3] = out[:, :, :3] * (1 - teeth[..., None]) + np.array([182, 170, 160], np.float32) * teeth[..., None]
     res = img.copy(); res[y0:y1, x0:x1] = out.clip(0, 255).astype(np.uint8); return res
+
+# ---- Wav2Lip lip-sync (free, local CPU): mouth-region patches pre-extracted from Wav2Lip GAN output on his own photo ----
+W2L = '/tmp/claude-0/s/192500004830/scratchpad/w2l/'
+LIP = {'arm': dict(box=(520, 440, 730, 620), c=(624, 522), r=(66, 50), sig=10),
+       'close': dict(box=(540, 330, 900, 640), c=(714, 482), r=(92, 62), sig=12)}
+_LP = {}
+def _lip(name):
+    if name not in _LP:
+        L = LIP[name]; x0, y0, x1, y1 = L['box']
+        pt = np.load(W2L + f'{name}_patch.npy', mmap_mode='r')
+        yy, xx = np.mgrid[y0:y1, x0:x1].astype(np.float32)
+        m = (((xx - L['c'][0]) / L['r'][0]) ** 2 + ((yy - L['c'][1]) / L['r'][1]) ** 2 < 1).astype(np.float32)
+        m = cv2.GaussianBlur(m, (0, 0), L['sig'])[..., None]
+        _LP[name] = (pt, m)
+    return _LP[name]
+def apply_lip(img, name, P):
+    pt, m = _lip(name); fi = int(P['lipf'])
+    if fi < 0 or fi >= len(pt): return img
+    x0, y0, x1, y1 = LIP[name]['box']
+    patch = pt[fi].astype(np.float32)
+    base = img[y0:y1, x0:x1, :3].astype(np.float32)
+    # sharpen the 96px-upscaled Wav2Lip mouth and match colour to the sharp photo
+    bl = cv2.GaussianBlur(patch, (0, 0), 1.6); patch = patch + 0.9 * (patch - bl)
+    patch += (base.mean((0, 1)) - patch.mean((0, 1))) * 0.8
+    out = img.copy(); out[y0:y1, x0:x1, :3] = (base * (1 - m) + patch * m).clip(0, 255).astype(np.uint8)
+    return out
