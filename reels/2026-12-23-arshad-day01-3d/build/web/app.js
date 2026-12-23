@@ -26,7 +26,7 @@ const RED = "#E23B3B", YEL = "#FFC93C", INK = "#16161C", CREAM = "#FFF6E4", GRN 
 const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true, powerPreference: "high-performance" });
 renderer.setPixelRatio(1); renderer.setSize(W, H);
 renderer.outputColorSpace = THREE.SRGBColorSpace;
-renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.05;
+renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.35;
 renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
 document.body.appendChild(renderer.domElement);
 const ov = document.createElement("canvas"); ov.width = W; ov.height = H; document.body.appendChild(ov);
@@ -42,7 +42,7 @@ const camera = new THREE.PerspectiveCamera(40, W / H, 0.1, 400);
 { const c = document.createElement("canvas"); c.width = 4; c.height = 512; const g = c.getContext("2d");
   const gr = g.createLinearGradient(0, 0, 0, 512); gr.addColorStop(0, "#05071a"); gr.addColorStop(.55, "#141537"); gr.addColorStop(.82, "#2b2350"); gr.addColorStop(1, "#3a2c55");
   g.fillStyle = gr; g.fillRect(0, 0, 4, 512); const tx = new THREE.CanvasTexture(c); tx.colorSpace = THREE.SRGBColorSpace; scene.background = tx; }
-scene.fog = new THREE.FogExp2(0x1a1a30, .026);
+scene.fog = new THREE.FogExp2(0x1d1d38, .017);
 
 // lights
 scene.add(new THREE.HemisphereLight(0x8f9cff, 0x1c1a2a, 1.25));
@@ -76,10 +76,10 @@ const X0 = -60, X1 = 260, LEN = X1 - X0, XM = (X0 + X1) / 2;
   const curbT = ctex(256, 64, (g, w, h) => { for (let i = 0; i < 4; i++) { g.fillStyle = i % 2 ? "#17171c" : "#FFC93C"; g.fillRect(i * w / 4, 0, w / 4, h); } });
   curbT.wrapS = THREE.RepeatWrapping; curbT.repeat.set(LEN / 4, 1);
   for (const z of [-4.35, 4.35]) { const c = new THREE.Mesh(new THREE.BoxGeometry(LEN, .3, .5), STD(0xffffff, { map: curbT, roughness: .7 })); c.position.set(XM, .15, z); c.castShadow = c.receiveShadow = true; scene.add(c); }
-  const tile = ctex(512, 512, (g, w, h) => { g.fillStyle = "#5b5d6b"; g.fillRect(0, 0, w, h); g.strokeStyle = "#474955"; g.lineWidth = 6; for (let i = 0; i <= 4; i++) { g.beginPath(); g.moveTo(i * w / 4, 0); g.lineTo(i * w / 4, h); g.stroke(); g.beginPath(); g.moveTo(0, i * h / 4); g.lineTo(w, i * h / 4); g.stroke(); } });
+  const tile = ctex(512, 512, (g, w, h) => { g.fillStyle = "#454754"; g.fillRect(0, 0, w, h); g.strokeStyle = "#343641"; g.lineWidth = 6; for (let i = 0; i <= 4; i++) { g.beginPath(); g.moveTo(i * w / 4, 0); g.lineTo(i * w / 4, h); g.stroke(); g.beginPath(); g.moveTo(0, i * h / 4); g.lineTo(w, i * h / 4); g.stroke(); } });
   tile.wrapS = tile.wrapT = THREE.RepeatWrapping;
   const sw = (z, d) => { const t = tile.clone(); t.needsUpdate = true; t.repeat.set(LEN / 4, d / 4); const m = new THREE.Mesh(new THREE.BoxGeometry(LEN, .28, d), STD(0xffffff, { map: t, roughness: .85 })); m.position.set(XM, .14, z); m.receiveShadow = true; scene.add(m); };
-  sw(-4.6 - 3.4, 6.8); sw(4.6 + 2.5, 5.0);
+  sw(-4.6 - 3.4, 6.8); sw(4.6 + 20, 40);   // deep enough that no camera move ever sees past its edge
   const far = new THREE.Mesh(new THREE.PlaneGeometry(LEN, 200), STD(0x1b1a28, { roughness: 1 })); far.rotation.x = -Math.PI / 2; far.position.set(XM, -.01, -100); scene.add(far);
 }
 
@@ -193,11 +193,13 @@ function card(w, h, bg, lines, o = {}) {
   const tex = ctex(Math.round(w * PX), Math.round(h * PX), (g, cw, ch) => {
     g.fillStyle = bg; rr(g, 0, 0, cw, ch, Math.min(.1, h * .25) * PX); g.fill();
     let total = lines.reduce((a, l) => a + l.size * PX * 1.12, 0), y = (ch - total) / 2;
-    for (const l of lines) { const fs = l.size * PX; g.font = `${l.w ?? 900} ${fs}px ${l.f ?? "IB"}`; g.fillStyle = l.c; g.textAlign = "center"; g.textBaseline = "top";
+    for (const l of lines) { let fs = l.size * PX; const F = () => { g.font = `${l.w ?? 900} ${fs}px ${l.f ?? "IB"}`; if (l.ls) g.letterSpacing = l.ls + "px"; }; F();
+      const tw = g.measureText(l.t).width, mx = cw * .88; if (tw > mx) { fs *= mx / tw; F(); }   // never let text touch the card edge
+       g.fillStyle = l.c; g.textAlign = "center"; g.textBaseline = "top";
       if (l.ls) g.letterSpacing = l.ls + "px"; g.fillText(l.t, cw / 2, y + fs * .08); g.letterSpacing = "0px"; y += fs * 1.12; }
     if (o.draw) o.draw(g, cw, ch, PX);
   });
-  const face = new THREE.Mesh(new THREE.PlaneGeometry(w * .985, h * .97), new THREE.MeshBasicMaterial({ map: tex, transparent: true, toneMapped: false }));
+  const face = new THREE.Mesh(new THREE.PlaneGeometry(w * .985, h * .97), new THREE.MeshBasicMaterial({ map: tex, transparent: true, toneMapped: false, fog: false }));
   face.position.z = (o.d ?? .14) / 2 + .004; grp.add(face);
   return grp;
 }
@@ -209,7 +211,7 @@ const ST = {}; // stations
 // S0: giant extruded "DAY 1" title
 {
   const g = new THREE.Group(); g.position.set(1.0, .28, -5.0);
-  const front = new THREE.MeshStandardMaterial({ color: 0xE23B3B, roughness: .42, metalness: .05 });
+  const front = new THREE.MeshStandardMaterial({ color: 0xD8141C, roughness: .42, metalness: .05 });
   const side = new THREE.MeshPhysicalMaterial({ color: 0x8e1616, roughness: .5 });
   const t = text3d("DAY 1", 1.55, .6, front, side, .05); g.add(t);
   const sub = card(4.4, .52, CREAM, [{ t: "TRADING SERIES · DAY 1 OF 30", size: .25, c: INK, ls: 1 }]); sub.position.set(0, 2.15, .2); sub.rotation.z = -.02; g.add(sub);
@@ -266,7 +268,7 @@ const CH = {};
     for (let i = 1; i < 6; i++) { c.beginPath(); c.moveTo(0, i * h / 6); c.lineTo(w, i * h / 6); c.stroke(); }
     c.fillStyle = "#8a90a6"; c.font = "800 70px IBd"; c.fillText("PRICE", 60, 120); c.fillText("TIME →", w - 330, h - 50); });
   const board = new THREE.Mesh(new RoundedBoxGeometry(BW + .3, BH + .3, .2, 5, .1), STD(0x111116, { roughness: .4 })); board.castShadow = true;
-  const face = new THREE.Mesh(new THREE.PlaneGeometry(BW, BH), new THREE.MeshBasicMaterial({ map: gridT, toneMapped: false })); face.position.z = .105;
+  const face = new THREE.Mesh(new THREE.PlaneGeometry(BW, BH), new THREE.MeshBasicMaterial({ map: gridT, toneMapped: false, fog: false })); face.position.z = .105;
   const bd = new THREE.Group(); bd.add(board, face); bd.position.y = 3.55; g.add(bd); posts(g, BW, 1.7, .8); pop(bd, 6.9, .5);
   // chart line (board-local, metres)
   const P2 = (u, v) => new THREE.Vector3(-BW / 2 + u * BW, -BH / 2 + v * BH, .16);

@@ -28,3 +28,7 @@ Fixes for the user's feedback on v1:
    amount is max-filtered (±0.6 s) and gaussian-smoothed so zooms stay smooth. Verified 0/600 frames outside the safe area.
    Bike rides the front lane (z 3.0) so it never covers the title/cards. Watermark now sits on the road under the bike
    (no longer touches "30 DIN KI SERIES").
+
+## Preview v3 (23 Dec 2026) — `video/arshad_day01_3d_preview10s_v3.mp4`
+Same camera, bike and audio as v2. Fixed: card text auto-fits its card ("SABSE BADA SAWAAL" was clipped); near footpath deepened so no empty
+void shows below it; brighter picture (exposure 1.35, less fog, cards/chart board ignore fog), deeper red title. Waiting for user approval before full length.
