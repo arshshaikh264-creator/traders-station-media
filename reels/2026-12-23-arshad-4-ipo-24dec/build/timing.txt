@@ -1,0 +1,30 @@
+r61 · 4 IPO, 4 number: 24 December
+BODY CLOCK (seconds from body start; the hook plays before 0). Body length BD = 56.64 s (last 2.6 s = outro hold).
+
+
+== STATION: 4 IPO (starts 0)
+   0.00  *Chaubees December* ko *chaar IPO* band ho rahe hain. Har ek ka *asli number* dekho.
+
+== STATION: SAGAR DEFENCE (starts 4.523)
+   4.52  Pehla, *Sagar Defence*. Ek saal mein profit lagbhag *ikatees crore* se *athaasi crore* hua.
+  10.27  Par price, saal ki kamai ka *do sau chhiyaalees guna* hai.
+  13.91  Aur doosre din tak, *QIB* yaani bade investors ki demand lagbhag *zero* thi.
+
+== STATION: KRISHNA BUILDSPACE (starts 18.592)
+  18.59  Doosra, *Krishna Buildspace*. Do saal mein profit *do guna se zyada*.
+  23.14  Par April se September ke beech, business ka *cash flow negative* raha.
+
+== STATION: MAHARAJA POLYFAB (starts 26.558)
+  26.56  Teesra, *Maharaja Polyfab*. Ye *SME IPO* hai.
+  30.32  Isme kam se kam *do lakh adsath hazaar* rupaye lagte hain.
+
+== STATION: SUPREET CHEMICALS (starts 33.402)
+  33.40  Chautha, *Supreet Chemicals*. Do saal mein profit *do guna se zyada*,
+  37.70  par pichhle saal profit sirf *baarah pratishat* badha.
+
+== STATION: 4 CHEEZEIN DEKHO (starts 40.907)
+  40.91  Toh apply se pehle *chaar cheezein* dekho: *valuation*, *cash flow*, *minimum paisa*, aur *QIB demand*.
+
+== STATION: APNA RESEARCH (starts 47.732)
+  47.73  Ye apply ya avoid ki *salah nahi* hai. *RHP padho*, apna research karo.
+  52.48  Comment karo, aur *follow* karo.
