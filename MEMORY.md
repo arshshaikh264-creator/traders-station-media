@@ -393,6 +393,7 @@ Use on covers, hook cards and caption pills: dark colour = background, lighter o
 - 2026-12-22: reel 66 sagar-defence-ipo 16f5c6c (ref DhPOhTRO8-k amx_trader; 'main apply karunga' + unverified FY24/FY26 numbers dropped; ₹102 listing shown as example; IPO closes 24 Dec; M+A-F 46-51 s, 60fps, about −14 LUFS) pushed + sent with captions, not posted.
 - 2026-12-23: reel 66 Sagar Defence A–F released by the user and scheduled FIRST (23 Dec 6:00–8:30 PM IST); the rest of the queue moved back 6 slots (46b7e69).
 - 2026-12-23: reel 68 gold-crash-byaaj-dar e228fc1 (ref DhRxfGvgW-_ finance.bros; verified ₹1.59L Jan peak, silver ₹3.40L, repo 6%, ETF ₹18,355 cr; the creator's ₹1.8L/₹4.2L were dropped; M+A-F 72-75 s, 60fps, about −14 LUFS) pushed + sent with captions, on hold.
+- 2026-12-23: reel 70 etf-vs-index-fund ea9389f (ref DhSPQ4WoSUN paisaclassroom; series 'Page 53' dropped; fee bars illustrative; post after reel 71; M+A-F 85-91 s, 60fps, about −14 LUFS) pushed + sent with captions, on hold.
 - Rule: after each reel is pushed + sent, add one line here (reel, slug, commit). Chat compaction can't be triggered by Claude; user can type /compact, or the harness compacts automatically when context fills.
 
 - RULE (20 Dec, user): "Use bike explainer only for trading day series / For rest others please use the Style that we used in Traders station".
