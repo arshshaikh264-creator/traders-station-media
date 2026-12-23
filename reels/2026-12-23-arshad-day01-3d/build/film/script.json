@@ -1,0 +1,181 @@
+{
+ "title": "Day 1 - Trading Zero Se",
+ "takes": [
+  {
+   "take": "T1_day1",
+   "lines": [
+    {
+     "id": 1,
+     "text": "Day 1. Aaj se hum trading seekhna shuru kar rahe hain, bilkul zero se.",
+     "spoken": "Day one. Aaj se hum trading seekhna shuru kar rahe hain, bilkul zero se.",
+     "hero": "realistic street: racer rides under the DAY 1 gantry",
+     "typed": "DAY 1 (on the gantry)"
+    }
+   ]
+  },
+  {
+   "take": "T2_what",
+   "lines": [
+    {
+     "id": 2,
+     "text": "Pehle sabse bada sawaal: trading hoti kya hai?",
+     "spoken": "Pehle sabse bada sawaal: trading hoti kya hai?",
+     "hero": "close-up of the racer and bike",
+     "typed": "TRADING?"
+    },
+    {
+     "id": 3,
+     "text": "Sasta buy karo, mehenga sell karo, aur beech ka jo difference hai, woh aapka profit.",
+     "spoken": "Sasta buy karo, mehenga sell karo, aur beech ka jo difference hai, woh aapka profit.",
+     "hero": "street screen: BUY tile, SELL tile, then PROFIT",
+     "typed": "TRADING KYA HAI? \u00b7 BUY \u00b7 SELL \u00b7 = PROFIT"
+    }
+   ]
+  },
+  {
+   "take": "T3_market",
+   "lines": [
+    {
+     "id": 4,
+     "text": "Share market mein aap shares buy-sell karte ho. Share matlab kisi company ka ek chhota sa hissa.",
+     "spoken": "Share market mein aap shares buy-sell karte ho. Share matlab kisi company ka ek chhota sa hissa.",
+     "hero": "big market screen on the street, camera pushes into the chart",
+     "typed": "SHARE MARKET (on the screen)"
+    }
+   ]
+  },
+  {
+   "take": "T4_types",
+   "lines": [
+    {
+     "id": 5,
+     "text": "Aur market mainly chaar type ke hote hain.",
+     "spoken": "Aur market mainly chaar type ke hote hain.",
+     "hero": "street screen, rider in front",
+     "typed": "MARKET KE 4 TYPE"
+    },
+    {
+     "id": 6,
+     "text": "Pehla, equity, jahaan companies ke shares milte hain.",
+     "spoken": "Pehla, equity, jahaan companies ke shares milte hain.",
+     "hero": "card 1",
+     "typed": "EQUITY"
+    },
+    {
+     "id": 7,
+     "text": "Doosra, F&O, jahaan bade contracts trade hote hain.",
+     "spoken": "Doosra, F&O, jahaan bade contracts trade hote hain.",
+     "hero": "card 2",
+     "typed": "F&O"
+    },
+    {
+     "id": 8,
+     "text": "Teesra, commodity, jahaan gold, silver aur oil trade hota hai.",
+     "spoken": "Teesra, commodity, jahaan gold, silver aur oil trade hota hai.",
+     "hero": "card 3",
+     "typed": "COMMODITY"
+    },
+    {
+     "id": 9,
+     "text": "Chautha, crypto, jahaan Bitcoin jaise digital coins milte hain.",
+     "spoken": "Chautha, crypto, jahaan Bitcoin jaise digital coins milte hain.",
+     "hero": "card 4",
+     "typed": "CRYPTO"
+    },
+    {
+     "id": 10,
+     "text": "Shuruaat hamesha equity se hoti hai, toh hum bhi wahin se shuru karenge.",
+     "spoken": "Shuruaat hamesha equity se hoti hai, toh hum bhi wahin se shuru karenge.",
+     "hero": "back to card 1, the rest dim",
+     "typed": "ring on EQUITY"
+    }
+   ]
+  },
+  {
+   "take": "T5_candle",
+   "lines": [
+    {
+     "id": 11,
+     "text": "Ab chart dekho. Ye green aur red dabbe, inko candle bolte hain.",
+     "spoken": "Ab chart dekho. Ye green aur red dabbe, inko candle bolte hain.",
+     "hero": "street screen: one candle grows",
+     "typed": "--"
+    },
+    {
+     "id": 12,
+     "text": "Har candle batati hai ki price kahaan se start hua, kitna upar gaya, kitna neeche aaya, aur kahaan close hua.",
+     "spoken": "Har candle batati hai ki price kahaan se start hua, kitna upar gaya, kitna neeche aaya, aur kahaan close hua.",
+     "hero": "one giant candle, labels land on each word",
+     "typed": "OPEN \u00b7 HIGH \u00b7 LOW \u00b7 CLOSE"
+    },
+    {
+     "id": 13,
+     "text": "Green matlab price upar gaya, red matlab neeche aaya.",
+     "spoken": "Green matlab price upar gaya, red matlab neeche aaya.",
+     "hero": "green candle, then red candle",
+     "typed": "UP \u00b7 DOWN"
+    }
+   ]
+  },
+  {
+   "take": "T6_truth",
+   "lines": [
+    {
+     "id": 14,
+     "text": "Ab ek sach baat bolta hoon. Zyaadatar log trading mein paisa isliye nahi haarte ki market kharaab hai. Woh isliye haarte hain, kyunki bina seekhe jaldi ameer banna chahte hain.",
+     "spoken": "Ab ek sach baat bolta hoon. Zyaadatar log trading mein paisa isliye nahi haarte ki market kharaab hai. Woh isliye haarte hain, kyunki bina seekhe jaldi ameer banna chahte hain.",
+     "hero": "racer leaning into the corner",
+     "typed": "--"
+    },
+    {
+     "id": 15,
+     "text": "Main bhi starting mein yahi mistake karta tha. Trading gambling nahi hai, ye ek skill hai.",
+     "spoken": "Main bhi starting mein yahi mistake karta tha. Trading gambling nahi hai, ye ek skill hai.",
+     "hero": "same picture, closer",
+     "typed": "--"
+    }
+   ]
+  },
+  {
+   "take": "T7_order",
+   "lines": [
+    {
+     "id": 16,
+     "text": "Pehle seekho, phir demat account kholo, phir bina paise ke practice karo, aur jab real paisa lagao na, toh utna hi, jitna loss hone pe aapki neend na ude.",
+     "spoken": "Pehle seekho, phir demat account kholo, phir bina paise ke practice karo, aur jab real paisa lagao na, toh utna hi, jitna loss hone pe aapki neend na ude.",
+     "hero": "street screen: four steps land one by one",
+     "typed": "1 SEEKHO \u00b7 2 DEMAT \u00b7 3 PRACTICE \u00b7 4 REAL PAISA"
+    }
+   ]
+  },
+  {
+   "take": "T8_close",
+   "lines": [
+    {
+     "id": 17,
+     "text": "Isliye main bolta hoon: paisa baad mein, seekhna pehle.",
+     "spoken": "Isliye main bolta hoon: paisa baad mein, seekhna pehle.",
+     "hero": "whole journey, camera pulls back",
+     "typed": "--"
+    },
+    {
+     "id": 18,
+     "text": "Kal Day 2 mein hum seekhenge ki stock actually hota kya hai.",
+     "spoken": "Kal Day two mein hum seekhenge ki stock actually hota kya hai.",
+     "hero": "rider heading to the DAY 2 gantry",
+     "typed": "DAY 2 (on the gantry)"
+    },
+    {
+     "id": 19,
+     "text": "Trading sach mein seekhni hai, toh follow kar lo. Kal milte hain.",
+     "spoken": "Trading sach mein seekhni hai, toh follow kar lo. Kal milte hain.",
+     "hero": "racer again, follow line",
+     "typed": "FOLLOW @arshad_76__"
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "Same script and voice as the Day 1 reel already published; no numbers or return claims added. The chart on screen is an illustration, not real prices."
+ ]
+}

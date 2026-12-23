@@ -1,0 +1,62 @@
+{
+ "grade": "natural",
+ "photos": [
+  {
+   "id": "day1",
+   "file": "day1.png",
+   "kind": "photo",
+   "what": "own 3D render"
+  },
+  {
+   "id": "closeup",
+   "file": "closeup.png",
+   "kind": "photo",
+   "what": "own 3D render"
+  },
+  {
+   "id": "buysell",
+   "file": "buysell.png",
+   "kind": "photo",
+   "what": "own 3D render"
+  },
+  {
+   "id": "market",
+   "file": "market.png",
+   "kind": "photo",
+   "what": "own 3D render"
+  },
+  {
+   "id": "types",
+   "file": "types.png",
+   "kind": "photo",
+   "what": "own 3D render"
+  },
+  {
+   "id": "candle",
+   "file": "candle.png",
+   "kind": "photo",
+   "what": "own 3D render"
+  },
+  {
+   "id": "lean",
+   "file": "lean.png",
+   "kind": "photo",
+   "what": "own 3D render"
+  },
+  {
+   "id": "order",
+   "file": "order.png",
+   "kind": "photo",
+   "what": "own 3D render"
+  },
+  {
+   "id": "day2",
+   "file": "day2.png",
+   "kind": "photo",
+   "what": "own 3D render"
+  }
+ ],
+ "recreations": [
+  "Candle chart: illustration, not real prices"
+ ]
+}
