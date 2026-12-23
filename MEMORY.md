@@ -625,3 +625,8 @@ All Trial, MANUAL, AI label on, allowDeferral true, @arshad_76__ only. Full tabl
 ### 23 Dec 9:30 AM IST check
 - r56 A live https://www.instagram.com/reel/DhRc9fxBvdd/ (7:01 AM); r56 B live https://www.instagram.com/reel/DhRj2LZssOR/ (8:00 AM).
 - r51 E/F failed (retriesExhausted) → rescheduled free Sat 26 Dec 7:00 PM (pub 4366ee6e…) and 8:00 PM (pub ca046eff…). Sat check trig_01CBNFqX9WQma2WUykfGAxBY moved to 8:15 PM and covers them.
+
+### r57 presenter-style preview (23 Dec)
+- reels/2026-12-23-arshad-presenter-recap/: r56 Nifty recap (hook A voice, same numbers) with Arshad on screen, copying the user's founder-intro style video (red kinetic type, text behind subject, pixel squares, sparkles, red-framed cards, punch zooms, zoom-blur/star wipes). 48.7 s. NOT posted/scheduled (style preview).
+- Arshad's photos are PRIVATE: scratchpad only (arshad_photos/, r57/cut/), gitignored; never commit photos or cut-outs. Finished video + cover only.
+- Motion is our own free 2D puppet rig on the still photo (breathing, sway, head nods, small hand lifts, voice-driven procedural mouth). User overrode "no hand movement" for this presenter reel only. Wav2Lip run was blocked by auto mode (needs user approval if real lip-sync is wanted).
