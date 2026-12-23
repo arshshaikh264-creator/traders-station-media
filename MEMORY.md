@@ -696,3 +696,11 @@ User: "Generate a full 3D version with high quality and 60FPS … best for insta
 - D 4:00 PM https://www.instagram.com/reel/DhSarc7BJYP/
 - E 5:00 PM https://www.instagram.com/reel/DhShnrZhgBl/
 - F 6:00 PM https://www.instagram.com/reel/DhSog2HuHYN/
+
+### Day 1 3D: REALISTIC LOOK, image previews (23 Dec, @arshad_76__) — images only, NO video until the user approves
+- User on v3: street/buildings still look like 3D animation → more realistic; "76" on jacket or bike; rider styled on the photo they sent (never name the character anywhere); ZX-10R style green bike; share image previews BEFORE any rendering.
+- New look is made in Blender (bpy 5.3.1, Cycles CPU): photo-textured buildings, parked cars, trees, cracked asphalt, sunset sky. Scripts + model credits: reels/2026-12-23-arshad-day01-3d/build/realistic/ (hero.py bike+rider, suit.py race suit, rider.py pose, street.py city, shot.py stills, CREDITS.md). Third-party model files are NOT committed.
+- Rider: full-face dark visor (no face), neon-yellow/navy original suit + helmet, "76" on back, no sponsor logos. Bike: superbike base model repainted race green, "76" on nose, side and tail (no true ZX-10R model was found under a free licence).
+- 4 stills: DAY 1 gantry street, close-up, corner lean, SHARE MARKET street screen.
+- Render cost measured: 93–146 s per 1080x1920 still on this machine → the full 82 s at 60 fps (~4,926 frames) is ~130–200 hours this way, so the video needs a faster method (baked light / real-time) and must be proven with a 10 s test first.
+- Avoid: Building Set 6ab39c80 (share-alike licence); the van's front badge renders doubled.
