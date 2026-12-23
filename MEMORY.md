@@ -677,3 +677,10 @@ All Trial, MANUAL, AI label on, allowDeferral true, @arshad_76__ only. Full tabl
 - Scheduled Trials (MANUAL, AI label on, deferral on): Sun 27 Dec 3:00, 4:00, 5:00, 6:00, 7:00, 8:00 PM IST. postIds are in queue.json.
 - Check: Sun 27 Dec 8:15 PM IST (trig_018q2KnMbQ5q99A1mjJZudWU).
 - 23 Dec: r59 C stamp fix (moved into card, y 900), re-uploaded and rescheduled Sun 27 Dec 5:00 PM IST; new publicationId 33825527-542b-434a-949d-3f944bf92049.
+
+### Day 1 · 3D remake PREVIEW (23 Dec, @arshad_76__) — NOT posted
+User: "Generate a full 3D version with high quality and 60FPS … best for insta reel … just generate 1 video" (ref = our Day 1 MAIN DhI6Es3T-s3), then "first give me 10 sec video if i approve then go for full length" + "use Some Zoom in & Zoom Out Effect also".
+- Built in Three.js (threejs-video skill): night city street, 3D road/curbs/lamps, original 3D green sport bike #76 + helmeted rider (no hand movement), stations: extruded "DAY 1" title, chalkboard "TRADING ZERO SE" + DAY 1 milestone, spinning "?" coin, 3D price chart (sasta buy ₹100 / mehenga sell ₹150 / difference arrow / profit ₹50).
+- Real 3D camera zoom-in/zoom-out moves (dolly + FOV), synced to voice beats. Same voice/mix (r38 mix_M.wav), same captions (karaoke style), section tag, @arshad_76__ text watermark.
+- 60 fps, 1080x1920, H.264 High CRF 14, ~15 Mbps. Preview: reels/2026-12-23-arshad-day01-3d/video/arshad_day01_3d_preview10s.mp4 (10.0 s, 600 frames). Code: build/ (scratch d3/). Render speed ≈ 1.5 min per 10 s on 4 CPU workers.
+- WAITING for user approval before building/rendering the full 82 s.
