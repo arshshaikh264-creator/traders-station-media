@@ -395,6 +395,7 @@ Use on covers, hook cards and caption pills: dark colour = background, lighter o
 - 2026-12-23: reel 68 gold-crash-byaaj-dar e228fc1 (ref DhRxfGvgW-_ finance.bros; verified ₹1.59L Jan peak, silver ₹3.40L, repo 6%, ETF ₹18,355 cr; the creator's ₹1.8L/₹4.2L were dropped; M+A-F 72-75 s, 60fps, about −14 LUFS) pushed + sent with captions, on hold.
 - 2026-12-23: reel 70 etf-vs-index-fund ea9389f (ref DhSPQ4WoSUN paisaclassroom; series 'Page 53' dropped; fee bars illustrative; post after reel 71; M+A-F 85-91 s, 60fps, about −14 LUFS) pushed + sent with captions, on hold.
 - 2026-12-23: user: "Once Done just schedule it for posting in Trail". Auto-schedule reels 67-71 A–F as soon as each is pushed, in the order 69 → 67 → 71 → 70, starting after gold-crash F (25 Dec 9:00 PM IST).
+- 2026-12-23: reel 67 nse-vs-jio-ipo 1b3dc64 (ref DhSQ_IJACl1 finance.bros; prices as of 22 Dec; M+A-F 61-67 s, 60fps, about −14 LUFS) pushed + sent. 67 + 70 A–F auto-scheduled with tools/plan6771.py (order 69 → 67 → 71 → 70 from 25 Dec 9 PM; the slots for 69 and 71 are reserved).
 - Rule: after each reel is pushed + sent, add one line here (reel, slug, commit). Chat compaction can't be triggered by Claude; user can type /compact, or the harness compacts automatically when context fills.
 
 - RULE (20 Dec, user): "Use bike explainer only for trading day series / For rest others please use the Style that we used in Traders station".
