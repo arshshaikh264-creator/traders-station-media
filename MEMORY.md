@@ -719,3 +719,11 @@ User: "Generate a full 3D version with high quality and 60FPS … best for insta
 - Clone = the user's own 3D model (suit + sunglasses): PRIVATE like their photos, never commit the model or renders of its texture sheet. Lips cut open + head turns; arms are fused to the jacket, so no gestures.
 - Captions cover y 1262–1490: keep props and the clone's face above y≈1240 (camera shift_y −0.08 to −0.14 does it).
 - Voice Speko Gemini hi-IN. It says "Harshad" for Arshad: leave the name out of the script, show the handle on screen.
+
+## Arshad r61: 4 IPOs closing 24 Dec (23 Dec 2026)
+- Reference DhS-IVcppwW. Retold in our words, ts-v2 look, faceless. One key number per IPO; no apply/avoid verdict, no GMP.
+- Numbers (search results only, IPO/news sites are blocked here; build/SOURCES.md): Sagar Defence PAT ~31 → ~88 cr, ~246x P/E, QIB 0.00x on 23 Dec 5:07 PM; Krishna Buildspace PAT ~11 → ~25 cr, operating cash flow negative Apr–Sep 2026; Maharaja Polyfab min 3,200 × ₹84 = ₹2,68,800; Supreet Chemicals PAT 25.6/51.9/58.2 cr.
+- Dropped as unconfirmed: 55.67% single-customer share, exact cash-flow amounts, Supreet P/E.
+- 60.6–63.4 s, −14.2 to −14.7 LUFS, captions lead ~0.10 s. Folder reels/2026-12-23-arshad-4-ipo-24dec/.
+- Trials (MANUAL, AI label on, deferral on): Thu 24 Dec 9 AM–2 PM IST hourly. Check trig_01RJjCsvUdqzwdQ3qKxgiJxv Thu 2:15 PM.
+- r50 (Australia gold) A–F MOVED from Thu 24 Dec to Mon 28 Dec 9 AM–2 PM IST.
