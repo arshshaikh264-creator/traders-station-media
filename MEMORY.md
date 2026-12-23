@@ -727,3 +727,27 @@ User: "Generate a full 3D version with high quality and 60FPS … best for insta
 - 60.6–63.4 s, −14.2 to −14.7 LUFS, captions lead ~0.10 s. Folder reels/2026-12-23-arshad-4-ipo-24dec/.
 - Trials (MANUAL, AI label on, deferral on): Thu 24 Dec 9 AM–2 PM IST hourly. Check trig_01RJjCsvUdqzwdQ3qKxgiJxv Thu 2:15 PM.
 - r50 (Australia gold) A–F MOVED from Thu 24 Dec to Mon 28 Dec 9 AM–2 PM IST.
+
+## Arshad r62: 2027 market holidays (23 Dec 2026)
+- Reference DhS11G_P75G. Retold in our words, ts-v2 look, faceless.
+- 10 weekday holidays in 2027: 26 Jan, 10/22/26 Mar, 14/15/19 Apr, 17 May, 16 Jun, 29 Oct. 20–28 March = 9 days with 3 leaves; 14–19 April = 6 days with 1 leave; 134 days between 16 June and 29 Oct. Sources: search results only (build/SOURCES.md).
+- Dropped: 15-vs-10 comparison, 251 trading days, 135.
+- 52.8–54.5 s, about −14.3 LUFS, captions lead ~0.10 s. Version E: a stray 0.2 s syllable at the end of the hook was muted in voice_E.wav before mixing (re-running buildS.py brings it back).
+- Trials (MANUAL, AI label on, deferral on): Tue 29 Dec 9 AM–2 PM IST hourly. Check trig_01Dmm2Sayv7ZmXagTtUcigmx Tue 2:15 PM. Folder reels/2026-12-23-arshad-2027-market-holidays/.
+
+## Arshad r63: bank cash shortage (23 Dec 2026)
+- Reference DhSo085PEeu. Retold in our words, ts-v2 look, faceless. Calm tone: deposits are not gone, this is banks' daily cash.
+- Numbers (search results only, build/SOURCES.md): ~₹3.4 lakh cr shortage on 21 Dec, largest since March 2010 (Bloomberg index); loans +20.3%, deposits +16.8% (year to 30 Nov); repo 5.50% (Oct) → 6.00% (4 Dec).
+- Dropped as unconfirmed: ₹42,000 cr, ₹5 lakh cr tax outflow, "till March", exact FD range.
+- 54.1–55.2 s, about −14.4 LUFS, captions lead ~0.10 s.
+- Trials (MANUAL, AI label on, deferral on): Mon 28 Dec 3–8 PM IST hourly. Check trig_01HAL1aXs5H5H7rUcphht1ZP Mon 8:15 PM. Folder reels/2026-12-23-arshad-bank-cash-crunch/.
+- r50 check on its new day: trig_017H3qjdQLpFyAP2cK1rf1b4 Mon 28 Dec 2:15 PM.
+- Voices for r61+r62+r63 cost about $0.07; Speko balance $3.54.
+
+### Line-up from 24 Dec (IST, hourly, all Trial)
+- Thu 24: r61 9 AM–2 PM · r52 3–8 PM
+- Fri 25: r54 9 AM–2 PM · r55 3–8 PM
+- Sat 26: r48 D/E/F, r47 C/F, r46 A/D/E/F, r51 B/E/F 9 AM–8 PM
+- Sun 27: r58 9 AM–2 PM · r59 3–8 PM
+- Mon 28: r50 9 AM–2 PM · r63 3–8 PM
+- Tue 29: r62 9 AM–2 PM
