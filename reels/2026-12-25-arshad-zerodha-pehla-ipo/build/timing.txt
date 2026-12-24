@@ -1,0 +1,31 @@
+r66 · Zerodha ka pehla IPO
+BODY CLOCK (seconds from body start; the hook plays before 0). Body length BD = 56.63 s (last 2.6 s = outro hold).
+
+
+== STATION: ZERODHA KA PEHLA IPO (starts 0)
+   0.00  *Zerodha* ko apna *pehla IPO* mila hai. Apna IPO nahi, doosri company ka IPO *laane ka kaam*.
+
+== STATION: KISKA IPO HAI? (starts 5.884)
+   5.88  Ye IPO hai insurance company *Acko* ka. *Ikkees December* ko usne SEBI ke paas *draft papers* jama kiye.
+  11.39  Isme *chaar lead manager* hain: *ICICI Securities*, *Morgan Stanley*, *Kotak*, aur *Zerodha*.
+
+== STATION: LEAD MANAGER KAUN? (starts 17.171)
+  17.17  Lead manager IPO ke *documents* banate hain, aur *price tay* karne mein madad karte hain.
+
+== STATION: LICENCE KAB MILA? (starts 21.715)
+  21.71  Zerodha ne *April* mein licence ke liye apply kiya, aur *September* mein registration mil gaya.
+
+== STATION: KYUN AAYA? (starts 26.358)
+  26.36  Par is business mein kyun? Ek wajah ho sakti hai: pichhle saal uski *broking kamai* lagbhag *das pratishat* ghati.
+
+== STATION: IPO MEIN KYA HAI (starts 31.981)
+  31.98  Is IPO mein *baarah sau pachaas crore* tak ke *naye share* aayenge,
+  35.76  aur *Amazon* jaise purane investors, apne *kuch share* bechenge.
+
+== STATION: COMPANY KE NUMBER (starts 39.406)
+  39.41  Pichhle saal Acko ki kamai lagbhag *do hazaar nau sau crore* thi,
+  42.87  par company abhi bhi *do sau chhabbees crore* ke *nuksaan* mein thi.
+
+== STATION: NAAM YA NUMBER? (starts 46.311)
+  46.31  Toh *bada naam* dekhkar nahi, *company ke number* dekhkar socho. Ye salah nahi hai.
+  50.95  Comment karo, aap *pehle kya dekhte ho?* Aur *follow* karo.

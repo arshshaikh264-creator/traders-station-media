@@ -1,0 +1,27 @@
+r64 · SME IPO ke naye rules
+BODY CLOCK (seconds from body start; the hook plays before 0). Body length BD = 49.56 s (last 2.6 s = outro hold).
+
+
+== STATION: SEBI KE NAYE RULE (starts 0)
+   0.00  *SME IPO* ke rules badal rahe hain. *Baees December* ko SEBI board ne *naye rules* manzoor kiye.
+
+== STATION: PURANI DIKKAT (starts 5.224)
+   5.22  SME IPO yaani *chhoti companiyon* ke IPO. Inme *do dikkatein* thi.
+   9.31  Pehli, apply karne ke liye *do lakh* se zyada rupaye chahiye the.
+  12.71  Doosri, listing ke baad share sirf *poore lot* mein bikte the.
+
+== STATION: AB KYA BADLEGA (starts 16.331)
+  16.33  Ab minimum application *ek lakh* hogi,
+  18.47  aur listing ke baad *ek share* bhi bech sakoge.
+
+== STATION: COMPANY PAR SAKHTI (starts 21.154)
+  21.15  Companiyon ke liye rule sakht hua. Teen saal ka average operating profit, kam se kam *teen crore* chahiye.
+
+== STATION: SABSE BADI BAAT (starts 26.638)
+  26.64  Par sabse badi baat: *market maker* ka zaroori rule hat raha hai.
+  30.10  Market maker *khareedne aur bechne*, dono ke order lagata hai. Ab tak ye *teen saal* zaroori tha.
+  34.78  Iske bina, kam trading wale share mein *khareedaar milna mushkil* ho sakta hai.
+
+== STATION: ABHI LAGU NAHI (starts 39.086)
+  39.09  Dhyaan rahe, ye rules *abhi lagu nahi* hue hain. SEBI ka *notification* baaki hai.
+  43.49  Comment karo, ye badlaav *sahi ya galat?* Aur *follow* karo.
