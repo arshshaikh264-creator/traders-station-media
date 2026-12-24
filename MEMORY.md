@@ -408,7 +408,7 @@ Use on covers, hook cards and caption pills: dark colour = background, lighter o
 - Reel 76 (24 Dec 2026): Poora finance, ek map (ref DhVJoj4JzvU), slug poora-finance-ek-map, d28e5e0. M/A/D 143 s full map; 762 (B/E) 76 s; 763 (C/F) 62 s quiz.
 - Reel 77 (24 Dec 2026): Restaurant GST bill check (ref DhVrB8kgfu6), slug restaurant-gst-bill-check, 3a0bbd0. Bill and portal screen are invented samples. No helpline numbers (unverified).
 - Reel 78 (24 Dec 2026): Demat freeze, SEBI PROPOSAL (ref DhVB3OXAUGE), slug demat-freeze-proposal, 9e4bd4a + 1cc42a4. Post before 4 Jan 2027 (comments close); recheck SEBI's decision after that.
-- Reels 75-78: made with the new pipeline in pipeline/ts-v2/tools (align.py, dsl.py, bldx.py, patch_x75.py; each reel's script is its spec.py). Render with runx.sh in batches under 2 hours. A-F have NO Trial slots yet (waiting for approval); M is for the user to post.
+- Reels 75-78: made with the new pipeline in pipeline/ts-v2/tools (align.py, dsl.py, bldx.py, patch_x75.py; each reel's script is its spec.py). Render with runx.sh in batches under 2 hours. A-F approved 25 Dec: Trial order is ALL A versions first, then all B, C ... F (user rule), 25-31 Dec at free times (1:00, 1:30, 8:00, 9:30 PM IST). M is for the user to post.
 - Rule: after each reel is pushed + sent, add one line here (reel, slug, commit). Chat compaction can't be triggered by Claude; user can type /compact, or the harness compacts automatically when context fills.
 
 - RULE (20 Dec, user): "Use bike explainer only for trading day series / For rest others please use the Style that we used in Traders station".
