@@ -780,3 +780,10 @@ User: "Generate a full 3D version with high quality and 60FPS … best for insta
 - Reference DhVJqUFvPeV. Neutral news, no broker promotion, no founder photos. The reason Zerodha entered is given only as a possible one. Facts in build/SOURCES.md.
 - 60.2-60.7 s, -14.1 to -14.3 LUFS, captions lead the voice ~0.1 s. Folder reels/2026-12-25-arshad-zerodha-pehla-ipo/.
 - Trials (MANUAL, AI label on, deferral on): Wed 30 Dec 9 AM-2 PM IST hourly. Status check Wed 2:15 PM. Next free Trial slots: Thu 31 Dec.
+
+### STANDING RULE (25 Dec 2026, user): "Follow the pattern for / First all Main or A video / Then Rest"
+- @arshad_76__ Trials: when several reels are queued, every reel's Main/A version goes out first, then the B-F versions. Still max ~12/day, 1 per hour.
+- Applied 25 Dec (18 posts moved, all confirmed scheduled). Fri 25 Dec IST: 9 AM r54A, 10 r66A, 11 r64A, 12 PM r46A, 1 r50A, 2 r58A, 3 r55A, 4 r59A, 5 r62A, 6 r63A, 7 r65A, 8 r55F.
+- r54 B Sat 2 PM; r54 C/D Sun 9 AM/3 PM; r54 E/F Mon 9 AM/3 PM; r55 B/C Tue 9 AM/3 PM; r55 D/E Wed 9 AM/3 PM. All other B-F slots unchanged. This replaces the older per-reel "A-F 9 AM-2 PM" lines above. Next free slots: Thu 31 Dec.
+- Status checks now cover time windows (2:15 PM and 8:15 PM IST; Sat 8:15 PM only), not single reels.
+- Repo tip: the old local clone tries to download full history on pull. Use a small clone: git clone --filter=blob:none --no-checkout --single-branch --branch main, then sparse-checkout /MEMORY.md and /pipeline/arshad-trials/.
