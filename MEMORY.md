@@ -404,6 +404,11 @@ Use on covers, hook cards and caption pills: dark colour = background, lighter o
 - Check big text width before rendering: keep it within 45-1035 px (reel 74 A and D ran off the edges and had to be re-rendered).
 - Stock-specific reels: dated past facts only, no price targets, no future-price hints, no buy or sell call, always "education only". Check with the user before naming stocks.
 - Reel 73 (24 Dec 2026): Budget se pehle defence ke 4 charts (ref DhS-ZJezG-D). M, A-F over 3 bodies (ts-reel73, 732, 733). Real NSE candles up to 23 Dec 2026 via tools/patch_chart.py ("chart" element). A-F approved: 9:00 PM IST daily, 24-29 Dec. M is for the user to post. Recheck prices before E and F (28-29 Dec).
+- Reel 75 (24 Dec 2026): Ek EMA line, 5 kaam (ref DhVwjPKAuVr), slug ema-ek-line-5-kaam, be463c0. M 60 s; bodies 75 (M/A/D), 752 (B/E 2 checks), 753 (C/F quiz). Invented example charts, no stocks named.
+- Reel 76 (24 Dec 2026): Poora finance, ek map (ref DhVJoj4JzvU), slug poora-finance-ek-map, d28e5e0. M/A/D 143 s full map; 762 (B/E) 76 s; 763 (C/F) 62 s quiz.
+- Reel 77 (24 Dec 2026): Restaurant GST bill check (ref DhVrB8kgfu6), slug restaurant-gst-bill-check, 3a0bbd0. Bill and portal screen are invented samples. No helpline numbers (unverified).
+- Reel 78 (24 Dec 2026): Demat freeze, SEBI PROPOSAL (ref DhVB3OXAUGE), slug demat-freeze-proposal, 9e4bd4a + 1cc42a4. Post before 4 Jan 2027 (comments close); recheck SEBI's decision after that.
+- Reels 75-78: made with the new pipeline in pipeline/ts-v2/tools (align.py, dsl.py, bldx.py, patch_x75.py; each reel's script is its spec.py). Render with runx.sh in batches under 2 hours. A-F have NO Trial slots yet (waiting for approval); M is for the user to post.
 - Rule: after each reel is pushed + sent, add one line here (reel, slug, commit). Chat compaction can't be triggered by Claude; user can type /compact, or the harness compacts automatically when context fills.
 
 - RULE (20 Dec, user): "Use bike explainer only for trading day series / For rest others please use the Style that we used in Traders station".
