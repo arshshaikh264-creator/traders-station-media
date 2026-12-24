@@ -765,3 +765,8 @@ User: "Generate a full 3D version with high quality and 60FPS … best for insta
 - 53.0-54.1 s, -14.2 to -14.4 LUFS. Folder reels/2026-12-25-arshad-sme-ipo-new-rules/.
 - Trials (MANUAL, AI label on, deferral on): Tue 29 Dec 3-8 PM IST hourly. Status check Tue 8:15 PM.
 - Disk note: the session disk filled up (ffmpeg exit 228 = no space). Old rNN/ts/audio mixes and rNN/ts/out/part_*.mp4 are rebuildable and safe to delete.
+
+## Arshad r65: Nifty Wednesday effect (25 Dec 2026)
+- Reference DhVXHQEP2ao. Its numbers could not be confirmed, so all figures are our own calculation (build/nifty_weekday.py, Nifty 50 closes 3 Nov 1995-11 Oct 2024, price index). The period is shown on screen.
+- 57.2-58.1 s, -13.8 to -14.0 LUFS, captions lead the voice ~0.1 s (r64 too). Folder reels/2026-12-25-arshad-nifty-wednesday/.
+- Trials (MANUAL, AI label on, deferral on): Wed 30 Dec 3-8 PM IST hourly. Status check Wed 8:15 PM.
