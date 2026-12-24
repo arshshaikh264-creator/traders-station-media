@@ -759,3 +759,9 @@ User: "Generate a full 3D version with high quality and 60FPS … best for insta
 
 - 24 Dec 2:15 PM IST: r61 A–F all LIVE on Trial, no failures: A DhUPaLrCPzW, B DhUWRfgTlT_, C DhUdNXLhZuL, D DhUkHNVw0vT, E DhUq_Exh94J, F DhUxvRMBFyI.
 - 24 Dec 8:15 PM IST: r52 (2027 sector) A–F all LIVE on Trial, no failures: A DhU4miBplE9, B DhU_eQVq5fa, C DhVGWKIBFS7, D DhVNPNHsU92, E DhVUH94isUE, F DhVa8OYxjfb.
+
+## Arshad r64: SEBI SME IPO rules (25 Dec 2026)
+- Reference DhVqIMtP7Kr. Retold in our words, ts-v2 look, faceless; reference graphics reused, creator not shown. Facts and dropped claims in build/SOURCES.md. Rules are board-approved, NOT yet in force: recheck before reusing.
+- 53.0-54.1 s, -14.2 to -14.4 LUFS. Folder reels/2026-12-25-arshad-sme-ipo-new-rules/.
+- Trials (MANUAL, AI label on, deferral on): Tue 29 Dec 3-8 PM IST hourly. Status check Tue 8:15 PM.
+- Disk note: the session disk filled up (ffmpeg exit 228 = no space). Old rNN/ts/audio mixes and rNN/ts/out/part_*.mp4 are rebuildable and safe to delete.

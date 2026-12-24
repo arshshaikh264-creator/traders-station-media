@@ -688,7 +688,13 @@
   "2026-12-23-bank-cash-crunch-C": "scheduled Trial (MANUAL) Mon 28 Dec 5:00 PM IST, AI label on, allowDeferral on, vidIQ postId e12700a6-e950-42a6-b0ca-5e244a026779, publicationId 9e822194-1b25-4791-a3f7-ae7415395410, uploadId b0d484b6-0f52-46af-bab3-69e1bd6f7f47",
   "2026-12-23-bank-cash-crunch-D": "scheduled Trial (MANUAL) Mon 28 Dec 6:00 PM IST, AI label on, allowDeferral on, vidIQ postId 2e09c74d-dc80-4a1c-9fc7-17514d4080c1, publicationId 064c42f6-af2e-45b0-bb95-ecce88070c65, uploadId 239a9c8a-cbac-403e-a530-e75c9516093e",
   "2026-12-23-bank-cash-crunch-E": "scheduled Trial (MANUAL) Mon 28 Dec 7:00 PM IST, AI label on, allowDeferral on, vidIQ postId a7a1e556-5409-41fb-90c3-a0a6a97c99e8, publicationId 83e7bf8b-9c29-4e47-8d78-d3847d43302d, uploadId b574554b-c896-41d9-bbff-a8dcfea6a82e",
-  "2026-12-23-bank-cash-crunch-F": "scheduled Trial (MANUAL) Mon 28 Dec 8:00 PM IST, AI label on, allowDeferral on, vidIQ postId 41025a08-5487-421a-95ac-bc74a150b9be, publicationId ac380cf2-4025-4ea8-b2b7-f6ae198d8aa7, uploadId 883498dd-dd61-4d02-82bc-2e0cabdc8f47"
+  "2026-12-23-bank-cash-crunch-F": "scheduled Trial (MANUAL) Mon 28 Dec 8:00 PM IST, AI label on, allowDeferral on, vidIQ postId 41025a08-5487-421a-95ac-bc74a150b9be, publicationId ac380cf2-4025-4ea8-b2b7-f6ae198d8aa7, uploadId 883498dd-dd61-4d02-82bc-2e0cabdc8f47",
+  "2026-12-25-sme-ipo-new-rules-A": "scheduled Trial (MANUAL) Tue 29 Dec 3:00 PM IST, AI label on, allowDeferral on, vidIQ postId bc4f1bf1-10eb-4939-a82d-ef9486bffb06, publicationId b36d9256-3682-4e62-a390-31299fbdfae0, uploadId 4b6ea599-c5bf-418d-b3a9-228ebd786678",
+  "2026-12-25-sme-ipo-new-rules-B": "scheduled Trial (MANUAL) Tue 29 Dec 4:00 PM IST, AI label on, allowDeferral on, vidIQ postId c0f97739-9fae-4a8e-9624-8f5d47210ee5, publicationId 02f70b72-0e58-4cce-a042-134372f2402c, uploadId 6fd197d3-65b1-4e40-a014-85b12016c9c8",
+  "2026-12-25-sme-ipo-new-rules-C": "scheduled Trial (MANUAL) Tue 29 Dec 5:00 PM IST, AI label on, allowDeferral on, vidIQ postId 524440fb-7d64-4ac4-94ef-ce5bc25e77be, publicationId 674d26bb-f923-495f-a3e3-f24d0729d282, uploadId 0b619b87-6722-473c-8402-efdd1ccc5e22",
+  "2026-12-25-sme-ipo-new-rules-D": "scheduled Trial (MANUAL) Tue 29 Dec 6:00 PM IST, AI label on, allowDeferral on, vidIQ postId f9d6f510-36ae-468d-b71f-390b9163cd76, publicationId 7c0862aa-0365-49a4-bad5-d8284e8a8b7d, uploadId c16f8c63-913d-4023-a775-5b083a72abba",
+  "2026-12-25-sme-ipo-new-rules-E": "scheduled Trial (MANUAL) Tue 29 Dec 7:00 PM IST, AI label on, allowDeferral on, vidIQ postId 484a6fd2-1670-401b-ae04-7cf20dcfe35c, publicationId 757afe26-9c20-41c6-9b28-cf54ff453f0a, uploadId fc140e70-f9da-4dea-80a8-f98bd79efcdc",
+  "2026-12-25-sme-ipo-new-rules-F": "scheduled Trial (MANUAL) Tue 29 Dec 8:00 PM IST, AI label on, allowDeferral on, vidIQ postId 484a3633-458e-4c48-855e-f993ecbea439, publicationId b4fb273a-267a-4ebf-a1dc-c7aacf0d3c87, uploadId c9476c04-3f32-499d-bc62-4642504bd90d"
  },
  "hold": {},
  "_notes": [
@@ -706,7 +712,8 @@
   "2026-12-23 r61 (4 IPOs closing 24 Dec) A-F scheduled Thu 24 Dec 9 AM-2 PM IST; r50 A-F moved from those slots to Mon 28 Dec 9 AM-2 PM IST.",
   "2026-12-23 r63 (bank cash shortage) A-F scheduled Mon 28 Dec 3-8 PM IST; r62 (2027 market holidays) A-F scheduled Tue 29 Dec 9 AM-2 PM IST.",
   "2026-12-24 2:15 PM IST r61 A-F all live: DhUPaLrCPzW DhUWRfgTlT_ DhUdNXLhZuL DhUkHNVw0vT DhUq_Exh94J DhUxvRMBFyI",
-  "2026-12-24 8:15 PM IST r52 A-F all live: A DhU4miBplE9, B DhU_eQVq5fa, C DhVGWKIBFS7, D DhVNPNHsU92, E DhVUH94isUE, F DhVa8OYxjfb"
+  "2026-12-24 8:15 PM IST r52 A-F all live: A DhU4miBplE9, B DhU_eQVq5fa, C DhVGWKIBFS7, D DhVNPNHsU92, E DhVUH94isUE, F DhVa8OYxjfb",
+  "2026-12-25 r64 (SEBI SME IPO rules) A-F scheduled Tue 29 Dec 3-8 PM IST."
  ],
  "schedule_2026_12_22_spread": [
   {
