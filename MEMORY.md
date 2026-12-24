@@ -403,7 +403,7 @@ Use on covers, hook cards and caption pills: dark colour = background, lighter o
 - Reel 74 (24 Dec 2026): Sagar Defence vs Supreet Chemicals IPO, "same ₹15,000, do IPO" (ref DhUS4AqsrcJ). M, A-F. First reel with 3 DIFFERENT bodies (M/A/D, B/E, C/F; source dirs ts-reel74, 742, 743) so Trial versions are not the same video. A-F approved: 8:30 PM IST daily, 24-29 Dec. M is for the user to post.
 - Check big text width before rendering: keep it within 45-1035 px (reel 74 A and D ran off the edges and had to be re-rendered).
 - Stock-specific reels: dated past facts only, no price targets, no future-price hints, no buy or sell call, always "education only". Check with the user before naming stocks.
-- Reel 73 (24 Dec 2026): Budget se pehle defence ke 4 charts (ref DhS-ZJezG-D). M, A-F over 3 bodies (ts-reel73, 732, 733). Real NSE candles up to 23 Dec 2026 via tools/patch_chart.py ("chart" element). Not scheduled: waiting for approval. Prices date quickly.
+- Reel 73 (24 Dec 2026): Budget se pehle defence ke 4 charts (ref DhS-ZJezG-D). M, A-F over 3 bodies (ts-reel73, 732, 733). Real NSE candles up to 23 Dec 2026 via tools/patch_chart.py ("chart" element). A-F approved: 9:00 PM IST daily, 24-29 Dec. M is for the user to post. Recheck prices before E and F (28-29 Dec).
 - Rule: after each reel is pushed + sent, add one line here (reel, slug, commit). Chat compaction can't be triggered by Claude; user can type /compact, or the harness compacts automatically when context fills.
 
 - RULE (20 Dec, user): "Use bike explainer only for trading day series / For rest others please use the Style that we used in Traders station".
