@@ -770,3 +770,8 @@ User: "Generate a full 3D version with high quality and 60FPS … best for insta
 - Reference DhVXHQEP2ao. Its numbers could not be confirmed, so all figures are our own calculation (build/nifty_weekday.py, Nifty 50 closes 3 Nov 1995-11 Oct 2024, price index). The period is shown on screen.
 - 57.2-58.1 s, -13.8 to -14.0 LUFS, captions lead the voice ~0.1 s (r64 too). Folder reels/2026-12-25-arshad-nifty-wednesday/.
 - Trials (MANUAL, AI label on, deferral on): Wed 30 Dec 3-8 PM IST hourly. Status check Wed 8:15 PM.
+
+## Arshad r66: Zerodha's first IPO mandate, Acko (25 Dec 2026)
+- Reference DhVJqUFvPeV. Neutral news, no broker promotion, no founder photos. The reason Zerodha entered is given only as a possible one. Facts in build/SOURCES.md.
+- 60.2-60.7 s, -14.1 to -14.3 LUFS, captions lead the voice ~0.1 s. Folder reels/2026-12-25-arshad-zerodha-pehla-ipo/.
+- Trials (MANUAL, AI label on, deferral on): Wed 30 Dec 9 AM-2 PM IST hourly. Status check Wed 2:15 PM. Next free Trial slots: Thu 31 Dec.

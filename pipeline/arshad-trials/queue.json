@@ -700,7 +700,13 @@
   "2026-12-25-nifty-wednesday-C": "scheduled Trial (MANUAL) Wed 30 Dec 5:00 PM IST, AI label on, allowDeferral on, vidIQ postId 828f8576-fb1a-4094-ab1d-8b82dfe3e2df, publicationId 13bc5e98-6683-42af-9655-dde92f29f3ab, uploadId 5c1e65ce-929e-464d-ac4c-591ee4f56a85",
   "2026-12-25-nifty-wednesday-D": "scheduled Trial (MANUAL) Wed 30 Dec 6:00 PM IST, AI label on, allowDeferral on, vidIQ postId 2626ca9f-8757-4304-ba8e-b01a09531642, publicationId 7c82c427-4932-44f1-a141-7ee56e93f44a, uploadId 1a16dc73-c6ea-49ca-8f16-d208704caf0e",
   "2026-12-25-nifty-wednesday-E": "scheduled Trial (MANUAL) Wed 30 Dec 7:00 PM IST, AI label on, allowDeferral on, vidIQ postId ae0d1c71-a8cc-46d0-81ec-1a32621d6055, publicationId dd51a227-5a3c-438c-8f62-0bfbae7e7258, uploadId 4b01e51d-1489-4d37-bab9-eee819d120a5",
-  "2026-12-25-nifty-wednesday-F": "scheduled Trial (MANUAL) Wed 30 Dec 8:00 PM IST, AI label on, allowDeferral on, vidIQ postId 4a766aee-a94b-4b43-b588-d069f9089912, publicationId dd26b065-66a2-4b1e-93ab-b559815361fa, uploadId 04345c3c-98ee-4f54-805d-1992f931dbda"
+  "2026-12-25-nifty-wednesday-F": "scheduled Trial (MANUAL) Wed 30 Dec 8:00 PM IST, AI label on, allowDeferral on, vidIQ postId 4a766aee-a94b-4b43-b588-d069f9089912, publicationId dd26b065-66a2-4b1e-93ab-b559815361fa, uploadId 04345c3c-98ee-4f54-805d-1992f931dbda",
+  "2026-12-25-zerodha-pehla-ipo-A": "scheduled Trial (MANUAL) Wed 30 Dec 9:00 AM IST, AI label on, allowDeferral on, vidIQ postId 428551c6-ed38-4e47-8aa9-7460e0e02180, publicationId d5ab3880-56aa-4100-a3a6-1ccae964c7a3, uploadId 3f1b656b-dd59-4dea-a478-fa958336772f",
+  "2026-12-25-zerodha-pehla-ipo-B": "scheduled Trial (MANUAL) Wed 30 Dec 10:00 AM IST, AI label on, allowDeferral on, vidIQ postId 392e5d7d-6e52-4790-9737-9d2e40981aeb, publicationId 7e2e8803-4568-4149-b026-e2d56c1fc983, uploadId 19b1b61e-7bc3-44e9-b8d4-787f50c693cd",
+  "2026-12-25-zerodha-pehla-ipo-C": "scheduled Trial (MANUAL) Wed 30 Dec 11:00 AM IST, AI label on, allowDeferral on, vidIQ postId f96fa0f8-db89-496a-b1fa-35f5caf25774, publicationId 8f0b6918-2b37-481e-ba5f-323cd241a285, uploadId 5c1f4e8b-30dd-491d-bf4a-7ffa475f5d01",
+  "2026-12-25-zerodha-pehla-ipo-D": "scheduled Trial (MANUAL) Wed 30 Dec 12:00 PM IST, AI label on, allowDeferral on, vidIQ postId dc4e458e-1b4b-4380-b970-e8da8d40c642, publicationId eb896548-e030-4192-a7ce-27bef6c4d82e, uploadId 8a7d49b1-f0c9-47e4-92e3-7061ff17eb76",
+  "2026-12-25-zerodha-pehla-ipo-E": "scheduled Trial (MANUAL) Wed 30 Dec 1:00 PM IST, AI label on, allowDeferral on, vidIQ postId 52afadc1-7d2d-457b-8da6-5646616677a3, publicationId c6f24eac-fcc2-43bb-b0e0-23a19c251f5b, uploadId b9262738-bd00-4152-8e47-b40508b22ee5",
+  "2026-12-25-zerodha-pehla-ipo-F": "scheduled Trial (MANUAL) Wed 30 Dec 2:00 PM IST, AI label on, allowDeferral on, vidIQ postId bbdc59b7-eeac-4ff9-b25a-ddfecfff946e, publicationId 2da3aa19-7a39-4d62-8957-50ae002a0c63, uploadId 5b362bfb-44c0-45cc-878f-725e02cc18d4"
  },
  "hold": {},
  "_notes": [
@@ -720,7 +726,8 @@
   "2026-12-24 2:15 PM IST r61 A-F all live: DhUPaLrCPzW DhUWRfgTlT_ DhUdNXLhZuL DhUkHNVw0vT DhUq_Exh94J DhUxvRMBFyI",
   "2026-12-24 8:15 PM IST r52 A-F all live: A DhU4miBplE9, B DhU_eQVq5fa, C DhVGWKIBFS7, D DhVNPNHsU92, E DhVUH94isUE, F DhVa8OYxjfb",
   "2026-12-25 r64 (SEBI SME IPO rules) A-F scheduled Tue 29 Dec 3-8 PM IST.",
-  "2026-12-25 r65 (Nifty Wednesday) A-F scheduled Wed 30 Dec 3-8 PM IST."
+  "2026-12-25 r65 (Nifty Wednesday) A-F scheduled Wed 30 Dec 3-8 PM IST.",
+  "2026-12-25 r66 (Zerodha first IPO, Acko) A-F scheduled Wed 30 Dec 9 AM-2 PM IST. Next free Trial slots: Thu 31 Dec."
  ],
  "schedule_2026_12_22_spread": [
   {
