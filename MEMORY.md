@@ -842,3 +842,7 @@ User: "Generate a full 3D version with high quality and 60FPS … best for insta
 - Reference DhXUy0dSLQB (user: "Use the Reference Video and Photo But dont use creator face"). Folder reels/2026-12-25-arshad-dal-lake-fire/: M + A-F, covers, captions, _kw copies. Timely news.
 - Real fire clips, photos and headline cards cropped from the reference; no creator face. Facts: build/SOURCES.md.
 - Checks: M 59.97 s, -14.4 LUFS, sync max 0.173 s. A-F 59.2-61.0 s, -14.1 to -14.3 LUFS, sync max 0.198 s.
+
+## Videos on YouTube are deleted from GitHub (25 Dec 2026)
+- User asked to delete videos already uploaded to YouTube from GitHub. 106 reel.mp4 files (2.4 GB) removed; list, YouTube links and restore commit: pipeline/trial-reels/youtube_deleted.json. Captions, covers and notes stay.
+- Kept although on YouTube, because they are not on Instagram yet: oyo-ipo-7-terms-a, 5-stocks-near-breakout-a, mid-air-refueling-3d-a, jan-1-six-money-rules-a.
