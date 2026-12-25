@@ -749,7 +749,13 @@
     "2026-12-25-covid-is-back-B": "scheduled Trial (MANUAL) Wed 30 Dec 3:00 PM IST, AI label on, vidIQ postId 62fda26e-96ef-48c3-8b77-c8793ce99faf, publicationId 7fc12a0e-faef-4122-a808-ced6bab855fa, uploadId 10c4b6d0-f6d2-479d-b4ea-abfb03432090 (corrected v2 file, commit 2cdccf9)",
     "2026-12-25-covid-is-back-C": "scheduled Trial (MANUAL) Thu 31 Dec 8:00 AM IST, AI label on, vidIQ postId 009ecab9-6030-4863-a832-4986ed347e7e, publicationId 2af9ca07-c30f-42e1-9964-565c74aa9955, uploadId bd09ddd1-9747-440d-833d-3e77cd0948d1 (corrected v2 file, commit 2cdccf9)",
     "2026-12-25-covid-is-back-F": "scheduled Trial (MANUAL) Thu 31 Dec 6:00 PM IST, AI label on, vidIQ postId 46035e9d-2bc2-42ff-89d4-1531a809cc1d, publicationId 9725fe55-6840-4078-961f-86d344c3c434, uploadId 1fda9af8-bb37-4055-90af-f5ad1bba6788 (corrected v2 file, commit 2cdccf9)",
-    "2026-12-25-medtech-sector-M": "scheduled PAGE reel (not Trial) Mon 28 Dec 12:00 PM IST, AI label on, vidIQ postId db1d6bea-00ab-45b6-a76f-2ee0427e0eee, publicationId 5a0f6285-d27f-4deb-9055-ebc310057cfc, uploadId 9c278124-942f-44a8-bb44-6a8a090a7e71 (keyword text copy; caption adds that part of Poly Medicure growth came from acquisitions, organic about 16%)"
+    "2026-12-25-medtech-sector-M": "scheduled PAGE reel (not Trial) Mon 28 Dec 12:00 PM IST, AI label on, vidIQ postId db1d6bea-00ab-45b6-a76f-2ee0427e0eee, publicationId 5a0f6285-d27f-4deb-9055-ebc310057cfc, uploadId 9c278124-942f-44a8-bb44-6a8a090a7e71 (keyword text copy; caption adds that part of Poly Medicure growth came from acquisitions, organic about 16%)",
+    "2026-12-25-medtech-sector-D": "scheduled TRIAL (MANUAL) Fri 1 Jan 2027 8 AM IST, AI label on, vidIQ postId 4d448f4b-47ea-4e0b-8257-84767823fd67",
+    "2026-12-25-medtech-sector-B": "scheduled TRIAL (MANUAL) Fri 1 Jan 2027 10 AM IST, AI label on, vidIQ postId fd9fe059-a847-4a47-8bd1-3a160840e41c",
+    "2026-12-25-medtech-sector-A": "scheduled TRIAL (MANUAL) Fri 1 Jan 2027 12 PM IST, AI label on, vidIQ postId 958e6616-6ecb-4f10-a442-bc772454f88b",
+    "2026-12-25-medtech-sector-F": "scheduled TRIAL (MANUAL) Fri 1 Jan 2027 2 PM IST, AI label on, vidIQ postId 37818de3-9f07-4d0f-823a-615b51e66191",
+    "2026-12-25-medtech-sector-C": "scheduled TRIAL (MANUAL) Fri 1 Jan 2027 4 PM IST, AI label on, vidIQ postId cd4f26cf-d79c-4625-b3d5-a530af4009f8",
+    "2026-12-25-medtech-sector-E": "scheduled TRIAL (MANUAL) Fri 1 Jan 2027 6 PM IST, AI label on, vidIQ postId de7cf4d8-48c3-47e3-ab8e-647f21c855ca"
   },
   "hold": {},
   "_notes": [
@@ -1179,7 +1185,7 @@
         "page_version": "M",
         "trial_versions": "A-F",
         "timely": "Evergreen (PLI 2.0 news is from Nov 2026). No rush.",
-        "status": "M SCHEDULED Mon 28 Dec 12 PM IST, do not schedule again. A-F: wait for the files, then the manager schedules them.",
+        "status": "DONE: M Mon 28 Dec 12 PM, A-F Trials Fri 1 Jan (D 8 AM, B 10, A 12 PM, F 2, C 4, E 6 PM). Do not schedule again.",
         "note": "Education only, no buy/sell call. AI label on.",
         "trials_status": "ready: M and A-F with covers and captions, use video/arshad_medtech_sector_<M,A-F>_kw.mp4"
       }
