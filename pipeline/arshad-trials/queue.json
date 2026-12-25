@@ -582,9 +582,9 @@
     "2026-12-22-iran-us-kuwait-E": "scheduled Trial (MANUAL) 23 Dec 6:00 PM IST, allowDeferral on, vidIQ postId 62ea8b65-b2b5-4b8f-b2ce-5114b9e75c54 | v2 22 Dec: re-rendered with reference-video images, media swapped (uploadId 5742123f...), rescheduled same time",
     "2026-12-22-iran-us-kuwait-F": "scheduled Trial (MANUAL) 23 Dec 6:30 PM IST, allowDeferral on, vidIQ postId 848c8192-3957-4b8f-b847-8921fc0992b9 | v2 22 Dec: re-rendered with reference-video images, media swapped (uploadId 2d7a4da5...), rescheduled same time",
     "2026-12-22-echallan-scam-A": "LIVE Fri 25 Dec 9:00 AM IST https://www.instagram.com/reel/DhW0MoTuBJq/ | scheduled Trial (MANUAL) 24 Dec 1:00 PM IST, allowDeferral on, vidIQ postId aa35fdc0-4d5c-4377-b78d-c75996e3105b, uploadId 7ba71d8c-2994-4065-b7c0-2c1fdbf57700",
-    "2026-12-22-echallan-scam-B": "scheduled Trial (MANUAL) Sat 26 Dec 2:00 PM IST (reordered 25 Dec: A versions first), AI label on, allowDeferral on, vidIQ postId 5d5ff439-e5c3-4a27-a153-35a3d3a3b936, publicationId 14f65d13-ee30-4690-8b87-bbd96fa4d4bf, uploadId 6d0dba39-8ffd-4977-9961-0a40d37dc59b",
+    "2026-12-22-echallan-scam-B": "scheduled Trial (MANUAL) Sat 26 Dec 2:00 PM IST (reordered 25 Dec: A versions first), AI label on, allowDeferral on, vidIQ postId 5d5ff439-e5c3-4a27-a153-35a3d3a3b936, publicationId 14f65d13-ee30-4690-8b87-bbd96fa4d4bf, uploadId 6d0dba39-8ffd-4977-9961-0a40d37dc59b | moved to 2026-12-31 19:00 IST (25 Dec, room for COVID is back)",
     "2026-12-22-echallan-scam-C": "scheduled Trial (MANUAL) Sun 27 Dec 9:00 AM IST (reordered 25 Dec: A versions first), AI label on, allowDeferral on, vidIQ postId 6daf5fb6-693c-4d3e-97f3-5f1b870a1c7d, publicationId cc0d93ae-c3c9-4a70-8793-883d0233cca6, uploadId d05e3667-89d0-4cf2-bcc8-46d9f5fc423b",
-    "2026-12-22-echallan-scam-D": "scheduled Trial (MANUAL) Sun 27 Dec 3:00 PM IST (reordered 25 Dec: A versions first), AI label on, allowDeferral on, vidIQ postId d97dbf8b-b600-4534-9fd9-a8594fae414d, publicationId 6975943a-47e3-4304-b0fc-91252aab851a, uploadId ba75fb64-8cd7-45be-b7fd-2659228769ca",
+    "2026-12-22-echallan-scam-D": "scheduled Trial (MANUAL) Sun 27 Dec 3:00 PM IST (reordered 25 Dec: A versions first), AI label on, allowDeferral on, vidIQ postId d97dbf8b-b600-4534-9fd9-a8594fae414d, publicationId 6975943a-47e3-4304-b0fc-91252aab851a, uploadId ba75fb64-8cd7-45be-b7fd-2659228769ca | moved to 2026-12-31 21:00 IST (25 Dec, room for COVID is back)",
     "2026-12-22-echallan-scam-E": "scheduled Trial (MANUAL) Mon 28 Dec 9:00 AM IST (reordered 25 Dec: A versions first), AI label on, allowDeferral on, vidIQ postId 667a6f2a-7ec5-46e5-8ea0-9655ca380747, publicationId fd923de5-2a86-4fe6-8a56-902435e0f6fb, uploadId d68486ac-1ca5-42b0-8e7f-0b904644a8ce",
     "2026-12-22-echallan-scam-F": "scheduled Trial (MANUAL) Mon 28 Dec 3:00 PM IST (reordered 25 Dec: A versions first), AI label on, allowDeferral on, vidIQ postId 7e0b0f25-af4b-493a-a918-4f3e8839e831, publicationId 7319ae0b-81b8-487f-8e86-f985153eb235, uploadId 1d59a681-f8be-4b5e-b96e-89460ed838e8",
     "2026-12-22-commodity-evening-A": {
@@ -616,8 +616,8 @@
       "trial": "MANUAL",
       "postId": "ed6979a2-aa85-42fc-a812-c437e49d4e16",
       "uploadId": "1c1d8716-94f1-463f-af4e-d3a0d742874a",
-      "publishAt_IST": "2026-12-29 15:00",
-      "publicationId": "493ba140-b545-4356-b8b7-9ea935c75310",
+      "publishAt_IST": "2026-12-31 20:00",
+      "publicationId": "331c616e-82ce-4bd4-a6fa-ce0a90997f8a",
       "rescheduled": "2026-12-25 A versions first"
     },
     "2026-12-22-commodity-evening-D": {
@@ -638,8 +638,8 @@
       "trial": "MANUAL",
       "postId": "9527ae1c-6a13-4ed9-a1f6-47eb5221e31f",
       "uploadId": "5f0bb465-fcb1-4b0c-b49a-e36d794e9ab9",
-      "publishAt_IST": "2026-12-30 15:00",
-      "publicationId": "610060e2-eade-4f98-97ef-ad8139ed7e3d",
+      "publishAt_IST": "2027-01-01 09:00",
+      "publicationId": "a9ed79da-c4cf-47ab-9bb9-e4412fe79ed3",
       "rescheduled": "2026-12-25 A versions first"
     },
     "2026-12-22-commodity-evening-F": {
@@ -742,7 +742,13 @@
     "2026-12-25-dal-lake-fire-D": "scheduled Trial (MANUAL) Sat 26 Dec 3:00 PM IST, AI label on, vidIQ postId ad203f2f-33eb-4e06-bab3-df2539642bc7, publicationId f77ebb82-33ac-4c86-a4f9-12857754680a, uploadId f2b958dc-2d1a-41e4-a86d-99ccaac49537 (keyword text copy; caption also says not every clip is confirmed to be from this fire)",
     "2026-12-25-dal-lake-fire-E": "scheduled Trial (MANUAL) Sat 26 Dec 4:00 PM IST, AI label on, vidIQ postId 2de0b999-09b1-41c4-b66e-36e017f98101, publicationId e64bc2ca-decc-46bf-9663-77b7967fae36, uploadId 0030861e-d4ca-4489-b67e-ad07d060b4f8 (keyword text copy; caption also says not every clip is confirmed to be from this fire)",
     "2026-12-25-dal-lake-fire-F": "scheduled Trial (MANUAL) Sat 26 Dec 5:00 PM IST, AI label on, vidIQ postId 21106c15-a3b3-4630-99e0-908262430760, publicationId c4f85433-9146-478c-9dd8-76ac95b974c1, uploadId 0fe8f307-5779-4b42-89e3-10570e20cc58 (keyword text copy; caption also says not every clip is confirmed to be from this fire)",
-    "2026-12-25-covid-is-back-M": "scheduled PAGE reel (not Trial) Mon 28 Dec 9:00 AM IST, AI label on, vidIQ postId d44197d4-381f-4079-8ecc-dafc4b049a9b, publicationId fbfc96e2-19fb-4251-a0ec-e245c9f98fde, uploadId 389ba83b-89d9-4e34-90f5-65935962eea3 (keyword text copy; caption corrected: WHO listed it on 19 Nov 2026, 30 countries is a media count)"
+    "2026-12-25-covid-is-back-M": "scheduled PAGE reel (not Trial) Mon 28 Dec 9:00 AM IST, AI label on, vidIQ postId d44197d4-381f-4079-8ecc-dafc4b049a9b, publicationId 6587ea6c-753d-4aa8-b5e5-2eb1b3b811b2, uploadId 86f368bd-91c9-4d65-a49c-e86861e84500 (corrected v2 video and caption, commit 2cdccf9)",
+    "2026-12-25-covid-is-back-A": "scheduled Trial (MANUAL) Sat 26 Dec 2:00 PM IST, AI label on, vidIQ postId 87b7934b-bae2-45c7-9663-2ada8d40fbc8, publicationId 2db47ea3-61bf-44fc-93e6-c87ac6d6bf2a, uploadId fe69e13d-6e10-4e80-be0a-470bda82d9cc (corrected v2 file, commit 2cdccf9)",
+    "2026-12-25-covid-is-back-D": "scheduled Trial (MANUAL) Sun 27 Dec 3:00 PM IST, AI label on, vidIQ postId 90d74f23-8217-4440-8d73-17cba68a8d52, publicationId e63166e2-8c7c-4d3f-a547-29be4be4625f, uploadId d289049c-c6c3-4f2a-af44-e80c5ea46957 (corrected v2 file, commit 2cdccf9)",
+    "2026-12-25-covid-is-back-E": "scheduled Trial (MANUAL) Tue 29 Dec 3:00 PM IST, AI label on, vidIQ postId bba31544-25c7-4b38-9391-8eb9404c8c81, publicationId ced94779-0c69-4954-aa43-b6a4bc451429, uploadId e41d9a27-c82a-48d1-aa54-154345925f95 (corrected v2 file, commit 2cdccf9)",
+    "2026-12-25-covid-is-back-B": "scheduled Trial (MANUAL) Wed 30 Dec 3:00 PM IST, AI label on, vidIQ postId 62fda26e-96ef-48c3-8b77-c8793ce99faf, publicationId 7fc12a0e-faef-4122-a808-ced6bab855fa, uploadId 10c4b6d0-f6d2-479d-b4ea-abfb03432090 (corrected v2 file, commit 2cdccf9)",
+    "2026-12-25-covid-is-back-C": "scheduled Trial (MANUAL) Thu 31 Dec 8:00 AM IST, AI label on, vidIQ postId 009ecab9-6030-4863-a832-4986ed347e7e, publicationId 2af9ca07-c30f-42e1-9964-565c74aa9955, uploadId bd09ddd1-9747-440d-833d-3e77cd0948d1 (corrected v2 file, commit 2cdccf9)",
+    "2026-12-25-covid-is-back-F": "scheduled Trial (MANUAL) Thu 31 Dec 6:00 PM IST, AI label on, vidIQ postId 46035e9d-2bc2-42ff-89d4-1531a809cc1d, publicationId 9725fe55-6840-4078-961f-86d344c3c434, uploadId 1fda9af8-bb37-4055-90af-f5ad1bba6788 (corrected v2 file, commit 2cdccf9)"
   },
   "hold": {},
   "_notes": [
@@ -975,9 +981,9 @@
     {
       "reel": "r54",
       "ver": "B",
-      "publishAt_IST": "2026-12-26 14:00",
+      "publishAt_IST": "2026-12-31 19:00",
       "postId": "5d5ff439-e5c3-4a27-a153-35a3d3a3b936",
-      "publicationId": "14f65d13-ee30-4690-8b87-bbd96fa4d4bf"
+      "publicationId": "5713f4b1-09ce-4a5b-b6a1-87f87672e24c"
     },
     {
       "reel": "r46",
@@ -1052,9 +1058,9 @@
     {
       "reel": "r54",
       "ver": "D",
-      "publishAt_IST": "2026-12-27 15:00",
+      "publishAt_IST": "2026-12-31 21:00",
       "postId": "d97dbf8b-b600-4534-9fd9-a8594fae414d",
-      "publicationId": "6975943a-47e3-4304-b0fc-91252aab851a"
+      "publicationId": "bc988c94-1246-4feb-bd4b-f5a405ade7a1"
     },
     {
       "reel": "r54",
@@ -1115,9 +1121,9 @@
     {
       "reel": "r55",
       "ver": "C",
-      "publishAt_IST": "2026-12-29 15:00",
+      "publishAt_IST": "2026-12-31 20:00",
       "postId": "ed6979a2-aa85-42fc-a812-c437e49d4e16",
-      "publicationId": "493ba140-b545-4356-b8b7-9ea935c75310"
+      "publicationId": "331c616e-82ce-4bd4-a6fa-ce0a90997f8a"
     },
     {
       "reel": "r55",
@@ -1129,9 +1135,9 @@
     {
       "reel": "r55",
       "ver": "E",
-      "publishAt_IST": "2026-12-30 15:00",
+      "publishAt_IST": "2027-01-01 09:00",
       "postId": "9527ae1c-6a13-4ed9-a1f6-47eb5221e31f",
-      "publicationId": "610060e2-eade-4f98-97ef-ad8139ed7e3d"
+      "publicationId": "a9ed79da-c4cf-47ab-9bb9-e4412fe79ed3"
     }
   ],
   "ready_for_manager": {
@@ -1162,7 +1168,7 @@
         "page_version": "M",
         "trial_versions": "A-F",
         "timely": "COVID variant PJ.2.1 (WHO variant under monitoring since 19 Nov 2026)",
-        "status": "M SCHEDULED Mon 28 Dec 9 AM IST, but its video needs a swap before then. A-F: NOT scheduled, waiting for corrected files. The on-screen card says WHO classified PJ.2.1 on 23 Dec 2026; reports say 19 Nov 2026.",
+        "status": "DONE: M Mon 28 Dec 9 AM; Trials A Sat 26 2 PM, D Sun 27 3 PM, E Tue 29 3 PM, B Wed 30 3 PM, C Thu 31 8 AM, F Thu 31 6 PM IST, all with corrected v2 files (2cdccf9). Do not schedule again.",
         "note": "New reel (r70, movie-plan hook), not the same as arshad-covid-perijove (r67), which is live and scheduled. Space them out. Fact fix: WHO listed PJ.2.1 on 19 Nov 2026, not 23 Dec; 30 countries is a media count, not a WHO count.",
         "trials_status": "ready v2 (corrected WHO card): A-F and M replaced on 25 Dec evening. Use only files from this commit or later, video/arshad_covid_is_back_<M,A-F>_kw.mp4. Swap the media and caption of the scheduled M; D before 31 Dec."
       }
