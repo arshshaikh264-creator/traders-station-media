@@ -706,7 +706,10 @@
   "2026-12-25-zerodha-pehla-ipo-C": "scheduled Trial (MANUAL) Wed 30 Dec 11:00 AM IST, AI label on, allowDeferral on, vidIQ postId f96fa0f8-db89-496a-b1fa-35f5caf25774, publicationId 8f0b6918-2b37-481e-ba5f-323cd241a285, uploadId 5c1f4e8b-30dd-491d-bf4a-7ffa475f5d01",
   "2026-12-25-zerodha-pehla-ipo-D": "scheduled Trial (MANUAL) Wed 30 Dec 12:00 PM IST, AI label on, allowDeferral on, vidIQ postId dc4e458e-1b4b-4380-b970-e8da8d40c642, publicationId eb896548-e030-4192-a7ce-27bef6c4d82e, uploadId 8a7d49b1-f0c9-47e4-92e3-7061ff17eb76",
   "2026-12-25-zerodha-pehla-ipo-E": "scheduled Trial (MANUAL) Wed 30 Dec 1:00 PM IST, AI label on, allowDeferral on, vidIQ postId 52afadc1-7d2d-457b-8da6-5646616677a3, publicationId c6f24eac-fcc2-43bb-b0e0-23a19c251f5b, uploadId b9262738-bd00-4152-8e47-b40508b22ee5",
-  "2026-12-25-zerodha-pehla-ipo-F": "scheduled Trial (MANUAL) Wed 30 Dec 2:00 PM IST, AI label on, allowDeferral on, vidIQ postId bbdc59b7-eeac-4ff9-b25a-ddfecfff946e, publicationId 2da3aa19-7a39-4d62-8957-50ae002a0c63, uploadId 5b362bfb-44c0-45cc-878f-725e02cc18d4"
+  "2026-12-25-zerodha-pehla-ipo-F": "scheduled Trial (MANUAL) Wed 30 Dec 2:00 PM IST, AI label on, allowDeferral on, vidIQ postId bbdc59b7-eeac-4ff9-b25a-ddfecfff946e, publicationId 2da3aa19-7a39-4d62-8957-50ae002a0c63, uploadId 5b362bfb-44c0-45cc-878f-725e02cc18d4",
+  "2026-12-25-top5-swing-A": "scheduled Trial (MANUAL) Thu 31 Dec 9:00 AM IST, AI label on, allowDeferral on, vidIQ postId 9d3c1e58-9de4-4263-83e7-5b321dbe44f9, publicationId 6e5a6041-09b3-4b87-a513-64bef6a9eaf4, uploadId a19f70f1-4490-4354-b58e-ff1a91e5e958",
+  "2026-12-25-top5-swing-D": "scheduled Trial (MANUAL) Thu 31 Dec 10:00 AM IST, AI label on, allowDeferral on, vidIQ postId f1e2bd95-d719-4d85-b1ba-bfaa5663bfeb, publicationId 8b472f82-bb94-4eff-b8fc-6b009d3b0afc, uploadId c17b60b4-b4f3-44ea-a410-329fed88ceee",
+  "2026-12-25-top5-swing-G": "scheduled Trial (MANUAL) Thu 31 Dec 11:00 AM IST, AI label on, allowDeferral on, vidIQ postId b64ce8be-38b4-4f0f-a557-d1637a3fa98e, publicationId a401b596-b33e-4d8d-a104-864d06c2b388, uploadId 969518d7-78b4-4560-bc7d-1a8af6fcb27a"
  },
  "hold": {},
  "_notes": [
@@ -728,7 +731,8 @@
   "2026-12-25 r64 (SEBI SME IPO rules) A-F scheduled Tue 29 Dec 3-8 PM IST.",
   "2026-12-25 r65 (Nifty Wednesday) A-F scheduled Wed 30 Dec 3-8 PM IST.",
   "2026-12-25 r66 (Zerodha first IPO, Acko) A-F scheduled Wed 30 Dec 9 AM-2 PM IST. Next free Trial slots: Thu 31 Dec.",
-  "2026-12-25 5:15 AM IST: queue reordered, all A versions first (user rule). Fri 25 Dec: 9 r54A, 10 r66A, 11 r64A, 12 r46A, 1 r50A, 2 r58A, 3 r55A, 4 r59A, 5 r62A, 6 r63A, 7 r65A, 8 r55F. r54 B-F and r55 B-E took the freed A slots Sat 26-Wed 30 Dec. Checks now go by time window."
+  "2026-12-25 5:15 AM IST: queue reordered, all A versions first (user rule). Fri 25 Dec: 9 r54A, 10 r66A, 11 r64A, 12 r46A, 1 r50A, 2 r58A, 3 r55A, 4 r59A, 5 r62A, 6 r63A, 7 r65A, 8 r55F. r54 B-F and r55 B-E took the freed A slots Sat 26-Wed 30 Dec. Checks now go by time window.",
+  "2026-12-25 Top 5 swing trades A/D/G scheduled Thu 31 Dec 9-11 AM IST (user approved). B,C,E,F,H,I,J made but held: only if A/D/G do well and the user says so."
  ],
  "schedule_2026_12_22_spread": [
   {

@@ -788,7 +788,7 @@ User: "Generate a full 3D version with high quality and 60FPS … best for insta
 - Status checks now cover time windows (2:15 PM and 8:15 PM IST; Sat 8:15 PM only), not single reels.
 - Repo tip: the old local clone tries to download full history on pull. Use a small clone: git clone --filter=blob:none --no-checkout --single-branch --branch main, then sparse-checkout /MEMORY.md and /pipeline/arshad-trials/.
 
-## Arshad Top 5 Swing Trades, December 2026 (25 Dec 2026): user's own finished video, 10 Trial versions A-J, NOT SCHEDULED
+## Arshad Top 5 Swing Trades, December 2026 (25 Dec 2026): user's own finished video, 10 Trial versions A-J
 - Folder reels/2026-12-25-arshad-top5-swing/ (video, covers, captions, build/mk.py). 34.1 s, 1080x1920, content and audio unchanged; only zoom-out 2% (A) to 6.5% (J), own cover and own caption per version.
 - Zoom-out method: anchor to the bottom, extend the top (smear), reflect the sides. No blurred frame (shows as a border), no bottom reflection (mirrors text).
-- Not in queue.json on purpose: waiting for the user's yes. Asked about SEBI registration / proof for the returns shown (+13-15%, 11/11). Next free slots Thu 31 Dec.
+- A/D/G scheduled as Trials Thu 31 Dec 9/10/11 AM IST (user approved after the SEBI / unverified-returns warning). Other 7 held until results and the user's yes. Next free slot Thu 31 Dec 12 PM.
