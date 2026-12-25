@@ -831,4 +831,5 @@ User: "Generate a full 3D version with high quality and 60FPS … best for insta
 - M hook = the reference's hook line. "80% of India" left out (no source); political ending left out; no faces (own Scout Live card).
 - Facts and sources: build/SOURCES.md. Sync M max 0.125 s, -14.5 LUFS.
 - Not scheduled: the Social Media Manager decides (rule below). The first M slot (Sun 27 Dec 6 PM) was cancelled.
+- DONE and on GitHub: M v2 + A-F with covers and captions. Sync max 0.173 s, -14.1 to -14.5 LUFS.
 - M v2 follows the reference pacing (27 picture changes a minute, Breaking News on frame 1); style recipe in the reel's build/ folder.

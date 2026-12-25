@@ -1128,7 +1128,8 @@
         "page_version": "M",
         "trial_versions": "A-F",
         "timely": "Scout live news is from 23 Dec 2026",
-        "status": "M v2 and A-F rendering"
+        "status": "READY: video/, covers/ and captions/ for M and A-F",
+        "note": "Use the M file from this folder. The unscheduled vidIQ draft f7fe943e-6307-4a4d-855c-36f77bf182e8 holds the older M cut."
       }
     ]
   }
