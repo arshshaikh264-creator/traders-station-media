@@ -536,15 +536,15 @@
     "2026-12-21-whatsapp-cta-A": "LIVE Fri 25 Dec 12:00 PM IST https://www.instagram.com/reel/DhXIzNPtqVS/ | scheduled Trial (MANUAL) Fri 25 Dec 12:00 PM IST (reordered 25 Dec: A versions first), AI label on, allowDeferral on, vidIQ postId 1dd23e0c-3702-4ace-8d92-3d246406980d, publicationId 6660767e-3985-4763-87b2-6de90f65bced | 25 Dec 11:25 AM: re-queued as Trial, same time (publicationId changed)",
     "2026-12-21-whatsapp-cta-B": "sent NOW 21 Dec 3:41 PM IST (user \"post right now\"), Trial MANUAL LIVE https://www.instagram.com/reel/DhNO-o0Brm_/",
     "2026-12-21-whatsapp-cta-C": "sent NOW 21 Dec 3:41 PM IST (user \"post right now\"), Trial MANUAL LIVE https://www.instagram.com/reel/DhNO-vUBWHO/",
-    "2026-12-21-whatsapp-cta-D": "21 Dec send failed (retriesExhausted, user confirmed not live). Rescheduled Trial (MANUAL) 23 Dec 1:30 PM IST, vidIQ postId b1c578a2-2e18-4a04-b51c-860a3e7831c0",
-    "2026-12-21-whatsapp-cta-E": "21 Dec send failed (retriesExhausted, user confirmed not live). Rescheduled Trial (MANUAL) 23 Dec 2:00 PM IST, vidIQ postId 77495c4a-5ece-475e-907f-aed5cbce2305",
-    "2026-12-21-whatsapp-cta-F": "21 Dec send failed (retriesExhausted, user confirmed not live). Rescheduled Trial (MANUAL) 23 Dec 2:30 PM IST, vidIQ postId 82e3eba7-e49c-4b15-86d0-9e146f85df5a",
+    "2026-12-21-whatsapp-cta-D": "21 Dec send failed (retriesExhausted, user confirmed not live). Rescheduled Trial (MANUAL) 23 Dec 1:30 PM IST, vidIQ postId b1c578a2-2e18-4a04-b51c-860a3e7831c0 | moved to Thu 31 Dec 3:00 PM IST (25 Dec, room for Dal Lake)",
+    "2026-12-21-whatsapp-cta-E": "21 Dec send failed (retriesExhausted, user confirmed not live). Rescheduled Trial (MANUAL) 23 Dec 2:00 PM IST, vidIQ postId 77495c4a-5ece-475e-907f-aed5cbce2305 | moved to Thu 31 Dec 4:00 PM IST (25 Dec, room for Dal Lake)",
+    "2026-12-21-whatsapp-cta-F": "21 Dec send failed (retriesExhausted, user confirmed not live). Rescheduled Trial (MANUAL) 23 Dec 2:30 PM IST, vidIQ postId 82e3eba7-e49c-4b15-86d0-9e146f85df5a | moved to Thu 31 Dec 5:00 PM IST (25 Dec, room for Dal Lake)",
     "2026-12-21-trader-community-A": "scheduled Trial (MANUAL) 21 Dec 6:00 PM IST, allowDeferral on, vidIQ postId 3773b653-0a56-456f-ba03-b2c8e446ae96 | LIVE https://www.instagram.com/reel/DhNe5TDA5yO/",
     "2026-12-21-trader-community-B": "scheduled Trial (MANUAL) 21 Dec 6:15 PM IST, allowDeferral on, vidIQ postId fa492a1e-5692-4d54-ac87-c07a1de8790f | LIVE https://www.instagram.com/reel/DhNghxHuYvd/",
-    "2026-12-21-trader-community-C": "rescheduled Trial (MANUAL) 23 Dec 12:00 PM IST after retriesExhausted, vidIQ postId a8c38cab-32fb-4cf0-ac02-9c090c4ba169",
+    "2026-12-21-trader-community-C": "rescheduled Trial (MANUAL) 23 Dec 12:00 PM IST after retriesExhausted, vidIQ postId a8c38cab-32fb-4cf0-ac02-9c090c4ba169 | moved to Thu 31 Dec 1:00 PM IST (25 Dec, room for Dal Lake)",
     "2026-12-21-trader-community-D": "scheduled Trial (MANUAL) 21 Dec 6:45 PM IST, allowDeferral on, vidIQ postId 01a5df15-dfe4-46ad-8ee9-c3b3c5508174 | FAILED reconnectRequired (IG connection expired ~6:30 PM IST); retry free via publicationId after reconnect | retry LIVE https://www.instagram.com/reel/DhN1Bervl9Z/",
     "2026-12-21-trader-community-E": "scheduled Trial (MANUAL) 21 Dec 7:00 PM IST, allowDeferral on, vidIQ postId e7343bc7-b0d7-4f4d-aa79-ddf8145dfc6c | FAILED reconnectRequired (IG connection expired ~6:30 PM IST); retry free via publicationId after reconnect | retry LIVE https://www.instagram.com/reel/DhN1BoqNcl5/",
-    "2026-12-21-trader-community-F": "rescheduled Trial (MANUAL) 23 Dec 12:30 PM IST after retriesExhausted, vidIQ postId 7467a5bb-a52a-4a54-9054-8ac16b359951",
+    "2026-12-21-trader-community-F": "rescheduled Trial (MANUAL) 23 Dec 12:30 PM IST after retriesExhausted, vidIQ postId 7467a5bb-a52a-4a54-9054-8ac16b359951 | moved to Thu 31 Dec 2:00 PM IST (25 Dec, room for Dal Lake)",
     "2026-12-21-eu-deal-cars-A": "scheduled Trial (MANUAL) 22 Dec 4:00 PM IST, allowDeferral on, vidIQ postId e8ceadee-0719-4320-80a0-912eaf05e2c3",
     "2026-12-21-eu-deal-cars-B": "scheduled Trial (MANUAL) 22 Dec 4:30 PM IST, allowDeferral on, vidIQ postId 2101d48f-5705-4f34-830d-217069d05a82",
     "2026-12-21-eu-deal-cars-C": "scheduled Trial (MANUAL) 22 Dec 5:00 PM IST, allowDeferral on, vidIQ postId a38d8cc2-d5a5-4431-b7c2-30a2f2f87b24",
@@ -735,7 +735,14 @@
     "2026-12-25-upi-mdr-scout-C": "scheduled Trial (MANUAL) Mon 28 Dec 9:00 PM IST, AI label on, allowDeferral on, vidIQ postId a2eab542-35a2-4980-9816-0098329afae1, uploadId 259b7a4d-375e-4435-a866-7a0a24bfaa9a (new version, reference images, keyword text)",
     "2026-12-25-upi-mdr-scout-D": "scheduled Trial (MANUAL) Tue 29 Dec 9:00 PM IST, AI label on, allowDeferral on, vidIQ postId 9d8a5be0-a095-4769-9a9a-076330031166, uploadId 50837b49-d4b9-4bd8-a69d-9eefd3d66578 (new version, reference images, keyword text)",
     "2026-12-25-upi-mdr-scout-E": "scheduled Trial (MANUAL) Wed 30 Dec 9:00 PM IST, AI label on, allowDeferral on, vidIQ postId e5451352-84fa-42e5-b9e1-ab5e5e81724f, uploadId 113bb52b-1013-4eba-8ca1-f6e7ff1fbb32 (new version, reference images, keyword text)",
-    "2026-12-25-upi-mdr-scout-F": "scheduled Trial (MANUAL) Thu 31 Dec 12:00 PM IST, AI label on, allowDeferral on, vidIQ postId e79a75a6-cd47-41b5-88eb-0aca06a88ba5, uploadId b560fcde-3bc9-4673-81d9-1b9c2ea7ac89 (new version, reference images, keyword text)"
+    "2026-12-25-upi-mdr-scout-F": "scheduled Trial (MANUAL) Thu 31 Dec 12:00 PM IST, AI label on, allowDeferral on, vidIQ postId e79a75a6-cd47-41b5-88eb-0aca06a88ba5, uploadId b560fcde-3bc9-4673-81d9-1b9c2ea7ac89 (new version, reference images, keyword text)",
+    "2026-12-25-dal-lake-fire-A": "scheduled Trial (MANUAL) Fri 25 Dec 10:00 PM IST, AI label on, vidIQ postId 00f76fd9-b42e-4ba6-9d69-1fd87bc041cb, publicationId 46a005ae-95c3-414e-adb6-83ba1df27270, uploadId 60923c65-a175-4f8f-8e03-0a958b4cc629 (keyword text copy; caption also says not every clip is confirmed to be from this fire)",
+    "2026-12-25-dal-lake-fire-B": "scheduled Trial (MANUAL) Sat 26 Dec 12:00 PM IST, AI label on, vidIQ postId 671335b1-7613-4b3e-80fc-b2f4caedda1f, publicationId caa9b13f-fc36-43f6-8707-634102ee6a73, uploadId 8211e41b-8d62-404f-9e52-77c42612f673 (keyword text copy; caption also says not every clip is confirmed to be from this fire)",
+    "2026-12-25-dal-lake-fire-C": "scheduled Trial (MANUAL) Sat 26 Dec 1:00 PM IST, AI label on, vidIQ postId 85eb9a63-b387-478f-a903-caa72021083c, publicationId abbf25ce-7eb0-434f-b227-992b306e6404, uploadId 945773df-df2c-4a39-ab46-23f142fdc0ac (keyword text copy; caption also says not every clip is confirmed to be from this fire)",
+    "2026-12-25-dal-lake-fire-D": "scheduled Trial (MANUAL) Sat 26 Dec 3:00 PM IST, AI label on, vidIQ postId ad203f2f-33eb-4e06-bab3-df2539642bc7, publicationId f77ebb82-33ac-4c86-a4f9-12857754680a, uploadId f2b958dc-2d1a-41e4-a86d-99ccaac49537 (keyword text copy; caption also says not every clip is confirmed to be from this fire)",
+    "2026-12-25-dal-lake-fire-E": "scheduled Trial (MANUAL) Sat 26 Dec 4:00 PM IST, AI label on, vidIQ postId 2de0b999-09b1-41c4-b66e-36e017f98101, publicationId e64bc2ca-decc-46bf-9663-77b7967fae36, uploadId 0030861e-d4ca-4489-b67e-ad07d060b4f8 (keyword text copy; caption also says not every clip is confirmed to be from this fire)",
+    "2026-12-25-dal-lake-fire-F": "scheduled Trial (MANUAL) Sat 26 Dec 5:00 PM IST, AI label on, vidIQ postId 21106c15-a3b3-4630-99e0-908262430760, publicationId c4f85433-9146-478c-9dd8-76ac95b974c1, uploadId 0fe8f307-5779-4b42-89e3-10570e20cc58 (keyword text copy; caption also says not every clip is confirmed to be from this fire)",
+    "2026-12-25-covid-is-back-M": "scheduled PAGE reel (not Trial) Mon 28 Dec 9:00 AM IST, AI label on, vidIQ postId d44197d4-381f-4079-8ecc-dafc4b049a9b, publicationId fbfc96e2-19fb-4251-a0ec-e245c9f98fde, uploadId 389ba83b-89d9-4e34-90f5-65935962eea3 (keyword text copy; caption corrected: WHO listed it on 19 Nov 2026, 30 countries is a media count)"
   },
   "hold": {},
   "_notes": [
@@ -954,16 +961,16 @@
     {
       "reel": "r47",
       "ver": "C",
-      "publishAt_IST": "2026-12-26 12:00",
+      "publishAt_IST": "2026-12-31 13:00",
       "postId": "a8c38cab-32fb-4cf0-ac02-9c090c4ba169",
-      "publicationId": "790c02d0-a0a5-4c9e-9d5c-d2ffb09acb72"
+      "publicationId": "796ed3c3-5cdf-4f0a-8208-6c806a945614"
     },
     {
       "reel": "r47",
       "ver": "F",
-      "publishAt_IST": "2026-12-26 13:00",
+      "publishAt_IST": "2026-12-31 14:00",
       "postId": "7467a5bb-a52a-4a54-9054-8ac16b359951",
-      "publicationId": "9f9a008b-2894-43a9-a297-788c706fbb7d"
+      "publicationId": "76153d11-067a-4130-85a1-79fd260e07b9"
     },
     {
       "reel": "r54",
@@ -975,23 +982,23 @@
     {
       "reel": "r46",
       "ver": "D",
-      "publishAt_IST": "2026-12-26 15:00",
+      "publishAt_IST": "2026-12-31 15:00",
       "postId": "b1c578a2-2e18-4a04-b51c-860a3e7831c0",
-      "publicationId": "33d9b0b8-27e1-4992-9748-8ac93c762285"
+      "publicationId": "dbf6a09a-6b9e-42f3-9d74-92f2a84c335d"
     },
     {
       "reel": "r46",
       "ver": "E",
-      "publishAt_IST": "2026-12-26 16:00",
+      "publishAt_IST": "2026-12-31 16:00",
       "postId": "77495c4a-5ece-475e-907f-aed5cbce2305",
-      "publicationId": "600fac4c-a52e-42c5-8c89-4b62f053d04a"
+      "publicationId": "fbb94ca8-b9bb-4a26-ad57-8fcdb8ef7e4e"
     },
     {
       "reel": "r46",
       "ver": "F",
-      "publishAt_IST": "2026-12-26 17:00",
+      "publishAt_IST": "2026-12-31 17:00",
       "postId": "82e3eba7-e49c-4b15-86d0-9e146f85df5a",
-      "publicationId": "6881628a-b67c-4a2f-a565-ba50d609ae16"
+      "publicationId": "a85b5d59-33b1-403a-8d6b-31771e287c68"
     },
     {
       "reel": "r51",
@@ -1145,7 +1152,7 @@
         "page_version": "M",
         "trial_versions": "A-F",
         "timely": "Fire was on 25 Dec 2026 (morning). Best today or 26 Dec.",
-        "status": "M SCHEDULED Fri 25 Dec 9 PM IST, do not schedule again. A-F: wait for the files, then the manager schedules them.",
+        "status": "DONE: M Fri 25 Dec 9 PM, Trials A Fri 10 PM, B-F Sat 26 Dec 12, 1, 3, 4, 5 PM IST. Do not schedule again.",
         "note": "Casualty/cause news can change: check before posting.",
         "trials_status": "ready: A-F with covers and captions, use video/arshad_dal_lake_fire_<A-F>_kw.mp4"
       },
@@ -1155,8 +1162,8 @@
         "page_version": "M",
         "trial_versions": "A-F",
         "timely": "COVID variant PJ.2.1, WHO update of 23 Dec 2026",
-        "status": "M ready: video/arshad_covid_is_back_M_kw.mp4. A-F are rendering and follow today.",
-        "note": "New reel (r70, movie-plan hook), not the same as arshad-covid-perijove (r67), which is live and scheduled. Space them out."
+        "status": "M SCHEDULED Mon 28 Dec 9 AM IST, do not schedule again. A-F: wait for the files, then the manager schedules them.",
+        "note": "New reel (r70, movie-plan hook), not the same as arshad-covid-perijove (r67), which is live and scheduled. Space them out. Fact fix: WHO listed PJ.2.1 on 19 Nov 2026, not 23 Dec; 30 countries is a media count, not a WHO count."
       }
     ]
   }
