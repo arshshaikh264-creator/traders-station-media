@@ -1,5 +1,5 @@
 {
- "_about": "reel.mp4 files deleted on 25 Dec 2026 at the user's request because the video is live on the Traders Station YouTube channel. Never upload these again. Captions, covers and notes are kept. To restore one: git checkout <restore_commit> -- <path>",
+ "_about": "reel.mp4 files deleted on 25 Dec 2026 at the user's request because the video is live on the Traders Station YouTube channel. Never upload these again. Captions, covers and notes are kept. To restore one: git checkout <restore_commit> -- <path> From 25 Dec 2026 only videos live on BOTH Instagram and YouTube are deleted (cleanup.py); restore_commits holds the commit for each later deletion.",
  "restore_commit": "5b7f1c987fe408d61840cb7b11e5600fa84b8d15",
  "files": {
   "reels/2026-12-01-bank-auction/reel.mp4": "https://www.youtube.com/watch?v=7ZX7Zu-nnH0",
@@ -27,7 +27,6 @@
   "reels/2026-12-07-buffett-life-story/reel.mp4": "https://www.youtube.com/watch?v=_zvCkwr7dxw",
   "reels/2026-12-08-ameer-log-emi-40-rule/reel.mp4": "https://www.youtube.com/watch?v=rz5bI8EQtSI",
   "reels/2026-12-08-breakeven-win-rate/reel.mp4": "https://www.youtube.com/watch?v=0Y43EJv0M3E",
-  "reels/2026-12-08-direct-vs-regular/reel.mp4": "https://www.youtube.com/watch?v=RohNoFnJ1XM",
   "reels/2026-12-08-gold-loan-auctions/reel.mp4": "https://www.youtube.com/watch?v=o7niHsYgdW4",
   "reels/2026-12-08-one-crore-20-years/reel.mp4": "https://www.youtube.com/watch?v=W2riZq2gtUA",
   "reels/2026-12-08-pan-card-4th-letter/reel.mp4": "https://www.youtube.com/watch?v=7vJROtEkrXI",
@@ -42,7 +41,6 @@
   "reels/2026-12-10-money-ledger-yap/reel.mp4": "https://www.youtube.com/watch?v=WQiGzGi_cVk",
   "reels/2026-12-10-rbi-bank-bonds-fd/reel.mp4": "https://www.youtube.com/watch?v=EoSGAdeCUlA",
   "reels/2026-12-10-rbi-mis-selling-rules/reel.mp4": "https://www.youtube.com/watch?v=fXKcncOvP6s",
-  "reels/2026-12-11-india-investor-gap-full/reel.mp4": "https://www.youtube.com/watch?v=6rUZQ9gUfsY",
   "reels/2026-12-12-bank-frauds/reel.mp4": "https://www.youtube.com/watch?v=L--rjXZh3qI",
   "reels/2026-12-13-india-eu-fta-cubes/reel.mp4": "https://www.youtube.com/watch?v=HZWb8x8xjZU",
   "reels/2026-12-13-india-eu-fta-darwaza/reel.mp4": "https://www.youtube.com/watch?v=Q0rByuju8Io",

@@ -848,6 +848,7 @@ User: "Generate a full 3D version with high quality and 60FPS … best for insta
 
 ## Videos on YouTube are deleted from GitHub (25 Dec 2026)
 - User asked to delete videos already uploaded to YouTube from GitHub. 106 reel.mp4 files (2.4 GB) removed; list, YouTube links and restore commit: pipeline/trial-reels/youtube_deleted.json. Captions, covers and notes stay.
+- RULE (user, 25 Dec 2026): "Only Those Videos Should be Deleted that is already uploaded on insta And Youtube Both. Run this Task Everyday At 3 Am". Nightly task uses pipeline/trial-reels/cleanup.py. Restored because not on Instagram: 2026-12-08-direct-vs-regular, 2026-12-11-india-investor-gap-full. Six more (gann date, Atomberg, top 10 companies, 10 mutual fund types, 7 money rules, SIP 3 mistakes, all -a) stay deleted: their -v3-a version is on Instagram.
 - Kept although on YouTube, because they are not on Instagram yet: oyo-ipo-7-terms-a, 5-stocks-near-breakout-a, mid-air-refueling-3d-a, jan-1-six-money-rules-a.
 
 ## r70 · COVID variant PJ.2.1 "Covid-19 is back?" (@arshad_76__, 25 Dec 2026)
