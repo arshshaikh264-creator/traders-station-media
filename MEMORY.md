@@ -854,3 +854,4 @@ User: "Generate a full 3D version with high quality and 60FPS … best for insta
 - Checks: M 60.4 s, -14.2 LUFS. A-F 53.7-55.0 s, -14.1 to -14.5 LUFS. Sync median about 0.1 s.
 - LESSON 1: before packing, check that the reel folder does not exist yet (r70 briefly overwrote r67 files in commit 2bc5b1e; restored in f3046ce).
 - LESSON 2: alist.py finds the reference music by reel number; an M build (r1NN) needs its own r1NN_ref_(Instrumental).wav link. Verify by comparing music_A.wav with the reference track.
+- r70 v2 (25 Dec evening): the reference's white card said WHO classified PJ.2.1 on 23 Dec 2026; the NICD date is 19 Nov 2026. The manager session caught it. M + A-F re-rendered with our own card, "30+" marked as media reports, captions fixed. LESSON 3: check every date and claim printed on a borrowed card, not only the spoken script.

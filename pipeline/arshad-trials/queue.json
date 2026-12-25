@@ -1161,10 +1161,10 @@
         "account": "arshad_76__",
         "page_version": "M",
         "trial_versions": "A-F",
-        "timely": "COVID variant PJ.2.1, WHO update of 23 Dec 2026",
+        "timely": "COVID variant PJ.2.1 (WHO variant under monitoring since 19 Nov 2026)",
         "status": "M SCHEDULED Mon 28 Dec 9 AM IST, but its video needs a swap before then. A-F: NOT scheduled, waiting for corrected files. The on-screen card says WHO classified PJ.2.1 on 23 Dec 2026; reports say 19 Nov 2026.",
         "note": "New reel (r70, movie-plan hook), not the same as arshad-covid-perijove (r67), which is live and scheduled. Space them out. Fact fix: WHO listed PJ.2.1 on 19 Nov 2026, not 23 Dec; 30 countries is a media count, not a WHO count.",
-        "trials_status": "ready: A-F with covers and captions, use video/arshad_covid_is_back_<A-F>_kw.mp4"
+        "trials_status": "ready v2 (corrected WHO card): A-F and M replaced on 25 Dec evening. Use only files from this commit or later, video/arshad_covid_is_back_<M,A-F>_kw.mp4. Swap the media and caption of the scheduled M; D before 31 Dec."
       }
     ]
   }
