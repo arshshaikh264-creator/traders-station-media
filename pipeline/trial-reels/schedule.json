@@ -1,5 +1,5 @@
 {
- "_about": "Fixed IST post time for each Traders Station Trial Reel (arshad-style lineup: one slot per version, A→F, 30 min apart, windows 10:00 AM–1:30 PM and 6:00–9:30 PM IST). The Windsor scheduled task posts a folder only once its time here has passed, oldest time first. Folders without a time here are NOT posted; add a slot for each new reel when queueing it.",
+ "_about": "Fixed IST post time for each Traders Station Trial Reel (arshad-style lineup: one slot per version, A→F, 30 min apart, windows 10:00 AM–1:30 PM and 6:00–9:30 PM IST). The Windsor scheduled task posts a folder only once its time here has passed, oldest time first. Folders without a time here are NOT posted; add a slot for each new reel when queueing it. Since 25 Dec 2026 (user rule): versions ending in -m or -a are MAIN PAGE posts, never Trial; one main version per reel (M when it exists, else A). All other letters are Trial Reels.",
  "slots": {
   "2026-12-21-ghar-lene-se-pehle-5-words-e": "2026-12-22T18:00:00+05:30",
   "2026-12-21-ghar-lene-se-pehle-5-words-f": "2026-12-22T18:30:00+05:30",
@@ -100,10 +100,10 @@
   "2026-12-24-defence-4-charts-budget-d": "2026-12-27T21:00:00+05:30",
   "2026-12-24-defence-4-charts-budget-e": "2026-12-28T21:00:00+05:30",
   "2026-12-24-defence-4-charts-budget-f": "2026-12-29T21:00:00+05:30",
-  "2026-12-24-demat-freeze-proposal-a": "2026-12-25T13:00:00+05:30",
-  "2026-12-24-restaurant-gst-bill-check-a": "2026-12-25T13:30:00+05:30",
-  "2026-12-24-ema-ek-line-5-kaam-a": "2026-12-25T21:30:00+05:30",
-  "2026-12-24-poora-finance-ek-map-a": "2026-12-26T13:00:00+05:30",
+  "2026-12-24-demat-freeze-proposal-m": "2026-12-25T13:00:00+05:30",
+  "2026-12-24-restaurant-gst-bill-check-m": "2026-12-25T13:30:00+05:30",
+  "2026-12-24-ema-ek-line-5-kaam-m": "2026-12-25T21:30:00+05:30",
+  "2026-12-24-poora-finance-ek-map-m": "2026-12-26T13:00:00+05:30",
   "2026-12-24-demat-freeze-proposal-b": "2026-12-26T13:30:00+05:30",
   "2026-12-24-restaurant-gst-bill-check-b": "2026-12-26T21:30:00+05:30",
   "2026-12-24-ema-ek-line-5-kaam-b": "2026-12-27T13:00:00+05:30",
