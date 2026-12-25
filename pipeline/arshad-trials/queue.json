@@ -712,7 +712,7 @@
     "2026-12-25-top5-swing-G": "scheduled Trial (MANUAL) Thu 31 Dec 11:00 AM IST, AI label on, allowDeferral on, vidIQ postId b64ce8be-38b4-4f0f-a557-d1637a3fa98e, publicationId a401b596-b33e-4d8d-a104-864d06c2b388, uploadId 969518d7-78b4-4560-bc7d-1a8af6fcb27a",
     "2026-12-25-covid-perijove-M": "LIVE on page https://www.instagram.com/reel/DhXIzSXAIcQ/ (page reel, not Trial) Fri 25 Dec 12:00 PM IST, AI label on, vidIQ postId 39817ece-461b-47ca-a131-69413855ff85, publicationId ab1a9270-523f-4bdb-bc2b-0713e91627ae, uploadId 052d8fa8-2797-454e-bf08-e5b700e72c2d",
     "2026-12-25-zerodha-pehla-ipo-M": "scheduled PAGE reel (not Trial) Fri 25 Dec 3:00 PM IST, AI label on, vidIQ postId 248e28c2-eb78-4431-a0ba-a9865c355240, publicationId b20b790b-0b6a-462b-94fb-56eec9a7dae0, uploadId 9e7eaf1e-6a97-428d-afb9-cb250bfa50b7",
-    "2026-12-25-sme-ipo-new-rules-M": "scheduled PAGE reel (not Trial) Fri 25 Dec 6:00 PM IST, AI label on, vidIQ postId 9e39c610-1deb-4626-a00e-3f48429e50a0, publicationId 324c2a3c-8604-42d4-ad27-9ee040688c9b, uploadId 5033bee2-4e28-44f0-a378-8d720c0a88a9",
+    "2026-12-25-sme-ipo-new-rules-M": "scheduled PAGE reel (not Trial) Sun 27 Dec 6:00 PM IST, AI label on, vidIQ postId 9e39c610-1deb-4626-a00e-3f48429e50a0, publicationId 270a19d7-6ce7-470a-a7c3-acb82c611201, uploadId 5033bee2-4e28-44f0-a378-8d720c0a88a9",
     "2026-12-23-gold-3-events-M": "scheduled PAGE reel (not Trial) Sat 26 Dec 6:00 PM IST, AI label on, vidIQ postId cd731cf8-5a19-4b18-810d-4ad70cd12513, publicationId 415ed921-63ea-47ee-9146-718aeb94048c, uploadId d8276530-8334-4e09-87b1-f6e4eb05c79b",
     "2026-12-23-2027-market-holidays-M": "scheduled PAGE reel (not Trial) Sat 26 Dec 9:00 AM IST, AI label on, vidIQ postId 15234ccf-aac3-4c42-8148-34b3e335e3d0, publicationId d951f49f-249a-4e0f-b9e2-732dd7175f0b, uploadId 1b1d8519-40c0-4b28-b8b4-ce71e674703a",
     "2026-12-25-covid-perijove-A": "scheduled Trial (MANUAL) Sat 26 Dec 8:00 AM IST, AI label on, allowDeferral on, vidIQ postId cdb8f79b-44fc-4da1-aaa4-adbf648ba3d6, publicationId 3c8b6f64-5c6b-4bc1-9895-cf9311f0c64a, uploadId 1d109b78-6df9-4bc6-833b-28a08d8264bc",
@@ -727,7 +727,14 @@
     "2026-12-22-echallan-scam-M": "scheduled PAGE reel (not Trial) Sat 26 Dec 12:00 PM IST, AI label on, vidIQ postId 4a199969-949d-4193-acf0-3cd8c0ca7c04, publicationId 42cfe0d7-ee3a-4d9a-bc07-730825d48bb4, uploadId 039c38c1-ba02-4769-9bb1-9890fc859431",
     "2026-12-21-whatsapp-cta-M": "scheduled PAGE reel (not Trial) Sun 27 Dec 3:00 PM IST, AI label on, vidIQ postId e0b90a72-94b3-4ed3-9ba7-8844c37abd47, publicationId ff319b3a-4718-45b3-82ce-d0fe06e5d582, uploadId adfed9fb-1052-4989-ad08-515227d963fb",
     "2026-12-21-rba-gold-sale-M": "scheduled PAGE reel (not Trial) Sun 27 Dec 12:00 PM IST, AI label on, vidIQ postId 3835819f-1e18-4b61-9e12-4623ab68b9ce, publicationId 7e5c9602-24c3-41b6-b81e-b6244cdbd113, uploadId a621ddae-721b-47f1-92fb-30ec5fcb2163",
-    "2026-12-25-covid-perijove-C": "scheduled Trial (MANUAL) Sun 27 Dec 8:00 AM IST, AI label on, allowDeferral on, vidIQ postId c323c25a-e071-46a7-8eac-6903f638f409, publicationId 44bb5fd5-c94c-48b0-b684-581f6da1e206, uploadId b7f522e2-3a5a-484a-94fe-43600eab0d86"
+    "2026-12-25-covid-perijove-C": "scheduled Trial (MANUAL) Sun 27 Dec 8:00 AM IST, AI label on, allowDeferral on, vidIQ postId c323c25a-e071-46a7-8eac-6903f638f409, publicationId 44bb5fd5-c94c-48b0-b684-581f6da1e206, uploadId b7f522e2-3a5a-484a-94fe-43600eab0d86",
+    "2026-12-25-upi-mdr-scout-M": "scheduled PAGE reel (not Trial) Fri 25 Dec 6:00 PM IST, AI label on, allowDeferral on, vidIQ postId fe7de074-b413-4352-9d67-f6b4d11ec46b, uploadId bda8f8b7-6ce8-44b0-9a0b-1e39a905d6a3",
+    "2026-12-25-upi-mdr-scout-A": "scheduled Trial (MANUAL) Fri 25 Dec 9:00 PM IST, AI label on, allowDeferral on, vidIQ postId 23703957-887a-4848-9ef8-d29e31f1bbbf, uploadId e94dda04-628a-40b1-9b06-8675741a475d",
+    "2026-12-25-upi-mdr-scout-B": "scheduled Trial (MANUAL) Sun 27 Dec 9:00 PM IST, AI label on, allowDeferral on, vidIQ postId 81cf2bd8-dbbf-4a4f-bce0-25597170bcde, uploadId 31eb1e05-2560-4ff4-8bee-1f54ef726674",
+    "2026-12-25-upi-mdr-scout-C": "scheduled Trial (MANUAL) Mon 28 Dec 9:00 PM IST, AI label on, allowDeferral on, vidIQ postId a2eab542-35a2-4980-9816-0098329afae1, uploadId e8d282c4-4391-4352-a402-48b8cfbf32cd",
+    "2026-12-25-upi-mdr-scout-D": "scheduled Trial (MANUAL) Tue 29 Dec 9:00 PM IST, AI label on, allowDeferral on, vidIQ postId 9d8a5be0-a095-4769-9a9a-076330031166, uploadId 92e64920-2aa6-449f-8e70-66349bcab487",
+    "2026-12-25-upi-mdr-scout-E": "scheduled Trial (MANUAL) Wed 30 Dec 9:00 PM IST, AI label on, allowDeferral on, vidIQ postId e5451352-84fa-42e5-b9e1-ab5e5e81724f, uploadId 62fe6f34-abff-4630-a5c6-6e698d7ae3d5",
+    "2026-12-25-upi-mdr-scout-F": "scheduled Trial (MANUAL) Thu 31 Dec 12:00 PM IST, AI label on, allowDeferral on, vidIQ postId e79a75a6-cd47-41b5-88eb-0aca06a88ba5, uploadId 4040c815-99d9-4dcd-986a-f0f884477407"
   },
   "hold": {},
   "_notes": [
@@ -1128,7 +1135,7 @@
         "page_version": "M",
         "trial_versions": "A-F",
         "timely": "Scout live news is from 23 Dec 2026",
-        "status": "READY: video/, covers/ and captions/ for M and A-F",
+        "status": "SCHEDULED by the manager 25 Dec 2026: do not schedule again",
         "note": "Use the M file from this folder. The unscheduled vidIQ draft f7fe943e-6307-4a4d-855c-36f77bf182e8 holds the older M cut."
       }
     ]

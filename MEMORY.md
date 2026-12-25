@@ -26,8 +26,9 @@ User rule: the manager decides which video goes first after checking topic, hook
 - Daily caps set by the manager: Traders Station 16 Trials, Arshad 14 Trials (8 AM-9 PM, 1 an hour), plus 5 main page posts each (and 1 Traders Station carousel). If posts start failing or hang on "preparing", go back to 12 Trials.
 - Order logic: deadlines and dated prices first, then money rules, fraud and savings topics, evergreen lessons next, community/WhatsApp calls last. One version of a topic per day on Traders Station.
 - Traders Station: times are in pipeline/trial-reels/schedule.json. sagar-defence-ipo-m stays on hold (IPO closed 24 Dec).
-- Arshad main page: Fri 25 Dec 3 PM Zerodha/Acko, 6 PM SME IPO, 9 PM bank cash; Sat 26 9 AM 2027 holidays, 12 PM e-challan, 3 PM MCX evening, 6 PM gold 3 dates, 9 PM MSEDCL; Sun 27 9 AM Nifty Wednesday, 12 PM RBA gold, 3 PM WhatsApp CTA. Next free: Sun 27 6 PM.
-- Arshad Trials: COVID B-F moved up to Sat 9 PM and Sun-Wed 8 AM. 9 PM on 27-30 Dec and Thu 31 Dec from 12 PM are kept for UPI MDR A-F (r68). UPI M goes on Sun 27 Dec 6 PM once M v2 is pushed. Top 5 swing: 7 versions still held.
+- Arshad main page: Fri 25 Dec 3 PM Zerodha/Acko, 6 PM UPI MDR (r68), 9 PM bank cash; Sat 26 9 AM 2027 holidays, 12 PM e-challan, 3 PM MCX evening, 6 PM gold 3 dates, 9 PM MSEDCL; Sun 27 9 AM Nifty Wednesday, 12 PM RBA gold, 3 PM WhatsApp CTA. 6 PM SME IPO. Next free: Sun 27 9 PM.
+- Arshad Trials: COVID B-F moved up to Sat 9 PM and Sun-Wed 8 AM. UPI MDR (r68): A Fri 25 9 PM, B-E Sun-Wed 9 PM, F Thu 31 12 PM, all scheduled. Next free Trial slot: Thu 31 1 PM. Top 5 swing: 7 versions still held.
+- User, 25 Dec: check GitHub first before posting main or Trial, so the latest reel is not missed. The manager checks at 8:20 and 11:20 AM, 2:20, 5:20 and 8:20 PM IST.
 - Video sessions: when a reel is ready, set its status to "ready" in ready_for_manager. This replaces the older slot lists below.
 
 ## STANDING RULE: this session only makes videos (@arshad_76__, 25 Dec 2026, newest)
