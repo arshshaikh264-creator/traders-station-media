@@ -40,9 +40,10 @@ def nums(d,W,H):
 card('r73','nums',900,560,nums)
 def cfo(d,W,H):
     ct(d,450,30,'OPERATING CASH FLOW',arch(72),W_)
-    for i,l in enumerate(('FY24','FY25','FY26')):
-        x=170+i*280; d.rounded_rectangle([x-115,150,x+115,390],22,fill=(24,30,42)); ct(d,x,175,l,arch(56),MUT); ct(d,x,265,'NEGATIVE',arch(48),RD,200)
-    ct(d,450,425,'3 SAAL SE CASH BAHAR',arch(56),GOLD); ct(d,450,508,'Source: media reports',inter(26),MUT)
+    for i,(l,v) in enumerate((('FY24','-₹37.7 CR'),('FY25','-₹80.2 CR'),('FY26','-₹7.6 CR'))):
+        x=170+i*280; d.rounded_rectangle([x-125,140,x+125,325],22,fill=(24,30,42)); ct(d,x,160,l,arch(52),MUT); ct(d,x,232,v,arch(56),RD,225)
+    d.rounded_rectangle([45,350,855,480],22,fill=(24,30,42)); d.text((75,392),'JUNE 2026 QUARTER',font=arch(42),fill=W_); d.text((575,386),'+₹0.17 CR',font=arch(52),fill=G)
+    ct(d,450,508,'Source: media reports',inter(26),MUT)
 card('r73','cfo',900,560,cfo)
 def save(d,W,H): d.polygon([(370,50),(530,50),(530,290),(450,225),(370,290)],fill=GOLD); ct(d,450,325,'SAVE KARO',arch(120),W_); ct(d,450,475,'IPO 28 se 30 December',inter(42),GOLD)
 card('r73','save',900,560,save)

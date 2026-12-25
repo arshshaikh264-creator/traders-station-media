@@ -897,7 +897,9 @@ User: "Generate a full 3D version with high quality and 60FPS … best for insta
 - LESSON: after a long pause in the voice, the aligner can put the next word too early (1.2 s here). Check sync max, not only the median, and confirm against the raw audio before changing anything.
 
 ## r73 · Transline Technologies IPO, Samsung funds (@arshad_76__, 25 Dec 2026)
-- Reference DhXp0BFRaCv. Folder reels/2026-12-25-arshad-transline-samsung-anchor. M 68 s, -14.2 LUFS, captions within 0.19 s, no black frames. TIME-SENSITIVE: IPO 28-30 Dec.
+- Reference DhXp0BFRaCv. Folder reels/2026-12-25-arshad-transline-samsung-anchor. M v2 70.8 s, -14.2 LUFS, captions within 0.13 s, no black frames. TIME-SENSITIVE: IPO 28-30 Dec.
 - Corrected against the reference: the Samsung buyers are investment funds, not the phone maker; its OYO 1.89x subscription was dropped (reports say 1.74x). Facts in build/SOURCES.md; RHP not opened.
 - Music: M Final Step, A Meditating Beat, B Dreams of Vain, C Screen Saver, D Evil Incoming, E From Page to Practice, F Desert Fox Underscore. The library was extended because the story list had looped.
+- FIX: first M (4441bdd) said "teen saal se negative hai" for operating cash flow; it was slightly positive (+0.17 crore) in the June 2026 quarter. Found by the manager, confirmed in several reviews, voice/card/caption corrected in v2.
+- LESSON: before saying a trend is still going on, check the latest quarter too.
 - LESSONS: check the hook audio for a line spoken twice (one take did that); reference cards may carry "AI" text, crop it out; music is chosen in the alist.py 'synth' step, not 'mix'.

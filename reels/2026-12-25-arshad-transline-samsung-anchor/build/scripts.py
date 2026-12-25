@@ -200,7 +200,7 @@ R['r73'] = dict(slug='transline-samsung-ipo', ref='DhXp0BFRaCv', title='Translin
  ("5 DATES", "IPO, *atthaais se tees* December tak khula hai."),
  ("6 OFS", "Par ye poora, *offer for sale* hai. Matlab paisa *company ko nahi,* bechne wale *shareholders* ko jaayega."),
  ("7 NUMBERS", "Numbers dekho. Pichhle saal profit *sattar crore,* par June quarter mein, *do crore* se zyada ka *loss.*"),
- (None, "Aur operating *cash flow,* teen saal se *negative* hai."),
+ (None, "Aur operating *cash flow,* teen saal *negative* raha. June quarter mein jaake, thoda *positive* hua."),
  ("8 DHYAAN", "Toh *bada naam* dekh ke, aankh band mat karna. R H P padho, aur *research khud* karo. Ye *investment advice nahi* hai."),
  ("SAVE KARO", "*Save* karo, aur aise IPO updates ke liye, *follow* karo."),
 ], HOOKS=[

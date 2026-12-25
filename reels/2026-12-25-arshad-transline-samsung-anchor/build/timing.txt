@@ -1,5 +1,5 @@
 r73 · Transline IPO: Samsung funds, OFS
-BODY CLOCK (seconds from body start; the hook plays before 0). Body length BD = 60.87 s (last 2.6 s = outro hold).
+BODY CLOCK (seconds from body start; the hook plays before 0). Body length BD = 63.62 s (last 2.6 s = outro hold).
 
 
 == STATION: 1 COMPANY (starts 0.02)
@@ -23,10 +23,10 @@ BODY CLOCK (seconds from body start; the hook plays before 0). Body length BD = 
 
 == STATION: 7 NUMBERS (starts 39.566)
   39.57  Numbers dekho. Pichhle saal profit *sattar crore,* par June quarter mein, *do crore* se zyada ka *loss.*
-  45.73  Aur operating *cash flow,* teen saal se *negative* hai.
+  45.69  Aur operating *cash flow,* teen saal *negative* raha. June quarter mein jaake, thoda *positive* hua.
 
-== STATION: 8 DHYAAN (starts 48.893)
-  48.89  Toh *bada naam* dekh ke, aankh band mat karna. R H P padho, aur *research khud* karo. Ye *investment advice nahi* hai.
+== STATION: 8 DHYAAN (starts 51.634)
+  51.63  Toh *bada naam* dekh ke, aankh band mat karna. R H P padho, aur *research khud* karo. Ye *investment advice nahi* hai.
 
-== STATION: SAVE KARO (starts 55.557)
-  55.56  *Save* karo, aur aise IPO updates ke liye, *follow* karo.
+== STATION: SAVE KARO (starts 58.319)
+  58.32  *Save* karo, aur aise IPO updates ke liye, *follow* karo.
