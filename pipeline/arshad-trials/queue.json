@@ -1135,7 +1135,7 @@
         "page_version": "M",
         "trial_versions": "A-F",
         "timely": "Scout live news is from 23 Dec 2026",
-        "status": "SCHEDULED by the manager 25 Dec 2026, but the videos must be SWAPPED: new M and A-F with the reference images are rendering (user asked, 25 Dec). Keep the times, replace the media before M goes out Fri 25 Dec 6:00 PM IST.",
+        "status": "M READY (new, with the reference images): swap the media of the post set for Fri 25 Dec 6:00 PM IST. A-F still rendering, wait for them.",
         "note": "Use the M file from this folder. The unscheduled vidIQ draft f7fe943e-6307-4a4d-855c-36f77bf182e8 holds the older M cut."
       }
     ]
