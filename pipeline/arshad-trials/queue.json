@@ -1163,7 +1163,8 @@
         "trial_versions": "A-F",
         "timely": "COVID variant PJ.2.1, WHO update of 23 Dec 2026",
         "status": "M SCHEDULED Mon 28 Dec 9 AM IST, do not schedule again. A-F: wait for the files, then the manager schedules them.",
-        "note": "New reel (r70, movie-plan hook), not the same as arshad-covid-perijove (r67), which is live and scheduled. Space them out. Fact fix: WHO listed PJ.2.1 on 19 Nov 2026, not 23 Dec; 30 countries is a media count, not a WHO count."
+        "note": "New reel (r70, movie-plan hook), not the same as arshad-covid-perijove (r67), which is live and scheduled. Space them out. Fact fix: WHO listed PJ.2.1 on 19 Nov 2026, not 23 Dec; 30 countries is a media count, not a WHO count.",
+        "trials_status": "ready: A-F with covers and captions, use video/arshad_covid_is_back_<A-F>_kw.mp4"
       }
     ]
   }

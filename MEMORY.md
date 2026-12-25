@@ -846,3 +846,11 @@ User: "Generate a full 3D version with high quality and 60FPS … best for insta
 ## Videos on YouTube are deleted from GitHub (25 Dec 2026)
 - User asked to delete videos already uploaded to YouTube from GitHub. 106 reel.mp4 files (2.4 GB) removed; list, YouTube links and restore commit: pipeline/trial-reels/youtube_deleted.json. Captions, covers and notes stay.
 - Kept although on YouTube, because they are not on Instagram yet: oyo-ipo-7-terms-a, 5-stocks-near-breakout-a, mid-air-refueling-3d-a, jan-1-six-money-rules-a.
+
+## r70 · COVID variant PJ.2.1 "Covid-19 is back?" (@arshad_76__, 25 Dec 2026)
+- Reference DhXWXfxIjrr (user: "Use the exact Hook For M use the reference Video and Photo And Background Music same But do not use the creator Face"). Folder reels/2026-12-25-arshad-covid-is-back/ (NOT arshad-covid-perijove, that is r67).
+- M = the reference's opening lines in our voice, its photos/cards, its own background music with the voice removed. A-F use the same music.
+- "Hospitalisation increased" left out (no source). Facts: build/SOURCES.md.
+- Checks: M 60.4 s, -14.2 LUFS. A-F 53.7-55.0 s, -14.1 to -14.5 LUFS. Sync median about 0.1 s.
+- LESSON 1: before packing, check that the reel folder does not exist yet (r70 briefly overwrote r67 files in commit 2bc5b1e; restored in f3046ce).
+- LESSON 2: alist.py finds the reference music by reel number; an M build (r1NN) needs its own r1NN_ref_(Instrumental).wav link. Verify by comparing music_A.wav with the reference track.
