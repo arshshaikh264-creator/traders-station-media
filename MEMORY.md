@@ -435,6 +435,7 @@ Use on covers, hook cards and caption pills: dark colour = background, lighter o
 - Rule (user, 25 Dec 2026): M uses the reference reel's EXACT hook (in our voice) when a reference is sent; personal buy/apply lines are still left out.
 - Reel 80 (transline-ipo-company-zero, cb77ee9): M + A-F, neon covers, bed educational-1. TIME-SENSITIVE: IPO open 28 to 30 Dec 2026. SCHEDULED 25 Dec: M main page Sun 27 Dec 6 PM; Trials D Fri 25 10 PM, C Sat 26 12 PM, F Sun 27 12 PM, E Mon 28 12 PM, B Tue 29 12 PM, A Wed 30 10 AM. Moved: poora-finance-ek-map-m to Tue 29 9 AM; index-fund-kya-hai c-f to 30 Dec-2 Jan 12 PM. Next free Traders Station main slot: Tue 29 12 PM.
 - Reel 81 (flight-cancel-refund-rights, 32ed675): M + A-F, neon covers, bed educational-2. Evergreen. Not scheduled; the Social Media Manager decides.
+- Reel 79 (five-banks-cyber-attack, 796370a): M + A-F, neon covers, bed engaging-1. News topic: check Bank of India status before posting; RBI rule starts 1 Jan 2027. Not scheduled; the Social Media Manager decides. Next free reel number: 82.
 - Rule: after each reel is pushed + sent, add one line here (reel, slug, commit). Chat compaction can't be triggered by Claude; user can type /compact, or the harness compacts automatically when context fills.
 
 - RULE (20 Dec, user): "Use bike explainer only for trading day series / For rest others please use the Style that we used in Traders station".
