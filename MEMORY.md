@@ -3,7 +3,19 @@
 Paste this file's link into a new chat and say "read this first". The full rules are in
 [`pipeline/ts-v2/brand/brand.md`](pipeline/ts-v2/brand/brand.md): read that next.
 
-_Last updated: 15 Dec 2026._
+_Last updated: 25 Dec 2026 (night)._
+
+## TRADERS STATION: START HERE (video session, newest rules; these win over older lines below)
+1. The user sends a reference reel link. Claude makes an original version: same length and line order, own visuals, facts checked. No creator face, logo, mascot, handle or series tag; no comment-to-DM, no personal buy or apply lines.
+2. Each reel = 7 versions: M (main page) + A-F (Trial). Hook types are in the table below. M uses the reference's EXACT hook, in our voice.
+3. Voice: Speko google-tts gemini-3.8-flash-tts, hi-IN. D is calm. Never speed the voice up.
+4. Look: dark theme A, logo and handle, no borders or boxes. No "AI" text on screen. 1080x1920, 60 fps, -14 LUFS.
+5. Covers: neon style, one per version (tools/neon.cjs).
+6. Music: decide the video type first, then take the next bed of that type (tools/beds.py). ONE bed for all 7 versions of a reel ("Use the same Background Sound for All Version"), never the same sound in two reels in a row. (The "different track per version" rule further down belongs to @arshad_76__.)
+7. post_captions.md with M and A-F: caption, Keywords line, 5+ hashtags, fact base, song name.
+8. Push to reels/<date>-<slug>-<v>/, send the videos to the user, add one line to this file. STOP there: the Social Media Manager decides the order and schedule. Do not post, schedule or touch schedule.json.
+- Done up to reel 81. Next reel number: 82. Latest: 79 five-banks-cyber-attack, 80 transline-ipo-company-zero (IPO closes 30 Dec 2026), 81 flight-cancel-refund-rights.
+- Pull with rebase before every push (another session pushes too). Copyrighted audio and personal details never go in this public repo.
 
 ## Who / what
 - Instagram account: **@traders_station____** ("Traders Station · Learn & Earn"), Hindi/Hinglish trading and personal-finance reels.
