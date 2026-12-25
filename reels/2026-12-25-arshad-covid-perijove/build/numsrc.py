@@ -5,10 +5,15 @@ RN=sys.argv[1]
 MM={'r64':[('Baees December','22 December'),('do lakh','₹2 lakh'),('ek lakh','₹1 lakh'),('teen crore','₹3 crore'),('ek share','1 share'),('teen saal','3 saal'),('do dikkatein','2 dikkatein')],
 'r65':[('November unnees sau pachaanve','November 1995'),('October do hazaar chaubees','October 2024'),('pachees lakh','₹25 lakh'),('atharah lakh','₹18 lakh'),('ek lakh chaalees hazaar','₹1.4 lakh'),('ek lakh','₹1 lakh'),('July do hazaar ek','July 2001'),('ek sau tees pratishat','130%'),('ek sau sadsath pratishat','167%'),('chaar din','4 din')],
 'r66':[('Ikkees December','21 December'),('chaar lead','4 lead'),('das pratishat','10%'),('baarah sau pachaas crore','₹1,250 crore'),('do hazaar nau sau crore','₹2,900 crore'),('do sau chhabbees crore','₹226 crore')],
-'r67':[('P J do point ek','PJ.2.1'),('unnees November','19 November'),('gyaarah December','11 December'),('Do hazaar bees','2020'),('adtees pratishat','38%')]}
-MM['r167']=MM['r67']; M=MM[RN]
+'r67':[('P J do point ek','PJ.2.1'),('unnees November','19 November'),('gyaarah December','11 December'),('Do hazaar bees','2020'),('adtees pratishat','38%')],
+'r68':[('M D R','MDR'),('Baees December','22 December'),('Do hazaar rupaye','₹2,000'),('zero point chaar pratishat','0.4%'),('das hazaar','₹10,000'),('chaalees rupaye','₹40'),('one million','1 million')],
+'r69':[('Pachees December','25 December'),('saadhe teen baje','3:30 baje'),('saat houseboat','7 houseboat'),('Do hazaar baees','2022'),('dhai crore','₹2.5 crore'),('number das','number 10')],
+ 'r70':[('P J do point ek','PJ.2.1'),('chaubees badlav','24 badlav'),('tees se','30 se'),('tees deshon','30 deshon')]}
+MM['r167']=MM['r67']; MM['r168']=MM['r68']; MM['r169']=MM['r69']; MM['r170']=MM['r70']; M=MM[RN]; import os
 for V in 'ABCDEF':
-    p=f'{SP}/{RN}/web/tl_{V}.json'; t=json.load(open(p)); W=t['words']; j=0; NW=[]
+    p=f'{SP}/{RN}/web/tl_{V}.json'
+    if not os.path.exists(p): continue
+    t=json.load(open(p)); W=t['words']; j=0; NW=[]
     for c in t['captions']:
         toks=c['t'].replace('*','').split(); n=len(toks); ws=W[j:j+n]; j+=n
         tx=c['t']

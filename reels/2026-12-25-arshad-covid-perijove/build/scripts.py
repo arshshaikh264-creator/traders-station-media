@@ -85,3 +85,64 @@ R['r67'] = dict(slug='covid-perijove-market', ref='DhWMVllSPsx', title='COVID ka
 ], CAPTION=C)
 import copy as _c
 R['r167']=_c.deepcopy(R['r67']); R['r167']['HOOKS'][0]=("❓ SAWAAL", [["COVID CRASH KE BAAD", 0], ["KITNA TIME LAGA?", 1]], "COVID crash ke baad, Nifty ko wapas record tak aane mein kitna time laga?")
+R['r68'] = dict(slug='upi-mdr-scout', ref='DhVVRlWo-SA', title='UPI MDR charge hold par', LINES=[
+ ("UPI PAR CHARGE?", "Sarkar ne *sansad* mein bataya hai ki, UPI par *M D R* charge, abhi *hold* par hai."),
+ (None, "*Baees December* ko, Rajya Sabha ke jawab mein, koi *nayi tareekh nahi* di gayi."),
+ ("MDR KYA HAI?", "M D R, yaani wo *fees*, jo *dukaandaar* payment lene par deta hai."),
+ ("PLAN KYA THA?", "Plan ye tha. *Do hazaar rupaye* se upar ki merchant payment par, *zero point chaar pratishat.*"),
+ (None, "Matlab *das hazaar* ki payment par, dukaandaar ke *chaalees rupaye.*"),
+ ("KISPE NAHI THA?", "Dost ya family ko paise bhejna, is plan mein bhi *free* tha."),
+ ("LOGON KA SAWAAL", "Fees *dukaandaar* ko deni thi, *customer ko nahi.*"),
+ (None, "Par logon ka sawaal tha, kya ye kharcha, saamaan ke *daam mein* jud jaayega?"),
+ ("ABHI KYA HAI?", "Toh abhi ke liye, UPI par *koi naya charge nahi.*"),
+ (None, "Par dhyaan rahe, plan *cancel nahi* hua. Sirf *taala* gaya hai."),
+ ("AAP BATAO", "Aapke hisaab se, kya UPI hamesha *free* rehna chahiye? *Comment* karo. Aur *follow* karo."),
+], HOOKS=[
+ ("❓ SAWAAL", [["SCOUT KA 1 MILLION", 0], ["AUR UPI CHARGE?", 1]], "Scout ke live ka one million, sabko pata hai. UPI charges ka kya hua, pata hai?"),
+ ("🔄 ULTA", [["SCOUT LIVE DEKHA", 0], ["YE KISNE DEKHA?", 1]], "Scout ka live sabne dekha. Par UPI ki ye badi khabar, kisne dekhi?"),
+ ("🤫 ANDAR KI BAAT", [["BAAT SCOUT KI", 0], ["KHABAR UPI KI", 1]], "Sab Scout ke live ki baat kar rahe hain. UPI ki is khabar ki, bahut kam."),
+ ("⚠️ WARNING", [["SCOUT LIVE SE PEHLE", 0], ["YE KHABAR DEKHO", 1]], "Scout ke live se pehle, ye khabar dekho. UPI chalate ho, toh ruk jao."),
+ ("🎯 AAPKE LIYE", [["SCOUT LIVE DEKHA?", 0], ["AB UPI KI KHABAR", 1]], "Scout ka live dekha? Achha hai. Ab wo khabar, jo aapke UPI se judi hai."),
+ ("⚖️ VS", [["SCOUT KA 1 MILLION", 0], ["YA UPI CHARGE?", 1]], "Scout ka one million, ya UPI ka charge? Aapki jeb se kaunsi khabar judi hai?"),
+], CAPTION=C if 'C' in globals() else '')
+R['r69'] = dict(slug='dal-lake-fire', ref='DhXUy0dSLQB', title='Dal Lake ki aag', LINES=[
+ ("DAL LAKE MEIN AAG", "*Pachees December* ki subah, *saadhe teen baje* ke aas paas, Srinagar ki *Dal Lake* mein bhayankar aag lagi."),
+ (None, "Reports ke mutabik, *saat houseboat* jal gaye. Huts ki ginti *alag alag* batayi ja rahi hai."),
+ ("TOURIST SURAKSHIT", "Raahat ki baat ye hai ki, *sabhi tourist surakshit* nikaal liye gaye."),
+ ("AAG KAISE PHAILI?", "Adhikariyon ne bataya, kai *gas cylinder* phatne se, aag tezi se phaili."),
+ (None, "Par aag *lagi kaise*, ye abhi *saaf nahi* hai."),
+ ("LOCALS KA NUKSAAN", "Aur jin parivaaron ki houseboat jali, unki *kamai ka zariya* bhi chala gaya. Wo bhi *tourist season* mein."),
+ (None, "*Do hazaar baees* ki ek aag ke baad, *ek houseboat* ka nuksaan, lagbhag *dhai crore* bataya gaya tha."),
+ ("INSURANCE THA?", "Is baar kitno ke paas *fire insurance* tha, ye abhi *pata nahi*."),
+ ("BOOKING HAI?", "Aapki booking *Ghat number das* ke paas hai? Toh nikalne se pehle, host ko *call karke confirm* karo."),
+ (None, "Aur apne *ghar ya dukaan* ka insurance ho, toh dekh lo, usme *aag cover* hai ya nahi."),
+ ("AAP BATAO", "Kya aap *Kashmir* jaa rahe ho? *Comment* karo. Aur *follow* karo."),
+], HOOKS=[
+ ("❓ SAWAAL", [["DAL LAKE MEIN AAG", 0], ["TRIP KA KYA HOGA?", 1]], "Dal Lake mein badi aag lagi hai. Ab Kashmir trip ka kya hoga?"),
+ ("🔄 ULTA", [["TOURIST SAFE HAIN", 0], ["LOCALS KA KYA?", 1]], "Dal Lake ki aag mein, tourist safe hain. Par wahan ke locals ka kya?"),
+ ("🤫 ANDAR KI BAAT", [["AAG SABNE DEKHI", 0], ["PAISE KI BAAT NAHI", 1]], "Dal Lake ki aag sabne dekhi. Par paise wali ye baat, kam log bata rahe hain."),
+ ("⚠️ WARNING", [["HOUSEBOAT BOOK HAI?", 0], ["PEHLE YE DEKHO", 1]], "Kashmir mein houseboat book ki hai? Nikalne se pehle, ye khabar dekh lo."),
+ ("🎯 AAPKE LIYE", [["NEW YEAR PAR", 0], ["KASHMIR JAA RAHE HO?", 1]], "New Year par Kashmir jaa rahe ho? Toh ye khabar aapke liye hai."),
+ ("⚖️ VS", [["TRIP CANCEL", 0], ["YA CONFIRM?", 1]], "Darr kar trip cancel karein, ya pehle booking confirm karein? Dal Lake ki khabar samjho."),
+], CAPTION=C if 'C' in globals() else '')
+
+R['r70'] = dict(slug='covid-perijove', ref='DhXWXfxIjrr', title='COVID ka naya variant', LINES=[
+ ("NAYA VARIANT", "Iska naam hai *P J do point ek*, yaani *Perijove*."),
+ ("WHO NE KYA KAHA?", "*WHO* ne ise, *variant under monitoring* mein rakha hai. Aur abhi iska *risk low* bataya hai."),
+ (None, "Iske spike protein mein, *chaubees badlav* mile hain. Isliye is par *nazar rakhi* ja rahi hai."),
+ ("KAHAN MILA?", "Ye America se lekar Europe tak, *tees se zyada deshon* mein mil chuka hai."),
+ ("SYMPTOMS", "Symptoms wahi hain. *Bukhaar, khaansi,* gale mein dard, sar dard, aur thakaan."),
+ (None, "Koi *naya ya alag symptom*, abhi tak *nahi mila*."),
+ ("KITNA GAMBHIR?", "WHO ke mutabik, *zyada gambhir* bimaari ka *saboot nahi* hai. Par *data abhi kam* hai."),
+ (None, "Aur *vaccine*, gambhir bimaari se abhi bhi *bachati hai*."),
+ ("KYA KAREIN?", "Toh *panic nahi, precaution*. Haath dhote raho. Symptoms ho, toh *mask pehno*, aur *doctor se milo*."),
+ (None, "Aur *official news* par dhyaan do, WhatsApp forward par nahi."),
+ ("SHARE KARO", "Ye video *share* karo. Aur aage ke update ke liye, *follow* karo."),
+], HOOKS=[
+ ("❓ SAWAAL", [["COVID WAPAS AA GAYA?", 0], ["30 DESHON MEIN MILA", 1]], "Kya COVID wapas aa gaya? Naya variant, tees deshon mein mila hai."),
+ ("🔄 ULTA", [["VARIANT NAYA HAI", 0], ["SYMPTOMS PURANE", 1]], "Variant naya hai, par symptoms wahi purane. Toh phir itni charcha kyun?"),
+ ("🤫 ANDAR KI BAAT", [["NAYE VARIANT PAR", 0], ["WHO NE KYA KAHA?", 1]], "COVID ke naye variant par, WHO ne asal mein kya kaha? Ye suno."),
+ ("⚠️ WARNING", [["NEW YEAR PARTY?", 0], ["PEHLE YE SUN LO", 1]], "New Year party mein jaane se pehle, COVID ki ye khabar sun lo."),
+ ("🎯 AAPKE LIYE", [["VIDESH SE AAYE HO?", 0], ["YE KHABAR DEKHO", 1]], "Videsh se wapas aaye ho, ya jaane wale ho? Ye khabar aapke liye hai."),
+ ("⚖️ VS", [["PANIC", 0], ["YA PRECAUTION?", 1]], "Panic, ya precaution? COVID ke naye variant par, kya karna chahiye?"),
+], CAPTION=C if 'C' in globals() else '')
