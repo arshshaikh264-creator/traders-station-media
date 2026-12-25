@@ -1,0 +1,28 @@
+r69 · Dal Lake ki aag
+BODY CLOCK (seconds from body start; the hook plays before 0). Body length BD = 55.96 s (last 2.6 s = outro hold).
+
+
+== STATION: DAL LAKE MEIN AAG (starts 0)
+   0.00  *Pachees December* ki subah, *saadhe teen baje* ke aas paas, Srinagar ki *Dal Lake* mein bhayankar aag lagi.
+   6.66  Reports ke mutabik, *saat houseboat* jal gaye. Huts ki ginti *alag alag* batayi ja rahi hai.
+
+== STATION: TOURIST SURAKSHIT (starts 12.809)
+  12.81  Raahat ki baat ye hai ki, *sabhi tourist surakshit* nikaal liye gaye.
+
+== STATION: AAG KAISE PHAILI? (starts 16.591)
+  16.59  Adhikariyon ne bataya, kai *gas cylinder* phatne se, aag tezi se phaili.
+  21.29  Par aag *lagi kaise*, ye abhi *saaf nahi* hai.
+
+== STATION: LOCALS KA NUKSAAN (starts 24.797)
+  24.80  Aur jin parivaaron ki houseboat jali, unki *kamai ka zariya* bhi chala gaya. Wo bhi *tourist season* mein.
+  31.04  *Do hazaar baees* ki ek aag ke baad, *ek houseboat* ka nuksaan, lagbhag *dhai crore* bataya gaya tha.
+
+== STATION: INSURANCE THA? (starts 36.664)
+  36.66  Is baar kitno ke paas *fire insurance* tha, ye abhi *pata nahi*.
+
+== STATION: BOOKING HAI? (starts 40.167)
+  40.17  Aapki booking *Ghat number das* ke paas hai? Toh nikalne se pehle, host ko *call karke confirm* karo.
+  45.59  Aur apne *ghar ya dukaan* ka insurance ho, toh dekh lo, usme *aag cover* hai ya nahi.
+
+== STATION: AAP BATAO (starts 50.254)
+  50.25  Kya aap *Kashmir* jaa rahe ho? *Comment* karo. Aur *follow* karo.

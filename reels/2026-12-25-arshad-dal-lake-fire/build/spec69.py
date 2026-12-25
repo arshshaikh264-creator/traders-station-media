@@ -1,0 +1,9 @@
+src=open('/tmp/claude-0/s/192500004830/scratchpad/r64tools/specs.py').read(); exec(src[:src.index("make('r64'")])
+Vd=lambda pre,n,a,b,h=560:['vid',a,b,pre,n,15,540,930,h]
+SEC=[(0,'DAL LAKE MEIN AAG','25 DECEMBER · SUBAH','DAL LAKE MEIN AAG','r'),(12.81,'TOURIST SURAKSHIT','RAAHAT KI BAAT','TOURIST SURAKSHIT','g'),(16.59,'AAG KAISE PHAILI?','ADHIKARIYON NE BATAYA','AAG TEZI SE PHAILI','r'),(24.80,'LOCALS KA NUKSAAN','HOUSEBOAT HI ROZGAAR THA','KAMAI KA ZARIYA GAYA','y'),(36.66,'INSURANCE THA?','ABHI PATA NAHI','INSURANCE THA?','w'),(40.17,'BOOKING HAI?','NIKALNE SE PEHLE','BOOKING CONFIRM KARO','y'),(50.25,'AAP BATAO','AAPKA PLAN','KASHMIR JAA RAHE HO?','g')]
+HH={'A':('DAL LAKE MEIN AAG','r','TRIP KA KYA HOGA?','w'),'B':('TOURIST SAFE HAIN','g','LOCALS KA KYA?','r'),'C':('AAG SABNE DEKHI','w','PAISE KI BAAT NAHI','y'),'D':('HOUSEBOAT BOOK HAI?','w','PEHLE YE DEKHO','r'),'E':('NEW YEAR PAR','w','KASHMIR JAA RAHE HO?','g'),'F':('TRIP CANCEL','r','YA CONFIRM?','g')}
+fa=lambda a,b:Vd('fa',75,a,b,570)
+HK={'A':[fa(.05,N)],'B':[fa(.05,2.0),Vd('fd',34,2.05,N,510)],'C':[fa(.05,N)],'D':[P('boat',.05,1.65,570),fa(1.7,N)],'E':[fa(.05,N)],'F':[fa(.05,1.55),P('vs',1.6,N,560)]}
+BODY=[Vd('fb',38,.1,2.65,580),P('boat',2.7,4.3,580),Vd('fc',54,4.35,6.6,580),P('hl',6.72,9.6,335),P('count',9.7,12.65,560),P('truck',12.87,14.28,580),P('safe',14.33,16.45,560),P('nie',16.65,19.3,490),P('boat',19.35,21.15,560),P('cause',21.35,24.6,560),
+ Vd('fd',34,24.86,27.1,515),P('men',27.2,29.35,580),Vd('fe',37,29.42,30.95,515),P('crore',31.1,34.0,560),P('crore',34.05,36.5,500),P('ins',36.72,38.4,520),P('ins',38.45,40.0,570),P('ghat',40.23,42.1,560),P('call',42.25,45.5,560),P('home',45.65,48.2,520),P('home',48.25,50.1,570),P('poll',50.31,52.7,560),['follow',52.75,N]]
+make('r69','Dal Lake ki aag',SEC,HH,HK,BODY,24.80,24.7)
