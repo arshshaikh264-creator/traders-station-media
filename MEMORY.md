@@ -837,3 +837,8 @@ User: "Generate a full 3D version with high quality and 60FPS … best for insta
 - DONE and on GitHub: M v2 + A-F with covers and captions. Sync max 0.173 s, -14.1 to -14.5 LUFS.
 - M v2 follows the reference pacing (27 picture changes a minute, Breaking News on frame 1); style recipe in the reel's build/ folder.
 - Status Fri 25 Dec 2:15 PM IST: six A Trials (r54, r66, r64, r46, r50, r58) and the COVID page reel are LIVE, no failures; links in queue.json.
+
+## r69 · Dal Lake fire, 25 Dec 2026 (@arshad_76__)
+- Reference DhXUy0dSLQB (user: "Use the Reference Video and Photo But dont use creator face"). Folder reels/2026-12-25-arshad-dal-lake-fire/: M + A-F, covers, captions, _kw copies. Timely news.
+- Real fire clips, photos and headline cards cropped from the reference; no creator face. Facts: build/SOURCES.md.
+- Checks: M 59.97 s, -14.4 LUFS, sync max 0.173 s. A-F 59.2-61.0 s, -14.1 to -14.3 LUFS, sync max 0.198 s.
