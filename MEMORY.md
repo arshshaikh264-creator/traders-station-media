@@ -28,6 +28,7 @@ User rule: the manager decides which video goes first after checking topic, hook
 - Traders Station: times are in pipeline/trial-reels/schedule.json. sagar-defence-ipo-m stays on hold (IPO closed 24 Dec).
 - Arshad main page: Fri 25 Dec 3 PM Zerodha/Acko, 6 PM UPI MDR (r68), 9 PM bank cash; Sat 26 9 AM 2027 holidays, 12 PM e-challan, 3 PM MCX evening, 6 PM gold 3 dates, 9 PM MSEDCL; Sun 27 9 AM Nifty Wednesday, 12 PM RBA gold, 3 PM WhatsApp CTA. 6 PM SME IPO. Next free: Sun 27 9 PM.
 - Arshad Trials: COVID B-F moved up to Sat 9 PM and Sun-Wed 8 AM. UPI MDR (r68): A Fri 25 9 PM, B-E Sun-Wed 9 PM, F Thu 31 12 PM, all scheduled. Next free Trial slot: Thu 31 1 PM. Top 5 swing: 7 versions still held.
+- User, 25 Dec: SEO keyword trick on every reel. Claude writes 6-8 real search terms per topic (no ChatGPT), saved in pipeline/trial-reels/keywords.json; pipeline/trial-reels/keyword_text.py adds them as small faint text at the bottom, and Traders Station captions carry a Keywords line. Traders Station: the hourly task does it. Arshad: main page reels use the *_M_kw.mp4 copies; Trials scheduled before 25 Dec 3 PM do not have it. Run the script on every new Arshad reel before upload.
 - User, 25 Dec: check GitHub first before posting main or Trial, so the latest reel is not missed. The manager checks at 8:20 and 11:20 AM, 2:20, 5:20 and 8:20 PM IST.
 - Video sessions: when a reel is ready, set its status to "ready" in ready_for_manager. This replaces the older slot lists below.
 
