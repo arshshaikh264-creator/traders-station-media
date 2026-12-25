@@ -1150,13 +1150,13 @@
         "trials_status": "ready: A-F with covers and captions, use video/arshad_dal_lake_fire_<A-F>_kw.mp4"
       },
       {
-        "folder": "reels/2026-12-25-arshad-covid-perijove",
+        "folder": "reels/2026-12-25-arshad-covid-is-back",
         "account": "arshad_76__",
         "page_version": "M",
         "trial_versions": "A-F",
         "timely": "COVID variant PJ.2.1, WHO update of 23 Dec 2026",
-        "status": "M ready: video/arshad_covid_perijove_M_kw.mp4. A-F are rendering and follow today.",
-        "note": "The page already had a COVID reel on 25 Dec (r67): space them out."
+        "status": "M ready: video/arshad_covid_is_back_M_kw.mp4. A-F are rendering and follow today.",
+        "note": "New reel (r70, movie-plan hook), not the same as arshad-covid-perijove (r67), which is live and scheduled. Space them out."
       }
     ]
   }
