@@ -800,6 +800,9 @@ User: "Generate a full 3D version with high quality and 60FPS … best for insta
 - Cover: vidIQ cannot set a cover, so the designed cover is the first frames of the video (Instagram uses the first frame). Caption: M hook line, one keyword line, details, sources, 8 hashtags.
 - Started with COVID M, Fri 25 Dec 12:00 PM IST (vidIQ postId 39817ece-461b-47ca-a131-69413855ff85). The other queued reels had no M, so M versions were made with a new hook line + the reel's own checked body: project r1NN, scripts r64tools/mkM.py, allM.sh, packM.py (scratchpad).
 - **User, 25 Dec: "Do not post at 12 am 3 am and 6 am".** Page slots are only 9 AM, 12 PM, 3 PM, 6 PM, 9 PM IST.
+- All 12 page M reels are live or scheduled in vidIQ (IDs in queue.json, keys ending -M). COVID Trials: A Sat 26 Dec 8 AM, B-F Thu 31 Dec 12-4 PM IST. Next free Trial slot Thu 31 Dec 5 PM; next free page slot Sun 27 Dec 6 PM.
+- Every status check should also look at the page M posts. Do not remove or repeat them.
+- Caption timing: the first caption of a line starts from captions[].s in web/tl_V.json, not from words[]; change both when fixing an early word. runT.sh skips parts whose logs say done, so empty out/log_V_1..4 before a re-render.
 - M lineup: Fri 25 Dec 3 PM Zerodha/Acko, 6 PM SME IPO rules, 9 PM gold events; Sat 26 Dec 9 AM 2027 holidays, 12 PM RBA gold, 3 PM commodity evening, 6 PM bank cash, 9 PM MSEDCL IPO; Sun 27 Dec 9 AM Nifty Wednesday, 12 PM e-challan, 3 PM WhatsApp CTA.
 
 ## Arshad Top 5 Swing Trades, December 2026 (25 Dec 2026): user's own finished video, 10 Trial versions A-J
