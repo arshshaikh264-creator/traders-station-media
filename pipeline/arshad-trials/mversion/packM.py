@@ -3,7 +3,7 @@ import sys,shutil,subprocess,os
 S='/tmp/claude-0/s/192500004830/scratchpad/'; sys.path.insert(0,S+'r64tools')
 G=S+'tsm/tsm/'
 import mkM
-F={66:('2026-12-25-arshad-zerodha-pehla-ipo','zerodha-pehla-ipo',"Zerodha IPO, Acko IPO aur merchant banker: simple mein samjho."),
+F={66:('2026-12-25-arshad-zerodha-pehla-ipo','zerodha-pehla-ipo',"Acko IPO aur Zerodha ka merchant banker wala kaam: simple mein samjho."),
 64:('2026-12-25-arshad-sme-ipo-new-rules','sme-ipo-new-rules',"SME IPO new rules 2026: minimum application, lot size aur market maker."),
 58:('2026-12-23-arshad-gold-3-events','gold-3-events',"Gold price aur January 2027: US CPI, Fed meeting aur crude oil."),
 62:('2026-12-23-arshad-2027-market-holidays','market-holidays',"Stock market holidays 2027: NSE aur BSE ki poori list."),
