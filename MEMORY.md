@@ -855,3 +855,14 @@ User: "Generate a full 3D version with high quality and 60FPS … best for insta
 - LESSON 1: before packing, check that the reel folder does not exist yet (r70 briefly overwrote r67 files in commit 2bc5b1e; restored in f3046ce).
 - LESSON 2: alist.py finds the reference music by reel number; an M build (r1NN) needs its own r1NN_ref_(Instrumental).wav link. Verify by comparing music_A.wav with the reference track.
 - r70 v2 (25 Dec evening): the reference's white card said WHO classified PJ.2.1 on 23 Dec 2026; the NICD date is 19 Nov 2026. The manager session caught it. M + A-F re-rendered with our own card, "30+" marked as media reports, captions fixed. LESSON 3: check every date and claim printed on a borrowed card, not only the spoken script.
+
+## Background music rule (user, 25 Dec 2026) - replaces "use the reference's own music" for new reels
+- "Use the Background Music Method in Our every Video" (reference DZiCxgXBrZC) + "Do not use same sound in every video Go in Proper Sequence method After Deciding what we are making".
+- Decide the video type first (educational / story / emotional / vlog / ad), then take the next unused track of that group. Every version M, A-F gets a different track. How-to, list and ledger: pipeline/arshad-trials/music/.
+- If the user asks for a reference's own music for one reel, that request wins for that reel.
+- Quality rule for new reels ("Video Quality Should be Best Quality"): crop from the highest-resolution reference, clips at 30 fps, final encode crf 14.
+
+## r71 · MedTech sector (@arshad_76__, 25 Dec 2026)
+- Reference DhVxUyGzKj5 ("Use the Reference Images or Video for Our Version / Video Quality Should be Best Quality"). Folder reels/2026-12-25-arshad-medtech-sector/: M + A-F.
+- The reference's clips and cards at native resolution, no creator face. Its three stock picks, prices and charts left out; Poly Medicure is only a revenue-vs-profit example. Facts: build/SOURCES.md.
+- M: 72.4 s, -14.3 LUFS, sync median 0.11 s.

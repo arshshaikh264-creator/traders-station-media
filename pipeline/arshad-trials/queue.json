@@ -1171,6 +1171,16 @@
         "status": "DONE: M Mon 28 Dec 9 AM; Trials A Sat 26 2 PM, D Sun 27 3 PM, E Tue 29 3 PM, B Wed 30 3 PM, C Thu 31 8 AM, F Thu 31 6 PM IST, all with corrected v2 files (2cdccf9). Do not schedule again.",
         "note": "New reel (r70, movie-plan hook), not the same as arshad-covid-perijove (r67), which is live and scheduled. Space them out. Fact fix: WHO listed PJ.2.1 on 19 Nov 2026, not 23 Dec; 30 countries is a media count, not a WHO count.",
         "trials_status": "ready v2 (corrected WHO card): A-F and M replaced on 25 Dec evening. Use only files from this commit or later, video/arshad_covid_is_back_<M,A-F>_kw.mp4. Swap the media and caption of the scheduled M; D before 31 Dec."
+      },
+      {
+        "folder": "reels/2026-12-25-arshad-medtech-sector",
+        "account": "arshad_76__",
+        "page_version": "M",
+        "trial_versions": "A-F",
+        "timely": "Evergreen (PLI 2.0 news is from Nov 2026). No rush.",
+        "status": "NOT scheduled",
+        "note": "Education only, no buy/sell call. AI label on.",
+        "trials_status": "M ready (video/arshad_medtech_sector_M_kw.mp4). A-F rendering, pushed soon."
       }
     ]
   }

@@ -1,0 +1,44 @@
+[
+ {
+  "reel": "r71",
+  "version": "M",
+  "type": "educational",
+  "track": "Goodnightmare"
+ },
+ {
+  "reel": "r71",
+  "version": "A",
+  "type": "educational",
+  "track": "Arpent"
+ },
+ {
+  "reel": "r71",
+  "version": "B",
+  "type": "story",
+  "track": "Abstract Anxiety"
+ },
+ {
+  "reel": "r71",
+  "version": "C",
+  "type": "story",
+  "track": "Spec Ops"
+ },
+ {
+  "reel": "r71",
+  "version": "D",
+  "type": "story",
+  "track": "The Drama"
+ },
+ {
+  "reel": "r71",
+  "version": "E",
+  "type": "educational",
+  "track": "Funky Energy Loop"
+ },
+ {
+  "reel": "r71",
+  "version": "F",
+  "type": "educational",
+  "track": "Driving Concern"
+ }
+]

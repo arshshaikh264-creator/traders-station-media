@@ -1,0 +1,28 @@
+r71 · MedTech sector samjho
+BODY CLOCK (seconds from body start; the hook plays before 0). Body length BD = 63.47 s (last 2.6 s = outro hold).
+
+
+== STATION: MEDTECH KYA HAI? (starts 0)
+   0.00  Ye sector hai *MedTech*. Yaani *medical devices*, hospital equipment, aur *MRI* jaisi badi machines.
+   6.95  Reports ke mutabik, India apne lagbhag *sattar percent* medical devices, *import karta hai*.
+
+== STATION: COVID KA ASAR (starts 11.988)
+  11.99  COVID ke time *supply chain tooti*, toh ye kamzori sabko dikhi.
+
+== STATION: PLI SCHEME (starts 15.31)
+  15.31  *Do hazaar bees* mein, sarkar *PLI scheme* laayi. Par COVID aur project delay se, *kaam dheema* raha.
+  22.36  Ab *PLI two point zero* aaya hai. Scheme *do hazaar paintees chhattees* tak badhi, aur lagbhag *sattaees sau crore* uplabdh hain.
+
+== STATION: KITNA BADA MAUKA? (starts 29.76)
+  29.76  *Bain* ka andaaza hai, *do hazaar tees* tak, ye mauka *paintees billion dollar* ka ho sakta hai.
+  35.10  Aur *export*, chaar billion se badhkar, lagbhag *aath billion dollar*. Par *andaaza, guarantee nahi* hota.
+
+== STATION: EK EXAMPLE (starts 41.147)
+  41.15  Ek example dekho. *Poly Medicure* ka revenue, July se September mein, *ikattees percent* badha. Par *profit*, sirf *teen percent*.
+
+== STATION: KYA DEKHNA HAI? (starts 49.053)
+  49.05  Isliye results mein *chaar cheezein* dekho. *Sales growth, margin, capacity,* aur *export*.
+  54.68  Ye koi *recommendation nahi* hai. Sirf *samajhne* ke liye hai.
+
+== STATION: AGLA SECTOR? (starts 57.799)
+  57.80  Agla sector kaunsa samjhaun? *Comment* karo. Aur *follow* karo.

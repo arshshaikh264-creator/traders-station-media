@@ -1,0 +1,10 @@
+src=open('/tmp/claude-0/s/192500004830/scratchpad/r64tools/specs.py').read(); exec(src[:src.index("make('r64'")])
+C=dict(mig=(126,506),imp=(99,474),chn=(87,430),slw=(96,540),pmd=(78,436),exp=(60,532),mii=(66,620),res=(78,560),fin=(51,560))
+def Q(n,a,b): return ['vid',a,b,n,C[n][0],30,540,930,C[n][1]]
+SEC=[(0,'MEDTECH KYA HAI?','AAJ KA SECTOR','YE MEDTECH HAI','g'),(6.90,'KITNA IMPORT?','REPORTS KE MUTABIK','70% BAHAR SE AATA','r'),(11.94,'COVID KA ASAR','COVID KE TIME','SUPPLY CHAIN TOOTI','r'),(15.26,'PLI SCHEME','SARKAR KA KADAM','PLI SCHEME AAYI','y'),(22.31,'PLI 2.0','AB KYA NAYA HAI','PLI 2.0 AAYA HAI','g'),(29.71,'KITNA BADA MAUKA?','BAIN KA ANDAAZA','$35 BILLION BY 2030','y'),(41.10,'EK EXAMPLE','NUMBER SAMJHO','REVENUE YA PROFIT?','w'),(49.00,'KYA DEKHNA HAI?','RESULTS MEIN DEKHO','4 CHEEZEIN DEKHO','g'),(57.75,'AGLA SECTOR?','COMMENT MEIN BATAO','AGLA SECTOR KAUNSA?','y')]
+HH={'A':('70% BAHAR SE?','r','INDIA KI MAJBOORI','w'),'B':('REVENUE +31%','g','PROFIT SIRF +3%','r'),'C':('PLI 2.0 MEIN','w','KYA BADLA?','y'),'D':('NEXT MULTIBAGGER?','w','RUKO, YE DEKHO','r'),'E':('MARKET MEIN NAYE HO?','w','SECTOR SAMJHO','g'),'F':('IMPORT','r','YA MADE IN INDIA?','g')}
+HK={'A':[Q('imp',.05,N)],'B':[P('poly',.05,3.2,560),Q('res',3.25,N)],'C':[Q('mig',.05,2.4),P('news',2.45,N,490)],'D':[P('claim',.05,2.45,560),Q('res',2.5,N)],'E':[Q('mig',.05,N)],'F':[Q('mii',.05,2.3),Q('imp',2.35,N)]}
+BODY=[Q('mig',.1,6.75),Q('imp',7.0,11.8),Q('chn',12.05,15.15),P('pli',15.4,18.4,530),Q('slw',18.5,22.2),P('news',22.45,25.1,490),Q('pmd',25.15,29.6),Q('exp',29.85,34.95),P('exp2',35.15,38.4,560),P('andaz',38.45,41.0,560),P('hosp',41.25,42.5,540),P('poly',42.55,48.9,560),P('four',49.15,51.0,560),Q('res',51.05,54.5),P('norec',54.7,57.6,560),Q('fin',57.85,59.55),['follow',59.6,N]]
+make('r71','MedTech sector samjho',SEC,HH,HK,BODY,41.10,41.0)
+MUSIC=dict(M='educational',A='educational',B='story',C='story',D='story',E='educational',F='educational')
+open('/tmp/claude-0/s/192500004830/scratchpad/r71/ts/spec.py','a').write(f'MUSIC={MUSIC!r}\n')
