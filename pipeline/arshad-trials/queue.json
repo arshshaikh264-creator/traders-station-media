@@ -722,7 +722,7 @@
     "2026-12-25-covid-perijove-D": "scheduled Trial (MANUAL) Mon 28 Dec 8:00 AM IST, AI label on, allowDeferral on, vidIQ postId 6a7825d9-36ec-44dd-afd0-186ca54c7a0c, publicationId 2ed53335-012a-4e23-9230-f61b4460543c, uploadId 62c0f1cd-906f-491b-b65c-08165201d812",
     "2026-12-25-covid-perijove-E": "scheduled Trial (MANUAL) Tue 29 Dec 8:00 AM IST, AI label on, allowDeferral on, vidIQ postId 723a666d-46e9-4cad-9f67-56a99b0a2b4c, publicationId 42be2fc6-9304-419c-bea4-9dfb1777dc51, uploadId d9a3e728-f21c-44a1-bca3-5b6a0b749ebb",
     "2026-12-25-covid-perijove-F": "scheduled Trial (MANUAL) Wed 30 Dec 8:00 AM IST, AI label on, allowDeferral on, vidIQ postId de0717fa-c9e2-4c8d-8287-76a05e35ff3d, publicationId 911505d4-2eeb-47d3-82dc-8d6275e0564c, uploadId b0c1c294-4d5d-4c68-bd6a-3712f752f413",
-    "2026-12-22-commodity-evening-M": "scheduled PAGE reel (not Trial) Sat 26 Dec 3:00 PM IST, AI label on, vidIQ postId 3e6286df-09ad-4ae7-8c13-f2fe5f38c45b, publicationId 0fc03b77-c0f5-4f23-9800-78cfff3c4aae, uploadId f080436b-4554-469a-90d0-dbb58bca0fcc (keyword text copy, *_M_kw.mp4)",
+    "2026-12-22-commodity-evening-M": "scheduled PAGE reel (not Trial) Sat 26 Dec 3:00 PM IST, AI label on, vidIQ postId 3e6286df-09ad-4ae7-8c13-f2fe5f38c45b, publicationId 0fc03b77-c0f5-4f23-9800-78cfff3c4aae, uploadId f080436b-4554-469a-90d0-dbb58bca0fcc (keyword text copy, *_M_kw.mp4) | MOVED 25 Dec: now Mon 28 Dec 3 PM IST",
     "2026-12-25-dal-lake-fire-M": "scheduled PAGE reel (not Trial) Fri 25 Dec 9:00 PM IST, AI label on, vidIQ postId 6d106ef4-dc6d-40b1-81f7-625f7758ce57, publicationId 724eb314-7e08-411b-b125-cf11ff87c0e5, uploadId f50efa31-6de4-4845-9d0a-6c2598d459e5 (keyword text copy; caption also says not every clip is confirmed to be from this fire)",
     "2026-12-23-bank-cash-crunch-M": "scheduled PAGE reel (not Trial) Sun 27 Dec 9:00 PM IST (moved from Fri 9 PM for the Dal Lake news), AI label on, vidIQ postId 0259476e-a817-40ae-9057-00b9e4b5dbab, publicationId f824f1d2-f8ec-4609-9bc2-23b16b373de9, uploadId 2b10c5bc-03fa-4d71-8be4-e7446f27d8a8 (keyword text copy, *_M_kw.mp4)",
     "2026-12-23-msedcl-ipo-M": "scheduled PAGE reel (not Trial) Sat 26 Dec 9:00 PM IST, AI label on, vidIQ postId 1b372955-9095-48f3-8120-f13885c3570f, publicationId 3ed52953-cf3c-4e89-a7e0-7dcd2033eec3, uploadId 44254fd2-9dfc-4042-b885-db7946079688 (keyword text copy, *_M_kw.mp4)",
@@ -757,7 +757,8 @@
     "2026-12-25-medtech-sector-A": "scheduled TRIAL (MANUAL) Fri 1 Jan 2027 12 PM IST, AI label on, vidIQ postId 958e6616-6ecb-4f10-a442-bc772454f88b",
     "2026-12-25-medtech-sector-F": "scheduled TRIAL (MANUAL) Fri 1 Jan 2027 2 PM IST, AI label on, vidIQ postId 37818de3-9f07-4d0f-823a-615b51e66191",
     "2026-12-25-medtech-sector-C": "scheduled TRIAL (MANUAL) Fri 1 Jan 2027 4 PM IST, AI label on, vidIQ postId cd4f26cf-d79c-4625-b3d5-a530af4009f8",
-    "2026-12-25-medtech-sector-E": "scheduled TRIAL (MANUAL) Fri 1 Jan 2027 6 PM IST, AI label on, vidIQ postId de7cf4d8-48c3-47e3-ab8e-647f21c855ca"
+    "2026-12-25-medtech-sector-E": "scheduled TRIAL (MANUAL) Fri 1 Jan 2027 6 PM IST, AI label on, vidIQ postId de7cf4d8-48c3-47e3-ab8e-647f21c855ca",
+    "2026-12-25-smallcap-monopoly-M": "scheduled PAGE reel Sat 26 Dec 2026 3 PM IST, AI label on, vidIQ postId 12c49661-eb31-4c00-9cda-a063bf876f02 (caption adds: VST one analyst 40%+, some figures older, Aditya = organised retail)"
   },
   "hold": {},
   "_notes": [
@@ -1197,7 +1198,7 @@
         "page_version": "M",
         "trial_versions": "A-F",
         "timely": "Hook uses the Bigg Boss 20 finale (20-21 Dec 2026): best posted soon.",
-        "status": "M READY: video/arshad_smallcap_monopoly_M_kw.mp4, cover covers/M.jpg, caption captions/M.txt. Not scheduled.",
+        "status": "M SCHEDULED Sat 26 Dec 3 PM IST, do not schedule again. A-F: wait for the files, then the manager schedules them.",
         "note": "10 small caps with 40%+ share of their segment. Shares are company/report estimates; no buy or sell call.",
         "trials_status": "rendering, A-F not pushed yet"
       }
