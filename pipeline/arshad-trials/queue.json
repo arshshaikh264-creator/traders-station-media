@@ -729,12 +729,12 @@
     "2026-12-21-rba-gold-sale-M": "scheduled PAGE reel (not Trial) Sun 27 Dec 12:00 PM IST, AI label on, vidIQ postId 3835819f-1e18-4b61-9e12-4623ab68b9ce, publicationId 71107fe9-53c1-400b-be80-137968b676d3, uploadId 38489840-6914-4068-89b2-598f441e1c3e (keyword text copy, *_M_kw.mp4)",
     "2026-12-25-covid-perijove-C": "scheduled Trial (MANUAL) Sun 27 Dec 8:00 AM IST, AI label on, allowDeferral on, vidIQ postId c323c25a-e071-46a7-8eac-6903f638f409, publicationId 44bb5fd5-c94c-48b0-b684-581f6da1e206, uploadId b7f522e2-3a5a-484a-94fe-43600eab0d86",
     "2026-12-25-upi-mdr-scout-M": "scheduled PAGE reel (not Trial) Fri 25 Dec 6:00 PM IST, AI label on, allowDeferral on, vidIQ postId fe7de074-b413-4352-9d67-f6b4d11ec46b, uploadId 2302c998-25c4-4ec8-9ae7-fff25d885a66 (keyword text copy, *_M_kw.mp4)",
-    "2026-12-25-upi-mdr-scout-A": "scheduled Trial (MANUAL) Fri 25 Dec 9:00 PM IST, AI label on, allowDeferral on, vidIQ postId 23703957-887a-4848-9ef8-d29e31f1bbbf, uploadId e94dda04-628a-40b1-9b06-8675741a475d",
-    "2026-12-25-upi-mdr-scout-B": "scheduled Trial (MANUAL) Sun 27 Dec 9:00 PM IST, AI label on, allowDeferral on, vidIQ postId 81cf2bd8-dbbf-4a4f-bce0-25597170bcde, uploadId 31eb1e05-2560-4ff4-8bee-1f54ef726674",
-    "2026-12-25-upi-mdr-scout-C": "scheduled Trial (MANUAL) Mon 28 Dec 9:00 PM IST, AI label on, allowDeferral on, vidIQ postId a2eab542-35a2-4980-9816-0098329afae1, uploadId e8d282c4-4391-4352-a402-48b8cfbf32cd",
-    "2026-12-25-upi-mdr-scout-D": "scheduled Trial (MANUAL) Tue 29 Dec 9:00 PM IST, AI label on, allowDeferral on, vidIQ postId 9d8a5be0-a095-4769-9a9a-076330031166, uploadId 92e64920-2aa6-449f-8e70-66349bcab487",
-    "2026-12-25-upi-mdr-scout-E": "scheduled Trial (MANUAL) Wed 30 Dec 9:00 PM IST, AI label on, allowDeferral on, vidIQ postId e5451352-84fa-42e5-b9e1-ab5e5e81724f, uploadId 62fe6f34-abff-4630-a5c6-6e698d7ae3d5",
-    "2026-12-25-upi-mdr-scout-F": "scheduled Trial (MANUAL) Thu 31 Dec 12:00 PM IST, AI label on, allowDeferral on, vidIQ postId e79a75a6-cd47-41b5-88eb-0aca06a88ba5, uploadId 4040c815-99d9-4dcd-986a-f0f884477407"
+    "2026-12-25-upi-mdr-scout-A": "scheduled Trial (MANUAL) Fri 25 Dec 9:00 PM IST, AI label on, allowDeferral on, vidIQ postId 23703957-887a-4848-9ef8-d29e31f1bbbf, uploadId b575a04e-2ab0-4e64-91ec-d83f5068f6fd (new version, reference images, keyword text)",
+    "2026-12-25-upi-mdr-scout-B": "scheduled Trial (MANUAL) Sun 27 Dec 9:00 PM IST, AI label on, allowDeferral on, vidIQ postId 81cf2bd8-dbbf-4a4f-bce0-25597170bcde, uploadId b1369d10-888d-4cd5-95fd-cdd1b154cdc9 (new version, reference images, keyword text)",
+    "2026-12-25-upi-mdr-scout-C": "scheduled Trial (MANUAL) Mon 28 Dec 9:00 PM IST, AI label on, allowDeferral on, vidIQ postId a2eab542-35a2-4980-9816-0098329afae1, uploadId 259b7a4d-375e-4435-a866-7a0a24bfaa9a (new version, reference images, keyword text)",
+    "2026-12-25-upi-mdr-scout-D": "scheduled Trial (MANUAL) Tue 29 Dec 9:00 PM IST, AI label on, allowDeferral on, vidIQ postId 9d8a5be0-a095-4769-9a9a-076330031166, uploadId 50837b49-d4b9-4bd8-a69d-9eefd3d66578 (new version, reference images, keyword text)",
+    "2026-12-25-upi-mdr-scout-E": "scheduled Trial (MANUAL) Wed 30 Dec 9:00 PM IST, AI label on, allowDeferral on, vidIQ postId e5451352-84fa-42e5-b9e1-ab5e5e81724f, uploadId 113bb52b-1013-4eba-8ca1-f6e7ff1fbb32 (new version, reference images, keyword text)",
+    "2026-12-25-upi-mdr-scout-F": "scheduled Trial (MANUAL) Thu 31 Dec 12:00 PM IST, AI label on, allowDeferral on, vidIQ postId e79a75a6-cd47-41b5-88eb-0aca06a88ba5, uploadId b560fcde-3bc9-4673-81d9-1b9c2ea7ac89 (new version, reference images, keyword text)"
   },
   "hold": {},
   "_notes": [
@@ -1135,7 +1135,7 @@
         "page_version": "M",
         "trial_versions": "A-F",
         "timely": "Scout live news is from 23 Dec 2026",
-        "status": "ready: M v2 is in the 6 PM post. NEW A-F with the reference images are pushed, with keyword copies video/arshad_upi_mdr_scout_<A-F>_kw.mp4. Manager: swap the media of the scheduled A-F Trials to the _kw files, times stay.",
+        "status": "DONE: new M and A-F (reference images, keyword text) are in all 7 scheduled posts, 25 Dec 2026. Do not schedule again.",
         "note": "Use the M file from this folder. The unscheduled vidIQ draft f7fe943e-6307-4a4d-855c-36f77bf182e8 holds the older M cut."
       }
     ]
