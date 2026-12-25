@@ -433,6 +433,7 @@ Use on covers, hook cards and caption pills: dark colour = background, lighter o
 - Rule (user, 25 Dec 2026): COVERS for all coming videos use the neon style (pipeline/ts-v2/tools/neon.cjs, details in brand.md "Neon cover style"), one cover per version.
 - Rule (user, 25 Dec 2026): MUSIC method for every video: decide the type first, then take the next bed of that type (tools/beds.py next <type> <reel>, log in brand/music_sequence.json). Never the same sound in two reels in a row; one bed for all 7 versions of a reel. Details in brand.md "Background music method".
 - Rule (user, 25 Dec 2026): M uses the reference reel's EXACT hook (in our voice) when a reference is sent; personal buy/apply lines are still left out.
+- Reel 80 (transline-ipo-company-zero, cb77ee9): M + A-F, neon covers, bed educational-1. TIME-SENSITIVE: IPO open 28 to 30 Dec 2026. Not scheduled; the Social Media Manager decides.
 - Rule: after each reel is pushed + sent, add one line here (reel, slug, commit). Chat compaction can't be triggered by Claude; user can type /compact, or the harness compacts automatically when context fills.
 
 - RULE (20 Dec, user): "Use bike explainer only for trading day series / For rest others please use the Style that we used in Traders station".

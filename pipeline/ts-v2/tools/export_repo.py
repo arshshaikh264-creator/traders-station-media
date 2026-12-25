@@ -20,5 +20,5 @@ for v in 'MABCDEF':
     if os.path.exists(nc):  # neon cover style (reel 79 onwards)
         shutil.copy(nc,f'{o}/cover.jpg')
         if v=='M': shutil.copy(nc,f'{o}/cover_main.jpg')
-    subprocess.run(['ffmpeg','-y','-v','error','-i',f'{o}/cover.jpg','-vf','crop=1080:1350:0:285','-q:v','3',f'{o}/cover_4x5.jpg'],check=True)
+    subprocess.run(['ffmpeg','-y','-v','error','-i',f'{o}/cover.jpg','-vf','crop=1080:1440:0:228,scale=-2:1350,pad=1080:1350:(ow-iw)/2:0:0x030807' if os.path.exists(nc) else 'crop=1080:1350:0:285','-q:v','3',f'{o}/cover_4x5.jpg'],check=True)
     print(o, os.listdir(o))
