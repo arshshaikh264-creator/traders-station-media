@@ -68,6 +68,29 @@ How to apply it:
 - If the user sends a specific track for a reel, that track wins (as in reel 9).
 - 15 Dec 2026: the user sent https://www.instagram.com/reel/DdcQ6xhOOQ5/ ("Save this Sounds for Coming Videos for background music"). Same 4-mood guide, same 12 songs as above, so the table stands. Saved locally in brand/music/DdcQ6xhOOQ5/ (ref.mp4, bgm.mp3 = full reel audio, clips/<mood>_<song>.mp3 = one ~2 s clip per song, under the reel's voice-over). Copyrighted audio: keep it local, never push it to the public GitHub repo. For coming videos: name the matching song for every version in post_captions.md and add it in-app (licensed) when posting; keep the in-house soft bed in the file.
 
+## Background music method (user, 25 Dec 2026: "Use the Background Music Method in Our every Video ... Do not use same sound in every video Go in Proper Sequence method After Deciding what we are making"). Replaces the mood setup above from reel 79.
+Source: https://www.instagram.com/reel/DZiCxgXBrZC/ (songs grouped by video type). Steps for EVERY reel:
+1. Decide what the video is: vlog, emotional, educational, engaging (news or story) or ad.
+2. Take the NEXT bed of that type: `python3 tools/beds.py next <type> <reel>`. It logs the turn in brand/music_sequence.json. Never the same sound in two reels in a row.
+3. The one bed is used in ALL 7 versions (M, A-F) of that reel.
+4. Name the matching song of the guide in post_captions.md. It can be added in the Instagram app.
+| Type | Songs, in turn |
+|---|---|
+| Vlog | I Wanna Be Yours · Surround Sound · Lost · Paper Planes · Space Cadet · Tell Em |
+| Emotional | Hotline Bling · Gibran Alcocer · Dark Red · Walking on a Dream · Low Key Glide · Runaway |
+| Educational | Not Like Us · Money So Big · Vampire Heart · Like That · 20 Min · Hell and Back |
+| Engaging | Thank You · Young Folks · Million Dollar Baby · Heart on My Sleeve · 1901 · Memory Reboot |
+| Ad | New Home · Je te laisserai · Home · Another Love · Frank Saint · Plage Coquillage |
+The songs are commercial, so they are never baked into a file or pushed. The files carry our own original beds (tools/beds.py: 5 types x 6 beds). Mix level: music volume 0.075 in mix.sh (these beds are about 11 dB louder than the old ones).
+
+## Neon cover style (user, 25 Dec 2026: "Made such Covers for All Comming Videos"). Every version of every reel from 79.
+Maker: `node tools/neon.cjs covers3d/reelN.cjs`. It needs @fontsource/montserrat unpacked in covers3d/package. Output goes to covers3d/out/N_V.jpg, and export_repo.py puts it in each folder as cover.jpg (and cover_main.jpg for M).
+- Near-black green background, faint grid, small floating teal rupee signs.
+- Bold italic white headline in 2 lines, tilted up; key words in gold, red, teal or green, or on a filled pill; teal swoosh under it; yellow ticks top right.
+- One big glossy neon object: bank, hooded figure, jar of coins, calendar, phone, boarding pass, clipboard, shield, magnifier.
+- Optional row of 3-4 small neon tiles, then one gold or teal pill with the punch line.
+- Our own drawings and our logo only. Never another creator's mascot, logo, handle or day tag. Keep everything inside y 240-1680 (the profile grid crop).
+
 ## Font-pair setup (added 13 Dec 2026 from reel https://www.instagram.com/reel/DeVKbIFOOy0/, applies from reel 10 onward)
 The reel shows 4 "use this with this" pairs: a bold display face for the big word, plus a contrasting accent face (script or serif) in yellow. The originals are paid fonts, so we use the closest free (Google Fonts, OFL) matches. Files are in brand/fonts/kit/: copy them into web/fonts/ and include kit/fonts.css. The preview is brand/fonts/font_pairs_card.png.
 | Version | Pair in the reel | Our fonts (CSS family) | Use |
