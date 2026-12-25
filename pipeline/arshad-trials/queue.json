@@ -765,7 +765,7 @@
     "2026-12-25-smallcap-monopoly-C": "scheduled TRIAL (MANUAL) Fri 1 Jan 2027 5 PM IST, AI label on, vidIQ postId 2fab3c3b-721b-47ec-b0f1-6c82cae5e39b",
     "2026-12-25-smallcap-monopoly-F": "scheduled TRIAL (MANUAL) Fri 1 Jan 2027 7 PM IST, AI label on, vidIQ postId 576f5aee-51ce-411f-9d96-c8b3857aef92",
     "2026-12-25-smallcap-monopoly-E": "scheduled TRIAL (MANUAL) Fri 1 Jan 2027 9 PM IST, AI label on, vidIQ postId fcda9a81-d6db-4e4b-ac28-87b420348136",
-    "2026-12-25-transline-samsung-M": "scheduled PAGE reel Sun 27 Dec 2026 3 PM IST, AI label on, vidIQ postId 187c7cb6-a938-465f-945a-6603804ed86d (caption adds: operating cash flow FY24-FY26 negative, June 2026 quarter positive Rs 16.50 lakh)"
+    "2026-12-25-transline-samsung-M": "scheduled PAGE reel Sun 27 Dec 2026 3 PM IST, AI label on, vidIQ postId 187c7cb6-a938-465f-945a-6603804ed86d, corrected v2 video and caption (commit ea73b0e) swapped in 25 Dec"
   },
   "hold": {},
   "_notes": [
@@ -1215,7 +1215,7 @@
         "page_version": "M",
         "trial_versions": "A-F",
         "timely": "URGENT: IPO is open 28-30 Dec 2026. M best on 26-28 Dec, Trials no later than 30 Dec.",
-        "status": "M SCHEDULED Sun 27 Dec 3 PM IST, do not schedule again. A-F: manager schedules when ready, by 30 Dec.",
+        "status": "M v2 SCHEDULED Sun 27 Dec 3 PM IST, do not schedule again. A-F: manager schedules when ready, by 30 Dec.",
         "note": "v2 of M (25 Dec, cash flow line corrected). Do not use the M file from commit 4441bdd. Education only, no apply/avoid call. AI label on. Different from the other account's transline-ipo-company-zero reel.",
         "trials_status": "rendering, will be pushed tonight"
       }
