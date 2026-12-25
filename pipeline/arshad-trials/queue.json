@@ -1190,6 +1190,16 @@
         "status": "DONE: M Mon 28 Dec 12 PM, A-F Trials Fri 1 Jan (D 8 AM, B 10, A 12 PM, F 2, C 4, E 6 PM). Do not schedule again.",
         "note": "Education only, no buy/sell call. AI label on.",
         "trials_status": "ready: M and A-F with covers and captions, use video/arshad_medtech_sector_<M,A-F>_kw.mp4"
+      },
+      {
+        "folder": "reels/2026-12-25-arshad-smallcap-monopoly",
+        "account": "arshad_76__",
+        "page_version": "M",
+        "trial_versions": "A-F",
+        "timely": "Hook uses the Bigg Boss 20 finale (20-21 Dec 2026): best posted soon.",
+        "status": "M READY: video/arshad_smallcap_monopoly_M_kw.mp4, cover covers/M.jpg, caption captions/M.txt. Not scheduled.",
+        "note": "10 small caps with 40%+ share of their segment. Shares are company/report estimates; no buy or sell call.",
+        "trials_status": "rendering, A-F not pushed yet"
       }
     ]
   }

@@ -874,3 +874,9 @@ User: "Generate a full 3D version with high quality and 60FPS … best for insta
 - A-F done and pushed: 67-70 s, checked for sound level, black frames and sync (median about 0.1 s).
 
 - Status Fri 25 Dec 8:15 PM IST (@arshad_76__): the 3-8 PM slots all went LIVE, no failures: Trials r55-A, r59-A, r62-A, r63-A, r65-A, r55-F; page Zerodha/Acko M (3 PM) and UPI MDR Scout M (6 PM). Links in queue.json.
+
+## r72 · 10 small caps with 40%+ market share (@arshad_76__, 25 Dec 2026)
+- Reference DhX68ODOdyU, user: "Use the Same Hook For M version". M uses the reference's Bigg Boss hook in our voice. One line changed: "shayad kabhi nahi haar sakte" became "apne market mein harana mushkil hai" (cannot be supported); its save/follow line is at the end, not in the hook.
+- Folder reels/2026-12-25-arshad-smallcap-monopoly. M 90.2 s, -14.3 LUFS, captions within 0.14 s. Facts and caveats in build/SOURCES.md.
+- Music: M Guerilla Tactics, A City Sunshine, B Beat One, C Beginning of Conflict, D Action Strike, E Adding the Sun, F Mothership.
+- LESSON: after a long pause in the voice, the aligner can put the next word too early (1.2 s here). Check sync max, not only the median, and confirm against the raw audio before changing anything.

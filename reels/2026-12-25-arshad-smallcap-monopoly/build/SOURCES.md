@@ -1,0 +1,25 @@
+# r72: fact check (25 Dec 2026)
+Reference DhX68ODOdyU (user: "Use the Same Hook For M version"). Checked through web search summaries; no filing was opened directly.
+- Hook: Bigg Boss 20 was won by Yung DSA; Qazi Touqeer was runner-up; ScoutOP was in the top five.
+- Hook change: the reference says these companies "shayad kabhi nahi haar sakte"; ours says "apne market mein harana mushkil hai", because "can never lose" cannot be supported.
+- Ajax 75.5% retail share of self-loading concrete mixers, H1 FY27 (company filing).
+- NRB about 60% (company, Nov 2025); other reports say 65-70%.
+- KDDL over 90% of Indian watch hands (company).
+- VST Tillers over 70% (reports); one analyst says 40%+.
+- Shivalik 80-90% of thermostatic bimetal in India (research estimates).
+- ASK Automotive about 50% in two-wheeler brake shoe and advanced braking (company).
+- Subros 41% in passenger vehicle AC (Q2 FY27).
+- Aditya Vision over 50% of Bihar organised electronics retail (company, citing CRISIL); its annual report says approximately 50%.
+- Vinati about 65% global in IBB and ATBS (company); one source says about 45% for ATBS.
+- HLE Glascoat over 50% in filtration and drying, India (management estimate).
+- Not checked: every company's current small-cap classification. "Small cap" follows the reference.
+- Left out: share prices and price targets. "Ye buy ya sell ki salah nahi hai" is spoken and shown.
+- Visuals: the reference's own clips and cards, cropped from the 1440x2560 source; the creator's face is never shown.
+- Music: public domain (CC0) tracks from FreePD, a different one for each version:
+- M: Guerilla Tactics (story)
+- A: City Sunshine (educational)
+- B: Beat One (educational)
+- C: Beginning of Conflict (story)
+- D: Action Strike (story)
+- E: Adding the Sun (educational)
+- F: Mothership (story)

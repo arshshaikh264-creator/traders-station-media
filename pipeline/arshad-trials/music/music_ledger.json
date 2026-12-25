@@ -40,5 +40,47 @@
   "version": "F",
   "type": "educational",
   "track": "Driving Concern"
+ },
+ {
+  "reel": "r72",
+  "version": "M",
+  "type": "story",
+  "track": "Guerilla Tactics"
+ },
+ {
+  "reel": "r72",
+  "version": "A",
+  "type": "educational",
+  "track": "City Sunshine"
+ },
+ {
+  "reel": "r72",
+  "version": "B",
+  "type": "educational",
+  "track": "Beat One"
+ },
+ {
+  "reel": "r72",
+  "version": "C",
+  "type": "story",
+  "track": "Beginning of Conflict"
+ },
+ {
+  "reel": "r72",
+  "version": "D",
+  "type": "story",
+  "track": "Action Strike"
+ },
+ {
+  "reel": "r72",
+  "version": "E",
+  "type": "educational",
+  "track": "Adding the Sun"
+ },
+ {
+  "reel": "r72",
+  "version": "F",
+  "type": "story",
+  "track": "Mothership"
  }
 ]
