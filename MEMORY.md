@@ -833,6 +833,7 @@ User: "Generate a full 3D version with high quality and 60FPS … best for insta
 - M hook = the reference's hook line. "80% of India" left out (no source); political ending left out; no faces (own Scout Live card).
 - Facts and sources: build/SOURCES.md. Sync M max 0.125 s, -14.5 LUFS.
 - Not scheduled: the Social Media Manager decides (rule below). The first M slot (Sun 27 Dec 6 PM) was cancelled.
+- 25 Dec, user: "You havent Used the images that been used in reference". M (user: "This looks good") and A-F re-rendered with the reference's own images (build/ref68.py). Lesson: use a reference's images from the first version; leave out creators' faces and unsourced figures. The video session also makes the _kw copies.
 - DONE and on GitHub: M v2 + A-F with covers and captions. Sync max 0.173 s, -14.1 to -14.5 LUFS.
 - M v2 follows the reference pacing (27 picture changes a minute, Breaking News on frame 1); style recipe in the reel's build/ folder.
 - Status Fri 25 Dec 2:15 PM IST: six A Trials (r54, r66, r64, r46, r50, r58) and the COVID page reel are LIVE, no failures; links in queue.json.
