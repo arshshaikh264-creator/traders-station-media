@@ -1,0 +1,32 @@
+r73 · Transline IPO: Samsung funds, OFS
+BODY CLOCK (seconds from body start; the hook plays before 0). Body length BD = 60.87 s (last 2.6 s = outro hold).
+
+
+== STATION: 1 COMPANY (starts 0.02)
+   0.02  Naam hai, *Transline Technologies*. CCTV surveillance aur biometric ka kaam, zyada tar *sarkari customers* ke liye.
+
+== STATION: 2 ANCHOR (starts 6.705)
+   6.71  IPO khulne se pehle hi, *baarah bade investors* ne, lagbhag *ek sau untees crore* rupaye laga diye.
+
+== STATION: 3 SAMSUNG (starts 12.488)
+  12.49  List mein kaun hai? *Samsung.* Ek nahi, do *Samsung India funds,* milkar *teis crore.*
+  17.91  Par dhyaan do. Ye *investment funds* hain, *phone banane wali* company nahi.
+
+== STATION: 4 RATE (starts 22.455)
+  22.45  Rate? *Do sau painsath rupaye,* price band ka *sabse upar* wala. I T I aur Taurus mutual fund bhi andar hain.
+
+== STATION: 5 DATES (starts 29.84)
+  29.84  IPO, *atthaais se tees* December tak khula hai.
+
+== STATION: 6 OFS (starts 32.882)
+  32.88  Par ye poora, *offer for sale* hai. Matlab paisa *company ko nahi,* bechne wale *shareholders* ko jaayega.
+
+== STATION: 7 NUMBERS (starts 39.566)
+  39.57  Numbers dekho. Pichhle saal profit *sattar crore,* par June quarter mein, *do crore* se zyada ka *loss.*
+  45.73  Aur operating *cash flow,* teen saal se *negative* hai.
+
+== STATION: 8 DHYAAN (starts 48.893)
+  48.89  Toh *bada naam* dekh ke, aankh band mat karna. R H P padho, aur *research khud* karo. Ye *investment advice nahi* hai.
+
+== STATION: SAVE KARO (starts 55.557)
+  55.56  *Save* karo, aur aise IPO updates ke liye, *follow* karo.

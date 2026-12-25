@@ -1207,6 +1207,16 @@
         "status": "ALL SCHEDULED, do not schedule again: M Sat 26 Dec 3 PM, A-F Fri 1 Jan 11 AM-9 PM IST",
         "note": "10 small caps with 40%+ share of their segment. Shares are company/report estimates; no buy or sell call.",
         "trials_status": "scheduled"
+      },
+      {
+        "folder": "reels/2026-12-25-arshad-transline-samsung-anchor",
+        "account": "arshad_76__",
+        "page_version": "M",
+        "trial_versions": "A-F",
+        "timely": "URGENT: IPO is open 28-30 Dec 2026. M best on 26-28 Dec, Trials no later than 30 Dec.",
+        "status": "M ready",
+        "note": "Education only, no apply/avoid call. AI label on. Different from the other account's transline-ipo-company-zero reel.",
+        "trials_status": "rendering, will be pushed tonight"
       }
     ]
   }

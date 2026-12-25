@@ -82,5 +82,47 @@
   "version": "F",
   "type": "story",
   "track": "Mothership"
+ },
+ {
+  "reel": "r73",
+  "version": "M",
+  "type": "story",
+  "track": "Final Step"
+ },
+ {
+  "reel": "r73",
+  "version": "A",
+  "type": "educational",
+  "track": "Meditating Beat"
+ },
+ {
+  "reel": "r73",
+  "version": "B",
+  "type": "story",
+  "track": "Dreams of Vain"
+ },
+ {
+  "reel": "r73",
+  "version": "C",
+  "type": "educational",
+  "track": "Screen Saver"
+ },
+ {
+  "reel": "r73",
+  "version": "D",
+  "type": "story",
+  "track": "Evil Incoming"
+ },
+ {
+  "reel": "r73",
+  "version": "E",
+  "type": "educational",
+  "track": "From Page to Practice"
+ },
+ {
+  "reel": "r73",
+  "version": "F",
+  "type": "story",
+  "track": "Desert Fox Underscore"
  }
 ]
