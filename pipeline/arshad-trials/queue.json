@@ -748,7 +748,8 @@
     "2026-12-25-covid-is-back-E": "scheduled Trial (MANUAL) Tue 29 Dec 3:00 PM IST, AI label on, vidIQ postId bba31544-25c7-4b38-9391-8eb9404c8c81, publicationId ced94779-0c69-4954-aa43-b6a4bc451429, uploadId e41d9a27-c82a-48d1-aa54-154345925f95 (corrected v2 file, commit 2cdccf9)",
     "2026-12-25-covid-is-back-B": "scheduled Trial (MANUAL) Wed 30 Dec 3:00 PM IST, AI label on, vidIQ postId 62fda26e-96ef-48c3-8b77-c8793ce99faf, publicationId 7fc12a0e-faef-4122-a808-ced6bab855fa, uploadId 10c4b6d0-f6d2-479d-b4ea-abfb03432090 (corrected v2 file, commit 2cdccf9)",
     "2026-12-25-covid-is-back-C": "scheduled Trial (MANUAL) Thu 31 Dec 8:00 AM IST, AI label on, vidIQ postId 009ecab9-6030-4863-a832-4986ed347e7e, publicationId 2af9ca07-c30f-42e1-9964-565c74aa9955, uploadId bd09ddd1-9747-440d-833d-3e77cd0948d1 (corrected v2 file, commit 2cdccf9)",
-    "2026-12-25-covid-is-back-F": "scheduled Trial (MANUAL) Thu 31 Dec 6:00 PM IST, AI label on, vidIQ postId 46035e9d-2bc2-42ff-89d4-1531a809cc1d, publicationId 9725fe55-6840-4078-961f-86d344c3c434, uploadId 1fda9af8-bb37-4055-90af-f5ad1bba6788 (corrected v2 file, commit 2cdccf9)"
+    "2026-12-25-covid-is-back-F": "scheduled Trial (MANUAL) Thu 31 Dec 6:00 PM IST, AI label on, vidIQ postId 46035e9d-2bc2-42ff-89d4-1531a809cc1d, publicationId 9725fe55-6840-4078-961f-86d344c3c434, uploadId 1fda9af8-bb37-4055-90af-f5ad1bba6788 (corrected v2 file, commit 2cdccf9)",
+    "2026-12-25-medtech-sector-M": "scheduled PAGE reel (not Trial) Mon 28 Dec 12:00 PM IST, AI label on, vidIQ postId db1d6bea-00ab-45b6-a76f-2ee0427e0eee, publicationId 5a0f6285-d27f-4deb-9055-ebc310057cfc, uploadId 9c278124-942f-44a8-bb44-6a8a090a7e71 (keyword text copy; caption adds that part of Poly Medicure growth came from acquisitions, organic about 16%)"
   },
   "hold": {},
   "_notes": [
@@ -1178,7 +1179,7 @@
         "page_version": "M",
         "trial_versions": "A-F",
         "timely": "Evergreen (PLI 2.0 news is from Nov 2026). No rush.",
-        "status": "NOT scheduled",
+        "status": "M SCHEDULED Mon 28 Dec 12 PM IST, do not schedule again. A-F: wait for the files, then the manager schedules them.",
         "note": "Education only, no buy/sell call. AI label on.",
         "trials_status": "M ready (video/arshad_medtech_sector_M_kw.mp4). A-F rendering, pushed soon."
       }
