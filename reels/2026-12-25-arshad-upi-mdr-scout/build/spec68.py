@@ -1,0 +1,7 @@
+src=open('/tmp/claude-0/s/192500004830/scratchpad/r64tools/specs.py').read(); exec(src[:src.index("make('r64'")])
+SEC=[(0,'UPI PAR CHARGE?','SARKAR KA JAWAB','UPI MDR ABHI HOLD PAR','y'),(9.29,'MDR KYA HAI?','MATLAB SAMJHO','DUKAANDAAR KI FEES','w'),(12.67,'PLAN KYA THA?','₹2,000 SE UPAR','0.4% KI FEES','y'),(21.19,'KISPE NAHI THA?','DOST AUR FAMILY','BHEJNA FREE THA','g'),(24.62,'LOGON KA SAWAAL','KHARCHA KISPE?','DAAM BADHENGE?','r'),(31.32,'ABHI KYA HAI?','ABHI KE LIYE','KOI NAYA CHARGE NAHI','g'),(38.37,'AAP BATAO','AAPKA JAWAB','UPI FREE RAHE?','y')]
+HH={'A':('SCOUT KA 1 MILLION','w','AUR UPI CHARGE?','y'),'B':('SCOUT LIVE DEKHA','w','YE KISNE DEKHA?','r'),'C':('BAAT SCOUT KI','w','KHABAR UPI KI','y'),'D':('SCOUT LIVE SE PEHLE','w','YE KHABAR DEKHO','r'),'E':('SCOUT LIVE DEKHA?','w','AB UPI KI KHABAR','g'),'F':('SCOUT KA 1 MILLION','w','YA UPI CHARGE?','g')}
+two=lambda t:[P('scout',.15,t,560),P('breaking',t+.05,N,560)]
+HK={'A':two(2.3),'B':two(1.8),'C':two(2.0),'D':two(2.1),'E':two(2.3),'F':[P('scout',.15,2.4,560),P('versus',2.45,N,560)]}
+BODY=[P('sansad',.1,5.2,570),P('nodate',5.35,7.2,560),P('head',7.25,9.2,500),P('mdr',9.4,12.6,560),P('rate',12.8,17.4,570),P('example',17.55,21.1,560),P('p2p',21.3,24.5,560),P('whopays',24.75,27.2,560),P('daam',27.4,31.2,560),P('zero',31.45,34.35,550),P('hold',34.5,38.25,560),P('poll',38.5,41.2,560),['follow',41.3,N]]
+make('r68','UPI MDR charge hold par',SEC,HH,HK,BODY,31.32,31.2)

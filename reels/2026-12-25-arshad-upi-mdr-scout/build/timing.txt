@@ -1,0 +1,28 @@
+r68 · UPI MDR charge hold par
+BODY CLOCK (seconds from body start; the hook plays before 0). Body length BD = 45.68 s (last 2.6 s = outro hold).
+
+
+== STATION: UPI PAR CHARGE? (starts 0)
+   0.00  Sarkar ne *sansad* mein bataya hai ki, UPI par *M D R* charge, abhi *hold* par hai.
+   5.32  *Baees December* ko, Rajya Sabha ke jawab mein, koi *nayi tareekh nahi* di gayi.
+
+== STATION: MDR KYA HAI? (starts 9.286)
+   9.29  M D R, yaani wo *fees*, jo *dukaandaar* payment lene par deta hai.
+
+== STATION: PLAN KYA THA? (starts 12.668)
+  12.67  Plan ye tha. *Do hazaar rupaye* se upar ki merchant payment par, *zero point chaar pratishat.*
+  17.49  Matlab *das hazaar* ki payment par, dukaandaar ke *chaalees rupaye.*
+
+== STATION: KISPE NAHI THA? (starts 21.194)
+  21.19  Dost ya family ko paise bhejna, is plan mein bhi *free* tha.
+
+== STATION: LOGON KA SAWAAL (starts 24.616)
+  24.62  Fees *dukaandaar* ko deni thi, *customer ko nahi.*
+  27.32  Par logon ka sawaal tha, kya ye kharcha, saamaan ke *daam mein* jud jaayega?
+
+== STATION: ABHI KYA HAI? (starts 31.321)
+  31.32  Toh abhi ke liye, UPI par *koi naya charge nahi.*
+  34.48  Par dhyaan rahe, plan *cancel nahi* hua. Sirf *taala* gaya hai.
+
+== STATION: AAP BATAO (starts 38.366)
+  38.37  Aapke hisaab se, kya UPI hamesha *free* rehna chahiye? *Comment* karo. Aur *follow* karo.
