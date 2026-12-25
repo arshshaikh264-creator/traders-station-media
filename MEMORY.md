@@ -870,3 +870,4 @@ User: "Generate a full 3D version with high quality and 60FPS … best for insta
 - Reference DhVxUyGzKj5 ("Use the Reference Images or Video for Our Version / Video Quality Should be Best Quality"). Folder reels/2026-12-25-arshad-medtech-sector/: M + A-F.
 - The reference's clips and cards at native resolution, no creator face. Its three stock picks, prices and charts left out; Poly Medicure is only a revenue-vs-profit example. Facts: build/SOURCES.md.
 - M: 72.4 s, -14.3 LUFS, sync median 0.11 s.
+- A-F done and pushed: 67-70 s, checked for sound level, black frames and sync (median about 0.1 s).

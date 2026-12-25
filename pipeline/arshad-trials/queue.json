@@ -1181,7 +1181,7 @@
         "timely": "Evergreen (PLI 2.0 news is from Nov 2026). No rush.",
         "status": "M SCHEDULED Mon 28 Dec 12 PM IST, do not schedule again. A-F: wait for the files, then the manager schedules them.",
         "note": "Education only, no buy/sell call. AI label on.",
-        "trials_status": "M ready (video/arshad_medtech_sector_M_kw.mp4). A-F rendering, pushed soon."
+        "trials_status": "ready: M and A-F with covers and captions, use video/arshad_medtech_sector_<M,A-F>_kw.mp4"
       }
     ]
   }
