@@ -58,10 +58,10 @@
     "2026-12-21-jan-1-six-money-rules-c": "2026-12-27T12:30:00+05:30",
     "2026-12-15-bank-rules-1-jan-2027-c": "2026-12-24T12:30:00+05:30",
     "2026-12-20-credit-card-4-checks-b": "2026-12-25T12:30:00+05:30",
-    "2026-12-20-six-bank-accounts-b": "2026-12-26T12:30:00+05:30",
-    "2026-12-20-mutual-fund-kya-hai-b": "2026-12-29T12:30:00+05:30",
+    "2026-12-20-six-bank-accounts-b": "2026-12-30T11:00:00+05:30",
+    "2026-12-20-mutual-fund-kya-hai-b": "2026-12-31T11:00:00+05:30",
     "2026-12-15-fd-vs-inflation-tax-c": "2026-12-25T20:00:00+05:30",
-    "2026-12-15-7-insurance-types-pmsby-c": "2026-12-28T12:30:00+05:30",
+    "2026-12-15-7-insurance-types-pmsby-c": "2026-12-30T11:30:00+05:30",
     "2026-12-19-slb-shares-on-rent-c": "2026-12-30T18:00:00+05:30",
     "2026-12-23-nse-vs-jio-ipo-a": "2026-12-24T11:00:00+05:30",
     "2026-12-23-nse-vs-jio-ipo-b": "2026-12-25T11:00:00+05:30",
@@ -129,7 +129,19 @@
     "2026-12-25-transline-ipo-company-zero-f": "2026-12-27T12:00:00+05:30",
     "2026-12-25-transline-ipo-company-zero-e": "2026-12-28T12:00:00+05:30",
     "2026-12-25-transline-ipo-company-zero-b": "2026-12-29T12:00:00+05:30",
-    "2026-12-25-transline-ipo-company-zero-a": "2026-12-30T10:00:00+05:30"
+    "2026-12-25-transline-ipo-company-zero-a": "2026-12-30T10:00:00+05:30",
+    "2026-12-25-five-banks-cyber-attack-c": "2026-12-26T12:30:00+05:30",
+    "2026-12-25-five-banks-cyber-attack-d": "2026-12-28T12:30:00+05:30",
+    "2026-12-25-five-banks-cyber-attack-f": "2026-12-29T12:30:00+05:30",
+    "2026-12-25-five-banks-cyber-attack-b": "2026-12-30T12:30:00+05:30",
+    "2026-12-25-five-banks-cyber-attack-e": "2026-12-31T12:30:00+05:30",
+    "2026-12-25-five-banks-cyber-attack-a": "2027-01-01T12:30:00+05:30",
+    "2026-12-25-flight-cancel-refund-rights-c": "2026-12-30T18:30:00+05:30",
+    "2026-12-25-flight-cancel-refund-rights-e": "2026-12-31T18:30:00+05:30",
+    "2026-12-25-flight-cancel-refund-rights-b": "2027-01-01T18:30:00+05:30",
+    "2026-12-25-flight-cancel-refund-rights-d": "2027-01-02T18:30:00+05:30",
+    "2026-12-25-flight-cancel-refund-rights-f": "2027-01-03T18:30:00+05:30",
+    "2026-12-25-flight-cancel-refund-rights-a": "2027-01-04T18:30:00+05:30"
   },
   "main_slots": {
     "2026-12-22-31-december-15-kaam-m": "2026-12-25T12:00:00+05:30",
@@ -146,11 +158,13 @@
     "2026-12-23-etf-vs-index-fund-m": "2026-12-28T09:00:00+05:30",
     "2026-12-24-poora-finance-ek-map-m": "2026-12-29T09:00:00+05:30",
     "2026-12-23-index-fund-kya-hai-m": "2026-12-27T21:00:00+05:30",
-    "2026-12-22-parents-phone-5-sarkari-apps-m": "2026-12-26T18:00:00+05:30",
+    "2026-12-22-parents-phone-5-sarkari-apps-m": "2026-12-29T12:00:00+05:30",
     "2026-12-21-ghar-lene-se-pehle-5-words-m": "2026-12-28T12:00:00+05:30",
     "2026-12-21-superstar-investors-portfolio-m": "2026-12-28T15:00:00+05:30",
     "2026-12-21-chhote-traders-group-comment-in-m": "2026-12-28T18:00:00+05:30",
     "2026-12-21-whatsapp-cta-traders-station-m": "2026-12-28T21:00:00+05:30",
-    "2026-12-25-transline-ipo-company-zero-m": "2026-12-27T18:00:00+05:30"
+    "2026-12-25-transline-ipo-company-zero-m": "2026-12-27T18:00:00+05:30",
+    "2026-12-25-five-banks-cyber-attack-m": "2026-12-26T18:00:00+05:30",
+    "2026-12-25-flight-cancel-refund-rights-m": "2026-12-29T15:00:00+05:30"
   }
 }
