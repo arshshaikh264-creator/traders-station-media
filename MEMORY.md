@@ -799,7 +799,8 @@ User: "Generate a full 3D version with high quality and 60FPS … best for insta
 - User: "For Main feed there is no Limitations to upload so Clear that queue by posting in every 3 hours / Starts from 12 Pm with proper Cover Page and Captions keyword and hashtags". @arshad_76__ only. The Trial limit (max ~12 a day, 1 per hour) is separate and still applies to A-F.
 - Cover: vidIQ cannot set a cover, so the designed cover is the first frames of the video (Instagram uses the first frame). Caption: M hook line, one keyword line, details, sources, 8 hashtags.
 - Started with COVID M, Fri 25 Dec 12:00 PM IST (vidIQ postId 39817ece-461b-47ca-a131-69413855ff85). The other queued reels had no M, so M versions were made with a new hook line + the reel's own checked body: project r1NN, scripts r64tools/mkM.py, allM.sh, packM.py (scratchpad).
-- M order every 3 h from 3 PM 25 Dec: Zerodha/Acko, SME IPO rules, gold events, 2027 holidays, RBA gold, commodity evening, bank cash, MSEDCL IPO, Nifty Wednesday, e-challan, WhatsApp CTA.
+- **User, 25 Dec: "Do not post at 12 am 3 am and 6 am".** Page slots are only 9 AM, 12 PM, 3 PM, 6 PM, 9 PM IST.
+- M lineup: Fri 25 Dec 3 PM Zerodha/Acko, 6 PM SME IPO rules, 9 PM gold events; Sat 26 Dec 9 AM 2027 holidays, 12 PM RBA gold, 3 PM commodity evening, 6 PM bank cash, 9 PM MSEDCL IPO; Sun 27 Dec 9 AM Nifty Wednesday, 12 PM e-challan, 3 PM WhatsApp CTA.
 
 ## Arshad Top 5 Swing Trades, December 2026 (25 Dec 2026): user's own finished video, 10 Trial versions A-J
 - Folder reels/2026-12-25-arshad-top5-swing/ (video, covers, captions, build/mk.py). 34.1 s, 1080x1920, content and audio unchanged; only zoom-out 2% (A) to 6.5% (J), own cover and own caption per version.
