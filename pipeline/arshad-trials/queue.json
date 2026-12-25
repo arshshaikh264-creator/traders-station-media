@@ -758,7 +758,13 @@
     "2026-12-25-medtech-sector-F": "scheduled TRIAL (MANUAL) Fri 1 Jan 2027 2 PM IST, AI label on, vidIQ postId 37818de3-9f07-4d0f-823a-615b51e66191",
     "2026-12-25-medtech-sector-C": "scheduled TRIAL (MANUAL) Fri 1 Jan 2027 4 PM IST, AI label on, vidIQ postId cd4f26cf-d79c-4625-b3d5-a530af4009f8",
     "2026-12-25-medtech-sector-E": "scheduled TRIAL (MANUAL) Fri 1 Jan 2027 6 PM IST, AI label on, vidIQ postId de7cf4d8-48c3-47e3-ab8e-647f21c855ca",
-    "2026-12-25-smallcap-monopoly-M": "scheduled PAGE reel Sat 26 Dec 2026 3 PM IST, AI label on, vidIQ postId 12c49661-eb31-4c00-9cda-a063bf876f02 (caption adds: VST one analyst 40%+, some figures older, Aditya = organised retail)"
+    "2026-12-25-smallcap-monopoly-M": "scheduled PAGE reel Sat 26 Dec 2026 3 PM IST, AI label on, vidIQ postId 12c49661-eb31-4c00-9cda-a063bf876f02 (caption adds: VST one analyst 40%+, some figures older, Aditya = organised retail)",
+    "2026-12-25-smallcap-monopoly-D": "scheduled TRIAL (MANUAL) Fri 1 Jan 2027 11 AM IST, AI label on, vidIQ postId 5b574fed-e40e-46a3-9035-2854569cf70b",
+    "2026-12-25-smallcap-monopoly-B": "scheduled TRIAL (MANUAL) Fri 1 Jan 2027 1 PM IST, AI label on, vidIQ postId 47672c34-684a-4576-94b0-e4b3cd736d06",
+    "2026-12-25-smallcap-monopoly-A": "scheduled TRIAL (MANUAL) Fri 1 Jan 2027 3 PM IST, AI label on, vidIQ postId 13a5d0dc-6848-41ac-8124-a211a387de95",
+    "2026-12-25-smallcap-monopoly-C": "scheduled TRIAL (MANUAL) Fri 1 Jan 2027 5 PM IST, AI label on, vidIQ postId 2fab3c3b-721b-47ec-b0f1-6c82cae5e39b",
+    "2026-12-25-smallcap-monopoly-F": "scheduled TRIAL (MANUAL) Fri 1 Jan 2027 7 PM IST, AI label on, vidIQ postId 576f5aee-51ce-411f-9d96-c8b3857aef92",
+    "2026-12-25-smallcap-monopoly-E": "scheduled TRIAL (MANUAL) Fri 1 Jan 2027 9 PM IST, AI label on, vidIQ postId fcda9a81-d6db-4e4b-ac28-87b420348136"
   },
   "hold": {},
   "_notes": [
@@ -1198,9 +1204,9 @@
         "page_version": "M",
         "trial_versions": "A-F",
         "timely": "Hook uses the Bigg Boss 20 finale (20-21 Dec 2026): best posted soon.",
-        "status": "M SCHEDULED Sat 26 Dec 3 PM IST, do not schedule again. A-F: wait for the files, then the manager schedules them.",
+        "status": "ALL SCHEDULED, do not schedule again: M Sat 26 Dec 3 PM, A-F Fri 1 Jan 11 AM-9 PM IST",
         "note": "10 small caps with 40%+ share of their segment. Shares are company/report estimates; no buy or sell call.",
-        "trials_status": "ready: A-F with covers and captions, use video/arshad_smallcap_monopoly_<A-F>_kw.mp4"
+        "trials_status": "scheduled"
       }
     ]
   }
