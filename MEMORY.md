@@ -833,3 +833,4 @@ User: "Generate a full 3D version with high quality and 60FPS … best for insta
 - Not scheduled: the Social Media Manager decides (rule below). The first M slot (Sun 27 Dec 6 PM) was cancelled.
 - DONE and on GitHub: M v2 + A-F with covers and captions. Sync max 0.173 s, -14.1 to -14.5 LUFS.
 - M v2 follows the reference pacing (27 picture changes a minute, Breaking News on frame 1); style recipe in the reel's build/ folder.
+- Status Fri 25 Dec 2:15 PM IST: six A Trials (r54, r66, r64, r46, r50, r58) and the COVID page reel are LIVE, no failures; links in queue.json.
