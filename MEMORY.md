@@ -21,6 +21,12 @@ _Last updated: 15 Dec 2026._
     audible in-house background music bed (≈0.32 in the mix). Details: brand.md → "Six-pack per topic".
 - Post nothing, on either account, without the user's explicit approval of that exact post.
 
+## STANDING RULE: this session only makes videos (@arshad_76__, 25 Dec 2026, newest)
+User: "You just have to make video and send it to Github / Social Media Manager will Decide which will Go first and Sceduling".
+- Make the video, covers and captions, push to reels/<folder>/, add it to `ready_for_manager` in pipeline/arshad-trials/queue.json. Stop there.
+- Do NOT schedule, move or post new reels. This replaces the older slot and order rules for new reels.
+- Posts already scheduled before this rule stay as they are unless the user or manager changes them.
+
 ## Standing rules (short version; brand.md wins if they differ)
 - **Versions (from 21 Dec 2026, replaces the A–C rule):** ONE look only, theme **A** (dark map-explainer kit, DrukX/Inter). Every reel gets **7 hook versions, M + A–F**, same body, different opening hook (hook audio, hook title HOOKH, hook visuals HOOKE, captions):
   | Ver | Hook type | Paired effect | Example |
@@ -814,4 +820,5 @@ User: "Generate a full 3D version with high quality and 60FPS … best for insta
 - Reference DhVVRlWo-SA (user: "Use the same hook as Refrence video Of Scout Live"). Folder reels/2026-12-25-arshad-upi-mdr-scout/. ts-v2 look, Speko Gemini hi-IN, about $0.05 with the transcript, balance $2.95.
 - M hook = the reference's hook line. "80% of India" left out (no source); political ending left out; no faces (own Scout Live card).
 - Facts and sources: build/SOURCES.md. Sync M max 0.125 s, -14.5 LUFS.
-- M: page Sun 27 Dec 6 PM IST. A-F Trials: planned from Thu 31 Dec 5 PM IST (A first), IDs in queue.json once scheduled.
+- Not scheduled: the Social Media Manager decides (rule below). The first M slot (Sun 27 Dec 6 PM) was cancelled.
+- M v2 follows the reference pacing (27 picture changes a minute, Breaking News on frame 1); style recipe in the reel's build/ folder.
