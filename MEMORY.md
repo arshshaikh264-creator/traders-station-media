@@ -871,3 +871,5 @@ User: "Generate a full 3D version with high quality and 60FPS … best for insta
 - The reference's clips and cards at native resolution, no creator face. Its three stock picks, prices and charts left out; Poly Medicure is only a revenue-vs-profit example. Facts: build/SOURCES.md.
 - M: 72.4 s, -14.3 LUFS, sync median 0.11 s.
 - A-F done and pushed: 67-70 s, checked for sound level, black frames and sync (median about 0.1 s).
+
+- Status Fri 25 Dec 8:15 PM IST (@arshad_76__): the 3-8 PM slots all went LIVE, no failures: Trials r55-A, r59-A, r62-A, r63-A, r65-A, r55-F; page Zerodha/Acko M (3 PM) and UPI MDR Scout M (6 PM). Links in queue.json.
