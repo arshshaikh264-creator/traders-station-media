@@ -1,0 +1,4 @@
+{"cash":[["cash_register",0.1,0.5]],"ausn":[["camera_shutter",0.12,0.6]],"ausm":[["vine_boom",0.1,0.45]],"hack2":[["keyboard_typing",0.2,0.5]],
+"banks":[["click",0.3,0.7],["click",0.46,0.7],["click",0.62,0.7],["click",0.78,0.7],["click",0.94,0.7],["click",1.1,0.7]],
+"kotak":[["camera_shutter",0.12,0.6],["vine_boom",1.5,0.5]],"indian":[["camera_shutter",0.12,0.6]],"stop":[["vine_boom",0.25,0.5]],"emerg":[["wrong",0.55,0.45]],
+"upi":[["right",0.45,0.35],["right",1.45,0.3]],"three":[["right",0.4,0.4]],"safe":[["cash_register",0.35,0.5]],"rbi":[["right","r1",0.5],["right","r2",0.5]],"follow":[["magic_reveal",0.15,0.5]],"versus":[["click",0.2,0.6],["click",0.65,0.6]]}

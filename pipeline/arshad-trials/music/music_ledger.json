@@ -124,5 +124,47 @@
   "version": "F",
   "type": "story",
   "track": "Desert Fox Underscore"
+ },
+ {
+  "reel": "r74",
+  "version": "M",
+  "type": "educational",
+  "track": "Fresh Focus"
+ },
+ {
+  "reel": "r74",
+  "version": "A",
+  "type": "story",
+  "track": "Abstract Anxiety"
+ },
+ {
+  "reel": "r74",
+  "version": "B",
+  "type": "story",
+  "track": "Spec Ops"
+ },
+ {
+  "reel": "r74",
+  "version": "C",
+  "type": "educational",
+  "track": "Goodnightmare"
+ },
+ {
+  "reel": "r74",
+  "version": "D",
+  "type": "story",
+  "track": "The Drama"
+ },
+ {
+  "reel": "r74",
+  "version": "E",
+  "type": "educational",
+  "track": "Inventing Flight"
+ },
+ {
+  "reel": "r74",
+  "version": "F",
+  "type": "educational",
+  "track": "Arpent"
  }
 ]
