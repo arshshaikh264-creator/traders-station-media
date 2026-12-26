@@ -1003,3 +1003,5 @@ Folder `reels/2026-12-26-arshad-six-websites` (M, A, B, C). Idea DhX2spBoCPd, on
 - Re-check before posting: gold near Rs 1.26 lakh / 10 g (sona, hallmark C and F); Delhi slip date 4 Jan 10 AM.
 
 - Status Sat 26 Dec 8:20 PM IST (@arshad_76__, since Fri 8:15 PM): 16 posts LIVE, 0 failures. Page: Dal Lake M, holidays M, e-challan M, smallcaps M, gold M. Trials: UPI MDR A, Dal Lake A, COVID perijove A, EU deal D/E/F, Top 5 swing D, COVID is back A, trader community F, Gann B, LIC A. Other slots of the day were moved by the manager. Links in queue.json. MSEDCL M due 9 PM.
+
+**Arshad r82 (traders community): Trial only**, user 26 Dec 2026: "R82 all reels will go On Trail Only". M is a Trial too, never main feed, Story or YouTube. Times in queue.json `_moves_2026_12_26_e`.

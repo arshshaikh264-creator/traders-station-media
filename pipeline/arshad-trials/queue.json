@@ -1313,7 +1313,7 @@
         "page_version": "M",
         "trial_versions": "A-C",
         "timely": "Evergreen.",
-        "status": "ready",
+        "status": "DONE: r82 is Trial only (user, 26 Dec 2026: \"R82 all reels will go On Trail Only\"), M too: no main feed, no Story, not on YouTube. M Sun 27 Dec 9:30 PM, B Mon 4 Jan 9 PM, C Tue 5 Jan 10 PM, A Wed 6 Jan 11 PM IST. Do not schedule again.",
         "note": "Every version asks for the comment JOIN and promises a joining link: someone must reply with the link. Same idea as Traders Station's reel 88, but different scripts, covers and style: keep the two pages' posts on different days if possible. M, B and C are three different videos; A is M's body after a new hook. Covers in covers/. Captions in captions/.",
         "trials_status": "ready: M and A-C, use video/arshad_traders_community_<M,A-C>_kw.mp4"
       }
@@ -2060,6 +2060,22 @@
       "top5-swing-I": [
         "Mon 4 Jan 11:30 PM",
         "70294a1f-9740-4377-9e47-b7fda7639e62"
+      ],
+      "r82-traders-community-M-as-trial": [
+        "Sun 27 Dec 9:30 PM",
+        "b0edee39-21e5-48a8-884c-23b95bf0eb1d"
+      ],
+      "r82-traders-community-B": [
+        "Mon 4 Jan 9:00 PM",
+        "15224e51-eb23-4297-a5be-cf17d9dac869"
+      ],
+      "r82-traders-community-C": [
+        "Tue 5 Jan 10:00 PM",
+        "ff1f3add-2d0d-408c-aea4-959b8c7f4c9a"
+      ],
+      "r82-traders-community-A": [
+        "Wed 6 Jan 11:00 PM",
+        "18848c59-f4ea-493a-814b-d327262ead6b"
       ]
     }
   }
