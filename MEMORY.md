@@ -919,13 +919,21 @@ User: "Generate a full 3D version with high quality and 60FPS … best for insta
 - LESSON: before saying a trend is still going on, check the latest quarter too.
 - LESSONS: check the hook audio for a line spoken twice (one take did that); reference cards may carry "AI" text, crop it out; music is chosen in the alist.py 'synth' step, not 'mix'.
 
+## r78 · SWP: ₹10 lakh se ₹40 lakh? (@arshad_76__, 26 Dec 2026)
+- Reference: legitfinancials DhXI6H9yRAq. M uses the creator's hook as a question, then shows the real maths. No fund is named. Folder reels/2026-12-26-arshad-swp-ka-sach/. Maths, tax rules and sources: build/SOURCES.md.
+- M (69 s) and A (66 s, M's body with a new hook), B (67 s, two friends, sequence risk), C (62 s, tax on SWP). M, B and C are new videos.
+- Evergreen, but C has FY 2026-27 tax rules: stop C after 31 Mar 2027.
+- Music: M Goodnightmare, A Arpent, B Abstract Anxiety, C Funky Energy Loop.
+- New 3D objects in c3d.py: swpjar, swpphone, swptwo, swptax, swpup, swpdown.
+- Not posted or scheduled by the maker. Next Arshad reel: r79.
+
 ## r77 · 9 January Lok Adalat, challan (@arshad_76__, 26 Dec 2026)
 - Reference: legitfinancials DhUY6Jfs_xg. M uses the creator's hook as a question, then corrects it (only Delhi, only some challans). Folder reels/2026-12-26-arshad-lok-adalat-challan/. Facts: build/SOURCES.md.
 - First reel with 4 versions only: M (64 s) and A (60 s, M's body with a new hook), B (64 s, 5 myths), C (51 s, 3 phone checks before paying).
 - TIMELY: best before 4 Jan 2027, stop after 8 Jan. Re-check the slip date on the Delhi Traffic Police site first.
 - Music: M From Page to Practice, A Fresh Focus, B Desert Fox Underscore, C Inventing Flight.
 - New 3D objects in c3d.py: gavel, challan, car, scales, e-challan phone.
-- Not posted or scheduled by the maker. Next Arshad reel: r78.
+- Not posted or scheduled by the maker. r78 is done.
 
 ## r76 · 2027 mein kya badlega (@arshad_76__, 26 Dec 2026)
 - Reference: finfactswithmanoj DhZbV5Kpcwj. M uses the creator's hook. Folder reels/2026-12-26-arshad-2027-predictions/ (video, covers, captions, build). Facts, sources and what we left out: build/SOURCES.md.

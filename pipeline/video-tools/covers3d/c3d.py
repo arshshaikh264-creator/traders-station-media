@@ -215,6 +215,23 @@ def scene(n,out,spl):
     if n=='lokcar': r=empty(.35,-.35,0,(0,0,-.22)); car(m,r); [challan(m,x,y,z,a,.92,(-.12,0,rz)) for x,y,z,a,rz in ((-1.25,.95,.55,'₹1,000',.18),(.05,1.15,.95,'₹5,000',0),(1.3,1.0,.6,'₹2,000',-.18))]; pile(m,6,9,-2.0,2.0,-2.1,-1.6); cam((0,-10.2,3.2),(0,0,1.4),56)
     if n=='loktar': r=empty(0,.3,0,(0,0,.15)); tarazu(m,r); gavel(m,.1,-1.05,0,.8,.5); pile(m,8,9,-2.1,2.1,-2.1,-1.7); cam((0,-10.4,3.2),(0,0,1.55),53)
     if n=='lokphone': r=empty(-.45,.3,0,(-.08,0,.2)); ephone(m,r); lens(m,1.15,-.85,1.75,1.0,.45); challan(m,1.15,.7,0,'₹2,000',.8,(-.1,0,-.25)); pile(m,5,10,-1.9,.6); cam((0,-10.2,3.0),(0,0,1.45),57)
+    if n=='swpup':
+        for j,(X,k) in enumerate(((-1.45,1),(-.5,2),(.45,4),(1.4,6))): [bundle(X,.25,i*.335,m,None,((i+j)%3-1)*.05) for i in range(k)]
+        arrow3([(-1.7,1.0),(-.75,1.45),(.2,2.2),(1.15,3.0)],m['gold'],-.55); pile(m,4,9); cam((0,-10.2,3.4),(0,0,1.4),54)
+    if n=='swpdown':
+        for j,(X,k) in enumerate(((-1.45,6),(-.5,4),(.45,2),(1.4,1))): [bundle(X,.25,i*.335,m,None,((i+j)%3-1)*.05) for i in range(k)]
+        arrow3([(-1.0,3.0),(-.1,2.1),(.75,1.45),(1.75,.85)],m['red'],-.55); pile(m,6,7); cam((0,-10.2,3.4),(0,0,1.4),54)
+    if n=='swpjar':
+        gl=mat('jar',(.75,1,.9),0,.03,coat=1,tr=.94); r=empty(-.35,.35,0); cyl(0,0,1.25,1.15,2.4,gl,bev=.18,p=r); cyl(0,0,2.55,.95,.22,m['gold'],bev=.05,p=r)
+        random.seed(2); [coin(random.uniform(-.75,.75),random.uniform(-.75,.75),.12+i*.045,m,(random.uniform(-.35,.35),random.uniform(-.35,.35),random.uniform(0,6)),.27,r) for i in range(34)]
+        for i in range(3): bundle(1.35,-.95,i*.335,m,None,-.3+i*.08)
+        txt('SWP',-.35,-1.55,.42,.95,m['white'],ex=.12); cam((0,-10.2,3.2),(0,0,1.35),57)
+    if n=='swptwo':
+        for i in range(6): bundle(-1.15,.1,i*.335,m,None,(i%3-1)*.07)
+        for i in range(2): bundle(1.15,.1,i*.335,m,None,(i%2)*.09)
+        txt('12L',-1.15,-.75,.5,.72,m['green'],ex=.09); txt('6L',1.15,-.75,.5,.72,m['red'],ex=.09); txt('VS',0,.1,1.35,.8,m['gold'],ex=.1); pile(m,7,8,-1.5,1.4,-2.0,-1.6); cam((0,-10.2,3.4),(0,0,1.15),58)
+    if n=='swptax': r=empty(-.55,.35,0,(-.08,0,.2)); box(0,0,1.45,2.0,.08,2.8,m['white'],.04,r); box(0,-.05,2.55,2.0,.06,.6,m['red'],.02,r); txt('TAX',0,-.1,2.54,.5,m['white'],ex=.02,p=r); [box(-.15 if i%2 else 0,-.055,1.95-i*.25,1.4 if i%2 else 1.65,.03,.07,m['steel'],.01,r) for i in range(4)]; txt('12.5%',0,-.06,.62,.56,m['red'],ex=.025,p=r); [bundle(1.3,-.55,i*.335,m,None,-.3+i*.05) for i in range(3)]; lens(m,.35,-1.25,1.2,.9,.5); pile(m,5,9,-1.9,.3); cam((0,-10.2,3.0),(0,0,1.35),58)
+    if n=='swpphone': r=empty(-1.05,.3,0,(-.05,0,.24)); r.scale=(.82,)*3; calen(m,r,'₹',1.5); [bundle(1.0,-.1,i*.335,m,None,(i%3-1)*.07) for i in range(5)]; coin(1.0,-1.1,.5,m,(math.pi/2-.2,0,-.2),.5); pile(m,8,11); cam((0,-10.2,3.2),(0,0,1.3),57)
     if n=='mugs':
         r=empty(0,1.0,0); robot(m,r); mug(m,-1.02,-.75,0,'AI',m['screen'],1.0,.0); txt('AI',-1.1,-1.44,.78,.6,mat('ai',(.05,.9,1),emit=2.5),ex=.03); mug(m,.85,-.75,0,'',m['white'],1.0); txt('INSAAN',.85,-1.44,.78,.29,m['red'],ex=.03); pile(m,8,5,-2,2,-2.1,-1.8); cam((0,-10.2,3.0),(0,0,1.45),56)
     import os; s.render.resolution_percentage=int(os.environ.get('PCT',100)); s.render.filepath=out; bpy.ops.render.render(write_still=True)

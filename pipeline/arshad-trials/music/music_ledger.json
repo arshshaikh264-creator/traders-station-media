@@ -274,5 +274,29 @@
   "version": "C",
   "type": "educational",
   "track": "Inventing Flight"
+ },
+ {
+  "reel": "r78",
+  "version": "M",
+  "type": "educational",
+  "track": "Goodnightmare"
+ },
+ {
+  "reel": "r78",
+  "version": "A",
+  "type": "educational",
+  "track": "Arpent"
+ },
+ {
+  "reel": "r78",
+  "version": "B",
+  "type": "story",
+  "track": "Abstract Anxiety"
+ },
+ {
+  "reel": "r78",
+  "version": "C",
+  "type": "educational",
+  "track": "Funky Energy Loop"
  }
 ]
