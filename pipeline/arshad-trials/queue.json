@@ -1274,6 +1274,16 @@
     "status": "DONE, booked in vidIQ 26 Dec 2026 (IST): B Trial Wed 30 Dec 3 PM (fb8d7eef); M main Sat 2 Jan 7 PM (887dbdee); C Sun 3 Jan 1 PM (0a443806); A Tue 5 Jan 8 PM (6604ecfc). Do not schedule again.",
     "note": "Information only, no fund is named. M, B and C are three different videos; A is M's body after a new hook. New 3D covers in covers/. Captions in captions/.",
     "trials_status": "ready: M and A-C, use video/arshad_swp_ka_sach_<M,A-C>_kw.mp4"
+   },
+   {
+    "folder": "reels/2026-12-26-arshad-bank-cyber-attack",
+    "account": "arshad_76__",
+    "page_version": "M",
+    "trial_versions": "A-C",
+    "timely": "News, post soon. Before posting M or A, check whether Bank of India's online transfers are back (they were paused on 24 Dec 2026). C explains the RBI fraud rules that start on 1 Jan 2027; the compensation part is a one-year pilot, so stop using C at the end of 2027.",
+    "status": "ready",
+    "note": "Information only. Facts come from news reports; the Bank of Maharashtra figure is the police's early finding. M, B and C are three different videos; A is M's body after a new hook. New 3D covers in covers/. Captions in captions/.",
+    "trials_status": "ready: M and A-C, use video/arshad_bank_cyber_attack_<M,A-C>_kw.mp4"
    }
   ]
  },

@@ -922,13 +922,23 @@ User: "Generate a full 3D version with high quality and 60FPS … best for insta
 - LESSON: before saying a trend is still going on, check the latest quarter too.
 - LESSONS: check the hook audio for a line spoken twice (one take did that); reference cards may carry "AI" text, crop it out; music is chosen in the alist.py 'synth' step, not 'mix'.
 
+## r79 · Bankon par cyber attack, 4 kaam (@arshad_76__, 26 Dec 2026)
+- References: finfactswithmanoj DhXoy0eIBSo and DhZ-xxXBssZ. M uses the creator's hook. Folder reels/2026-12-26-arshad-bank-cyber-attack/. Facts and links: build/SOURCES.md.
+- M (66 s) and A (62 s, M's body with a new hook), B (64 s, small OTP frauds and scam calls), C (60 s, RBI rules from 1 Jan 2027 in 3 cases). M, B and C are different videos.
+- TIMELY: post M and A soon, and first check if Bank of India's online transfers are back. C: stop at the end of 2027 (one-year pilot).
+- First reel with emotion tags in the script ([serious], [shocked], [whispers]...), as the user asked.
+- Music: M Spec Ops, A Driving Concern, B The Drama, C City Sunshine.
+- New 3D objects in c3d.py: banksafe, cardlock, otplock, scamcall, cal5.
+- LESSON: check every bank or company name printed on a borrowed card. This one listed a bank whose case is disputed, so the logo strip was cropped off.
+- Not posted or scheduled by the maker. Next Arshad reel: r80.
+
 ## r78 · SWP: ₹10 lakh se ₹40 lakh? (@arshad_76__, 26 Dec 2026)
 - Reference: legitfinancials DhXI6H9yRAq. M uses the creator's hook as a question, then shows the real maths. No fund is named. Folder reels/2026-12-26-arshad-swp-ka-sach/. Maths, tax rules and sources: build/SOURCES.md.
 - M (69 s) and A (66 s, M's body with a new hook), B (67 s, two friends, sequence risk), C (62 s, tax on SWP). M, B and C are new videos.
 - Evergreen, but C has FY 2026-27 tax rules: stop C after 31 Mar 2027.
 - Music: M Goodnightmare, A Arpent, B Abstract Anxiety, C Funky Energy Loop.
 - New 3D objects in c3d.py: swpjar, swpphone, swptwo, swptax, swpup, swpdown.
-- Not posted or scheduled by the maker. Next Arshad reel: r79.
+- Not posted or scheduled by the maker. r79 is done.
 
 ## r77 · 9 January Lok Adalat, challan (@arshad_76__, 26 Dec 2026)
 - Reference: legitfinancials DhUY6Jfs_xg. M uses the creator's hook as a question, then corrects it (only Delhi, only some challans). Folder reels/2026-12-26-arshad-lok-adalat-challan/. Facts: build/SOURCES.md.

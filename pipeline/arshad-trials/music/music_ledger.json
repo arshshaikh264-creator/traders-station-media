@@ -298,5 +298,53 @@
   "version": "C",
   "type": "educational",
   "track": "Funky Energy Loop"
+ },
+ {
+  "reel": "r79",
+  "version": "M",
+  "type": "story",
+  "track": "Spec Ops"
+ },
+ {
+  "reel": "r79",
+  "version": "A",
+  "type": "educational",
+  "track": "Driving Concern"
+ },
+ {
+  "reel": "r79",
+  "version": "B",
+  "type": "story",
+  "track": "The Drama"
+ },
+ {
+  "reel": "r79",
+  "version": "C",
+  "type": "educational",
+  "track": "City Sunshine"
+ },
+ {
+  "reel": "r80",
+  "version": "M",
+  "type": "story",
+  "track": "Guerilla Tactics"
+ },
+ {
+  "reel": "r80",
+  "version": "A",
+  "type": "story",
+  "track": "Beginning of Conflict"
+ },
+ {
+  "reel": "r80",
+  "version": "B",
+  "type": "educational",
+  "track": "Beat One"
+ },
+ {
+  "reel": "r80",
+  "version": "C",
+  "type": "educational",
+  "track": "Adding the Sun"
  }
 ]
