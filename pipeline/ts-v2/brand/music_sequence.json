@@ -1,6 +1,6 @@
 {
  "next": {
-  "educational": 6,
+  "educational": 1,
   "engaging": 6,
   "emotional": 1,
   "vlog": 1,
@@ -25,6 +25,7 @@
   "88": "engaging-5",
   "89": "educational-3",
   "90": "educational-4",
-  "91": "educational-5"
+  "91": "educational-5",
+  "carousel upi-fraud": "educational-6"
  }
 }
