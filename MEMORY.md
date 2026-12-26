@@ -956,3 +956,8 @@ User: "Generate a full 3D version with high quality and 60FPS … best for insta
 - User, 26 Dec, both pages: high quality 3D covers (pipeline/video-tools/covers3d) and sound effects from the house library in every reel. The two pages keep different editing styles.
 - Arshad renderer, sound effects and how-to: pipeline/arshad-trials/kit/README.md.
 - LESSON: Whisper can place the first word after a pause too early; build.py snaps it to the end of the pause. Map clips use `warp` so each country shows when it is spoken.
+
+## Social media manager check · 26 Dec 2026, 2:20 PM IST
+- Traders Station (schedule.json): sona-1-lakh M Tue 29 Dec 7 PM, hallmark M Thu 31 Dec 7 PM, trading-seekho M Fri 1 Jan 9 AM. Moved later: chhote-traders-group M Mon 4 Jan 9 AM, superstar-investors M Mon 4 Jan 7 PM, ghar-lene M Tue 5 Jan 9 AM, and five repeat Trials.
+- Arshad (vidIQ): five new topics booked, times in queue.json `ready_for_manager`.
+- Re-check before posting: gold near Rs 1.26 lakh / 10 g (sona, hallmark C and F); Delhi slip date 4 Jan 10 AM.

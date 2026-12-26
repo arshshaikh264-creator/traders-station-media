@@ -1231,7 +1231,7 @@
     "page_version": "M",
     "trial_versions": "A-F",
     "timely": "News of December 2026 (bank outages, Australia online services closed until 4 January 2027). Best before 4 January.",
-    "status": "ready",
+    "status": "DONE, booked in vidIQ 26 Dec 2026 (IST): M main Fri 1 Jan 9 AM (7f3ce7eb); A Trial Mon 28 Dec 11 AM (e486c3f6). B-F not used: one body only, news ends 4 Jan. Do not schedule again.",
     "note": "Education only. New 3D covers in covers/. Captions in captions/.",
     "trials_status": "ready: M and A-F, use video/arshad_cash_ghar_par_<M,A-F>_kw.mp4"
    },
@@ -1241,7 +1241,7 @@
     "page_version": "M",
     "trial_versions": "A-F",
     "timely": "Evergreen (FY26 numbers).",
-    "status": "ready",
+    "status": "DONE, booked in vidIQ 26 Dec 2026 (IST): B Trial Mon 28 Dec 4 PM (85330a64); C Thu 31 Dec 2 PM (8833bb6c); M main Sat 2 Jan 9 AM (6fcce8e4); A Tue 5 Jan 1 PM (1fcd4324); D Fri 8 Jan 1 PM (eda36b1a). E, F not used. Do not schedule again.",
     "note": "Education only. B and C have their own scripts, not only a new hook: use M, B and C as the three different videos; A, D, E, F repeat M's body after a new hook. New 3D covers in covers/. Captions in captions/.",
     "trials_status": "ready: M and A-F, use video/arshad_lic_kamaai_<M,A-F>_kw.mp4"
    },
@@ -1251,7 +1251,7 @@
     "page_version": "M",
     "trial_versions": "A-F",
     "timely": "Timely: best before 10 Jan 2027, ideally before 1 Jan. Re-check the petrol price line in C before posting.",
-    "status": "ready",
+    "status": "DONE, booked in vidIQ 26 Dec 2026 (IST): B Trial Tue 29 Dec 5 PM (ac040f91); M main Thu 31 Dec 7 PM (6f09bae2); C Sat 2 Jan 2 PM (a141e75d); A Sun 3 Jan 8 PM (5be317a7); E Thu 7 Jan 1 PM (46014853). D, F not used. Do not schedule again.",
     "note": "Education only. B (fresher jobs) and C (petrol price) have their own scripts, not only a new hook: use M, B and C as the three different videos; A, D, E, F repeat M's body after a new hook. New 3D covers in covers/. Captions in captions/.",
     "trials_status": "ready: M and A-F, use video/arshad_2027_predictions_<M,A-F>_kw.mp4"
    },
@@ -1261,7 +1261,7 @@
     "page_version": "M",
     "trial_versions": "A-C",
     "timely": "Timely: best before 4 Jan 2027 (slips open 4 Jan, 10 AM), stop after 8 Jan. Re-check the slip date on traffic.delhipolice.gov.in/lokadalat before posting.",
-    "status": "ready",
+    "status": "DONE, booked in vidIQ 26 Dec 2026 (IST): A Trial Mon 28 Dec 2 PM (66e2b870); B Wed 30 Dec 1 PM (9daefa1b); M main Fri 1 Jan 7 PM (1bfb2afa); C Sat 2 Jan 5 PM (3a425f2a). Nothing after 8 Jan. Do not schedule again.",
     "note": "Information only. 9 January is only for Delhi. M, B and C are three different videos; A is M's body after a new hook. New 3D covers in covers/. Captions in captions/.",
     "trials_status": "ready: M and A-C, use video/arshad_lok_adalat_challan_<M,A-C>_kw.mp4"
    },
@@ -1271,7 +1271,7 @@
     "page_version": "M",
     "trial_versions": "A-C",
     "timely": "Evergreen. C has FY 2026-27 tax rules: stop using C after 31 Mar 2027 or if a Budget changes them.",
-    "status": "ready",
+    "status": "DONE, booked in vidIQ 26 Dec 2026 (IST): B Trial Wed 30 Dec 3 PM (fb8d7eef); M main Sat 2 Jan 7 PM (887dbdee); C Sun 3 Jan 1 PM (0a443806); A Tue 5 Jan 8 PM (6604ecfc). Do not schedule again.",
     "note": "Information only, no fund is named. M, B and C are three different videos; A is M's body after a new hook. New 3D covers in covers/. Captions in captions/.",
     "trials_status": "ready: M and A-C, use video/arshad_swp_ka_sach_<M,A-C>_kw.mp4"
    }
