@@ -394,11 +394,7 @@
     "2026-12-13-emergency-memoir-v2-d",
     "2026-12-17-mid-air-refueling-3d-a",
     "2026-12-15-1024-trader-scam-c",
-    "2026-12-16-5-stocks-near-breakout-a"
-  ],
-  "hold": [
-    "2026-12-03-direct-vs-regular",
-    "2026-12-08-direct-vs-regular",
+    "2026-12-16-5-stocks-near-breakout-a",
     "2026-12-14-loan-list-repo-6-b",
     "2026-12-14-sasta-share-5-checks-b",
     "2026-12-14-top10-profitable-companies-a",
@@ -406,31 +402,10 @@
     "2026-12-16-10-mutual-fund-types-a",
     "2026-12-16-10-mutual-fund-types-b",
     "2026-12-16-7-money-rules-a",
-    "2026-12-16-groups-full-new-groups-a",
-    "2026-12-16-groups-full-new-groups-b",
-    "2026-12-16-groups-full-new-groups-c",
     "2026-12-16-sip-3-mistakes-a",
-    "2026-12-16-trader-community-call-a",
-    "2026-12-16-trader-group-3-steps-a",
-    "2026-12-16-trader-group-rules-a",
-    "2026-12-16-trader-group-single",
-    "2026-12-19-ai-backup-plan-a",
-    "2026-12-19-bucket-strategy-2cr-c",
-    "2026-12-19-trading-from-zero-day01-b",
-    "2026-12-19-trading-from-zero-day01-c",
-    "2026-12-19-trading-from-zero-day01-main",
-    "2026-12-19-swing-trading-system-b",
-    "2026-12-19-ai-backup-plan-b",
-    "2026-12-19-ai-haadsa-upi-risk-b",
-    "2026-12-19-sip-5000-stepup-b",
-    "2026-12-09-swing-setup-basics-v2",
-    "2026-12-10-india-investor-gap",
-    "2026-12-11-gold-loan-stress-full",
-    "2026-12-11-india-investor-gap-full",
-    "2026-12-12-pay-yourself-first",
-    "2026-12-21-ghar-lene-se-pehle-5-words-b",
-    "2026-12-19-swing-trading-system-c",
-    "2026-12-21-jan-1-six-money-rules-a",
-    "2026-12-21-ghar-lene-se-pehle-5-words-c"
+    "2026-12-19-trading-from-zero-day01-main"
+  ],
+  "hold": [
+    "2026-12-16-trader-group-single"
   ]
 }
