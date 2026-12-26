@@ -1,0 +1,296 @@
+{
+ "v": "M",
+ "fps": 60,
+ "width": 1080,
+ "height": 1920,
+ "duration": 92.16,
+ "bs": 10.8,
+ "cuts": [],
+ "captions": [
+  {
+   "s": -0.4,
+   "e": 1.4,
+   "t": "Sona ab *\u20b91 LAKH*"
+  },
+  {
+   "s": 1.4,
+   "e": 3.0,
+   "t": "ke *NEECHE* jaane wala hai?"
+  },
+  {
+   "s": 3.0,
+   "e": 3.9,
+   "t": "*GOLDMAN SACHS*"
+  },
+  {
+   "s": 3.9,
+   "e": 4.8,
+   "t": "*JP MORGAN*"
+  },
+  {
+   "s": 4.8,
+   "e": 6.8,
+   "t": "*MORGAN STANLEY, UBS*"
+  },
+  {
+   "s": 6.8,
+   "e": 8.6,
+   "t": "Duniya ke *SABSE BADE BANKS* ne"
+  },
+  {
+   "s": 8.6,
+   "e": 9.7,
+   "t": "apne gold *TARGET*"
+  },
+  {
+   "s": 9.7,
+   "e": 10.8,
+   "t": "*KAAT DIYE* hain!"
+  },
+  {
+   "s": 10.8,
+   "e": 12.7,
+   "t": "India mein ek *ANALYST* ne kaha hai"
+  },
+  {
+   "s": 12.7,
+   "e": 14.4,
+   "t": "ki *\u20b91 LAKH* tak ki giraavat se"
+  },
+  {
+   "s": 14.4,
+   "e": 16.1,
+   "t": "*INKAAR NAHI* kiya ja sakta"
+  },
+  {
+   "s": 16.1,
+   "e": 17.6,
+   "t": "Par *POORI BAAT* suno"
+  },
+  {
+   "s": 17.6,
+   "e": 19.4,
+   "t": "Unhone *2 SHARTEIN* rakhi thi"
+  },
+  {
+   "s": 19.4,
+   "e": 21.2,
+   "t": "*RUPAYA* kaafi mazboot ho"
+  },
+  {
+   "s": 21.2,
+   "e": 22.5,
+   "t": "aur *INTERNATIONAL GOLD*"
+  },
+  {
+   "s": 22.5,
+   "e": 24.6,
+   "t": "*$3,000* ke paas aa jaye"
+  },
+  {
+   "s": 24.6,
+   "e": 25.8,
+   "t": "Abhi international gold"
+  },
+  {
+   "s": 25.8,
+   "e": 27.6,
+   "t": "lagbhag *$3,600* par hai"
+  },
+  {
+   "s": 27.6,
+   "e": 29.0,
+   "t": "Ab samjho, *HUA KYA*"
+  },
+  {
+   "s": 29.0,
+   "e": 30.4,
+   "t": "January mein sona"
+  },
+  {
+   "s": 30.4,
+   "e": 32.7,
+   "t": "*\u20b91,80,000* tak gaya tha"
+  },
+  {
+   "s": 32.7,
+   "e": 35.2,
+   "t": "Aaj lagbhag *\u20b91,26,000*"
+  },
+  {
+   "s": 35.2,
+   "e": 38.1,
+   "t": "yaani karib *30% NEECHE*"
+  },
+  {
+   "s": 38.1,
+   "e": 38.9,
+   "t": "*WAJAH?*"
+  },
+  {
+   "s": 38.9,
+   "e": 40.6,
+   "t": "America ki *MEHENGAI*"
+  },
+  {
+   "s": 40.6,
+   "e": 43.8,
+   "t": "Core PCE *3.4%* aaya"
+  },
+  {
+   "s": 43.8,
+   "e": 45.6,
+   "t": "*3 SAAL* mein sabse zyada"
+  },
+  {
+   "s": 45.6,
+   "e": 48.2,
+   "t": "jabki target sirf *2%* hai"
+  },
+  {
+   "s": 48.2,
+   "e": 50.0,
+   "t": "Isliye *DARR* hai ki January mein"
+  },
+  {
+   "s": 50.0,
+   "e": 51.5,
+   "t": "*FED* byaaj dar"
+  },
+  {
+   "s": 51.5,
+   "e": 52.3,
+   "t": "phir *BADHAYEGA*"
+  },
+  {
+   "s": 52.3,
+   "e": 53.2,
+   "t": "*BYAAJ* badhta hai"
+  },
+  {
+   "s": 53.2,
+   "e": 54.8,
+   "t": "toh *BONDS* zyada kamaate hain"
+  },
+  {
+   "s": 54.8,
+   "e": 55.8,
+   "t": "Aur *SONA?*"
+  },
+  {
+   "s": 55.8,
+   "e": 57.3,
+   "t": "Sona *BYAAJ NAHI* deta"
+  },
+  {
+   "s": 57.3,
+   "e": 58.6,
+   "t": "Isliye *BADE INVESTORS*"
+  },
+  {
+   "s": 58.6,
+   "e": 60.0,
+   "t": "sona *BECHTE* hain"
+  },
+  {
+   "s": 60.0,
+   "e": 61.6,
+   "t": "Ab *\u20b91 LAKH* ke liye"
+  },
+  {
+   "s": 61.6,
+   "e": 62.5,
+   "t": "sone ko yahan se"
+  },
+  {
+   "s": 62.5,
+   "e": 64.4,
+   "t": "*20%* aur girna hoga"
+  },
+  {
+   "s": 64.4,
+   "e": 65.4,
+   "t": "Aur *TWIST* ye hai"
+  },
+  {
+   "s": 65.4,
+   "e": 67.5,
+   "t": "Banks ne *TARGET KAATE* zaroor hain"
+  },
+  {
+   "s": 67.5,
+   "e": 69.2,
+   "t": "par unke *NAYE TARGET* bhi"
+  },
+  {
+   "s": 69.2,
+   "e": 71.0,
+   "t": "aaj ke daam se *UPAR* hain"
+  },
+  {
+   "s": 71.0,
+   "e": 73.2,
+   "t": "Yaani *PAKKA* koi nahi bol sakta"
+  },
+  {
+   "s": 73.2,
+   "e": 73.9,
+   "t": "Toh *KYA KAREIN?*"
+  },
+  {
+   "s": 73.9,
+   "e": 74.6,
+   "t": "*PEHLA*"
+  },
+  {
+   "s": 74.6,
+   "e": 77.1,
+   "t": "darr kar ghar ka sona *MAT BECHO*"
+  },
+  {
+   "s": 77.1,
+   "e": 77.8,
+   "t": "*DOOSRA*"
+  },
+  {
+   "s": 77.8,
+   "e": 78.9,
+   "t": "sasta samajh kar"
+  },
+  {
+   "s": 78.9,
+   "e": 80.9,
+   "t": "*SAARA PAISA* mat lagao"
+  },
+  {
+   "s": 80.9,
+   "e": 81.6,
+   "t": "*TEESRA*"
+  },
+  {
+   "s": 81.6,
+   "e": 83.8,
+   "t": "*27 JANUARY* ke Fed faisle par"
+  },
+  {
+   "s": 83.8,
+   "e": 84.8,
+   "t": "*NAZAR* rakho"
+  },
+  {
+   "s": 84.8,
+   "e": 85.8,
+   "t": "Har badi khabar"
+  },
+  {
+   "s": 85.8,
+   "e": 87.5,
+   "t": "*AASAAN BHASHA* mein samajhni hai"
+  },
+  {
+   "s": 87.5,
+   "e": 91.76,
+   "t": "toh *TRADERS STATION* ko follow karo"
+  }
+ ]
+}

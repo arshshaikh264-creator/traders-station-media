@@ -174,7 +174,7 @@ def synth():
             elif kind in ('count', 'months'): Sx('cash_register' if kind == 'count' else 'swish_zoom', t, .5)
             elif kind == 'coins':
                 for r in args[0]: Sx('click', t + max(0, r[4]-EV0), .6)
-            elif kind in ('jar', 'emo', 'hcard', 'phoney', 'atom', 'drop', 'gbar', 'beam', 'flask', 'pool', 'fall'): Sx('quick_whoosh', t, .45)
+            elif kind in ('jar', 'emo', 'hcard', 'phoney', 'atom', 'drop', 'gbar', 'beam', 'flask', 'pool', 'fall', 'gline', 'hmark', 'hphone', 'cchart', 'ten'): Sx('quick_whoosh', t, .45)
             elif kind == 'pill': Sx('click', t, .5)
             elif kind == 'clist':
                 for r in args[4]: Sx('right' if r[1] == 1 else 'wrong' if r[1] == 0 else 'click', t + max(0, r[2]-EV0), .5)
