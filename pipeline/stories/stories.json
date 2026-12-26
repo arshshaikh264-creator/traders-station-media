@@ -1,0 +1,10 @@
+{
+  "_about": "Instagram Stories of main feed posts (user, 26 Dec 2026: every main feed post also goes on Story, carousels too). Key = reel folder, or carousel:<YYYY-MM-DD>. Kept by the task 'Stories for main feed posts'.",
+  "traders_station": {
+    "carousel:2026-12-26": "media_id:18122973566102883 · 26 Dec 2026",
+    "2026-12-23-gold-crash-byaaj-dar-m": "media_id:17953264185364449 · 26 Dec 2026",
+    "2026-12-23-nse-vs-jio-ipo-m": "skip: posted before the Story rule",
+    "2026-12-24-defence-4-charts-budget-m": "skip: posted before the Story rule"
+  },
+  "arshad": {}
+}
