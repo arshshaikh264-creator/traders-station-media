@@ -925,6 +925,9 @@ User: "Generate a full 3D version with high quality and 60FPS … best for insta
 ## Arshad page carousels (user, 26 Dec 2026)
 "For Arshad We have To create the Carusal Image Post and source will be our Reel only. In a Atleast one with same rule as Traders station": understood as one a day. Source = only our own Arshad reels. Own style, never the Traders Station theme or course slide. How: `pipeline/arshad-carousel/README.md`. Sets: `carousels/<date>-arshad-<topic>/`. First one READY: `carousels/2026-12-26-arshad-six-websites`. The manager schedules.
 
+## r81 · Six websites for forgotten money (26 Dec 2026)
+Folder `reels/2026-12-26-arshad-six-websites` (M, A, B, C). Idea DhX2spBoCPd, only its info cards used. M/A: UDGAM, Bima Bharosa, MITRA, IEPF, EPFO, Sanchar Saathi. B: hidden UPI autopay. C: a parent's old bank account. New objects in c3d.py: laptop6, magn, autopay, passbook, sim. Next Arshad reel: r82.
+
 ## r80 · American company mein job, GCC (@arshad_76__, 26 Dec 2026)
 - Reference: vivekonpoint DhaCLY2SFk0. M uses the creator's hook, then says the golden period is only a guess. Kept off politics. Folder reels/2026-12-26-arshad-us-company-job/. Facts, maths and links: build/SOURCES.md.
 - M (67 s) and A (63 s, M's body with a new hook), B (65 s, what a GCC is), C (53 s, how many months can you live without salary). M, B and C are different videos.
@@ -933,7 +936,7 @@ User: "Generate a full 3D version with high quality and 60FPS … best for insta
 - New 3D objects in c3d.py: brief, salphone, tower, cal6.
 - LESSON: a growth number needs its start year checked too. One source said $61.4 billion for FY 2021, which did not fit the known 2024 figure, so B compares 2024 with 2026.
 - LESSON: look at the first and last frames of every borrowed clip (lib/ends.py). Two frames showed the creator's face.
-- Not posted or scheduled by the maker. Next Arshad reel: r81.
+- Not posted or scheduled by the maker. r81 is done.
 
 ## r79 · Bankon par cyber attack, 4 kaam (@arshad_76__, 26 Dec 2026)
 - References: finfactswithmanoj DhXoy0eIBSo and DhZ-xxXBssZ. M uses the creator's hook. Folder reels/2026-12-26-arshad-bank-cyber-attack/. Facts and links: build/SOURCES.md.

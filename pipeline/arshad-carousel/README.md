@@ -4,4 +4,4 @@
 - Slides: cover, one point per slide (title, 3D object, web address or label pill, 3 short lines), save, share and follow slide last. Hinglish, words of the reel.
 - Music: next track from pipeline/arshad-trials/music.
 Reels already used: r81 (six websites). Done up to a01. Next: a02.
-- Fonts (DrukX, Inter) and the small profile picture (img/av.png) are not stored here: copy them from the page kit web/fonts and web/img into fonts/ and img/.
+- Fonts (DrukX, Inter) and the small profile picture (img/av.png) are not stored in this repo: take them from the working copy of the latest reel (web/fonts, web/img), or ask the user.
