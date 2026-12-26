@@ -15,19 +15,19 @@
   },
   "covid-is-back": {
    "vidiq_draft": "9c5b0a0b-fcfc-4331-80f2-cc1c3ea1ddeb",
-   "youtube": ""
+   "youtube": "uploaded, public Sun 27 Dec 12:00 PM IST https://www.youtube.com/shorts/kcOE5R3ueFc"
   },
   "bank-cash-crunch": {
    "vidiq_draft": "e4b74a82-a759-4e80-b820-76cd1473259f",
-   "youtube": ""
+   "youtube": "uploaded, public Sun 27 Dec 12:00 PM IST https://www.youtube.com/shorts/sZtCbxXy2Iw"
   },
   "sme-ipo-new-rules": {
    "vidiq_draft": "4d457323-78ba-4864-9901-8523efbe8b3e",
-   "youtube": ""
+   "youtube": "uploaded, public Sun 27 Dec 12:00 PM IST https://www.youtube.com/shorts/z9k_bE4ud7Y"
   },
   "upi-mdr-scout": {
    "vidiq_draft": "071a21e3-01ce-4a71-9df3-2966f9367d88",
-   "youtube": ""
+   "youtube": "uploaded, public Sun 27 Dec 12:00 PM IST https://www.youtube.com/shorts/ncae82FneX4"
   },
   "gold-3-events": {
    "vidiq_draft": "51799160-9c6f-4db1-9474-f2e00449e659",
@@ -68,6 +68,41 @@
   "covid-perijove": {
    "vidiq_draft": "da89bdb5-093f-48f3-83c7-8f90d92e2c34",
    "youtube": ""
+  },
+  "cash-ghar-par": {
+   "youtube": "uploaded, public Sun 27 Dec 12:00 PM IST https://www.youtube.com/shorts/5583lq9xwDk"
+  },
+  "2027-predictions": {
+   "title": "2027 Mein Aapki Life Mein Kya Badlega? AI, Jobs, Robots Aur Tel 🔮 #Shorts",
+   "youtube": ""
+  },
+  "lic-kamaai": {
+   "youtube": ""
+  },
+  "whatsapp-cta": {
+   "youtube": "",
+   "note": "evergreen, last; the reel says the group link comes by DM, which YouTube does not have: put the WhatsApp number from captions/M.txt in the description"
+  },
+  "day03": {
+   "youtube": "",
+   "note": "evergreen, last"
   }
- }
+ },
+ "_limits": "26 Dec 2026, just after the 1:30 PM IST reset: Zapier took 2 uploads, then \"throttled without retry\" (also after a 1 minute pause); vidIQ took its 3. private + publish_at works through Zapier. Send Zapier uploads one at a time.",
+ "_next": [
+  "gold-3-events",
+  "2027-predictions",
+  "smallcap-monopoly",
+  "zerodha-pehla-ipo",
+  "msedcl-ipo",
+  "covid-perijove",
+  "echallan-scam",
+  "lic-kamaai",
+  "medtech-sector",
+  "commodity-evening",
+  "nifty-wednesday",
+  "rba-gold-sale",
+  "whatsapp-cta",
+  "day03"
+ ]
 }
