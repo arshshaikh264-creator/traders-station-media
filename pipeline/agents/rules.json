@@ -1,0 +1,24 @@
+{
+  "_about": "Machine-readable checks for @traders_station____ only. Never use for @arshad_76__. If this differs from MEMORY.md 'TRADERS STATION: START HERE' or ts-v2/brand/brand.md, those win: fix this file.",
+  "account": "@traders_station____",
+  "creators": ["paisaclassroom", "stocklifters", "finance.bros.in", "amx_trader", "genzfinancer", "chartlifters"],
+  "versions": "mabcdef",
+  "video": {"width": 1080, "height": 1920, "fps": 60, "lufs": -14, "lufs_tolerance": 1.0, "true_peak_max": -0.5,
+            "max_silence_s": 1.5, "max_freeze_s": 4.0, "av_gap_s": 0.3},
+  "safe_zone": {"x": [35, 1045], "y": [220, 1470]},
+  "caption": {"max_chars": 2200, "min_hashtags": 5,
+              "must_have": {"handle": "@traders_station____", "keywords line": "(?im)^keywords?\\s*:", "education disclaimer": "(?i)education|educational|shiksha"}},
+  "never_say": {
+    "promised return": "(?i)guaranteed (return|profit|gain)|pakka (profit|munafa|return)|risk[- ]?free (return|profit)|100% (profit|return)|paisa double",
+    "buy or apply call": "(?i)\\b(abhi|aaj hi|turant) (kharid|buy|apply)|\\bbuy now\\b|\\bapply now\\b|main (iss|is) ipo mein apply",
+    "comment-to-DM": "(?i)comment (karo )?[\"“'].{1,20}[\"”'].{0,60}\\bDM\\b|link.{0,20}\\bDM\\b",
+    "AI wording": "(?i)\\bAI[- ](generated|voice|video)\\b",
+    "wrong account": "(?i)@arshad_76__"
+  },
+  "source_skip": {
+    "stock picks": "(?i)\\bstocks? (i'?m|we'?re) tracking|breakout stocks?|\\bmultibagger|\\btarget price|stocks? to buy|naye ipo stocks",
+    "paid group or course": "(?i)join (my|our) (paid|premium|vip)|paid (group|course)|premium group|telegram (group|channel)"
+  },
+  "weights": {"reach": 30, "fresh": 10, "useful": 20, "send": 20, "provable": 20},
+  "min_score": 55
+}
