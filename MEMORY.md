@@ -953,7 +953,7 @@ User: "Generate a full 3D version with high quality and 60FPS … best for insta
 
 ## r74 · Kai desh bol rahe hain, cash ghar par rakho (@arshad_76__, 26 Dec 2026)
 - Reference DhYCICrxHZy (finfactswithmanoj). Folder reels/2026-12-26-arshad-cash-ghar-par: M + A-F, covers, captions, _kw copies. Timely news. Facts and what we changed: build/SOURCES.md.
-- User, 26 Dec: creators for this page's reels are (stocklifters removed by the user, 26 Dec) factsbyadvait, finanshu69, unfiltered_pranavv, vivekonpoint, dhruvbatra.ai, dollarswithprasad, finfactswithmanoj, univest.in, abhishekxfinance, legitfinancials. M uses the creator's same hook; their images and clips are fine but never the face; no crypto; background music method, no repeated sound.
+- User, 26 Dec: creators for this page's reels are (stocklifters removed by the user, 26 Dec) factsbyadvait, finanshu69, unfiltered_pranavv, vivekonpoint, dhruvbatra.ai, dollarswithprasad, finfactswithmanoj, univest.in, abhishekxfinance, legitfinancials, financebyankita. M uses the creator's same hook; their images and clips are fine but never the face; no crypto; background music method, no repeated sound.
 - User, 26 Dec, both pages: high quality 3D covers (pipeline/video-tools/covers3d) and sound effects from the house library in every reel. The two pages keep different editing styles.
 - Arshad renderer, sound effects and how-to: pipeline/arshad-trials/kit/README.md.
 - LESSON: Whisper can place the first word after a pause too early; build.py snaps it to the end of the pause. Map clips use `warp` so each country shows when it is spoken.
