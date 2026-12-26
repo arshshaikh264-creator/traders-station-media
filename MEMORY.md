@@ -7,11 +7,11 @@ _Last updated: 25 Dec 2026 (night)._
 
 ## TRADERS STATION: START HERE (video session, newest rules; these win over older lines below)
 1. The user sends a reference reel link. Claude makes an original version: same length and line order, own visuals, facts checked. No creator face, logo, mascot, handle or series tag; no comment-to-DM, no personal buy or apply lines.
-2. Each reel = 7 versions: M (main page) + A-F (Trial). Hook types are in the table below. M uses the reference's EXACT hook, in our voice.
+2. NEWEST RULE (user, 26 Dec 2026, BOTH pages; replaces every older "7 versions" or "A-F" line in this file): each new reel = 4 versions only. M (main page, the creator's same hook) + A, B, C (Trial, each with a different spoken hook). B and C also have their own scripts. No D, E or F: this lowers the load. Hook types are in the table below. M uses the reference's EXACT hook, in our voice.
 3. Voice: Speko google-tts gemini-3.8-flash-tts, hi-IN. D is calm. Never speed the voice up.
 4. Look: dark theme A, logo and handle, no borders or boxes. No "AI" text on screen. 1080x1920, 60 fps, -14 LUFS.
 5. Covers: neon style, one per version (tools/neon.cjs).
-6. Music: decide the video type first, then take the next bed of that type (tools/beds.py). ONE bed for all 7 versions of a reel ("Use the same Background Sound for All Version"), never the same sound in two reels in a row. (The "different track per version" rule further down belongs to @arshad_76__.) NEW (user, 26 Dec 2026): this one bed is for A to F. M uses the creator's exact hook and, if the creator's video has background music, that same music (voice removed, tools/refmusic.py), "only for M version". Never push the separate music file.
+6. Music: decide the video type first, then take the next bed of that type (tools/beds.py). ONE bed for all versions of a reel ("Use the same Background Sound for All Version"), never the same sound in two reels in a row. (The "different track per version" rule further down belongs to @arshad_76__.) NEW (user, 26 Dec 2026): this one bed is for A to F. M uses the creator's exact hook and, if the creator's video has background music, that same music (voice removed, tools/refmusic.py), "only for M version". Never push the separate music file.
 7. post_captions.md with M and A-F: caption, Keywords line, 5+ hashtags, fact base, song name.
 8. Push to reels/<date>-<slug>-<v>/, send the videos to the user, add one line to this file. STOP there: the Social Media Manager decides the order and schedule. Do not post, schedule or touch schedule.json.
 - Done up to reel 86 hallmark-asli-ya-nakli, all 7 versions (87 trading-seekho-10-steps is being rendered; M is done). Next reel number: 88. Latest: 79 five-banks-cyber-attack, 80 transline-ipo-company-zero (IPO closes 30 Dec 2026), 81 flight-cancel-refund-rights, 82 365-day-saving-challenge (best before 1 Jan 2027), 83 ayushman-70-plus-free-cover, 84 mercury-to-gold-claim (moving news: check for a new lab result before posting). 85 sona-1-lakh-ke-neeche (best before 27 Jan 2027; check the gold rate first). 82 to 85 were not posted or scheduled by the maker; order is up to the Social Media Manager.
@@ -926,7 +926,7 @@ User: "Generate a full 3D version with high quality and 60FPS … best for insta
 - Music: M Beat One, A Adding the Sun, B Final Step, C Dreams of Vain, D Meditating Beat, E Screen Saver, F Evil Incoming. Sound effects in every version. -14 LUFS, 1080x1920, 30 fps, no black frames.
 - New 3D cover objects in c3d.py: robot, calendar, graduation cap, petrol pump, mugs. build/still3d.py turns a cover object into a clip.
 - LESSON: Whisper set to English on a Hindi reel gives wrong words; use "hi" for these creators.
-- Not posted or scheduled by the maker. Next Arshad reel: r77.
+- Not posted or scheduled by the maker. Next Arshad reel: r77. From r77: M, A, B, C only.
 
 ## r75 · LIC kamaata kaise hai (@arshad_76__, 26 Dec 2026)
 - Reference: factsbyadvait DhXo0iMxRrh. M uses the creator's hook. Folder reels/2026-12-26-arshad-lic-kamaai/ (video, covers, captions, build). Facts and sources in build/SOURCES.md.
