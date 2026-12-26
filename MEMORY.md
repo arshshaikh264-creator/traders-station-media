@@ -922,6 +922,16 @@ User: "Generate a full 3D version with high quality and 60FPS … best for insta
 - LESSON: before saying a trend is still going on, check the latest quarter too.
 - LESSONS: check the hook audio for a line spoken twice (one take did that); reference cards may carry "AI" text, crop it out; music is chosen in the alist.py 'synth' step, not 'mix'.
 
+## r80 · American company mein job, GCC (@arshad_76__, 26 Dec 2026)
+- Reference: vivekonpoint DhaCLY2SFk0. M uses the creator's hook, then says the golden period is only a guess. Kept off politics. Folder reels/2026-12-26-arshad-us-company-job/. Facts, maths and links: build/SOURCES.md.
+- M (67 s) and A (63 s, M's body with a new hook), B (65 s, what a GCC is), C (53 s, how many months can you live without salary). M, B and C are different videos.
+- M and A are news: best before 7 Feb 2027; first check there is still no ban or new tax. B and C are evergreen.
+- Music: M Guerilla Tactics, A Beginning of Conflict, B Beat One, C Adding the Sun.
+- New 3D objects in c3d.py: brief, salphone, tower, cal6.
+- LESSON: a growth number needs its start year checked too. One source said $61.4 billion for FY 2021, which did not fit the known 2024 figure, so B compares 2024 with 2026.
+- LESSON: look at the first and last frames of every borrowed clip (lib/ends.py). Two frames showed the creator's face.
+- Not posted or scheduled by the maker. Next Arshad reel: r81.
+
 ## r79 · Bankon par cyber attack, 4 kaam (@arshad_76__, 26 Dec 2026)
 - References: finfactswithmanoj DhXoy0eIBSo and DhZ-xxXBssZ. M uses the creator's hook. Folder reels/2026-12-26-arshad-bank-cyber-attack/. Facts and links: build/SOURCES.md.
 - M (66 s) and A (62 s, M's body with a new hook), B (64 s, small OTP frauds and scam calls), C (60 s, RBI rules from 1 Jan 2027 in 3 cases). M, B and C are different videos.
@@ -930,7 +940,7 @@ User: "Generate a full 3D version with high quality and 60FPS … best for insta
 - Music: M Spec Ops, A Driving Concern, B The Drama, C City Sunshine.
 - New 3D objects in c3d.py: banksafe, cardlock, otplock, scamcall, cal5.
 - LESSON: check every bank or company name printed on a borrowed card. This one listed a bank whose case is disputed, so the logo strip was cropped off.
-- Not posted or scheduled by the maker. Next Arshad reel: r80.
+- Not posted or scheduled by the maker. r80 is done.
 
 ## r78 · SWP: ₹10 lakh se ₹40 lakh? (@arshad_76__, 26 Dec 2026)
 - Reference: legitfinancials DhXI6H9yRAq. M uses the creator's hook as a question, then shows the real maths. No fund is named. Folder reels/2026-12-26-arshad-swp-ka-sach/. Maths, tax rules and sources: build/SOURCES.md.
