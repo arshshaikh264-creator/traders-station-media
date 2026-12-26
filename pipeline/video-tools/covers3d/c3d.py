@@ -260,6 +260,25 @@ def scene(n,out,spl):
         for sx in(-.8,.8): box(sx,-.4,1.02,.3,.08,.36,m['gold'],.03,r)
         lock(m,1.3,-1.0,0,1.0); bundle(-1.45,-.95,0,m,None,-.3); pile(m,6,8,-1.0,.7); cam((0,-10.2,3.0),(0,0,1.1),58)
     if n=='cal6': r=empty(-.6,.45,0,(-.05,0,.2)); r.scale=(.92,)*3; calen(m,r,'6',1.6,'MAHINE'); [bundle(1.25,-.5,i*.335,m,None,-.2+i*.06) for i in range(5)]; pile(m,4,9,-2.0,.3); cam((0,-10.2,3.2),(0,0,1.4),57)
+    if n=='laptop6':
+        r=empty(0,.15,0,(0,0,.12)); box(0,-.35,.07,3.0,1.9,.12,m['steel'],.05,r); box(0,-.3,.14,2.6,1.1,.02,m['dark'],.02,r); box(0,.62,1.15,3.0,.1,2.05,m['dark'],.06,r); box(0,.56,1.15,2.8,.02,1.85,mat('lps',(.01,.05,.035),0,.15,emit=.0,coat=1),.01,r)
+        txt('6',-.75,.53,.72,1.25,m['gold'],ex=.03,p=r); txt('WEBSITES',.5,.53,1.45,.3,m['white'],ex=.01,p=r)
+        for i in range(3): box(.5,.54,1.12-i*.27,1.25,.02,.17,m['green'],.02,r)
+        pile(m,8,10,-1.8,1.8); cam((0,-10.2,3.3),(0,0,1.1),56)
+    if n=='magn':
+        [bundle(X,.45,i*.335,m,None,R) for X,R,k in((-1.0,.12,3),(.9,-.15,4)) for i in range(k)]; lens(m,.05,-.55,1.35,1.15,.45); coin(.0,-.1,1.3,m,(math.pi/2,0,0),.62); pile(m,5,12,-1.9,1.9); cam((0,-10.2,3.1),(0,0,1.15),57)
+    if n=='autopay':
+        r=empty(-.35,.2,0,(-.08,0,.2)); blank(m,r); txt('AUTOPAY',0,-.12,2.45,.28,m['white'],ex=.008,p=r)
+        for i in range(3): box(0,-.115,1.95-i*.42,1.15,.03,.32,m['dark'],.03,r); txt('₹200',-.2,-.14,1.88-i*.42,.22,m['white'],ex=.006,p=r); cyl(.42,-.14,1.95-i*.42,.08,.03,m['red'],(math.pi/2,0,0),p=r)
+        box(0,-.115,.55,1.15,.03,.32,m['red'],.03,r); txt('CANCEL',0,-.14,.48,.2,m['white'],ex=.006,p=r); bundle(1.3,-.5,0,m,None,.15); pile(m,8,12,-1.9,1.7); cam((0,-10.2,3.0),(0,0,1.45),58)
+    if n=='passbook':
+        nv=mat('pbk',(.02,.06,.3),0,.3,coat=.8); pg=mat('pbp',(.9,.86,.72),0,.5); r=empty(-.35,.1,1.25,(-.18,0,.22)); box(0,0,0,1.75,.2,2.3,nv,.05,r); box(.05,0,0,1.72,.15,2.2,pg,.02,r); box(0,-.09,0,1.75,.05,2.3,nv,.04,r)
+        txt('PASSBOOK',0,-.13,.62,.27,m['white'],ex=.012,p=r); coin(0,-.14,.05,m,(math.pi/2,0,0),.36,r); txt('BANK',0,-.13,-.75,.24,m['white'],ex=.012,p=r); [bundle(1.35,-.3,i*.335,m,None,-.2+i*.07) for i in range(3)]; pile(m,7,10,-1.9,.6); cam((0,-10.2,3.0),(0,0,1.2),57)
+    if n=='sim':
+        g=m['gold']; sb=mat('smb',(.03,.4,.12),0,.3,coat=.8); 
+        for i,(X,Y,R) in enumerate(((-1.05,.35,.3),(0,0,0),(1.05,.35,-.3))):
+            r=empty(X,Y,1.15,(-.12,0,R)); box(0,0,0,1.0,.09,1.5,[m['red'],sb,m['red']][i],.07,r); box(0,-.05,-.2,.6,.03,.62,g,.05,r); [box(0,-.07,-.2+k*.2,.6,.01,.018,m['dark'],0,r) for k in(-1,0,1)]; box(0,-.07,-.2,.018,.01,.6,m['dark'],0,r); txt('SIM' if i==1 else '?',0,-.06,.32,.3,m['white'],ex=.01,p=r)
+        pile(m,6,8,-1.6,1.6); cam((0,-10.2,3.0),(0,0,1.1),57)
     if n=='mugs':
         r=empty(0,1.0,0); robot(m,r); mug(m,-1.02,-.75,0,'AI',m['screen'],1.0,.0); txt('AI',-1.1,-1.44,.78,.6,mat('ai',(.05,.9,1),emit=2.5),ex=.03); mug(m,.85,-.75,0,'',m['white'],1.0); txt('INSAAN',.85,-1.44,.78,.29,m['red'],ex=.03); pile(m,8,5,-2,2,-2.1,-1.8); cam((0,-10.2,3.0),(0,0,1.45),56)
     import os; s.render.resolution_percentage=int(os.environ.get('PCT',100)); s.render.filepath=out; bpy.ops.render.render(write_still=True)

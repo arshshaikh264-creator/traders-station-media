@@ -1,0 +1,7 @@
+# Carousels for @arshad_76__ only (user, 26 Dec 2026)
+"source will be our Reel only": one carousel a day, made only from a reel we already made for this page. Same rules as Traders Station's carousels (one a day, 6 to 8 slides, 4:5, facts checked, own art, first slide also with music, pushed as READY; the manager schedules). Arshad's own style, never the Traders Station theme, logo or course slide.
+- `node build.cjs a01.cjs` makes the slides in out/; it warns when text overflows. Objects in img/ come from pipeline/video-tools/covers3d (c3d.py).
+- Slides: cover, one point per slide (title, 3D object, web address or label pill, 3 short lines), save, share and follow slide last. Hinglish, words of the reel.
+- Music: next track from pipeline/arshad-trials/music.
+Reels already used: r81 (six websites). Done up to a01. Next: a02.
+- Fonts (DrukX, Inter) and the small profile picture (img/av.png) are not stored here: copy them from the page kit web/fonts and web/img into fonts/ and img/.

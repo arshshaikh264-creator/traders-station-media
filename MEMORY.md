@@ -922,6 +922,9 @@ User: "Generate a full 3D version with high quality and 60FPS … best for insta
 - LESSON: before saying a trend is still going on, check the latest quarter too.
 - LESSONS: check the hook audio for a line spoken twice (one take did that); reference cards may carry "AI" text, crop it out; music is chosen in the alist.py 'synth' step, not 'mix'.
 
+## Arshad page carousels (user, 26 Dec 2026)
+"For Arshad We have To create the Carusal Image Post and source will be our Reel only. In a Atleast one with same rule as Traders station": understood as one a day. Source = only our own Arshad reels. Own style, never the Traders Station theme or course slide. How: `pipeline/arshad-carousel/README.md`. Sets: `carousels/<date>-arshad-<topic>/`. First one READY: `carousels/2026-12-26-arshad-six-websites`. The manager schedules.
+
 ## r80 · American company mein job, GCC (@arshad_76__, 26 Dec 2026)
 - Reference: vivekonpoint DhaCLY2SFk0. M uses the creator's hook, then says the golden period is only a guess. Kept off politics. Folder reels/2026-12-26-arshad-us-company-job/. Facts, maths and links: build/SOURCES.md.
 - M (67 s) and A (63 s, M's body with a new hook), B (65 s, what a GCC is), C (53 s, how many months can you live without salary). M, B and C are different videos.

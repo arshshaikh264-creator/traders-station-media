@@ -346,5 +346,35 @@
   "version": "C",
   "type": "educational",
   "track": "Adding the Sun"
+ },
+ {
+  "reel": "r81",
+  "version": "M",
+  "type": "educational",
+  "track": "Meditating Beat"
+ },
+ {
+  "reel": "r81",
+  "version": "A",
+  "type": "educational",
+  "track": "Screen Saver"
+ },
+ {
+  "reel": "r81",
+  "version": "B",
+  "type": "story",
+  "track": "Action Strike"
+ },
+ {
+  "reel": "r81",
+  "version": "C",
+  "type": "story",
+  "track": "Mothership"
+ },
+ {
+  "reel": "a01",
+  "version": "M",
+  "type": "educational",
+  "track": "From Page to Practice"
  }
 ]
