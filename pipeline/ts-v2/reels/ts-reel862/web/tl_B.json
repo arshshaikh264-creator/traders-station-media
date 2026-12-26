@@ -1,0 +1,226 @@
+{
+ "v": "B",
+ "fps": 60,
+ "width": 1080,
+ "height": 1920,
+ "duration": 63.47,
+ "bs": 5.63,
+ "cuts": [],
+ "captions": [
+  {
+   "s": -0.4,
+   "e": 0.75,
+   "t": "Agar aap *SONA*"
+  },
+  {
+   "s": 0.75,
+   "e": 2.0,
+   "t": "*KHAREEDNE* ja rahe ho"
+  },
+  {
+   "s": 2.0,
+   "e": 3.4,
+   "t": "toh *PAISA DENE SE PEHLE*"
+  },
+  {
+   "s": 3.4,
+   "e": 5.63,
+   "t": "ye *5 KAAM* zaroor karo"
+  },
+  {
+   "s": 5.63,
+   "e": 6.53,
+   "t": "*STEP 1*"
+  },
+  {
+   "s": 6.53,
+   "e": 7.63,
+   "t": "Gehna *HAATH* mein lo"
+  },
+  {
+   "s": 7.63,
+   "e": 9.23,
+   "t": "aur jeweller se *LENS* maango"
+  },
+  {
+   "s": 9.23,
+   "e": 11.33,
+   "t": "Nishaan *BAHUT CHHOTE* hote hain"
+  },
+  {
+   "s": 11.33,
+   "e": 12.13,
+   "t": "*STEP 2*"
+  },
+  {
+   "s": 12.13,
+   "e": 13.23,
+   "t": "*PURITY* padho"
+  },
+  {
+   "s": 13.23,
+   "e": 15.03,
+   "t": "*22K916* likha hai"
+  },
+  {
+   "s": 15.03,
+   "e": 16.23,
+   "t": "toh *22 CARAT*"
+  },
+  {
+   "s": 16.23,
+   "e": 18.23,
+   "t": "*18K750* likha hai"
+  },
+  {
+   "s": 18.23,
+   "e": 19.43,
+   "t": "toh *18 CARAT*"
+  },
+  {
+   "s": 19.43,
+   "e": 21.13,
+   "t": "Agar gehna *18* ka hai"
+  },
+  {
+   "s": 21.13,
+   "e": 23.13,
+   "t": "toh *DAAM* bhi *18* ka hi do"
+  },
+  {
+   "s": 23.13,
+   "e": 24.13,
+   "t": "*STEP 3*"
+  },
+  {
+   "s": 24.13,
+   "e": 25.13,
+   "t": "*6 AKSHAR* ka"
+  },
+  {
+   "s": 25.13,
+   "e": 26.93,
+   "t": "*HUID CODE* dhoondo"
+  },
+  {
+   "s": 26.93,
+   "e": 28.63,
+   "t": "Sirf *916* likha hai"
+  },
+  {
+   "s": 28.63,
+   "e": 29.63,
+   "t": "aur *CODE NAHI* hai?"
+  },
+  {
+   "s": 29.63,
+   "e": 30.43,
+   "t": "Toh *RUKO*"
+  },
+  {
+   "s": 30.43,
+   "e": 32.23,
+   "t": "aur *SAWAAL* poochho"
+  },
+  {
+   "s": 32.23,
+   "e": 33.23,
+   "t": "*STEP 4*"
+  },
+  {
+   "s": 33.23,
+   "e": 35.13,
+   "t": "*BIS CARE* app kholo"
+  },
+  {
+   "s": 35.13,
+   "e": 36.33,
+   "t": "aur *CODE* daalo"
+  },
+  {
+   "s": 36.33,
+   "e": 38.03,
+   "t": "*CARAT*, gehne ka *TYPE*"
+  },
+  {
+   "s": 38.03,
+   "e": 39.93,
+   "t": "aur *JEWELLER* ka naam milao"
+  },
+  {
+   "s": 39.93,
+   "e": 41.13,
+   "t": "*STEP 5*"
+  },
+  {
+   "s": 41.13,
+   "e": 42.53,
+   "t": "*PAKKA BILL* lo"
+  },
+  {
+   "s": 42.53,
+   "e": 43.73,
+   "t": "Bill mein *WAZAN*"
+  },
+  {
+   "s": 43.73,
+   "e": 45.43,
+   "t": "*CARAT* aur *MAKING CHARGE*"
+  },
+  {
+   "s": 45.43,
+   "e": 46.83,
+   "t": "*ALAG ALAG* likhwao"
+  },
+  {
+   "s": 46.83,
+   "e": 48.33,
+   "t": "Kyunki baad mein koi *JHAGDA* hua"
+  },
+  {
+   "s": 48.33,
+   "e": 50.13,
+   "t": "toh *YAHI BILL* kaam aayega"
+  },
+  {
+   "s": 50.13,
+   "e": 51.83,
+   "t": "Bas, *5 STEP*"
+  },
+  {
+   "s": 51.83,
+   "e": 53.43,
+   "t": "Paisa dene se *PEHLE*"
+  },
+  {
+   "s": 53.43,
+   "e": 54.33,
+   "t": "baad mein *NAHI*"
+  },
+  {
+   "s": 54.33,
+   "e": 55.43,
+   "t": "Dukaan jaane se pehle"
+  },
+  {
+   "s": 55.43,
+   "e": 56.73,
+   "t": "ye video *SAVE* kar lo"
+  },
+  {
+   "s": 56.73,
+   "e": 58.03,
+   "t": "Aur aisi hi *KAAM KI BAATEIN*"
+  },
+  {
+   "s": 58.03,
+   "e": 58.93,
+   "t": "seekhne ke liye"
+  },
+  {
+   "s": 58.93,
+   "e": 63.07,
+   "t": "*TRADERS STATION* ko follow karo"
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:UI;font-weight:600;src:url(fonts/Inter-SemiBold.otf)}@font-face{font-family:UI;font-weight:700;src:url(fonts/Inter-Bold.otf)}@font-face{font-family:UI;font-weight:800;src:url(fonts/Inter-ExtraBold.otf)}@font-face{font-family:UI;font-weight:900;src:url(fonts/Inter-Black.otf)}
+html,body{margin:0;background:#000;overflow:hidden}canvas{display:block}
+</style></head><body><canvas id="c" width="1080" height="1920"></canvas>
+<script type="module">
+import * as K from "./core.js";
+const V = new URLSearchParams(location.search).get("v") || "A"; const LOOK = new URLSearchParams(location.search).get("look") || "A"; window.LOOK = LOOK;
+const TL = await (await fetch(`tl_${new URLSearchParams(location.search).get("t") || V}.json`)).json();
+const GEO = await (await fetch("geo81.json")).json();
+// font pairs (brand/brand.md): HD = display headline, A = display labels, IT = captions/body, SC = accent (lockup)
+const FP = { A: { HD: "DrukX", A: "DrukX", IT: "Inter", SC: "Inter" }, B: { HD: "Modern800", A: "Modern800", IT: "Unbounded", SC: "MrsSaintDelafield" },
+  C: { HD: "CormorantGaramond", A: "CormorantGaramond", IT: "CormorantGaramond", SC: "PinyonScript" }, D: { HD: "BarlowCondensedXBI", A: "BarlowCondensedXBI", IT: "CrimsonPro", SC: "CrimsonPro" } }[LOOK];
+for (const [fam, file] of Object.entries(FP)) { const L0 = file === "Inter" ? [["600", "Inter-SemiBold.otf"], ["700", "Inter-Bold.otf"], ["800", "Inter-ExtraBold.otf"], ["900", "Inter-Black.otf"]] : [["100 900", file + ".ttf"]]; for (const [w, u] of L0) { const ff = new FontFace(fam, `url(fonts/${u})`, { weight: w }); await ff.load(); document.fonts.add(ff); } }
+await Promise.all(["700 40px UI", "800 40px UI", "600 40px UI", "900 40px UI"].map(f => document.fonts.load(f)));
+const logo = new Image(); logo.src = "logo.png"; await logo.decode();
+const cv = document.getElementById("c"); const x = cv.getContext("2d"); K.setCtx(x);
+window.VER = V;
+const ld = src => new Promise((r, j) => { const i = new Image(); i.onload = () => r(i); i.onerror = j; i.src = src; });
+const IMG = {}; for (const n of (await (await fetch("img/list.json")).json())) IMG[n] = await ld(`img/${n}.jpg`);
+IMG.seq = [];
+const KIT = (await import(`./kit${LOOK}.js`)).default;
+const S = (await import(`./scenes.js`)).default; const SECS = S.sections(TL);
+S.init({ GEO, TL, SECS, KIT, IMG });
+window.TL = TL;
+window.renderFrame = (f) => {
+  const t = f / TL.fps; x.setTransform(1, 0, 0, 1, 0, 0); x.globalAlpha = 1;
+  x.fillStyle = K.COL.bg; x.fillRect(0, 0, K.W, K.H);
+  const sec = SECS.find(s => t >= s.a && t < s.b) || SECS[SECS.length - 1];
+  S.draw(t, sec);
+  if (!S.ownHead || !S.ownHead(sec)) K.headline(t, sec, TL, S.HEADS || {});
+  S.over && S.over(t, sec);
+  K.chrome(t, TL.duration, logo, sec.idx, (S.labels && S.labels[sec.n]) || sec.label || S.hookLabel, S.total || 10);
+  K.captions(t, TL.captions, S.accent || K.COL.g);
+  S.post && S.post(t, sec);
+};
+window.READY = true;
+</script></body></html>

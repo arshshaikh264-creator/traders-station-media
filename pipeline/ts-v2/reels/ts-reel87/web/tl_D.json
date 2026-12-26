@@ -1,0 +1,326 @@
+{
+ "v": "D",
+ "fps": 60,
+ "width": 1080,
+ "height": 1920,
+ "duration": 88.88,
+ "bs": 6.99,
+ "cuts": [],
+ "captions": [
+  {
+   "s": -0.4,
+   "e": 2.1,
+   "t": "Trading *MUSHKIL* lagti hai?"
+  },
+  {
+   "s": 2.1,
+   "e": 3.2,
+   "t": "*TENSION* mat lo"
+  },
+  {
+   "s": 3.2,
+   "e": 5.6,
+   "t": "Bas *10 CHHOTE* step hain"
+  },
+  {
+   "s": 5.6,
+   "e": 6.99,
+   "t": "*AARAM SE* dekho"
+  },
+  {
+   "s": 6.99,
+   "e": 7.99,
+   "t": "*STEP 1*"
+  },
+  {
+   "s": 7.99,
+   "e": 9.39,
+   "t": "*MARKET* samjho"
+  },
+  {
+   "s": 9.39,
+   "e": 10.99,
+   "t": "Shuruaat *EQUITY* se karo"
+  },
+  {
+   "s": 10.99,
+   "e": 12.29,
+   "t": "*F&O* se *NAHI*"
+  },
+  {
+   "s": 12.29,
+   "e": 13.39,
+   "t": "*SEBI* ki study mein"
+  },
+  {
+   "s": 13.39,
+   "e": 14.59,
+   "t": "*F&O* karne wale"
+  },
+  {
+   "s": 14.59,
+   "e": 16.79,
+   "t": "100 mein se karib *88*"
+  },
+  {
+   "s": 16.79,
+   "e": 18.39,
+   "t": "logon ko *LOSS* hua"
+  },
+  {
+   "s": 18.39,
+   "e": 19.39,
+   "t": "*STEP 2*"
+  },
+  {
+   "s": 19.39,
+   "e": 20.69,
+   "t": "*CHART* padhna seekho"
+  },
+  {
+   "s": 20.69,
+   "e": 22.09,
+   "t": "*CANDLE*, *SUPPORT*"
+  },
+  {
+   "s": 22.09,
+   "e": 24.19,
+   "t": "*RESISTANCE* aur *TREND*"
+  },
+  {
+   "s": 24.19,
+   "e": 25.19,
+   "t": "*STEP 3*"
+  },
+  {
+   "s": 25.19,
+   "e": 26.39,
+   "t": "Apna *STYLE* chuno"
+  },
+  {
+   "s": 26.39,
+   "e": 27.39,
+   "t": "*JOB* karte ho"
+  },
+  {
+   "s": 27.39,
+   "e": 28.19,
+   "t": "toh poora din *SCREEN*"
+  },
+  {
+   "s": 28.19,
+   "e": 29.29,
+   "t": "nahi dekh paoge"
+  },
+  {
+   "s": 29.29,
+   "e": 30.39,
+   "t": "Toh *INTRADAY NAHI*"
+  },
+  {
+   "s": 30.39,
+   "e": 31.59,
+   "t": "*SWING* dekho"
+  },
+  {
+   "s": 31.59,
+   "e": 32.29,
+   "t": "*STEP 4*"
+  },
+  {
+   "s": 32.29,
+   "e": 33.69,
+   "t": "*INDICATOR* samjho"
+  },
+  {
+   "s": 33.69,
+   "e": 34.99,
+   "t": "par *2* hi kaafi hain"
+  },
+  {
+   "s": 34.99,
+   "e": 35.89,
+   "t": "*10* lagaoge"
+  },
+  {
+   "s": 35.89,
+   "e": 38.39,
+   "t": "toh chart nahi, *RANGOLI* dikhegi"
+  },
+  {
+   "s": 38.39,
+   "e": 39.59,
+   "t": "*STEP 5*"
+  },
+  {
+   "s": 39.59,
+   "e": 41.99,
+   "t": "Har trade se pehle *5 SAWAAL*"
+  },
+  {
+   "s": 41.99,
+   "e": 43.29,
+   "t": "*DIRECTION* kya hai?"
+  },
+  {
+   "s": 43.29,
+   "e": 44.39,
+   "t": "*PRICE* kahan hai?"
+  },
+  {
+   "s": 44.39,
+   "e": 45.69,
+   "t": "*SETUP* kya hai?"
+  },
+  {
+   "s": 45.69,
+   "e": 46.99,
+   "t": "*CONFIRMATION* mila?"
+  },
+  {
+   "s": 46.99,
+   "e": 48.69,
+   "t": "Aur *EXIT* kahan hai?"
+  },
+  {
+   "s": 48.69,
+   "e": 49.89,
+   "t": "*STEP 6*"
+  },
+  {
+   "s": 49.89,
+   "e": 51.59,
+   "t": "Apni *STRATEGY* likho"
+  },
+  {
+   "s": 51.59,
+   "e": 53.09,
+   "t": "*ENTRY*, *STOP LOSS*"
+  },
+  {
+   "s": 53.09,
+   "e": 53.89,
+   "t": "*TARGET*"
+  },
+  {
+   "s": 53.89,
+   "e": 55.49,
+   "t": "Sab *PEHLE SE* tay"
+  },
+  {
+   "s": 55.49,
+   "e": 56.59,
+   "t": "*STEP 7*"
+  },
+  {
+   "s": 56.59,
+   "e": 57.89,
+   "t": "*SABSE ZAROORI*"
+  },
+  {
+   "s": 57.89,
+   "e": 58.59,
+   "t": "*RISK*"
+  },
+  {
+   "s": 58.59,
+   "e": 60.49,
+   "t": "Ek trade mein *SIRF 1%*"
+  },
+  {
+   "s": 60.49,
+   "e": 61.79,
+   "t": "Yaani *\u20b91 LAKH* par"
+  },
+  {
+   "s": 61.79,
+   "e": 62.99,
+   "t": "*\u20b91,000*"
+  },
+  {
+   "s": 62.99,
+   "e": 64.59,
+   "t": "Phir *10 TRADE* galat ho jaayein"
+  },
+  {
+   "s": 64.59,
+   "e": 67.09,
+   "t": "tab bhi *\u20b990,000* se zyada bachega"
+  },
+  {
+   "s": 67.09,
+   "e": 67.99,
+   "t": "*STEP 8*"
+  },
+  {
+   "s": 67.99,
+   "e": 69.39,
+   "t": "*ORDER TYPES* seekho"
+  },
+  {
+   "s": 69.39,
+   "e": 70.69,
+   "t": "*MARKET*, *LIMIT*"
+  },
+  {
+   "s": 70.69,
+   "e": 71.79,
+   "t": "aur *STOP LOSS*"
+  },
+  {
+   "s": 71.79,
+   "e": 72.79,
+   "t": "*STEP 9*"
+  },
+  {
+   "s": 72.79,
+   "e": 74.49,
+   "t": "Pehle *PAPER TRADING* karo"
+  },
+  {
+   "s": 74.49,
+   "e": 76.09,
+   "t": "Asli paisa *BAAD MEIN*"
+  },
+  {
+   "s": 76.09,
+   "e": 77.29,
+   "t": "Aur *STEP 10*"
+  },
+  {
+   "s": 77.29,
+   "e": 78.79,
+   "t": "Trading *JOURNAL* rakho"
+  },
+  {
+   "s": 78.79,
+   "e": 80.29,
+   "t": "*KYA* kiya, *KYUN* kiya"
+  },
+  {
+   "s": 80.29,
+   "e": 81.19,
+   "t": "aur kya *SEEKHA*"
+  },
+  {
+   "s": 81.19,
+   "e": 82.49,
+   "t": "Ye video *SAVE* kar lo"
+  },
+  {
+   "s": 82.49,
+   "e": 83.89,
+   "t": "Aur aisi hi *KAAM KI BAATEIN*"
+  },
+  {
+   "s": 83.89,
+   "e": 84.49,
+   "t": "seekhne ke liye"
+  },
+  {
+   "s": 84.49,
+   "e": 88.48,
+   "t": "*TRADERS STATION* ko follow karo"
+  }
+ ]
+}

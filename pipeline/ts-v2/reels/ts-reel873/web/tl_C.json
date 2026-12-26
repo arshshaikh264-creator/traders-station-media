@@ -1,0 +1,236 @@
+{
+ "v": "C",
+ "fps": 60,
+ "width": 1080,
+ "height": 1920,
+ "duration": 68.61,
+ "bs": 5.9,
+ "cuts": [],
+ "captions": [
+  {
+   "s": -0.4,
+   "e": 1.1,
+   "t": "*NAYE TRADER* ka paisa"
+  },
+  {
+   "s": 1.1,
+   "e": 2.4,
+   "t": "kyun *DOOBTA* hai?"
+  },
+  {
+   "s": 2.4,
+   "e": 3.6,
+   "t": "*MARKET* ki wajah se"
+  },
+  {
+   "s": 3.6,
+   "e": 5.9,
+   "t": "ya in *5 GALTIYON* ki wajah se?"
+  },
+  {
+   "s": 5.9,
+   "e": 7.2,
+   "t": "*GALTI 1*"
+  },
+  {
+   "s": 7.2,
+   "e": 9.3,
+   "t": "*TELEGRAM* ki tip par trade lena"
+  },
+  {
+   "s": 9.3,
+   "e": 10.3,
+   "t": "Tip *KISI AUR* ki"
+  },
+  {
+   "s": 10.3,
+   "e": 11.8,
+   "t": "par nuksaan *AAPKA*"
+  },
+  {
+   "s": 11.8,
+   "e": 12.7,
+   "t": "*GALTI 2*"
+  },
+  {
+   "s": 12.7,
+   "e": 14.5,
+   "t": "*STOP LOSS* na lagana"
+  },
+  {
+   "s": 14.5,
+   "e": 16.2,
+   "t": "Socha, *WAPAS AA JAYEGA*"
+  },
+  {
+   "s": 16.2,
+   "e": 17.4,
+   "t": "Aur *CHHOTA* loss"
+  },
+  {
+   "s": 17.4,
+   "e": 18.8,
+   "t": "*BADA* ban gaya"
+  },
+  {
+   "s": 18.8,
+   "e": 19.9,
+   "t": "*GALTI 3*"
+  },
+  {
+   "s": 19.9,
+   "e": 22.0,
+   "t": "Loss ke baad *TURANT DOOSRI TRADE*"
+  },
+  {
+   "s": 22.0,
+   "e": 22.7,
+   "t": "Ise kehte hain"
+  },
+  {
+   "s": 22.7,
+   "e": 23.9,
+   "t": "*REVENGE TRADING*"
+  },
+  {
+   "s": 23.9,
+   "e": 25.3,
+   "t": "*GUSSE* mein liya faisla"
+  },
+  {
+   "s": 25.3,
+   "e": 27.1,
+   "t": "aksar *MEHENGA* padta hai"
+  },
+  {
+   "s": 27.1,
+   "e": 28.2,
+   "t": "*GALTI 4*"
+  },
+  {
+   "s": 28.2,
+   "e": 29.7,
+   "t": "*UDHAAR* ke paise se trading"
+  },
+  {
+   "s": 29.7,
+   "e": 30.6,
+   "t": "Loan ki *EMI*"
+  },
+  {
+   "s": 30.6,
+   "e": 32.5,
+   "t": "market ka intezaar *NAHI KARTI*"
+  },
+  {
+   "s": 32.5,
+   "e": 33.7,
+   "t": "*GALTI 5*"
+  },
+  {
+   "s": 33.7,
+   "e": 35.4,
+   "t": "Pehle din se *F&O*"
+  },
+  {
+   "s": 35.4,
+   "e": 36.5,
+   "t": "*SEBI* ki study mein"
+  },
+  {
+   "s": 36.5,
+   "e": 38.5,
+   "t": "100 mein se karib *88*"
+  },
+  {
+   "s": 38.5,
+   "e": 40.0,
+   "t": "logon ko *LOSS* hua"
+  },
+  {
+   "s": 40.0,
+   "e": 41.6,
+   "t": "Ab *ILAAJ* sun lo"
+  },
+  {
+   "s": 41.6,
+   "e": 43.8,
+   "t": "*EK*, strategy *PEHLE* likho"
+  },
+  {
+   "s": 43.8,
+   "e": 46.3,
+   "t": "*DO*, har trade mein *STOP LOSS*"
+  },
+  {
+   "s": 46.3,
+   "e": 48.1,
+   "t": "*TEEN*, ek din mein *2 LOSS*"
+  },
+  {
+   "s": 48.1,
+   "e": 50.0,
+   "t": "toh us din trading *BAND*"
+  },
+  {
+   "s": 50.0,
+   "e": 52.2,
+   "t": "Aur *CHAAR*, pehle *PAPER TRADING*"
+  },
+  {
+   "s": 52.2,
+   "e": 53.2,
+   "t": "phir *ASLI PAISA*"
+  },
+  {
+   "s": 53.2,
+   "e": 54.0,
+   "t": "Shuruaat mein"
+  },
+  {
+   "s": 54.0,
+   "e": 55.3,
+   "t": "*SABSE BADA PROFIT*"
+  },
+  {
+   "s": 55.3,
+   "e": 56.7,
+   "t": "*NUKSAAN* se bachna hai"
+  },
+  {
+   "s": 56.7,
+   "e": 57.7,
+   "t": "Ab *SACH* batao"
+  },
+  {
+   "s": 57.7,
+   "e": 58.7,
+   "t": "In *5* mein se"
+  },
+  {
+   "s": 58.7,
+   "e": 60.3,
+   "t": "aapne *KAUNSI GALTI* ki hai?"
+  },
+  {
+   "s": 60.3,
+   "e": 61.6,
+   "t": "*COMMENT* mein number likho"
+  },
+  {
+   "s": 61.6,
+   "e": 63.1,
+   "t": "Aur aisi hi *KAAM KI BAATEIN*"
+  },
+  {
+   "s": 63.1,
+   "e": 63.9,
+   "t": "seekhne ke liye"
+  },
+  {
+   "s": 63.9,
+   "e": 68.21,
+   "t": "*TRADERS STATION* ko follow karo"
+  }
+ ]
+}

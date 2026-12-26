@@ -1,0 +1,358 @@
+D83="Education only. Ye sarkari scheme ki jaankari hai, hum sarkar se jude nahi hain. Niyam badal sakte hain, apne hospital aur card ki jaankari Ayushman app ya 14555 par confirm karein."
+D84="Education only, financial advice nahi. Ye ek daawa hai jo abhi independent jaanch se saabit nahi hua hai."
+R={}
+R['83']=dict(dis=D83,tags="#TradersStation #AyushmanCard #AyushmanVayVandana #SeniorCitizen #HealthCover #LearnAndEarn",C={
+'M':("Curiosity gap (main feed), reference's exact hook","""Mummy-Papa ki umar 70+ hai? Toh unka ₹5 lakh ka free health cover bana ya nahi? 👵👴
+
+✅ 70+ har senior citizen ke liye, koi income limit nahi
+✅ Private health insurance hai, tab bhi
+✅ Sarkari aur list wale private hospital, dono mein
+
+⚠️ 2 baatein dhyaan rahe
+1. ₹5 lakh ghar ke sabhi 70+ logon ka milakar hai
+2. Cashless ilaaj sirf list wale hospital mein
+
+📱 Ayushman app → mobile + Aadhaar → OTP → photo → card
+
+Family group mein bhejo, kisi ke dada-dadi ke kaam aayega 🙏""","ayushman card 70 plus, ayushman vay vandana card kaise banaye, senior citizen health insurance, 5 lakh free ilaaj"),
+'A':("Relevant question + Confirmation bias (Trial)","""Aapko bhi lagta tha ki sarkari health card sirf gareebon ke liye hai? 🤔
+
+70+ ke liye aisa nahi hai. Income kuch bhi ho, har saal ₹5 lakh tak ka cashless cover.
+
+Ghar mein 70+ kaun hai? Unhe ye reel bhejo 📲""","ayushman card 70 plus, ayushman card eligibility, senior citizen health card"),
+'B':("Identity + Barnum (Trial)","""Mummy-Papa ka hospital bill khud bharte ho? Pehle ye 4 step kar lo 🏥
+
+1️⃣ Aadhaar nikaalo
+2️⃣ Ayushman app kholo
+3️⃣ OTP se e-KYC
+4️⃣ Photo + form, phir card download
+
+Dikkat aaye toh helpline 14555 ☎️ Save kar lo 🔖""","ayushman card kaise banaye, ayushman app, 70 plus health card apply, 14555 helpline"),
+'C':("A vs B + Illusion of control (Trial)","""Private insurance ya sarkari 70+ card? Dono ek saath ho sakte hain ✅
+
+Par Papa CGHS ya ECHS mein hain, toh ek chunna hoga.
+
+Aapke ghar mein kaunsa case hai: 1, 2, 3, 4 ya 5? Comment karo 👇""","ayushman card with private insurance, CGHS ECHS ayushman card, 70 plus health insurance"),
+'D':("Contrarian calm + Reactance (Trial)","""Umar 70 ke paar hai, toh mehenga health insurance hi ek raasta nahi hai 🙂
+
+Sarkari 70+ card mein har saal ₹5 lakh tak ka cashless cover hai. Bas do niyam dhyaan rakhna, reel mein hain.
+
+Aaram se dekho, phir save kar lo 🔖""","senior citizen health insurance, ayushman vay vandana yojana, 70 plus cashless ilaaj"),
+'E':("Problem-solution + Unit bias (Trial)","""Maa-baap ka health insurance mehenga? 1 Aadhaar card aur 1 app se shuru karo 📱
+
+4 step mein 70+ ka card. Har saal ₹5 lakh tak ka cover.
+
+Hospital jaane se pehle app mein list zaroor check karna ✅""","ayushman card online apply, ayushman app download, senior citizen health card"),
+'F':("Percentile ladder + Optimism bias (Trial)","""70+ health card ke 5 niyam. Aapko kitne pata the? 🧠
+
+Pension, private insurance, CGHS/ECHS, pehle se card, aur dono 70+.
+
+Apna score comment karo: 5 mein se kitne? 👇""","ayushman card rules, ayushman vay vandana eligibility, 70 plus ayushman card niyam")},
+out="""# Reel 83 · Ayushman Vay Vandana: 70+ ka ₹5 lakh cover
+
+Reference: https://www.instagram.com/reel/DhYPWWqAhB_/ (finance.bros.in). Changes from the reference:
+- M uses the reference's hook, word for word, in our voice.
+- Added: the ₹5 lakh is shared by all 70+ members of a family, and cashless works only in listed hospitals.
+- All visuals are our own. The card, app screens, numbers and OTP are samples; no official logo is used.
+
+Format: look A, 7 hooks over 3 DIFFERENT bodies. Instagram AI label: ON for every version.
+Body 1, the full story: M, A, D. Body 2, 4 steps: B, E. Body 3, 5 cases: C, F.
+Music: M uses the reference's own background music (voice removed), as the user asked. A to F share our own bed educational-4. Song from the educational group, for A to F only, if you want to add one in the Instagram app: Like That.
+Covers: neon style (tools/neon.cjs), one per version.
+
+Fact base (checked 26 Dec 2026):
+- All citizens aged 70+, any income; up to ₹5 lakh a year on a family basis; families already covered get a separate top-up of up to ₹5 lakh only for their 70+ members; private insurance and ESIC holders can join; CGHS, ECHS and CAPF members must choose one: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2053881
+- 1,961 procedures in 27 specialties: https://pib.gov.in/PressReleasePage.aspx?PRID=2290623
+- Age is taken from Aadhaar. Apply on the Ayushman app or beneficiary.nha.gov.in. Helpline 14555.
+
+---
+""")
+R['84']=dict(dis=D84,tags="#TradersStation #GoldNews #PaareSeSona #Sona #FactCheck #LearnAndEarn",C={
+'M':("Curiosity gap + Because (main feed), reference's exact hook","""Paare (mercury) se sona? Rajasthan ke ek engineer ka daawa: 100 gram paare se karib 5 gram sona 🧪
+
+✅ Kya mila: MNIT Jaipur ki jaanch mein sample mein sona mila
+❓ Kya saabit nahi hua: ki woh sona paare se hi bana
+⚛️ Science: paara 80 proton, sona 79. Ek proton hataane ke liye nuclear reaction chahiye
+
+Ghar ka sona darr kar mat becho, aur "paare se sona" wali kisi scheme mein paisa mat lagao.
+
+Us dost ko bhejo jo har viral khabar sach maan leta hai 📲""","paare se sona, mercury to gold, gold news today Hindi, MNIT Jaipur gold"),
+'A':("Relevant question + Confirmation bias (Trial)","""Lab report aa gayi, matlab baat sach hai? 🔬 Itna aasaan nahi hai.
+
+Report kehti hai sample mein sona hai. Ye nahi kehti ki woh paare se bana hai.
+
+Aapko pench samajh aaya? Comment karo 👇""","paare se sona sach ya jhooth, mercury to gold lab report, gold news Hindi"),
+'B':("Identity + Barnum (Trial)","""Ghar mein thoda bhi sona rakha hai? Ye khabar aapke liye hai 🏠💍
+
+Sona mila? Haan. Paare se bana? Abhi saabit nahi.
+
+Darr kar mat becho. Viral khabar ki 3 cheezein save kar lo 🔖""","gold news today, sona sasta hoga kya, paare se sona"),
+'C':("A vs B + Illusion of control (Trial)","""Paare se sona: 🅰️ sach niklega ya 🅱️ sirf daawa hai?
+
+Saabit: sample mein sona hai.
+Saabit nahi: ki woh paare se bana.
+
+Reel dekho aur A ya B comment karo 👇""","mercury to gold possible or not, paare se sona, gold price news Hindi"),
+'D':("Contrarian calm + Reactance (Trial)","""Paare se sona banne ki khabar se ghabraane ki zaroorat nahi hai 🙂
+
+Ye abhi ek daawa hai, independent jaanch baaki hai. Darr kar gehne mat becho.
+
+Aaram se poori baat dekho 🔖""","gold news Hindi, mercury to gold news, sona bechna chahiye ya nahi"),
+'E':("Problem-solution + Unit bias (Trial)","""Paare se sona wali khabar, bas 3 sawaal mein samjho ✅
+
+1️⃣ Sona mila?
+2️⃣ Paare se bana?
+3️⃣ Bhatti mein ho sakta hai?
+
+Agli viral khabar ke liye save kar lo 🔖""","paare se sona kaise banta hai, viral news fact check Hindi, mercury to gold science"),
+'F':("Percentile ladder + Optimism bias (Trial)","""Paare aur sone mein kitne proton ka farak hai? ⚛️
+
+Jawab pata tha? Toh aap kai logon se aage ho 😎
+
+Sach ya daawa: A ya B comment karo 👇""","mercury aur gold ke proton, mercury to gold science, gold facts Hindi")},
+out="""# Reel 84 · Paare se sona: daawa vs saboot
+
+Reference: https://www.instagram.com/reel/DhZQ544osch/ (genzfinancer). Changes from the reference:
+- M uses the reference's exact hook, word for word, in our voice, with the word "daawa" shown on screen.
+- The person is called "ek engineer": no name, photo or accusation.
+- Added: what the report proves and what it does not, and a line against money schemes.
+- All visuals are our own; the lab report card is a drawing, not the real report.
+
+Format: look A, 7 hooks over 3 DIFFERENT bodies. Instagram AI label: ON for every version.
+Body 1, the full story: M, A, D. Body 2, 3 questions: B, E. Body 3, claim vs proof: C, F.
+Music: M uses the reference's own background music (voice removed), as the user asked. A to F share our own bed engaging-2. Song from the engaging group, for A to F only, if you want to add one in the Instagram app: Young Folks.
+Covers: neon style (tools/neon.cjs), one per version.
+
+Fact base (checked 26 Dec 2026):
+- The claim is 100 g mercury to about 5 g gold, after about 30 years of work. Repeated at MNIT Jaipur on 10 Oct 2026; an XRD test found gold in the sample but did not show where it came from; an earlier test showed about 99% gold on the surface; the method is secret and independent checks are awaited: https://www.businesstoday.in/india/story/gold-from-mercury-jaipur-researchers-claim-gets-attention-after-mnit-lab-test-575604-2026-12-24
+- Mercury has 80 protons and gold 79. Changing one needs a nuclear reaction, done since 1941 in tiny amounts at a cost far above the gold's value.
+- This is moving news: check for a new lab result before posting. If one is out, tell the user first.
+
+---
+""")
+D85="Sirf education ke liye. Ye buy ya sell ki salah nahi hai. Sone ka daam roz badalta hai; faisla lene se pehle aaj ka rate aur apne financial advisor se zaroor poochein."
+R['85']=dict(dis=D85,tags="#TradersStation #GoldPrice #GoldRateToday #Sona #GoldNews #LearnAndEarn",C={
+'M':("Curiosity gap + Authority (main feed), reference's hook question","""Sona ab ₹1 lakh ke neeche? Goldman Sachs, JP Morgan, Morgan Stanley aur UBS ne apne gold target kaat diye hain 📉
+
+📌 Ek analyst ne ₹1 lakh tak ki giraavat se inkaar nahi kiya, par 2 shartein rakhi: rupaya kaafi mazboot ho, aur global gold $3,000 ke paas aaye
+📌 Aaj ke daam se ₹1 lakh matlab karib 20% aur giraavat
+📌 Banks ke naye target bhi aaj ke daam se upar hain
+
+Pakka kisi ko nahi pata. Darr kar ghar ka sona mat becho, aur sasta samajh kar saara paisa mat lagao.
+
+Us dost ko bhejo jo sona khareedne ya bechne wala hai 📲""","gold price today, sona 1 lakh ke neeche, gold rate today India, gold price prediction 2027, Goldman Sachs gold target"),
+'A':("Relevant question + Confirmation bias (Trial)","""Aapko bhi lagta hai sona ab aur girega? Pehle poori baat suno 🪙
+
+₹1 lakh wali baat ke saath 2 shartein thi. Woh hissa kam log batate hain.
+
+Aapko kya lagta hai: ₹1 lakh aayega ya nahi? Comment karo 👇""","sona aur girega kya, gold rate today, sona 1 lakh, gold price news Hindi"),
+'B':("Identity + Loss aversion (Trial)","""Sona khareedne ka soch rahe ho? Ruko, pehle ye 3 number dekh lo ✋
+
+1️⃣ Global gold ka daam (dollar mein)
+2️⃣ Dollar ka rate
+3️⃣ 27 January: US Fed ka faisla
+
+Save kar lo, kaam aayega 🔖""","gold buying tips, sona kab khareedein, gold rate today, US Fed January 2027 gold"),
+'C':("Choice + Illusion of control (Trial)","""Sona gir raha hai. Bechein, rukein, ya khareedein? Jawab sabka alag hai 🤔
+
+Ghar ke gehne, shaadi, top par liya sona, sasta dekh kar khareedna, ya gold loan: apna case dhoondo.
+
+Aapka case kaunsa hai? Comment mein number likho 👇""","sona beche ya rakhe, gold investment Hindi, shaadi ke liye sona, gold loan risk, gold rate today"),
+'D':("Calm reassurance + Certainty (Trial)","""Sona ₹1 lakh ke neeche jayega, ye sunkar ghabraane ki zaroorat nahi 🙂
+
+₹1 lakh ke liye yahan se karib 20% aur girna hoga, aur banks ke naye target bhi aaj ke daam se upar hain.
+
+Ye video ghar mein sabko dikhao 📲""","sona 1 lakh ke neeche, gold rate today, gold price news Hindi, sona kab sasta hoga"),
+'E':("Binary question + Unit bias (Trial)","""Sona ₹1 lakh par aayega ya nahi? Bas 3 number, aur sab samajh aa jayega 🔢
+
+Headline nahi, ye dekho: global gold, dollar ka rate, aur 27 January ka Fed faisla.
+
+Save kar lo 🔖""","sona 1 lakh, gold rate today, dollar rate and gold, US Fed decision gold"),
+'F':("Percentile ladder + Barnum (Trial)","""Sona January ke record se karib 30% neeche hai. In 5 mein se aap kaunse ho? 👀
+
+1. Ghar ke gehne
+2. Shaadi ke liye khareedna
+3. Top par liya
+4. Sasta laga
+5. Gold loan
+
+Apna number comment karo 👇""","gold price fall, sona 30 percent gira, gold rate today, gold loan, shaadi gold")},
+out="""# Reel 85 · Sona ₹1 lakh ke neeche: poora sach
+
+Reference: https://www.instagram.com/reel/DhZYdo4oxiY/ (genzfinancer). Changes from the reference:
+- M keeps the reference's hook question and the four bank names. The claim that the banks see gold under ₹1 lakh is NOT repeated: we only say they cut their targets, and that the new targets are still above today's price.
+- Added: the two conditions behind the ₹1 lakh view, the US inflation reason, and what a normal family should do.
+- All visuals are our own. The price line is a drawing of the direction, not an exact chart. No bank logo is used.
+
+Format: look A, 7 hooks over 3 DIFFERENT bodies. Instagram AI label: ON for every version.
+Body 1, the full story: M, A, D. Body 2, 3 numbers: B, E. Body 3, 5 cases: C, F.
+Music: M uses the reference's own background music (voice removed), as the user asked. A to F share our own bed educational-5. Song from the educational group, for A to F only, if you want to add one in the Instagram app: 20 Min.
+Covers: 3D gold scenes made in Blender + neon titles (tools/neon.cjs), one per version.
+
+TIMELY: best before the US Fed decision of 27 January 2027. Check the gold rate before posting: if gold is far from ₹1.26 lakh per 10 g, tell the user first.
+
+Fact base (checked 26 Dec 2026):
+- MCX gold record about ₹1.80 lakh on 29 January 2026; about ₹1.25 to 1.27 lakh now (24 December), so about 30% lower; ₹1 lakh is about 20% below today.
+- The ₹1 lakh view (an LKP Securities analyst, November 2026): cannot be ruled out if the rupee strengthens significantly and COMEX gold moves towards $3,000. Global gold now is about $3,600 an ounce.
+- Targets cut: Goldman Sachs end of 2027 $4,650 (from $5,400), JP Morgan Q4 2027 $4,500 (from $5,000), UBS end of 2027 $5,000 and lower for 2026, Morgan Stanley cut by about 13%. Sources: https://goldsilver.com/industry-news/article/will-gold-fall-further-institutional-target-revisions/ , https://www.canadianminingreport.com/blog/ubs-lowers-gold-price-targets-after-a-disappointing-year-what-should-investors-expect-next
+- US core PCE inflation 3.4% in November, the highest in 3 years; the Fed target is 2%. Next Fed decision 27 January 2027.
+- Facts came from web search results; the news pages themselves could not all be opened from here.
+
+---
+""")
+D86="Sirf education ke liye. Video mein app ki screen aur code sample hain. Kharidne se pehle BIS Care app mein khud check karein."
+R['86']=dict(dis=D86,tags="#TradersStation #Hallmark #HUID #BISCare #GoldJewellery #LearnAndEarn",C={
+'M':("Relevant question + Doubt (main feed), reference's exact hook","""Shaadi ke liye sona le rahe ho? Jeweller ne bola 22 carat. Khud check karo, 5 second mein 💍
+
+Har hallmark wale gehne par 3 nishaan:
+1️⃣ BIS ka mark
+2️⃣ Purity, jaise 22K916
+3️⃣ 6 akshar ka HUID code
+
+📱 BIS Care app → Verify HUID → code daalo. Jeweller, carat, gehna aur jaanch centre dikhega. June 2026 se photo aur wazan bhi.
+
+Code nahi mila ya details alag hain? Woh gehna mat lo.
+
+Ye video shaadi wale ghar mein bhejo 📲""","hallmark check kaise kare, HUID number check, BIS care app, 22K916 meaning, asli sona kaise pehchane"),
+'A':("Confirmation bias + Doubt (Trial)","""Jeweller jaan pehchaan ka hai, toh sona asli hi hoga? 🤝
+
+Bharosa achhi baat hai, par HUID code check karna aur bhi achhi. App free hai.
+
+Aapne kabhi apna gehna check kiya hai? Haan ya na, comment karo 👇""","HUID check online, asli sona ki pehchan, hallmark gold check, BIS care app"),
+'B':("Identity + Unit bias (Trial)","""Sona khareedne ja rahe ho? Paisa dene se pehle ye 5 kaam karo 🧾
+
+1. Lens se nishaan dekho
+2. Purity padho: 916 ya 750
+3. 6 akshar ka HUID dhoondo
+4. BIS Care app mein milao
+5. Pakka bill lo
+
+Dukaan jaane se pehle save kar lo 🔖""","sona khareedne se pehle kya dekhe, gold buying tips Hindi, hallmark HUID, gold bill making charges"),
+'C':("A vs B + Loss aversion (Trial)","""Aapke gehne par 916 likha hai ya 750? 🔍
+
+995 = 24 carat
+916 = 22 carat
+750 = 18 carat
+585 = 14 carat
+
+Aaj ke rate par 10 gram mein 22 aur 18 carat ka farak karib ₹20,000 hai.
+
+Apna number comment karo 👇""","916 gold meaning, 750 gold meaning, 585 gold, 22 carat vs 18 carat difference, hallmark number"),
+'D':("Calm reassurance + Certainty (Trial)","""Sona asli hai ya nahi, iski tension mat lo 🙂
+
+BIS Care app kholo, HUID code daalo, aur saari details saamne.
+
+Mummy ko ye video zaroor bhejo 📲""","asli sona kaise pehchane, BIS care app kaise use kare, HUID verify, gold hallmark check"),
+'E':("A vs B + Illusion of control (Trial)","""Jeweller ki baat par bharosa, ya khud check? 🧐
+
+Bas 5 step: lens, purity, HUID, app, pakka bill.
+
+Aap kya karte ho? Comment karo 👇""","hallmark check, HUID number kaise check kare, gold shopping tips, BIS care app"),
+'F':("Percentile ladder + Curiosity (Trial)","""Sone par likhe ye 4 number: 995, 916, 750, 585. Aap kitne padh sakte ho? 🧠
+
+Har number sone ki purity batata hai. Video mein sab samajh aa jayega.
+
+Apna score comment karo: 4 mein se kitne? 👇""","gold purity number meaning, 916 750 585 gold, 22K916, sona carat kaise dekhe")},
+out="""# Reel 86 · Sona asli ya nakli: HUID hallmark check
+
+Reference: https://www.instagram.com/reel/DhZf7gAjd_E/ (finance.bros.in). Changes from the reference:
+- M uses the reference's exact hook, word for word, in our voice.
+- Added: the code alone is not enough (carat, type and jeweller must match too), the pakka bill step, the meaning of 995/916/750/585, and what to do with old gold without a code.
+- No comment-to-DM ask, because no DM automation is set up for it.
+- All visuals are our own. The app screen, code, jeweller name and weight are samples.
+
+Format: look A, 7 hooks over 3 DIFFERENT bodies. Instagram AI label: ON for every version.
+Body 1, the 3 marks and the app: M, A, D. Body 2, 5 steps at the shop: B, E. Body 3, the 4 numbers: C, F.
+Music: M uses the reference's own background music (voice removed), as the user asked. A to F share our own bed educational-6. Song from the educational group, for A to F only, if you want to add one in the Instagram app: Hell and Back.
+Covers: 3D scenes made in Blender + neon titles (tools/neon.cjs), one per version.
+Evergreen. C uses a gold rate of about ₹1.26 lakh per 10 g (24K): 22K about ₹1.15 lakh, 18K about ₹94,000. If the rate moves a lot, re-check before posting C and F.
+
+Fact base (checked 26 Dec 2026):
+- Hallmark = BIS mark, purity grade, 6-character HUID. Grades 14K585, 18K750, 20K833, 22K916, 23K958, 24K995: https://www.bis.gov.in/hallmarking-overview/hallmarking-faqs/hallmarking-faq
+- Verify HUID and complaints in the BIS Care app: https://www.bis.gov.in/hallmarking-overview/consumer-protection/
+- Photo and weight shown in the app since 8 June 2026; mostly for gehne hallmarked after that date. Over 65 crore articles have a HUID (15 October 2026, PIB).
+- Old gold without a hallmark can be tested at a BIS-recognised centre for a fee (BIS circular, December 2021).
+
+---
+""")
+D87="Sirf education ke liye. Ye buy ya sell ki salah nahi hai. Trading mein paisa doob sakta hai; stop loss ke baad bhi loss tay seema se zyada ho sakta hai. Chart aur number sirf samjhane ke liye hain."
+R['87']=dict(dis=D87,tags="#TradersStation #TradingForBeginners #ShareMarketHindi #RiskManagement #PaperTrading #LearnAndEarn",C={
+'M':("Story + Unit bias (main feed), reference's hook","""Agar 2027 mein trading bilkul zero se seekhni ho, toh na Telegram tip, na mehenga course. Bas ye 10 steps, isi order mein 📈
+
+1. Market samjho (equity se shuru, F&O se nahi)
+2. Chart padho
+3. Apna style chuno
+4. Bas 2 indicator
+5. Har trade se pehle 5 sawaal
+6. Strategy likho
+7. Risk sirf 1%
+8. Order types
+9. Paper trading
+10. Journal
+
+Save karo 🔖 aur us dost ko bhejo jo trading shuru karne wala hai 📲""","trading kaise seekhe, trading for beginners Hindi, share market zero se, trading 10 steps, paper trading"),
+'A':("Confirmation bias + Contrarian (Trial)","""Trading seekhne ke liye mehenga course zaroori hai? Pehle ye 10 step dekh lo 🎓
+
+Zyada tar basics free mein seekhe ja sakte hain. Order sahi hona chahiye.
+
+Aap kis step par ho? Number comment karo 👇""","trading course free Hindi, trading kaise seekhe, share market basics, stock market beginners"),
+'B':("Identity + Loss aversion (Trial)","""Naye trader ho? Pehle 1% wala rule seekh lo 🛡️
+
+₹1 lakh par ek trade ka risk: ₹1,000
+Har share par risk ₹10 → 100 share, isse zyada nahi
+
+Formula save kar lo 🔖""","1 percent rule trading, position size kaise nikale, risk management Hindi, stop loss kaise lagaye"),
+'C':("A vs B + Fundamental attribution (Trial)","""Naye trader ka paisa kyun doobta hai? Market ki wajah se, ya in 5 galtiyon ki wajah se? 💸
+
+1. Tip par trade
+2. No stop loss
+3. Revenge trading
+4. Udhaar ka paisa
+5. Pehle din se F&O
+
+Aapne kaunsi ki hai? Number comment karo 👇""","trading mistakes beginners, revenge trading, trading loss kyu hota hai, F&O loss SEBI study"),
+'D':("Calm reassurance + Unit bias (Trial)","""Trading mushkil lagti hai? Tension mat lo, bas 10 chhote step hain 🙂
+
+Ek hafte mein ek step. Jaldi koi nahi hai.
+
+Save kar lo aur aaram se dekho 🔖""","trading kaise seekhe, share market for beginners Hindi, trading basics, paper trading kaise kare"),
+'E':("Relevant question + Certainty (Trial)","""Ek trade mein kitne share khareedne chahiye? Andaaze se nahi, formula se 🧮
+
+Quantity = ek trade ka risk ÷ har share ka risk
+
+₹1,000 ÷ ₹10 = 100 share
+
+Us dost ko bhejo jo andaaze se quantity daalta hai 📲""","position sizing formula Hindi, kitne share kharide, 1 percent risk rule, quantity calculator trading"),
+'F':("Percentile ladder + Doubt (Trial)","""Trading ki 5 galtiyan. Aapne kitni ki hain? 🧠
+
+Ek bhi ki hai toh video poora dekho: end mein 4 aasaan rule hain.
+
+Apna score comment karo: 5 mein se kitni? 👇""","trading galtiyan, trading mistakes Hindi, stop loss, revenge trading, beginner trader tips")},
+out="""# Reel 87 · Trading zero se: 10 steps
+
+Reference: https://www.instagram.com/reel/DhZqL-GB-Au/ (genzfinancer). Changes from the reference:
+- M uses the reference's hook in our voice.
+- Added: the newest SEBI number on F&O losses (87.7%), the quantity formula, the 5 mistakes and 4 rules.
+- Dropped: the YouTube guide promo and the "Day 154" series line.
+- Different from our earlier "Trading from zero, Day 1" reels, which only explain what trading is.
+- All visuals are our own; the candle chart is a drawing, not a real stock.
+
+Format: look A, 7 hooks over 3 DIFFERENT bodies. Instagram AI label: ON for every version.
+Body 1, 10 steps: M, A, D. Body 2, the 1% rule and quantity formula: B, E. Body 3, 5 mistakes: C, F.
+Music: M uses the reference's own background music (voice removed), as the user asked. A to F share our own bed engaging-3. Song from the engaging group, for A to F only, if you want to add one in the Instagram app: Million Dollar Baby.
+Covers: 3D scenes made in Blender + neon titles (tools/neon.cjs), one per version.
+Evergreen; "2027" makes M strongest around New Year.
+
+Fact base (checked 26 Dec 2026):
+- 87.7% of individual F&O traders lost money in FY26, net losses ₹91,685 crore (SEBI study, August 2026): https://www.businesstoday.in/markets/story/rs91685-cr-lost-88-of-individual-traders-lost-money-in-fy26-options-drove-92-of-losses-550474-2026-08-21
+- Maths: 1% risk, 10 losses in a row leaves ₹90,438 of ₹1,00,000; 10% risk leaves ₹34,868; back to ₹1 lakh needs about +187%.
+
+---
+""")
+if __name__=='__main__':
+    for n,d in R.items():
+        o=d['out']
+        for v,(h,c,k) in d['C'].items():
+            t=f"{c}\n\nKeywords: {k}\n\nFollow @traders_station____ for more.\n{d['dis']}\n\n{d['tags']}\n"; open(f'final{n}/caption_{v}.txt','w').write(t); o+=f"\n## {v} · {h}\n{t}"
+        open(f'final{n}/post_captions.md','w').write(o)
+    print('caps ok')
