@@ -6,7 +6,7 @@ Paste this file's link into a new chat and say "read this first". The full rules
 _Last updated: 25 Dec 2026 (night)._
 
 ## TRADERS STATION: START HERE (video session, newest rules; these win over older lines below)
-1. The user sends a reference reel link. Claude makes an original version: same length and line order, own visuals, facts checked. No creator face, logo, mascot, handle or series tag; no comment-to-DM, no personal buy or apply lines.
+1. The user sends a reference reel link. Claude makes an original version: same length and line order, facts checked. MAIN RULE (user, 26 Dec 2026, "follow this rule on Traders Station too"; replaces "own visuals only"): use the reference reel's own images and clips in our videos, shown in our theme; leave out a picture that shows a wrong fact; own visuals fill the rest. Reels only, carousels keep their own art. No creator face, logo, mascot, handle or series tag; no comment-to-DM, no personal buy or apply lines.
 2. NEWEST RULE (user, 26 Dec 2026, BOTH pages; replaces every older "7 versions" or "A-F" line in this file): each new reel = 4 versions only. M (main page, the creator's same hook) + A, B, C (Trial, each with a different spoken hook). B and C also have their own scripts. No D, E or F: this lowers the load. Hook types are in the table below. M uses the reference's EXACT hook, in our voice.
 3. Voice, BOTH pages (user, 26 Dec 2026: "first lets speko balanced utilized , then will switch"). NOW: Speko google-tts:gemini-3.8-flash-tts, hi-IN, energetic, natural pace, until the Speko credit already on the account is used up; never top up. Check the balance before each reel: if it cannot cover every version of that reel, make the whole reel with the second voice, never two voices in one reel. THEN, for every new reel: AI Awaaz "My Voice" (the user's clone), voice_id AIA-3F8Q-DX7F-EC97, model v2, hi-IN, speed 1. Tool: AI Awaaz connector, generate_speech. Script in Devanagari with English trading terms in English; at most 20,000 characters per audio; the plan's own characters only. Download from app.aiawaaz.io (link lasts 24 h). Never speed the voice up. Check the transcript for dropped or wrong words. If AI Awaaz cannot be reached, tell the user; do not switch to another voice. Reels already made keep their voice.
 4. Look: dark theme A, logo and handle, no borders or boxes. No "AI" text on screen. 1080x1920, 60 fps, -14 LUFS.
@@ -21,7 +21,7 @@ _Last updated: 25 Dec 2026 (night)._
 
 ## Who / what
 - Instagram account: **@traders_station____** ("Traders Station · Learn & Earn"), Hindi/Hinglish trading and personal-finance reels.
-- Workflow: the user sends a reference reel link, and Claude makes an **original** Traders Station version of it (own script, own visuals, facts checked).
+- Workflow: the user sends a reference reel link, and Claude makes an **original** Traders Station version of it (own script, facts checked, the reference's own images and clips used by START HERE rule 1).
 - **Personal account (since 15 Dec 2026): @arshad_76__**, the user's own account for personal branding.
   - Theme: **founder journey** (building Traders Station, trader community, creator life), **faceless, AI voice** (same voice as START HERE rule 3).
   - Films for it show **@arshad_76__** on screen (avatar monogram "A"), not the Traders Station logo/handle.
