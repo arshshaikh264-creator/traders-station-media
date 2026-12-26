@@ -1,6 +1,6 @@
 {
  "next": {
-  "educational": 3,
+  "educational": 4,
   "engaging": 2,
   "emotional": 1,
   "vlog": 1,
@@ -9,6 +9,7 @@
  "reels": {
   "79": "engaging-1",
   "80": "educational-1",
-  "81": "educational-2"
+  "81": "educational-2",
+  "82": "educational-3"
  }
 }

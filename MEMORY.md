@@ -14,7 +14,7 @@ _Last updated: 25 Dec 2026 (night)._
 6. Music: decide the video type first, then take the next bed of that type (tools/beds.py). ONE bed for all 7 versions of a reel ("Use the same Background Sound for All Version"), never the same sound in two reels in a row. (The "different track per version" rule further down belongs to @arshad_76__.)
 7. post_captions.md with M and A-F: caption, Keywords line, 5+ hashtags, fact base, song name.
 8. Push to reels/<date>-<slug>-<v>/, send the videos to the user, add one line to this file. STOP there: the Social Media Manager decides the order and schedule. Do not post, schedule or touch schedule.json.
-- Done up to reel 81. Next reel number: 82. Latest: 79 five-banks-cyber-attack, 80 transline-ipo-company-zero (IPO closes 30 Dec 2026), 81 flight-cancel-refund-rights.
+- Done up to reel 82. Next reel number: 83. Latest: 79 five-banks-cyber-attack, 80 transline-ipo-company-zero (IPO closes 30 Dec 2026), 81 flight-cancel-refund-rights, 82 365-day-saving-challenge (best before 1 Jan 2027; not posted or scheduled, order is up to the Social Media Manager).
 - Pull with rebase before every push (another session pushes too). Copyrighted audio and personal details never go in this public repo.
 
 ## Who / what

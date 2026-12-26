@@ -170,6 +170,15 @@ def synth():
             elif kind == 'rows':
                 for r in args[1]: Sx('click', (t + max(0, r[4] - EV0)) if EV0 is not None else t, .55)
             elif kind in ('phone', 'web', 'shield', 'flow', 'cctv', 'bpass'): Sx('quick_whoosh', t, .55)
+            elif kind == 'ticket': Sx('click', t, .55); (args[5] is not None) and Sx('right', t + (args[5]-EV0), .5)
+            elif kind in ('count', 'months'): Sx('cash_register' if kind == 'count' else 'swish_zoom', t, .5)
+            elif kind == 'coins':
+                for r in args[0]: Sx('click', t + max(0, r[4]-EV0), .6)
+            elif kind in ('jar', 'emo'): Sx('quick_whoosh', t, .45)
+            elif kind == 'pill': Sx('click', t, .5)
+            elif kind == 'wall':
+                for o in args[1]:
+                    if o[0] in ('write', 'line', 'rand', 'sweep', 'small') and o[2] > .1: Sx('keyboard_typing', t + max(0, o[1]-EV0), .35)
             elif kind == 'follow': Sx('quick_whoosh', t, .7); Sx('right', t+.2, .6)
         for e in sorted(S.HOOKE.get(V, []), key=lambda e: e[1]): EV0 = max(.05, e[1]); ev(e[0], EV0, e[3:])
         last = -9
