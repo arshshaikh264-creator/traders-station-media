@@ -1,7 +1,7 @@
 # Carousel 1: Rs 3.76 lakh crore cash crunch in banks
 
 For @traders_station____ only. 8 slides in order (slide-1.jpg to slide-8.jpg, 1440x1800, 4:5), caption in caption.txt.
-Status: READY, look approved by the user on 26 Dec 2026. Day: 26 Dec 2026, 12:00 PM IST, approved by the user (the Vedanta carousel moved to 31 Dec to free this slot). Not posted yet. Add music before posting.
+Status: READY, look approved by the user on 26 Dec 2026. Day: 26 Dec 2026, 12:00 PM IST, approved by the user (the Vedanta carousel moved to 31 Dec to free this slot). POSTED with music 26 Dec 2026, 12:01 PM IST: https://www.instagram.com/p/DhZtsqfgZX0/
 Instagram AI label: ON.
 
 Reference: https://www.instagram.com/p/DhXwyrdE0Kx/ (stockmarket_times). Same topic and flow; words, art and layout are our own. No photos or faces copied.
