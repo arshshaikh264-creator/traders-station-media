@@ -1306,6 +1306,16 @@
         "status": "DONE: A Mon 28 Dec 8 AM, B Tue 29 9 AM, C Wed 30 11 AM; M Sun 3 Jan 1 PM IST. Do not schedule again.",
         "note": "Not the same as Traders Station's 5 sarkari websites reel (different sites, script and style). M, B and C are three different videos; A is M's body after a new hook. New 3D covers in covers/. Captions in captions/.",
         "trials_status": "ready: M and A-C, use video/arshad_six_websites_<M,A-C>_kw.mp4"
+      },
+      {
+        "folder": "reels/2026-12-26-arshad-traders-community",
+        "account": "arshad_76__",
+        "page_version": "M",
+        "trial_versions": "A-C",
+        "timely": "Evergreen.",
+        "status": "ready",
+        "note": "Every version asks for the comment JOIN and promises a joining link: someone must reply with the link. Same idea as Traders Station's reel 88, but different scripts, covers and style: keep the two pages' posts on different days if possible. M, B and C are three different videos; A is M's body after a new hook. Covers in covers/. Captions in captions/.",
+        "trials_status": "ready: M and A-C, use video/arshad_traders_community_<M,A-C>_kw.mp4"
       }
     ]
   },
