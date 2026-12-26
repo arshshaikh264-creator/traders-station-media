@@ -136,8 +136,8 @@ def robot(m,p=None,eye=None):
     cyl(0,0,1.92,.2,.22,J,p=e); box(0,0,1.22,1.3,.85,1.2,W,.26,e); cyl(0,-.44,1.35,.24,.06,m['gold'],(math.pi/2,0,0),p=e); txt('₹',0,-.48,1.35,.3,m['brz'],ex=.012,p=e)
     for k in(-1,1): ball(k*.82,0,1.62,.2,J,e); cyl(k*.95,-.12,1.22,.13,.75,W,(-.3,-k*.2,0),.05,e); ball(k*1.03,-.28,.82,.19,D,e); cyl(k*.33,0,.38,.17,.55,J,p=e); box(k*.33,-.12,.12,.46,.75,.24,W,.1,e)
     return e
-def calen(m,p=None):
-    e=empty(); par(e,p); box(0,0,1.45,2.5,.3,2.7,m['white'],.12,e); box(0,-.03,2.48,2.52,.32,.68,m['red'],.1,e); txt('JANUARY',0,-.2,2.45,.34,m['white'],ex=.012,p=e); txt('2027',0,-.17,1.5,.98,m['dark'],ex=.03,p=e); [cyl(k*.7,-.05,2.88,.07,.4,m['steel'],p=e) for k in(-1,1)]; [box(-.84+i*.42,-.16,.62,.28,.04,.26,m['gold'] if i==2 else m['steel'],.03,e) for i in range(5)]; return e
+def calen(m,p=None,big='2027',sz=.98):
+    e=empty(); par(e,p); box(0,0,1.45,2.5,.3,2.7,m['white'],.12,e); box(0,-.03,2.48,2.52,.32,.68,m['red'],.1,e); txt('JANUARY',0,-.2,2.45,.34,m['white'],ex=.012,p=e); txt(big,0,-.17,1.5,sz,m['dark'],ex=.03,p=e); [cyl(k*.7,-.05,2.88,.07,.4,m['steel'],p=e) for k in(-1,1)]; [box(-.84+i*.42,-.16,.62,.28,.04,.26,m['gold'] if i==2 else m['steel'],.03,e) for i in range(5)]; return e
 def cap(m,x,y,z,s=1,p=None,rot=.35):
     e=empty(x,y,z,(.12,0,rot),s); par(e,p); K=mat('capk',(.012,.02,.05),0,.35,coat=.5); cyl(0,0,0,.72,.55,K,bev=.05,p=e); box(0,0,.33,2.1,2.1,.1,K,.03,e,(0,0,math.pi/4)); ball(0,0,.41,.09,m['gold'],e); cyl(.62,-.45,.4,.025,1.5,m['gold'],(math.pi/2,0,.94),bev=0,p=e); cyl(1.22,-.88,.08,.03,.62,m['gold'],bev=0,p=e); cyl(1.22,-.88,-.3,.1,.34,m['gold'],bev=.03,p=e); return e
 def pump(m,p=None):
@@ -149,6 +149,23 @@ def pump(m,p=None):
 def mug(m,x,y,z,word,c,s=1,rot=0,p=None):
     e=empty(x,y,z,(0,0,rot),s); par(e,p); cyl(0,0,.75,.66,1.5,c,bev=.06,p=e); cyl(0,0,1.49,.57,.05,m['brz'],bev=0,p=e); bpy.ops.mesh.primitive_torus_add(major_radius=.4,minor_radius=.1,location=(.78,0,.78),rotation=(math.pi/2,0,0),major_segments=64,minor_segments=24); o=bpy.context.object; o.data.materials.append(c); [setattr(f,'use_smooth',True) for f in o.data.polygons]; par(o,e)
     return e
+def gavel(m,x,y,z,s=1,rot=.3,p=None):
+    e=empty(x,y,z,(0,0,rot),s); par(e,p); Wd=mat('wood',(.2,.05,.012),0,.22,coat=1); G=m['gold']; cyl(0,0,.13,.72,.26,Wd,bev=.05,p=e); cyl(0,0,.27,.6,.04,G,bev=.01,p=e)
+    h=empty(0,0,.72,(0,-.42,0)); par(h,e); a=(0,math.pi/2,0); cyl(0,0,0,.36,.95,Wd,a,.05,h); [cyl(k*.36,0,0,.38,.09,G,a,.02,h) for k in(-1,1)]; [cyl(k*.52,0,0,.4,.16,Wd,a,.05,h) for k in(-1,1)]; cyl(0,-.02,1.15,.085,1.9,Wd,p=h); cyl(0,-.02,2.12,.12,.2,G,bev=.04,p=h); return e
+def challan(m,x,y,z,amt='₹1,000',s=1,rot=(0,0,0),p=None):
+    e=empty(x,y,z,rot,s); par(e,p); P=m['white']; box(0,0,1.15,1.5,.06,2.3,P,.03,e); box(0,-.04,2.02,1.5,.05,.5,m['red'],.02,e); txt('CHALLAN',0,-.08,2.02,.25,P,ex=.01,p=e); [box(-.12 if i%2 else 0,-.045,1.55-i*.2,1.0 if i%2 else 1.2,.03,.05,m['steel'],.01,e) for i in range(3)]; txt(amt,0,-.05,.62,.36,m['red'],ex=.015,p=e); return e
+def car(m,p=None,c=None):
+    e=empty(); par(e,p); C=c or m['red']; box(0,0,.62,3.0,1.3,.55,C,.16,e); box(-.12,0,1.12,1.65,1.15,.6,C,.2,e); box(-.12,-.02,1.14,1.42,1.18,.4,m['screen'],.1,e); box(-.12,0,1.14,.08,1.2,.42,C,.01,e)
+    for k in(-1,1):
+        for q in(-1,1): cyl(k*.92,q*.6,.36,.36,.24,m['dark'],(math.pi/2,0,0),.06,e); cyl(k*.92,q*.73,.36,.2,.04,m['steel'],(math.pi/2,0,0),.02,e)
+    box(1.47,-.4,.7,.1,.3,.16,mat('hl',(1,.95,.7),emit=2),.03,e); box(-1.47,-.4,.7,.1,.3,.14,m['redg'],.03,e); return e
+def tarazu(m,p=None):
+    e=empty(); par(e,p); G=m['gold']; cyl(0,0,.1,.85,.2,G,bev=.06,p=e); cyl(0,0,1.6,.09,3.0,G,p=e); ball(0,0,3.15,.17,G,e); a=.1; b=empty(0,0,2.85,(0,a,0)); par(b,e); cyl(0,0,0,.065,3.1,G,(0,math.pi/2,0),p=b)
+    for k in(-1,1):
+        zz=2.85-k*1.5*math.sin(a); [cyl(k*1.5+q*.24,0,zz-.55,.016,1.2,G,(0,-q*.42,0),0,e) for q in(-1,1)]; cyl(k*1.5,0,zz-1.1,.62,.1,G,bev=.04,p=e); [coin(k*1.5+(i-1)*.2*(1 if k>0 else 0),-.1,zz-1.0+i*.08,m,r=.3,p=e) for i in range(4 if k>0 else 1)]
+    return e
+def ephone(m,p=None):
+    e=empty(); par(e,p); box(0,0,1.55,1.5,.17,3.0,m['steel'],.08,e); box(0,-.08,1.55,1.4,.05,2.9,m['screen'],.03,e); box(0,-.11,2.45,1.2,.03,.42,m['redg'],.03,e); txt('E-CHALLAN',0,-.14,2.45,.19,m['white'],ex=.006,p=e); txt('?',0,-.12,1.6,1.1,mat('ye',(1,.7,.05),emit=1.2),ex=.02,p=e); box(0,-.11,.55,1.1,.03,.32,m['green'],.03,e); txt('CHECK',0,-.14,.55,.2,m['white'],ex=.006,p=e); return e
 def scene(n,out,spl):
     s=reset(spl=spl); m=mats(); red=n in('bank','bankfam','policyx','policylock','goldfall','goldbank','tfall'); lights((1,.08,.04) if red else (.1,1,.15)); pedestal(m,red)
     if n=='safe': r=empty(.62,.55,0,(0,0,-.12)); r.scale=(.92,)*3; safe(m,r); pile(m,3,13,-1.0,1.7); bundle(1.45,-1.0,0,m,None,.35); coin(.15,-1.15,.5,m,(math.pi/2-.2,0,-.2),.5); cam((0,-10.2,4.2),(0,0,1.0),55)
@@ -194,6 +211,10 @@ def scene(n,out,spl):
         cap(m,0,.1,1.62,1.05); pile(m,5,12); coin(-1.65,-.95,.48,m,(math.pi/2-.2,0,.3),.44); cam((0,-10.2,3.6),(0,0,1.15),60)
     if n=='pump': r=empty(-.2,.3,0,(0,0,-.2)); pump(m,r); pile(m,3,12); coin(-1.6,-.9,.5,m,(math.pi/2-.2,0,.3),.46); cam((0,-10.2,2.8),(0,0,1.6),57)
     if n=='trio': r=empty(1.1,.4,0,(0,0,-.2)); r.scale=(.85,)*3; pump(m,r); r=empty(-1.25,.3,0,(0,0,.25)); r.scale=(.75,)*3; robot(m,r); box(-.05,-1.0,.16,1.15,.8,.3,m['green'],.05); cap(m,-.05,-1.0,.5,.55); pile(m,6,8,-2.0,2.0,-2.1,-1.6); cam((0,-10.2,3.2),(0,0,1.3),55)
+    if n=='lokcal': r=empty(-.6,.45,0,(-.05,0,.2)); r.scale=(.92,)*3; calen(m,r,'9',1.5); gavel(m,1.15,-.75,0,1.12,-.35); pile(m,4,9,-2.0,.1); cam((0,-10.2,3.2),(0,0,1.4),57)
+    if n=='lokcar': r=empty(.35,-.35,0,(0,0,-.22)); car(m,r); [challan(m,x,y,z,a,.92,(-.12,0,rz)) for x,y,z,a,rz in ((-1.25,.95,.55,'₹1,000',.18),(.05,1.15,.95,'₹5,000',0),(1.3,1.0,.6,'₹2,000',-.18))]; pile(m,6,9,-2.0,2.0,-2.1,-1.6); cam((0,-10.2,3.2),(0,0,1.4),56)
+    if n=='loktar': r=empty(0,.3,0,(0,0,.15)); tarazu(m,r); gavel(m,.1,-1.05,0,.8,.5); pile(m,8,9,-2.1,2.1,-2.1,-1.7); cam((0,-10.4,3.2),(0,0,1.55),53)
+    if n=='lokphone': r=empty(-.45,.3,0,(-.08,0,.2)); ephone(m,r); lens(m,1.15,-.85,1.75,1.0,.45); challan(m,1.15,.7,0,'₹2,000',.8,(-.1,0,-.25)); pile(m,5,10,-1.9,.6); cam((0,-10.2,3.0),(0,0,1.45),57)
     if n=='mugs':
         r=empty(0,1.0,0); robot(m,r); mug(m,-1.02,-.75,0,'AI',m['screen'],1.0,.0); txt('AI',-1.1,-1.44,.78,.6,mat('ai',(.05,.9,1),emit=2.5),ex=.03); mug(m,.85,-.75,0,'',m['white'],1.0); txt('INSAAN',.85,-1.44,.78,.29,m['red'],ex=.03); pile(m,8,5,-2,2,-2.1,-1.8); cam((0,-10.2,3.0),(0,0,1.45),56)
     import os; s.render.resolution_percentage=int(os.environ.get('PCT',100)); s.render.filepath=out; bpy.ops.render.render(write_still=True)

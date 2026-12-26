@@ -250,5 +250,29 @@
   "version": "F",
   "type": "story",
   "track": "Evil Incoming"
+ },
+ {
+  "reel": "r77",
+  "version": "M",
+  "type": "educational",
+  "track": "From Page to Practice"
+ },
+ {
+  "reel": "r77",
+  "version": "A",
+  "type": "educational",
+  "track": "Fresh Focus"
+ },
+ {
+  "reel": "r77",
+  "version": "B",
+  "type": "story",
+  "track": "Desert Fox Underscore"
+ },
+ {
+  "reel": "r77",
+  "version": "C",
+  "type": "educational",
+  "track": "Inventing Flight"
  }
 ]

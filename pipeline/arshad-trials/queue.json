@@ -1254,6 +1254,16 @@
     "status": "ready",
     "note": "Education only. B (fresher jobs) and C (petrol price) have their own scripts, not only a new hook: use M, B and C as the three different videos; A, D, E, F repeat M's body after a new hook. New 3D covers in covers/. Captions in captions/.",
     "trials_status": "ready: M and A-F, use video/arshad_2027_predictions_<M,A-F>_kw.mp4"
+   },
+   {
+    "folder": "reels/2026-12-26-arshad-lok-adalat-challan",
+    "account": "arshad_76__",
+    "page_version": "M",
+    "trial_versions": "A-C",
+    "timely": "Timely: best before 4 Jan 2027 (slips open 4 Jan, 10 AM), stop after 8 Jan. Re-check the slip date on traffic.delhipolice.gov.in/lokadalat before posting.",
+    "status": "ready",
+    "note": "Information only. 9 January is only for Delhi. M, B and C are three different videos; A is M's body after a new hook. New 3D covers in covers/. Captions in captions/.",
+    "trials_status": "ready: M and A-C, use video/arshad_lok_adalat_challan_<M,A-C>_kw.mp4"
    }
   ]
  },
