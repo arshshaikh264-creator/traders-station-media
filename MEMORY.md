@@ -35,6 +35,14 @@ _Last updated: 25 Dec 2026 (night)._
     audible in-house background music bed (≈0.32 in the mix). Details: brand.md → "Six-pack per topic".
 - Post nothing, on either account, without the user's explicit approval of that exact post.
 
+## POSTING PLAN FROM SUN 27 DEC 2026 (approved by the user on 26 Dec; replaces the caps, the 3-hour main slots and the Arshad times in the 25 Dec plan below)
+- Traders Station, max 15 a day: main reels (M) 9 AM and 7 PM; carousel 12 PM with music; 12 Trials (A-F), one an hour at 10, 11 AM, 12, 1, 2, 3, 4, 5, 6, 8, 9, 10 PM, one version of a topic a day. Times: pipeline/trial-reels/schedule.json.
+- Arshad, max 14 a day: main reels 9 AM and 7 PM; 12 Trials, one an hour 10 AM to 9 PM. No evening bursts.
+- If Instagram gives a warning ("Try again later", Trials at 0 views for 12+ hours, Account Status not green), halve everything for 48 hours.
+- Order: deadlines and dated news first, then strongest topics. Mercury to gold is moving news: check for a new lab result before each post.
+- Arshad main: Sun 27 9 AM bank cash, 7 PM Transline IPO; Mon 28 9 AM COVID is back, 7 PM SME IPO; Tue 29 9 AM MedTech, 7 PM RBA gold; Wed 30 9 AM Nifty Wednesday, 7 PM MCX evening; Thu 31 9 AM WhatsApp CTA. Next free: Thu 31 Dec 7 PM. Next free Trial: Sun 3 Jan 3 PM. Moved Trials are listed in queue.json "_moves_2026_12_26".
+- Traders Station next free: main Mon 4 Jan 9 AM, Trial Sun 3 Jan 4 PM. Reels 82-84 are scheduled.
+
 ## SOCIAL MEDIA MANAGER PLAN (both accounts, 25 Dec 2026, 1:45 PM IST, newest)
 User rule: the manager decides which video goes first after checking topic, hook and content. All M go on the main page every 3 hours from 3 PM on 25 Dec (9 AM, 12, 3, 6, 9 PM IST; never 12, 3 or 6 AM). A-F go on Trial at the manager's times, as many a day as Instagram's limit allows. Applies to @traders_station____ and @arshad_76__, kept separate.
 - Daily caps set by the manager: Traders Station 16 Trials, Arshad 14 Trials (8 AM-9 PM, 1 an hour), plus 5 main page posts each (and 1 Traders Station carousel). If posts start failing or hang on "preparing", go back to 12 Trials.
