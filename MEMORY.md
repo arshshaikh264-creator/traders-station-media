@@ -919,9 +919,15 @@ User: "Generate a full 3D version with high quality and 60FPS … best for insta
 - LESSON: before saying a trend is still going on, check the latest quarter too.
 - LESSONS: check the hook audio for a line spoken twice (one take did that); reference cards may carry "AI" text, crop it out; music is chosen in the alist.py 'synth' step, not 'mix'.
 
+## r75 · LIC kamaata kaise hai (@arshad_76__, 26 Dec 2026)
+- Reference: factsbyadvait DhXo0iMxRrh. M uses the creator's hook. Folder reels/2026-12-26-arshad-lic-kamaai/ (video, covers, captions, build). Facts and sources in build/SOURCES.md.
+- THREE different scripts: M (79 s), B (61 s) and C (54 s). A, D, E, F = M's body after a new hook. Space A, D, E, F apart from M; B and C count as new videos.
+- Different music in every version (see build). -14 LUFS, 1080x1920, 30 fps. Evergreen.
+- Not posted or scheduled by the maker. Next Arshad reel: r76.
+
 ## r74 · Kai desh bol rahe hain, cash ghar par rakho (@arshad_76__, 26 Dec 2026)
 - Reference DhYCICrxHZy (finfactswithmanoj). Folder reels/2026-12-26-arshad-cash-ghar-par: M + A-F, covers, captions, _kw copies. Timely news. Facts and what we changed: build/SOURCES.md.
 - User, 26 Dec: creators for this page's reels are factsbyadvait, finanshu69, stocklifters, unfiltered_pranavv, vivekonpoint, dhruvbatra.ai, dollarswithprasad, finfactswithmanoj, univest.in, abhishekxfinance. M uses the creator's same hook; their images and clips are fine but never the face; no crypto; background music method, no repeated sound.
 - User, 26 Dec, both pages: high quality 3D covers (pipeline/video-tools/covers3d) and sound effects from the house library in every reel. The two pages keep different editing styles.
-- Arshad renderer, sound effects and how-to: pipeline/arshad-trials/kit/README.md. Next Arshad reel: r75.
+- Arshad renderer, sound effects and how-to: pipeline/arshad-trials/kit/README.md. Next Arshad reel: r76.
 - LESSON: Whisper can place the first word after a pause too early; build.py snaps it to the end of the pause. Map clips use `warp` so each country shows when it is spoken.

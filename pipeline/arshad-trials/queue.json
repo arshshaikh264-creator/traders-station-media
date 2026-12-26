@@ -1234,6 +1234,16 @@
     "status": "ready",
     "note": "Education only. New 3D covers in covers/. Captions in captions/.",
     "trials_status": "ready: M and A-F, use video/arshad_cash_ghar_par_<M,A-F>_kw.mp4"
+   },
+   {
+    "folder": "reels/2026-12-26-arshad-lic-kamaai",
+    "account": "arshad_76__",
+    "page_version": "M",
+    "trial_versions": "A-F",
+    "timely": "Evergreen (FY26 numbers).",
+    "status": "ready",
+    "note": "Education only. B and C have their own scripts, not only a new hook: use M, B and C as the three different videos; A, D, E, F repeat M's body after a new hook. New 3D covers in covers/. Captions in captions/.",
+    "trials_status": "ready: M and A-F, use video/arshad_lic_kamaai_<M,A-F>_kw.mp4"
    }
   ]
  },
