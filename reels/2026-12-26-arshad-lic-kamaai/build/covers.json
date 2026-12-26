@@ -1,0 +1,76 @@
+{
+"M": {
+"t": [
+"LIC LOSS",
+"MEIN NAHI",
+"JAATI?"
+],
+"k": 0,
+"c": "r",
+"p": "Paisa kahan se aata hai",
+"o": "img/c_umbrella.png"
+},
+"A": {
+"t": [
+"PREMIUM KA",
+"HOTA",
+"KYA HAI?"
+],
+"k": 0,
+"c": "g",
+"p": "Aapke paise ka safar",
+"o": "img/c_policy.png"
+},
+"B": {
+"t": [
+"₹100 MEIN",
+"₹93 WAPAS?"
+],
+"k": 1,
+"c": "y",
+"p": "LIC ka asli khel",
+"o": "img/c_cash.png"
+},
+"C": {
+"t": [
+"100 MEIN SE",
+"SIRF 65"
+],
+"k": 1,
+"c": "r",
+"p": "Agent shayad hi batayega",
+"o": "img/c_policyx.png"
+},
+"D": {
+"t": [
+"POLICY",
+"BAND KARNE",
+"WALE HO?"
+],
+"k": 1,
+"c": "r",
+"p": "Ruko, pehle ye dekho",
+"o": "img/c_policylock.png"
+},
+"E": {
+"t": [
+"GHAR MEIN",
+"LIC POLICY",
+"HAI?"
+],
+"k": 1,
+"c": "g",
+"p": "Ye video aapke liye hai",
+"o": "img/c_policy.png"
+},
+"F": {
+"t": [
+"PREMIUM YA",
+"INVESTMENT?"
+],
+"k": 1,
+"c": "y",
+"p": "LIC ki asli kamaai",
+"o": "img/c_policygold.png"
+}
+}
