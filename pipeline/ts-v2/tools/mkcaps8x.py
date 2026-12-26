@@ -412,6 +412,125 @@ Fact base (checked 26 Dec 2026):
 
 ---
 """)
+D89="Education only. Ye jaankari 27 Dec 2026 tak ki reports par hai. Niyam badal sakte hain."
+R['89']=dict(dis=D89,tags="#TradersStation #WhatsApp #SIMBinding #CyberFraud #CyberSafety #LearnAndEarn",C={
+'M':("Reference's exact hook (main feed)","""1 January se WhatsApp pe naya sarkari niyam! Kya aapka WhatsApp band ho jayega? 📱
+
+✅ Raaton-raat kuch band nahi hoga
+📌 Niyam ka naam: SIM binding. Jis number pe WhatsApp hai, uska SIM usi phone mein
+🆕 Naya account: SIM phone mein hoga tabhi banega
+🔁 Purana account: pehle SIM check aur reminder, baar-baar SIM nahi mila to kuch features band, phir logout
+💻 WhatsApp Web chalta rahega, bas main phone mein SIM ho
+
+Ye reel family group mein bhejo 📲""","WhatsApp SIM binding rule, WhatsApp new rule 1 January 2027, WhatsApp band hoga kya, SIM binding kya hai"),
+'A':("Who it is for (Trial)","""WhatsApp ek phone mein, aur uska SIM doosre phone mein? Ruko, ye niyam aapke liye hai ✋
+
+SIM binding ka matlab: jis number pe WhatsApp chal raha hai, uska SIM usi phone ke andar.
+
+✅ SIM chaalu rakho
+✅ SIM usi phone mein rakho
+✅ Mummy-Papa ka phone bhi check karo""","WhatsApp without SIM, SIM binding Hindi, WhatsApp SIM doosre phone mein, WhatsApp logout"),
+'B':("Which number are you? (Trial)","""WhatsApp ka SIM check aa raha hai. Aap kaun se number pe ho? 👇
+
+1️⃣ SIM aur WhatsApp ek hi phone mein: kuch nahi karna
+2️⃣ SIM keypad phone mein: SIM ko WhatsApp wale phone mein daalo
+3️⃣ Laptop pe WhatsApp: chalta rahega, main phone mein SIM ho
+4️⃣ SIM band pada hai: SIM chaalu karao ya Change Number karo
+
+Comment mein apna number likho: 1, 2, 3 ya 4?""","WhatsApp change number, WhatsApp Web SIM binding, band SIM WhatsApp, WhatsApp roaming SIM"),
+'C':("Scam warning (Trial)",""""WhatsApp band ho raha hai, is link pe click karo." Aisa message aaye to MAT KARNA 🚫
+
+1️⃣ SIM check app khud karti hai, link ki zaroorat nahi
+2️⃣ OTP kisi ko mat do
+3️⃣ App sirf Play Store ya App Store se update karo
+4️⃣ WhatsApp mein two-step verification aaj hi chaalu karo
+
+📞 Paisa chala gaya? Turant 1930 par call karo
+
+Mummy-Papa ko bhejo, thag ke message se pehle 📲""","WhatsApp scam message, WhatsApp two-step verification, 1930 cyber fraud helpline, OTP fraud, fake WhatsApp link")},
+out="""# Reel 89 · WhatsApp ka naya SIM niyam (SIM binding)
+
+Reference: https://www.instagram.com/reel/DhaYsk3gu5Z/ (finance.bros.in). M uses its exact hook in our voice.
+- Used from the reference: its small pictures (chat bubble, SIM card, phone, app names, building, SIM check screen, reminders, monitor, laptop, cape villain, money, grandparents), cut out. Its logo and handle are not shown.
+- Added: B (which of 4 cases are you) and C (how to spot a fake "WhatsApp band" message).
+
+DATE: strongest BEFORE 1 January 2027. After that, the hook "1 January se" gets old; B and C stay useful.
+
+Format: look A, M, A, B, C over 3 DIFFERENT bodies. Instagram AI label: ON for every version.
+Body 1, the rule: M, A. Body 2, 4 cases: B. Body 3, fake messages: C.
+Music: M uses the reference's own background music (voice removed), as the user asked. A, B, C share our own bed educational-3. Song from the educational group, for A to C only, if you want to add one in the Instagram app: Vampire Heart.
+Covers: 3D scenes made in Blender + neon titles (tools/neon.cjs), one per version.
+
+Fact base (checked 27 Dec 2026, from search results of Business Standard, MediaNama, TelecomTalk, Digit, The Hans India):
+- New accounts need SIM binding from 1 January 2027. Existing accounts: automatic checks, in-app notices, then restrictions in steps and finally logout. The Telecom Department said there is no immediate enforcement for existing users.
+- Eight apps: WhatsApp, Telegram, Signal, Arattai, Snapchat, ShareChat, JioChat, Josh.
+- The web version continues; the computer needs no SIM. Roaming works while the SIM is in the phone.
+- Cyber fraud losses in 2024: more than ₹22,800 crore.
+- 1930 is the national cyber fraud helpline.
+- We found no confirmed count of fake "SIM check" messages, so C says thieves "can" use this fear, not that they already do.
+
+---
+""")
+D90="Education only. Not financial advice. Ye SEBI ke July 2025 interim order par aadharit hai. Company in aaropon ko nahi maanti aur case chal raha hai."
+R['90']=dict(dis=D90,tags="#TradersStation #JaneStreet #SEBI #BankNifty #OptionsTrading #LearnAndEarn",C={
+'M':("Reference's exact hook (main feed)","""Agar aapke paas bahut paisa hai na, to ek kaam karo... 💰
+
+Ye kahani nahi hai. SEBI ke mutabik, 17 January 2024 ko aisa hi hua:
+🌅 Subah: ₹4,370 crore ki khareedari, index upar
+🌇 Dopahar: sab palat diya, index neeche
+📉 Stocks + futures mein ₹61 crore ka nuksaan
+📈 Usi din options mein ₹735 crore ka faayda
+
+Company ka naam: Jane Street. Company kehti hai humne kuch galat nahi kiya. Case chal raha hai.
+
+Sabak: expiry ke din tez move dekhkar call ke peeche mat bhaago.""","Jane Street SEBI case Hindi, Jane Street scam explained, Bank Nifty expiry manipulation, SEBI interim order"),
+'A':("Relatable pain (Trial)","""Subah market rocket, dopahar mein dhadaam! Expiry ke din aapke saath bhi aisa hua hai? 🎢
+
+SEBI ke mutabik, 17 January 2024 ko Jane Street naam ki firm ki trading se Bank Nifty aise hi hila. Company ise galat nahi maanti, case chal raha hai.
+
+Comment mein batao: aapki call kabhi zero hui hai? 👇""","expiry day trading Hindi, call zero ho gayi, Bank Nifty expiry, Jane Street case"),
+'B':("Curiosity + simple maths (Trial)","""₹61 crore ka nuksaan hua, phir bhi company ko fark nahi pada. Kaise? 🤔
+
+Do jeb socho:
+1️⃣ Stocks + futures: ₹4,370 crore lagaye, ₹61 crore ka nuksaan
+2️⃣ Options: kareeb 7 guna bada daanv, ₹735 crore ka faayda
+
+(SEBI ke mutabik, 17 January 2024. Company kehti hai ye arbitrage tha. Faisla baaki hai.)
+
+Expiry pe ghar ke kaam ka paisa kabhi mat lagao. Us dost ko bhejo jo har expiry pe call khareedta hai 📲""","Jane Street strategy explained Hindi, options trading risk, arbitrage kya hai, Bank Nifty options"),
+'C':("List of mistakes (Trial)","""Expiry ke din ye 3 galti mat karna 🚫
+
+1️⃣ Subah ki tez candle dekhte hi call khareed lena
+2️⃣ Bina stop loss ke trade
+3️⃣ Nuksaan wapas lane ke liye double paisa lagana
+
+📊 SEBI ki study: F&O mein 100 mein se kareeb 88 chhote traders ka nuksaan hua. Naye ho to pehle paper trading.
+
+Sach batao, kaun si galti aapne ki hai? 1, 2 ya 3 👇""","expiry day mistakes, option trading galtiyan, stop loss Hindi, paper trading, SEBI F&O study")},
+out="""# Reel 90 · Jane Street: expiry ke din kya hua
+
+Reference: https://www.instagram.com/reel/Dhamx_1geQ2/ (chartlifters). M uses its exact hook in our voice.
+- Used from the reference: its small pictures (calendar and clock, charts, call shop, sell button, ticket, folder, scale, building, SEBI order, safe, speech bubble, dark figure), cut out. Its two mascots, logo and handle are not shown.
+- Added: B (the two-pocket maths) and C (3 mistakes on expiry day).
+
+CAREFUL WORDING: these are SEBI's allegations in an interim order. The company denies them and the case is open. Please keep "SEBI ke mutabik" and "case chal raha hai" in any edited caption.
+
+Format: look A, M, A, B, C over 3 DIFFERENT bodies. Instagram AI label: ON for every version.
+Body 1, the story: M, A. Body 2, two pockets: B. Body 3, 3 mistakes: C.
+Music: the reference has only sound effects, no music, so all four versions use our own bed educational-4. Song from the educational group, for A to C only, if you want to add one in the Instagram app: Like That.
+Covers: 3D scenes made in Blender + neon titles (tools/neon.cjs), one per version.
+Evergreen, but check for a new court or SEBI decision before posting much later.
+
+Fact base (checked 27 Dec 2026):
+- SEBI interim order, 3 July 2025: https://www.moneylife.in/article/jane-street-accused-of-massively-rigging-of-indias-derivatives-market-sebi-orders-ban-escrow-of-rs4843-crore-illegal-gains/77585.html
+- 17 January 2024: about ₹4,370 crore bought in Bank Nifty stocks and futures in the morning; loss of ₹61.6 crore there; options profit ₹734.93 crore; together ₹673.33 crore.
+- Options position ₹32,115 crore against ₹4,370 crore, which is about 7.3 times (our own division).
+- ₹4,843.57 crore was deposited; the market ban was lifted after that. The company says it was arbitrage. In December 2026 the appeals tribunal partly allowed its request for trade data; the case continues.
+- 87.7% of individual F&O traders lost money in FY26 (SEBI study, August 2026).
+- "₹100 option becomes ₹50" in C is an example.
+
+---
+""")
 if __name__=='__main__':
     for n,d in R.items():
         o=d['out']

@@ -176,7 +176,7 @@ def bubble(x,y,z,w,h,M,word,W,sz,p=None,rot=0,tail=-1):
     e=empty(x,y,z,(0,0,rot)); par(e,p); box(0,0,0,w,.34,h,M,.17,e); box(tail*w*.25,0,-h/2-.02,.36,.26,.36,M,.05,e,(0,math.pi/4,0)); txt(word,0,-.2,-sz*(.0 if word!="..." else -.2),sz,W,ex=.03,p=e); return e
 def pm(): return {k:mat('pp'+k,c,.05,.16,coat=1) for k,c in dict(g=(.02,.5,.07),o=(1,.3,.02),y=(1,.6,.03),t=(.01,.42,.36),r=(.8,.02,.012),w=(.85,.85,.82),b=(.03,.16,.75)).items()}
 def scene(n,out,spl):
-    s=reset(spl=spl); m=mats(); red=n in('bank','bankfam','policyx','policylock','goldfall','goldbank','tfall','cardlock','scamcall'); lights((1,.08,.04) if red else (.1,1,.15)); pedestal(m,red)
+    s=reset(spl=spl); m=mats(); red=n in('bank','bankfam','policyx','policylock','goldfall','goldbank','tfall','cardlock','scamcall','wscam','xcrash','x3'); lights((1,.08,.04) if red else (.1,1,.15)); pedestal(m,red)
     if n=='safe': r=empty(.62,.55,0,(0,0,-.12)); r.scale=(.92,)*3; safe(m,r); pile(m,3,13,-1.0,1.7); bundle(1.45,-1.0,0,m,None,.35); coin(.15,-1.15,.5,m,(math.pi/2-.2,0,-.2),.5); cam((0,-10.2,4.2),(0,0,1.0),55)
     if n=='safe2': r=empty(.55,.55,0,(0,0,.12)); r.scale=(.92,)*3; safe(m,r); pile(m,8,16,-1.2,1.9); bundle(.9,-1.35,0,m,None,-.3); bundle(.95,-1.33,.34,m,None,-.1); coin(-.35,-1.2,.42,m,(math.pi/2-.2,0,.2),.42); cam((0,-10.2,4.4),(0,0,1.0),55)
     if n=='bank': r=empty(0,.35,0,(0,0,.28)); r.scale=(1.08,)*3; bank(m,True,r); lock(m,.95,-1.15,0,1.25); pile(m,5,7,-1.8,-.3); cam((0,-10.2,3.0),(0,0,1.35),58)
@@ -284,6 +284,31 @@ def scene(n,out,spl):
         for i,(X,Y,R) in enumerate(((-1.05,.35,.3),(0,0,0),(1.05,.35,-.3))):
             r=empty(X,Y,1.15,(-.12,0,R)); box(0,0,0,1.0,.09,1.5,[m['red'],sb,m['red']][i],.07,r); box(0,-.05,-.2,.6,.03,.62,g,.05,r); [box(0,-.07,-.2+k*.2,.6,.01,.018,m['dark'],0,r) for k in(-1,0,1)]; box(0,-.07,-.2,.018,.01,.6,m['dark'],0,r); txt('SIM' if i==1 else '?',0,-.06,.32,.3,m['white'],ex=.01,p=r)
         pile(m,6,8,-1.6,1.6); cam((0,-10.2,3.0),(0,0,1.1),57)
+    if n in('wsim','wsplit','wscam','w4'):
+        gr=mat('wgr',(.02,.5,.12),0,.18,coat=1)
+        def simc(x,y,z,R,c,k=1.0,wd='SIM'):
+            r=empty(x,y,z,(-.1,0,R),k); box(0,0,0,1.0,.09,1.45,c,.07,r); box(0,-.05,-.2,.6,.03,.6,m['gold'],.05,r); [box(0,-.07,-.2+q*.2,.6,.01,.018,m['dark'],0,r) for q in(-1,0,1)]; box(0,-.07,-.2,.018,.01,.58,m['dark'],0,r); txt(wd,0,-.06,.36,.27,m['white'],ex=.01,p=r)
+    if n=='wsim':
+        r=empty(-.45,.25,0,(-.08,0,.2)); r.scale=(1.05,)*3; blank(m,r); bubble(0,-.2,2.2,1.15,.7,gr,'...',m['white'],.6,r,0,-1); txt('SIM?',0,-.12,1.2,.42,mat('ye',(1,.7,.05),emit=1.2),ex=.015,p=r); box(0,-.115,.55,1.1,.03,.32,m['red'],.03,r); txt('LOGOUT',0,-.14,.48,.2,m['white'],ex=.006,p=r)
+        simc(1.25,-.7,1.0,-.28,gr,1.15); pile(m,6,9,-1.9,1.2); cam((0,-10.2,3.0),(0,0,1.45),57)
+    if n=='wsplit':
+        r=empty(-1.05,.2,0,(-.08,0,.22)); r.scale=(.9,)*3; blank(m,r); bubble(0,-.2,1.9,1.15,.8,gr,'...',m['white'],.65,r,0,-1); r=empty(1.15,.25,0,(-.08,0,-.22)); r.scale=(.78,)*3; blank(m,r); box(0,-.12,2.2,1.2,.03,1.1,m['steel'],.04,r); [box(-.4+i*.4,-.13,1.25-j*.33,.3,.05,.2,m['white'],.04,r) for i in range(3) for j in range(3)]
+        simc(1.15,-.95,.72,-.1,m['red'],.85); lens(m,.0,-1.0,1.3,.0001) if 0 else None; pile(m,8,8,-1.9,.4); cam((0,-10.2,3.0),(0,0,1.35),57)
+    if n=='w4':
+        for i,(x,h,c) in enumerate(((-1.68,1.5,gr),(-.56,1.5,mat('w2',(.95,.45,.02),0,.18,coat=1)),(.56,1.5,mat('w3',(.03,.16,.75),0,.18,coat=1)),(1.68,1.5,m['red']))): box(x,.1,h/2,.95,.8,h,c,.12); txt(str(i+1),x,-.34,h*.5,1.0,m['white'],ex=.03)
+        simc(0,.35,2.45,0,gr,1.05); pile(m,8,10,-1.9,1.9); cam((0,-10.2,3.2),(0,0,1.45),56)
+    if n=='wscam':
+        r=empty(-.25,.25,0,(-.08,0,.16)); r.scale=(1.05,)*3; blank(m,r); bubble(0,-.16,2.25,1.2,.72,gr,'BAND?',m['white'],.3,r,0,-1); box(0,-.115,1.3,1.15,.03,.34,mat('lk',(.03,.2,.9),emit=.6),.03,r); txt('LINK',0,-.14,1.3,.24,m['white'],ex=.006,p=r); box(0,-.115,.55,1.15,.03,.4,m['red'],.03,r); txt('MAT DABAO',0,-.14,.55,.19,m['white'],ex=.006,p=r)
+        lock(m,1.3,-.85,0,1.15); pile(m,6,9,-1.9,.6); cam((0,-10.2,3.0),(0,0,1.45),57)
+    if n=='xexp':
+        r=empty(-.55,.45,0,(-.05,0,.2)); r.scale=(.92,)*3; calen(m,r,'17',1.6,'EXPIRY'); [bundle(1.25,-.5,i*.335,m,None,-.2+i*.06) for i in range(5)]; pile(m,6,12,-2.0,1.8); cam((0,-10.2,3.2),(0,0,1.4),57)
+    if n=='xcrash':
+        candles(m,[(.4,.9),(.8,1.5),(1.4,2.1),(2.0,2.9),(2.9,2.1),(2.2,1.3),(1.4,.6),(.7,.2)],-1.75,.5,.7); pile(m,8,9,-2.0,2.0,-2.1,-1.7); cam((0,-10.2,3.2),(0,0,1.5),57)
+    if n=='xtwo':
+        box(-1.05,.1,.42,1.25,.9,.84,m['red'],.12); txt('-61',-1.05,-.4,.42,.55,m['white'],ex=.03); box(.85,.1,1.45,1.7,1.0,2.9,m['green'],.14); txt('+735',.85,-.46,1.7,.66,m['white'],ex=.03); txt('CRORE',.85,-.46,1.05,.36,m['white'],ex=.02); [bundle(-1.05,.1,.84+i*.335,m,None,.1) for i in range(1)]; pile(m,8,12,-1.9,1.9); cam((0,-10.2,3.1),(0,0,1.4),56)
+    if n=='x3':
+        for i,(x,h,c) in enumerate(((-1.25,1.7,m['red']),(0,1.7,m['red']),(1.25,1.7,m['red']))): box(x,.1,h/2,1.08,.85,h,c,.13); txt(str(i+1),x,-.36,h*.5,1.15,m['white'],ex=.03)
+        candles(m,[(3.1,2.6),(2.7,2.2),(3.0,2.4),(2.6,2.05)],-1.1,.7,.55) if 0 else None; r=empty(0,.35,1.72,(-.05,0,0)); r.scale=(.52,)*3; calen(m,r,'EXPIRY',.6,'AAJ'); pile(m,8,9,-2.0,2.0,-2.1,-1.7); cam((0,-10.2,3.3),(0,0,1.5),57)
     if n=='mugs':
         r=empty(0,1.0,0); robot(m,r); mug(m,-1.02,-.75,0,'AI',m['screen'],1.0,.0); txt('AI',-1.1,-1.44,.78,.6,mat('ai',(.05,.9,1),emit=2.5),ex=.03); mug(m,.85,-.75,0,'',m['white'],1.0); txt('INSAAN',.85,-1.44,.78,.29,m['red'],ex=.03); pile(m,8,5,-2,2,-2.1,-1.8); cam((0,-10.2,3.0),(0,0,1.45),56)
     if n=='crew':
@@ -311,6 +336,18 @@ def scene(n,out,spl):
             txt('TIPS',0,-.12,2.42,.32,m['white'],ex=.008,p=r); box(0,-.115,1.8,1.2,.03,.52,m['green'],.05,r); txt('BUY!',0,-.14,1.7,.3,m['white'],ex=.006,p=r); box(0,-.115,1.1,1.2,.03,.52,m['red'],.05,r); txt('SELL!',0,-.14,1.0,.3,m['white'],ex=.006,p=r)
             e=empty(.95,-1.0,1.35,(-.08,0,-.1)); bpy.ops.mesh.primitive_torus_add(major_radius=.85,minor_radius=.13,location=(0,0,0),rotation=(math.pi/2,0,0),major_segments=96,minor_segments=24); o=bpy.context.object; o.data.materials.append(m['red']); [setattr(f,'use_smooth',True) for f in o.data.polygons]; par(o,e); cyl(0,0,0,.12,1.6,m['red'],(0,math.pi/4,0),p=e)
         pile(m,8,9,-2.0,1.9,-2.1,-1.7); cam((0,-10.2,3.0),(0,0,1.45),57)
+    if n=='g4way':
+        for i,(x,c) in enumerate(((-1.68,mat('gy',(1,.5,.02),0,.18,coat=1)),(-.56,mat('gb',(.03,.16,.75),0,.18,coat=1)),(.56,m['green']),(1.68,mat('gp',(.28,.05,.7),0,.18,coat=1)))): box(x,-.55,.55,.98,.7,1.1,c,.12); txt(str(i+1),x,-.93,.55,.78,m['white'],ex=.03)
+        r=empty(0,.6,1.05,(0,0,-.27),1.3); ingot(m,0,0,0,1.75,.95,.62,0,r,'GOLD',.42); box(0,.75,.5,2.9,.7,1.0,m['dark'],.1); pile(m,8,9,-1.9,1.9,-2.1,-1.7); cam((0,-10.2,3.3),(0,0,1.15),58)
+    if n=='gapp':
+        r=empty(-.45,.25,0,(-.08,0,.2)); r.scale=(1.05,)*3; blank(m,r); coin(0,-.2,2.05,m,(math.pi/2,0,0),.5,r); txt('GOLD',0,-.12,1.2,.36,m['white'],ex=.012,p=r); box(0,-.115,.6,1.1,.03,.34,m['green'],.03,r); txt('BUY',0,-.14,.6,.22,m['white'],ex=.006,p=r)
+        ye=mat('wy',(1,.55,.01),0,.2,coat=1); e=empty(1.2,-.75,.95,(-.05,0,-.15)); bpy.ops.mesh.primitive_cylinder_add(vertices=3,radius=1.0,depth=.26,rotation=(math.pi/2,0,0)); o=bpy.context.object; o.data.materials.append(ye); b=o.modifiers.new('b','BEVEL'); b.width=.1; b.segments=6; par(o,e); o.rotation_euler=(math.pi/2,0,0); txt('!',0,-.17,.1,.95,m['dark'],ex=.03,p=e); pile(m,6,9,-1.9,.4); cam((0,-10.2,3.0),(0,0,1.45),57)
+    if n=='gbill':
+        r=empty(-.6,.3,1.5,(-.1,0,.14)); box(0,0,0,2.1,.1,2.95,m['white'],.05,r); txt('BILL',0,-.07,1.1,.4,m['dark'],ex=.01,p=r); [(box(-.38,-.06,.6-i*.38,.95,.02,.1,m['steel'],.01,r),box(.62,-.06,.6-i*.38,.5,.02,.1,m['gold'] if i==0 else m['red'],.01,r)) for i in range(3)]; box(0,-.07,-.85,1.8,.05,.6,m['red'],.05,r); txt('1,13,000',0,-.11,-.85,.36,m['white'],ex=.012,p=r)
+        q=empty(1.05,-.75,0,(0,0,-.25),1.0); ingot(m,0,0,0,1.7,.9,.55,0,q,'GOLD',.38); pile(m,6,9,-1.9,.6); cam((0,-10.2,3.1),(0,0,1.4),57)
+    if n=='g3q':
+        for i,(x,c) in enumerate(((-1.25,m['red']),(0,mat('gy',(1,.5,.02),0,.18,coat=1)),(1.25,m['green']))): box(x,.35,.95,1.08,.8,1.9,c,.13); txt('?',x,-.1,1.05,1.3,m['white'],ex=.03)
+        q=empty(0,-1.0,0,(0,0,-.1),.95); ingot(m,0,0,0,1.9,.9,.5,0,q,'GOLD',.36); r=None; ring(m,0,.35,1.85,.8,.2); pile(m,8,8,-2.0,2.0,-2.1,-1.7); cam((0,-10.2,3.3),(0,0,1.4),57)
     import os; s.render.resolution_percentage=int(os.environ.get('PCT',100)); s.render.filepath=out; bpy.ops.render.render(write_still=True)
 PCT=100
 if __name__=='__main__': scene(sys.argv[1],sys.argv[2],int(sys.argv[3]) if len(sys.argv)>3 else 64)
