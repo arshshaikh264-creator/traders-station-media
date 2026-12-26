@@ -2,7 +2,7 @@
 - Logo: brand/logo.png (neon green T + candlesticks on black, tagline "Learn & Earn")
 - Handle: @traders_station____
 - Theme: dark/black background, neon green #39FF14-ish accents, red/green candles
-- Voice (since 26 Dec 2026): AI Awaaz "My Voice" (the user's clone), voice_id AIA-3F8Q-DX7F-EC97, model v2, hi-IN, speed 1. Details: MEMORY.md START HERE rule 3
+- Voice (26 Dec 2026): Speko google-tts:gemini-3.8-flash-tts, hi-IN, energetic, natural pace, until the Speko credit is used up; then AI Awaaz "My Voice" (the user's clone), voice_id AIA-3F8Q-DX7F-EC97, model v2, hi-IN, speed 1. Details: MEMORY.md START HERE rule 3
 - Every video: same length + line order as the reference, original script (Stakes > Big Question > Head Fake > Re-hook)
 - SFX + motion graphics + background music
 - Maps with country flags when countries are mentioned

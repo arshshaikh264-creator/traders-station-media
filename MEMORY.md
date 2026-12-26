@@ -8,7 +8,7 @@ _Last updated: 25 Dec 2026 (night)._
 ## TRADERS STATION: START HERE (video session, newest rules; these win over older lines below)
 1. The user sends a reference reel link. Claude makes an original version: same length and line order, own visuals, facts checked. No creator face, logo, mascot, handle or series tag; no comment-to-DM, no personal buy or apply lines.
 2. NEWEST RULE (user, 26 Dec 2026, BOTH pages; replaces every older "7 versions" or "A-F" line in this file): each new reel = 4 versions only. M (main page, the creator's same hook) + A, B, C (Trial, each with a different spoken hook). B and C also have their own scripts. No D, E or F: this lowers the load. Hook types are in the table below. M uses the reference's EXACT hook, in our voice.
-3. Voice (user, 26 Dec 2026: "use My Voice that i clonned now"; every new reel, BOTH pages; replaces every Speko voice line in this file): AI Awaaz "My Voice" (the user's clone), voice_id AIA-3F8Q-DX7F-EC97, model v2, hi-IN, speed 1. Tool: AI Awaaz connector, generate_speech. Script in Devanagari with English trading terms in English; at most 20,000 characters per audio; the plan's own characters only. Download from app.aiawaaz.io (link lasts 24 h). Never speed the voice up. Check the transcript for dropped or wrong words. If AI Awaaz cannot be reached, tell the user; do not switch to another voice. Reels already made keep their voice.
+3. Voice, BOTH pages (user, 26 Dec 2026: "first lets speko balanced utilized , then will switch"). NOW: Speko google-tts:gemini-3.8-flash-tts, hi-IN, energetic, natural pace, until the Speko credit already on the account is used up; never top up. Check the balance before each reel: if it cannot cover every version of that reel, make the whole reel with the second voice, never two voices in one reel. THEN, for every new reel: AI Awaaz "My Voice" (the user's clone), voice_id AIA-3F8Q-DX7F-EC97, model v2, hi-IN, speed 1. Tool: AI Awaaz connector, generate_speech. Script in Devanagari with English trading terms in English; at most 20,000 characters per audio; the plan's own characters only. Download from app.aiawaaz.io (link lasts 24 h). Never speed the voice up. Check the transcript for dropped or wrong words. If AI Awaaz cannot be reached, tell the user; do not switch to another voice. Reels already made keep their voice.
 4. Look: dark theme A, logo and handle, no borders or boxes. No "AI" text on screen. 1080x1920, 60 fps, -14 LUFS.
 5. Covers: neon style, one per version (tools/neon.cjs).
 6. Music: decide the video type first, then take the next bed of that type (tools/beds.py). ONE bed for all versions of a reel ("Use the same Background Sound for All Version"), never the same sound in two reels in a row. (The "different track per version" rule further down belongs to @arshad_76__.) NEW (user, 26 Dec 2026): this one bed is for A to F. M uses the creator's exact hook and, if the creator's video has background music, that same music (voice removed, tools/refmusic.py), "only for M version". Never push the separate music file.
@@ -82,7 +82,7 @@ User: "You just have to make video and send it to Github / Social Media Manager 
 - **Deliverables:** only the full-mix videos, no "_nomusic" copies. Plus a `post_captions.md` per reel.
 - **Length and order:** same length and line order as the reference. Never speed up the voice; cut words instead.
 - **Script:** Stakes → Big Question → Head Fake → Re-hook. Facts must be verified; flag anything unconfirmed.
-- **Voice:** AI Awaaz "My Voice" (the user's clone), voice_id AIA-3F8Q-DX7F-EC97, model v2, hi-IN, speed 1, natural pace (START HERE rule 3).
+- **Voice:** Speko until its credit is used up, then AI Awaaz "My Voice" (the user's clone), voice_id AIA-3F8Q-DX7F-EC97, model v2, hi-IN, speed 1, natural pace (START HERE rule 3).
 - **Look:**
   - Dark theme, logo, @traders_station____ handle.
   - No borders, frames or "safe-zone" boxes.
@@ -99,7 +99,7 @@ User: "You just have to make video and send it to Github / Social Media Manager 
 ## Pipeline (code in `pipeline/ts-v2/`)
 1. `tools/newreel.sh N`: clone the template into reelN.
    - Canvas 2D scenes in `web/scenes.js`; geo map JSON; kits kitA/B/C.
-2. **Voice:** AI Awaaz generate_speech (START HERE rule 3) for the body plus each hook, then curl the audio_url.
+2. **Voice:** Speko synthesize the body plus each hook, then `tools/grab_tts.py`; after the Speko credit is used up, AI Awaaz generate_speech and curl the audio_url (START HERE rule 3).
    - Transcribe with word timestamps to get caption timing.
    - Optional cuts: `cut.py` → `audio/cuts.json`.
 3. `build_tl.py`: captions (BODY0 + HOOK per version) → `web/tl_V.json`.
@@ -503,7 +503,7 @@ Use on covers, hook cards and caption pills: dark colour = background, lighter o
 ## Voice decision (20 Dec 2026)
 - Tried to match the narrator voice from a reference true-crime reel: 26 stock voices (Gemini + ElevenLabs Hindi female) all scored 0.11–0.26 speaker similarity (same-voice benchmark 0.85). No match found.
 - User decided: **keep our existing voice** (Speko `google-tts:gemini-3.8-flash-tts`, hi-IN, as in all reels so far). Do not change the voice unless the user asks.
-- REPLACED 26 Dec 2026: the user asked for their own cloned voice. See START HERE rule 3.
+- UPDATED 26 Dec 2026: this voice stays until the Speko credit is used up, then the user's own cloned voice. See START HERE rule 3.
 
 ## 21 Dec 2026 ~12:15 PM IST: user "post as many trial reels possible, just keep Day 3 on hold"
 - Day 3 (M, A-F) put back on HOLD in pipeline/arshad-trials/queue.json (c12220e). The Arshad scheduled run skips held items, so it has nothing to post until the hold is removed or new reels are queued.
