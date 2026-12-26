@@ -57,7 +57,7 @@ Reference: https://www.instagram.com/reel/DhYPWWqAhB_/ (finance.bros.in). Change
 
 Format: look A, 7 hooks over 3 DIFFERENT bodies. Instagram AI label: ON for every version.
 Body 1, the full story: M, A, D. Body 2, 4 steps: B, E. Body 3, 5 cases: C, F.
-Music: this reel's bed is educational-4 (our own music, the same in all 7 versions). Song from the educational group, if you want to add one in the Instagram app: Like That.
+Music: M uses the reference's own background music (voice removed), as the user asked. A to F share our own bed educational-4. Song from the educational group, for A to F only, if you want to add one in the Instagram app: Like That.
 Covers: neon style (tools/neon.cjs), one per version.
 
 Fact base (checked 26 Dec 2026):
@@ -120,7 +120,7 @@ Reference: https://www.instagram.com/reel/DhZQ544osch/ (genzfinancer). Changes f
 
 Format: look A, 7 hooks over 3 DIFFERENT bodies. Instagram AI label: ON for every version.
 Body 1, the full story: M, A, D. Body 2, 3 questions: B, E. Body 3, claim vs proof: C, F.
-Music: this reel's bed is engaging-2 (our own music, the same in all 7 versions). Song from the engaging group, if you want to add one in the Instagram app: Young Folks.
+Music: M uses the reference's own background music (voice removed), as the user asked. A to F share our own bed engaging-2. Song from the engaging group, for A to F only, if you want to add one in the Instagram app: Young Folks.
 Covers: neon style (tools/neon.cjs), one per version.
 
 Fact base (checked 26 Dec 2026):
