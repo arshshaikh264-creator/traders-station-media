@@ -1483,5 +1483,544 @@
    "Wed 30 Dec": "7 AM sme-ipo-B, 8 smallcap-B, 9 bank-cyber-C, 10 gold-C, 11 six-websites-C, 12 PM msedcl-C, 2 market-holidays-C, 3 zerodha (dc4e458e), 4 perijove-C, 5 lic-D, 6 predictions-E, 7 upi-mdr (9d8a5be0), 9 covid-is-back-B, 10 medtech-B, 11 rba-gold-C",
    "later": "smallcap-D 4 Jan 3 PM, echallan-F 7 Jan 12 PM"
   }
+ },
+ "_moves_2026_12_26_e": {
+  "_about": "NEWEST TIMES, replace every older time and every HELD line for the same post. User, evening of 26 Dec 2026: \"Dont hold them Lined up them aswell , but topic should not repeat in last 24 Hours\". Read back from vidIQ on 26 Dec 2026: 133 posts scheduled, no drafts, 15 Trials a day 27 Dec to 2 Jan, 7 on 3 Jan, then one COVID version a day on 4, 5, 6, 8 Jan. At least 25 hours between two posts of a topic, mains included; the two COVID topics count as one. Format: name: [IST time, vidIQ postId].",
+  "mains": {
+   "transline-samsung-M": [
+    "Sun 27 Dec 1:00 PM",
+    "187c7cb6-a938-465f-945a-6603804ed86d"
+   ],
+   "bank-cyber-M": [
+    "Sun 27 Dec 8:00 PM",
+    "27023fb6-b4fd-430e-94d1-f3e9d57ec932"
+   ],
+   "covid-is-back-M": [
+    "Mon 28 Dec 1:00 PM",
+    "d44197d4-381f-4079-8ecc-dafc4b049a9b"
+   ],
+   "sme-ipo-new-rules-M": [
+    "Mon 28 Dec 8:00 PM",
+    "9e39c610-1deb-4626-a00e-3f48429e50a0"
+   ],
+   "medtech-sector-M": [
+    "Tue 29 Dec 1:00 PM",
+    "db1d6bea-00ab-45b6-a76f-2ee0427e0eee"
+   ],
+   "rba-gold-sale-M": [
+    "Tue 29 Dec 8:00 PM",
+    "3835819f-1e18-4b61-9e12-4623ab68b9ce"
+   ],
+   "us-job-M": [
+    "Wed 30 Dec 1:00 PM",
+    "3dc914bd-ae8e-4862-88c5-caedd612664e"
+   ],
+   "commodity-evening-M": [
+    "Wed 30 Dec 8:00 PM",
+    "3e6286df-09ad-4ae7-8c13-f2fe5f38c45b"
+   ],
+   "bank-cash-crunch-M": [
+    "Thu 31 Dec 1:00 PM",
+    "0259476e-a817-40ae-9057-00b9e4b5dbab"
+   ],
+   "predictions-M": [
+    "Thu 31 Dec 8:00 PM",
+    "6f09bae2-8627-46c0-9c23-9e6699fad937"
+   ],
+   "cash-ghar-M": [
+    "Fri 1 Jan 1:00 PM",
+    "7f3ce7eb-3b55-4072-bd1f-ea792547ed0e"
+   ],
+   "lok-adalat-M": [
+    "Fri 1 Jan 8:00 PM",
+    "1bfb2afa-ff27-4cc0-ae0f-74b369f0646b"
+   ],
+   "lic-M": [
+    "Sat 2 Jan 1:00 PM",
+    "6fcce8e4-af63-433f-a9da-16db84867719"
+   ],
+   "swp-M": [
+    "Sat 2 Jan 8:00 PM",
+    "887dbdee-f907-4a5b-8d20-7ca8ec0c1efe"
+   ],
+   "six-websites-M": [
+    "Sun 3 Jan 1:00 PM",
+    "fc230072-7a91-4b42-a80a-89c37fb2c335"
+   ],
+   "whatsapp-cta-M": [
+    "Sun 3 Jan 8:00 PM",
+    "e0b90a72-94b3-4ed3-9ba7-8844c37abd47"
+   ],
+   "nifty-wednesday-M": [
+    "Mon 4 Jan 1:00 PM",
+    "1d8ce640-9eac-42ba-a549-122e210c3eee"
+   ]
+  },
+  "trials": {
+   "dal-lake-fire-B": [
+    "Sun 27 Dec 7:00 AM",
+    "671335b1-7613-4b3e-80fc-b2f4caedda1f"
+   ],
+   "lok-adalat-A": [
+    "Sun 27 Dec 8:00 AM",
+    "66e2b870-852e-455c-84e0-1c159714df52"
+   ],
+   "medtech-sector-A": [
+    "Sun 27 Dec 9:00 AM",
+    "958e6616-6ecb-4f10-a442-bc772454f88b"
+   ],
+   "sme-ipo-new-rules-C": [
+    "Sun 27 Dec 10:00 AM",
+    "524440fb-7d64-4ac4-94ef-ce5bc25e77be"
+   ],
+   "2027-market-holidays-C": [
+    "Sun 27 Dec 11:00 AM",
+    "1e8113c8-67e3-4896-877f-8fa27b3f9435"
+   ],
+   "us-job-A": [
+    "Sun 27 Dec 12:00 PM",
+    "d19c4c12-615d-48a6-8eef-44047a2b7a95"
+   ],
+   "cash-ghar-A": [
+    "Sun 27 Dec 2:00 PM",
+    "e486c3f6-f2ce-4828-a3c8-b0fcb27aea56"
+   ],
+   "echallan-scam-C": [
+    "Sun 27 Dec 3:00 PM",
+    "6daf5fb6-693c-4d3e-97f3-5f1b870a1c7d"
+   ],
+   "zerodha-pehla-ipo-B": [
+    "Sun 27 Dec 4:00 PM",
+    "392e5d7d-6e52-4790-9737-9d2e40981aeb"
+   ],
+   "upi-mdr-scout-B": [
+    "Sun 27 Dec 5:00 PM",
+    "81cf2bd8-dbbf-4a4f-bce0-25597170bcde"
+   ],
+   "nifty-wednesday-B": [
+    "Sun 27 Dec 6:00 PM",
+    "5b793203-c93f-4aa2-b624-76b3b05fefbd"
+   ],
+   "bank-cash-crunch-B": [
+    "Sun 27 Dec 7:00 PM",
+    "806ade5f-9fe4-4c79-b718-c715f63e6971"
+   ],
+   "commodity-evening-B": [
+    "Sun 27 Dec 9:00 PM",
+    "907861c1-fefc-49aa-8af4-5a6c30025121"
+   ],
+   "rba-gold-sale-B": [
+    "Sun 27 Dec 10:00 PM",
+    "a564f6eb-1bc1-4608-8f4b-1596e869864f"
+   ],
+   "lic-B": [
+    "Sun 27 Dec 11:00 PM",
+    "85330a64-9edc-48cd-bbb5-8ed989214e2a"
+   ],
+   "predictions-B": [
+    "Mon 28 Dec 7:00 AM",
+    "ac040f91-5886-4309-ad27-00c0b4dc1132"
+   ],
+   "dal-lake-fire-C": [
+    "Mon 28 Dec 8:00 AM",
+    "85eb9a63-b387-478f-a903-caa72021083c"
+   ],
+   "smallcap-monopoly-A": [
+    "Mon 28 Dec 9:00 AM",
+    "13a5d0dc-6848-41ac-8124-a211a387de95"
+   ],
+   "top5-swing-A": [
+    "Mon 28 Dec 10:00 AM",
+    "9d3c1e58-9de4-4263-83e7-5b321dbe44f9"
+   ],
+   "lok-adalat-B": [
+    "Mon 28 Dec 11:00 AM",
+    "9daefa1b-6f9d-4a03-b3cc-787971f23ce1"
+   ],
+   "medtech-sector-C": [
+    "Mon 28 Dec 12:00 PM",
+    "cd4f26cf-d79c-4625-b3d5-a530af4009f8"
+   ],
+   "transline-samsung-A": [
+    "Mon 28 Dec 2:00 PM",
+    "8d51adb6-8f5e-4436-9e2b-e6e965b64481"
+   ],
+   "us-job-B": [
+    "Mon 28 Dec 3:00 PM",
+    "4002e7b8-a48d-4b52-89b9-9fec4526d168"
+   ],
+   "gann-time-cycle-F": [
+    "Mon 28 Dec 4:00 PM",
+    "712a205c-e1d2-4b7d-baae-65963798616b"
+   ],
+   "2027-market-holidays-B": [
+    "Mon 28 Dec 5:00 PM",
+    "06c6c11b-704c-437f-a1f6-e65b0da144e6"
+   ],
+   "swp-C": [
+    "Mon 28 Dec 6:00 PM",
+    "0a443806-f605-42d6-b698-57fa18585188"
+   ],
+   "gold-3-events-B": [
+    "Mon 28 Dec 7:00 PM",
+    "84986be9-8433-4787-aa82-0bb805e182e1"
+   ],
+   "echallan-scam-B": [
+    "Mon 28 Dec 9:00 PM",
+    "5d5ff439-e5c3-4a27-a153-35a3d3a3b936"
+   ],
+   "msedcl-ipo-B": [
+    "Mon 28 Dec 10:00 PM",
+    "a6a64857-c543-470f-b5f8-0b5fa4f47131"
+   ],
+   "trader-community-C": [
+    "Mon 28 Dec 11:00 PM",
+    "a8c38cab-32fb-4cf0-ac02-9c090c4ba169"
+   ],
+   "lic-C": [
+    "Tue 29 Dec 7:00 AM",
+    "8833bb6c-f216-4fc6-b2b9-a3551ebfa7c1"
+   ],
+   "bank-cyber-A": [
+    "Tue 29 Dec 8:00 AM",
+    "7fda6e79-4e7e-4bcf-8c51-f0cd9fa3f9aa"
+   ],
+   "six-websites-B": [
+    "Tue 29 Dec 9:00 AM",
+    "030ce7dd-7d09-4ecd-bb1b-7c26d538e444"
+   ],
+   "predictions-C": [
+    "Tue 29 Dec 10:00 AM",
+    "a141e75d-d4c1-4362-99c6-e50313b6068a"
+   ],
+   "commodity-evening-C": [
+    "Tue 29 Dec 11:00 AM",
+    "ed6979a2-aa85-42fc-a812-c437e49d4e16"
+   ],
+   "dal-lake-fire-D": [
+    "Tue 29 Dec 12:00 PM",
+    "ad203f2f-33eb-4e06-bab3-df2539642bc7"
+   ],
+   "covid-perijove-B": [
+    "Tue 29 Dec 2:00 PM",
+    "445d8d13-4ec1-433f-ac9e-3dc62935616c"
+   ],
+   "transline-samsung-D": [
+    "Tue 29 Dec 3:00 PM",
+    "d2344d96-79a0-4b9b-be5b-dd5395fd5958"
+   ],
+   "upi-mdr-scout-C": [
+    "Tue 29 Dec 4:00 PM",
+    "a2eab542-35a2-4980-9816-0098329afae1"
+   ],
+   "zerodha-pehla-ipo-C": [
+    "Tue 29 Dec 5:00 PM",
+    "f96fa0f8-db89-496a-b1fa-35f5caf25774"
+   ],
+   "nifty-wednesday-C": [
+    "Tue 29 Dec 6:00 PM",
+    "828f8576-fb1a-4094-ab1d-8b82dfe3e2df"
+   ],
+   "gann-time-cycle-E": [
+    "Tue 29 Dec 7:00 PM",
+    "1a7046b7-3185-4350-b721-f31a5c43601e"
+   ],
+   "bank-cash-crunch-C": [
+    "Tue 29 Dec 9:00 PM",
+    "e12700a6-e950-42a6-b0ca-5e244a026779"
+   ],
+   "swp-B": [
+    "Tue 29 Dec 10:00 PM",
+    "fb8d7eef-48d4-4f83-98fc-3c62ce45c8d3"
+   ],
+   "lok-adalat-C": [
+    "Tue 29 Dec 11:00 PM",
+    "3a425f2a-da6a-4a9a-bc97-a4872e137645"
+   ],
+   "sme-ipo-new-rules-B": [
+    "Wed 30 Dec 7:00 AM",
+    "c0f97739-9fae-4a8e-9624-8f5d47210ee5"
+   ],
+   "smallcap-monopoly-B": [
+    "Wed 30 Dec 8:00 AM",
+    "47672c34-684a-4576-94b0-e4b3cd736d06"
+   ],
+   "bank-cyber-C": [
+    "Wed 30 Dec 9:00 AM",
+    "086e10d0-e981-459a-9042-55cb527dafa9"
+   ],
+   "gold-3-events-C": [
+    "Wed 30 Dec 10:00 AM",
+    "14573627-c9bc-40da-bd29-42786c72cff8"
+   ],
+   "2027-market-holidays-E": [
+    "Wed 30 Dec 11:00 AM",
+    "50b1a6a3-1db6-4f25-b196-0397e14b5a92"
+   ],
+   "msedcl-ipo-C": [
+    "Wed 30 Dec 12:00 PM",
+    "1b939884-4e63-42d0-9888-4cca17521689"
+   ],
+   "whatsapp-cta-D": [
+    "Wed 30 Dec 2:00 PM",
+    "b1c578a2-2e18-4a04-b51c-860a3e7831c0"
+   ],
+   "covid-is-back-B": [
+    "Wed 30 Dec 3:00 PM",
+    "62fda26e-96ef-48c3-8b77-c8793ce99faf"
+   ],
+   "transline-samsung-E": [
+    "Wed 30 Dec 4:00 PM",
+    "f77dd989-a16a-4cc6-9bb8-425571f858ed"
+   ],
+   "lic-D": [
+    "Wed 30 Dec 5:00 PM",
+    "eda36b1a-d2f1-4735-93bd-3422e8ae3325"
+   ],
+   "predictions-E": [
+    "Wed 30 Dec 6:00 PM",
+    "46014853-e4f3-4a4c-80fb-c4aef6cf019b"
+   ],
+   "upi-mdr-scout-D": [
+    "Wed 30 Dec 7:00 PM",
+    "9d8a5be0-a095-4769-9a9a-076330031166"
+   ],
+   "dal-lake-fire-E": [
+    "Wed 30 Dec 9:00 PM",
+    "2de0b999-09b1-41c4-b66e-36e017f98101"
+   ],
+   "medtech-sector-B": [
+    "Wed 30 Dec 10:00 PM",
+    "fd9fe059-a847-4a47-8bd1-3a160840e41c"
+   ],
+   "rba-gold-sale-C": [
+    "Wed 30 Dec 11:00 PM",
+    "d6e92050-53ab-4989-b3c5-a6f14c317ff6"
+   ],
+   "zerodha-pehla-ipo-D": [
+    "Thu 31 Dec 7:00 AM",
+    "dc4e458e-1b4b-4380-b970-e8da8d40c642"
+   ],
+   "sme-ipo-new-rules-D": [
+    "Thu 31 Dec 8:00 AM",
+    "f9d6f510-36ae-468d-b71f-390b9163cd76"
+   ],
+   "smallcap-monopoly-C": [
+    "Thu 31 Dec 9:00 AM",
+    "2fab3c3b-721b-47ec-b0f1-6c82cae5e39b"
+   ],
+   "bank-cyber-B": [
+    "Thu 31 Dec 10:00 AM",
+    "b6dc670b-b9e3-446c-9ed1-5ee3f0125582"
+   ],
+   "gold-3-events-D": [
+    "Thu 31 Dec 11:00 AM",
+    "7cd18814-95c3-4e1e-8dae-407c1f66f297"
+   ],
+   "six-websites-A": [
+    "Thu 31 Dec 12:00 PM",
+    "2a33d62e-409d-47de-9f84-6853898defd4"
+   ],
+   "us-job-C": [
+    "Thu 31 Dec 2:00 PM",
+    "85f7f39b-438d-4dc8-af8c-a86c34666fd2"
+   ],
+   "msedcl-ipo-D": [
+    "Thu 31 Dec 3:00 PM",
+    "0a708d51-6ef8-4dde-9d9a-d3141d84eed7"
+   ],
+   "covid-is-back-D": [
+    "Thu 31 Dec 4:00 PM",
+    "90d74f23-8217-4440-8d73-17cba68a8d52"
+   ],
+   "transline-samsung-B": [
+    "Thu 31 Dec 5:00 PM",
+    "d3d88729-7296-4878-aa98-644faa508904"
+   ],
+   "nifty-wednesday-D": [
+    "Thu 31 Dec 6:00 PM",
+    "2626ca9f-8757-4304-ba8e-b01a09531642"
+   ],
+   "2027-market-holidays-D": [
+    "Thu 31 Dec 7:00 PM",
+    "9d6a3cd0-ded2-4dfe-b5a7-27e14002d1cd"
+   ],
+   "echallan-scam-D": [
+    "Thu 31 Dec 9:00 PM",
+    "d97dbf8b-b600-4534-9fd9-a8594fae414d"
+   ],
+   "commodity-evening-D": [
+    "Thu 31 Dec 10:00 PM",
+    "50203fb1-38b3-4485-8b62-a35ff2ca63d1"
+   ],
+   "dal-lake-fire-F": [
+    "Thu 31 Dec 11:00 PM",
+    "21106c15-a3b3-4630-99e0-908262430760"
+   ],
+   "medtech-sector-D": [
+    "Fri 1 Jan 7:00 AM",
+    "4d448f4b-47ea-4e0b-8257-84767823fd67"
+   ],
+   "rba-gold-sale-D": [
+    "Fri 1 Jan 8:00 AM",
+    "3b78d341-06d1-4afa-9ccd-4ac0b75f99b5"
+   ],
+   "whatsapp-cta-E": [
+    "Fri 1 Jan 9:00 AM",
+    "77495c4a-5ece-475e-907f-aed5cbce2305"
+   ],
+   "smallcap-monopoly-D": [
+    "Fri 1 Jan 10:00 AM",
+    "5b574fed-e40e-46a3-9035-2854569cf70b"
+   ],
+   "sme-ipo-new-rules-E": [
+    "Fri 1 Jan 11:00 AM",
+    "484a6fd2-1670-401b-ae04-7cf20dcfe35c"
+   ],
+   "gold-3-events-E": [
+    "Fri 1 Jan 12:00 PM",
+    "e807f5b1-66b9-48a4-bc54-d6adc52f0e11"
+   ],
+   "bank-cash-crunch-D": [
+    "Fri 1 Jan 2:00 PM",
+    "2e09c74d-dc80-4a1c-9fc7-17514d4080c1"
+   ],
+   "upi-mdr-scout-E": [
+    "Fri 1 Jan 3:00 PM",
+    "e5451352-84fa-42e5-b9e1-ab5e5e81724f"
+   ],
+   "zerodha-pehla-ipo-E": [
+    "Fri 1 Jan 4:00 PM",
+    "52afadc1-7d2d-457b-8da6-5646616677a3"
+   ],
+   "covid-is-back-C": [
+    "Fri 1 Jan 5:00 PM",
+    "009ecab9-6030-4863-a832-4986ed347e7e"
+   ],
+   "transline-samsung-C": [
+    "Fri 1 Jan 6:00 PM",
+    "0daa458a-9da4-4e6e-8fe3-eeaba91f64a3"
+   ],
+   "msedcl-ipo-E": [
+    "Fri 1 Jan 7:00 PM",
+    "12e32c90-6e07-4cdf-9ffe-9f1f10a39b59"
+   ],
+   "nifty-wednesday-E": [
+    "Fri 1 Jan 9:00 PM",
+    "ae0d1c71-a8cc-46d0-81ec-1a32621d6055"
+   ],
+   "six-websites-C": [
+    "Fri 1 Jan 10:00 PM",
+    "47c88baf-f6d5-431c-9ea0-ffb2095034b2"
+   ],
+   "echallan-scam-E": [
+    "Fri 1 Jan 11:00 PM",
+    "667a6f2a-7ec5-46e5-8ea0-9655ca380747"
+   ],
+   "commodity-evening-E": [
+    "Sat 2 Jan 7:00 AM",
+    "9527ae1c-6a13-4ed9-a1f6-47eb5221e31f"
+   ],
+   "medtech-sector-E": [
+    "Sat 2 Jan 8:00 AM",
+    "de7cf4d8-48c3-47e3-ab8e-647f21c855ca"
+   ],
+   "rba-gold-sale-E": [
+    "Sat 2 Jan 9:00 AM",
+    "115b178a-77b5-4776-b623-9f2643c25367"
+   ],
+   "whatsapp-cta-F": [
+    "Sat 2 Jan 10:00 AM",
+    "82e3eba7-e49c-4b15-86d0-9e146f85df5a"
+   ],
+   "smallcap-monopoly-E": [
+    "Sat 2 Jan 11:00 AM",
+    "fcda9a81-d6db-4e4b-ac28-87b420348136"
+   ],
+   "sme-ipo-new-rules-F": [
+    "Sat 2 Jan 12:00 PM",
+    "484a3633-458e-4c48-855e-f993ecbea439"
+   ],
+   "gold-3-events-F": [
+    "Sat 2 Jan 2:00 PM",
+    "43c6e2fe-e729-4f88-b272-2dc9fe2bfecf"
+   ],
+   "bank-cash-crunch-E": [
+    "Sat 2 Jan 3:00 PM",
+    "a7a1e556-5409-41fb-90c3-a0a6a97c99e8"
+   ],
+   "upi-mdr-scout-F": [
+    "Sat 2 Jan 4:00 PM",
+    "e79a75a6-cd47-41b5-88eb-0aca06a88ba5"
+   ],
+   "zerodha-pehla-ipo-F": [
+    "Sat 2 Jan 5:00 PM",
+    "bbdc59b7-eeac-4ff9-b25a-ddfecfff946e"
+   ],
+   "covid-perijove-C": [
+    "Sat 2 Jan 6:00 PM",
+    "c323c25a-e071-46a7-8eac-6903f638f409"
+   ],
+   "transline-samsung-F": [
+    "Sat 2 Jan 7:00 PM",
+    "17f26399-3624-4fdf-9fc0-778c2377d593"
+   ],
+   "msedcl-ipo-F": [
+    "Sat 2 Jan 9:00 PM",
+    "e411fb1f-412c-481e-8337-3aa23d619b12"
+   ],
+   "nifty-wednesday-F": [
+    "Sat 2 Jan 10:00 PM",
+    "4a766aee-a94b-4b43-b588-d069f9089912"
+   ],
+   "2027-market-holidays-F": [
+    "Sat 2 Jan 11:00 PM",
+    "5fe146f1-e4b4-4c66-ba6c-ce6e3ea0c563"
+   ],
+   "echallan-scam-F": [
+    "Sun 3 Jan 7:00 AM",
+    "7e0b0f25-af4b-493a-a918-4f3e8839e831"
+   ],
+   "top5-swing-G": [
+    "Sun 3 Jan 8:00 AM",
+    "b64ce8be-38b4-4f0f-a557-d1637a3fa98e"
+   ],
+   "medtech-sector-F": [
+    "Sun 3 Jan 9:00 AM",
+    "37818de3-9f07-4d0f-823a-615b51e66191"
+   ],
+   "rba-gold-sale-F": [
+    "Sun 3 Jan 10:00 AM",
+    "4e483766-830c-4e81-a960-a28d25747c08"
+   ],
+   "smallcap-monopoly-F": [
+    "Sun 3 Jan 12:00 PM",
+    "576f5aee-51ce-411f-9d96-c8b3857aef92"
+   ],
+   "bank-cash-crunch-F": [
+    "Sun 3 Jan 4:00 PM",
+    "41025a08-5487-421a-95ac-bc74a150b9be"
+   ],
+   "covid-perijove-D": [
+    "Sun 3 Jan 7:00 PM",
+    "6a7825d9-36ec-44dd-afd0-186ca54c7a0c"
+   ],
+   "covid-perijove-E": [
+    "Mon 4 Jan 9:00 PM",
+    "723a666d-46e9-4cad-9f67-56a99b0a2b4c"
+   ],
+   "covid-is-back-E": [
+    "Tue 5 Jan 10:00 PM",
+    "bba31544-25c7-4b38-9391-8eb9404c8c81"
+   ],
+   "covid-is-back-F": [
+    "Wed 6 Jan 11:00 PM",
+    "46035e9d-2bc2-42ff-89d4-1531a809cc1d"
+   ],
+   "covid-perijove-F": [
+    "Fri 8 Jan 7:00 AM",
+    "de0717fa-c9e2-4c8d-8287-76a05e35ff3d"
+   ]
+  }
  }
 }
