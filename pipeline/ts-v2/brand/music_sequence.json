@@ -1,7 +1,7 @@
 {
  "next": {
-  "educational": 6,
-  "engaging": 3,
+  "educational": 3,
+  "engaging": 5,
   "emotional": 1,
   "vlog": 1,
   "ad": 1
@@ -13,6 +13,11 @@
   "82": "educational-3",
   "83": "educational-4",
   "84": "engaging-2",
-  "carousel-1": "educational-5"
+  "carousel-1": "educational-5",
+  "carousel credit-card-rules": "educational-6",
+  "carousel rare-earth-magnet": "engaging-3",
+  "carousel aadhaar-email": "educational-1",
+  "carousel ecb-cash": "engaging-4",
+  "carousel vedanta-bihar": "educational-2"
  }
 }
