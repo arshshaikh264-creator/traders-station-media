@@ -2,7 +2,7 @@
 - Logo: brand/logo.png (neon green T + candlesticks on black, tagline "Learn & Earn")
 - Handle: @traders_station____
 - Theme: dark/black background, neon green #39FF14-ish accents, red/green candles
-- Voice: Speko, provider google-tts, model gemini-3.8-flash-tts, energetic delivery
+- Voice (since 26 Dec 2026): AI Awaaz "My Voice" (the user's clone), voice_id AIA-3F8Q-DX7F-EC97, model v2, hi-IN, speed 1. Details: MEMORY.md START HERE rule 3
 - Every video: same length + line order as the reference, original script (Stakes > Big Question > Head Fake > Re-hook)
 - SFX + motion graphics + background music
 - Maps with country flags when countries are mentioned
@@ -111,7 +111,7 @@ Rules:
 - Deliver only the 3 full-mix videos. post_captions.md has A, B, C only.
 
 ## Personal account (added 15 Dec 2026, user: "I will start posting on my personal account for personal branding")
-- Account: @arshad_76__. Theme: founder journey (building Traders Station, the trader community, creator life). Faceless, AI voice (same Speko voice and settings as Traders Station).
+- Account: @arshad_76__. Theme: founder journey (building Traders Station, the trader community, creator life). Faceless, AI voice (same voice and settings as Traders Station).
 - On-screen chrome for these films: "A" monogram avatar + @arshad_76__ (no Traders Station logo or handle). Production rules from this file still apply (safe zone, no borders, no AI text on screen, AI label ON, house SFX, soft in-house bed, song by mood named in post_captions, Hinglish captions).
 - Content rules ONLY for @arshad_76__: the "Hook bank" and "Share-first strategy" sections below. Traders Station reels keep their own workflow (Stakes > Big Question > Head Fake > Re-hook, versions A–C) and do not use them.
 - The two accounts are separate: rules the user gives for one account are not applied to the other unless the user says so.
