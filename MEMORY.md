@@ -11,10 +11,10 @@ _Last updated: 25 Dec 2026 (night)._
 3. Voice: Speko google-tts gemini-3.8-flash-tts, hi-IN. D is calm. Never speed the voice up.
 4. Look: dark theme A, logo and handle, no borders or boxes. No "AI" text on screen. 1080x1920, 60 fps, -14 LUFS.
 5. Covers: neon style, one per version (tools/neon.cjs).
-6. Music: decide the video type first, then take the next bed of that type (tools/beds.py). ONE bed for all 7 versions of a reel ("Use the same Background Sound for All Version"), never the same sound in two reels in a row. (The "different track per version" rule further down belongs to @arshad_76__.)
+6. Music: decide the video type first, then take the next bed of that type (tools/beds.py). ONE bed for all 7 versions of a reel ("Use the same Background Sound for All Version"), never the same sound in two reels in a row. (The "different track per version" rule further down belongs to @arshad_76__.) NEW (user, 26 Dec 2026): this one bed is for A to F. M uses the creator's exact hook and, if the creator's video has background music, that same music (voice removed, tools/refmusic.py), "only for M version". Never push the separate music file.
 7. post_captions.md with M and A-F: caption, Keywords line, 5+ hashtags, fact base, song name.
 8. Push to reels/<date>-<slug>-<v>/, send the videos to the user, add one line to this file. STOP there: the Social Media Manager decides the order and schedule. Do not post, schedule or touch schedule.json.
-- Done up to reel 84. Next reel number: 85. Latest: 79 five-banks-cyber-attack, 80 transline-ipo-company-zero (IPO closes 30 Dec 2026), 81 flight-cancel-refund-rights, 82 365-day-saving-challenge (best before 1 Jan 2027), 83 ayushman-70-plus-free-cover, 84 mercury-to-gold-claim (A to F of 83 and 84 still being uploaded; moving news: check for a new lab result before posting). 82 to 84 were not posted or scheduled by the maker; order is up to the Social Media Manager.
+- Done up to reel 84. Next reel number: 85. Latest: 79 five-banks-cyber-attack, 80 transline-ipo-company-zero (IPO closes 30 Dec 2026), 81 flight-cancel-refund-rights, 82 365-day-saving-challenge (best before 1 Jan 2027), 83 ayushman-70-plus-free-cover, 84 mercury-to-gold-claim (moving news: check for a new lab result before posting). 82 to 84 were not posted or scheduled by the maker; order is up to the Social Media Manager.
 - Pull with rebase before every push (another session pushes too). Copyrighted audio and personal details never go in this public repo.
 
 ## Who / what
