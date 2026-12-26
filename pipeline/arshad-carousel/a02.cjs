@@ -1,0 +1,10 @@
+module.exports={id:'a02',slides:[
+{c:'r',tag:'POORA SACH',t:['9 JANUARY KO','SAARE CHALLAN','MAAF HONGE?'],k:1,obj:'lokcar',w:900,y:290,pill:'Bharne se pehle ye post dekho',py:1130},
+{c:'y',tag:'SACH 1',t:['YE DATE SIRF','DELHI KI HAI'],k:1,obj:'lokcal',w:640,y:190,url:'9 January 2027, Lok Adalat',li:['Sirf <b>30 September 2026</b> tak ke pending challan.','Fine <b>kam ho sakta hai</b>, par pakka nahi.','Baaki states ki date <b>alag</b> hoti hai.']},
+{c:'r',tag:'SACH 2',t:['YE CHALLAN','NAHI CHALENGE'],k:1,obj:'loktar',w:640,y:190,url:'Lok Adalat mein nahi',x:1,li:['<b>Nashe mein driving</b> wala challan.','<b>30 September 2026</b> ke baad wale challan.','Jo offence <b>compound nahi</b> ho sakte.']},
+{c:'g',tag:'STEP 1/3',t:['PEHLE ONLINE','SLIP NIKAALO'],k:1,obj:'lokphone',w:640,y:190,url:'traffic.delhipolice.gov.in/lokadalat',li:['<b>4 January, subah 10 baje</b> se slip milegi.','Slip <b>limited</b> hain, isliye jaldi karo.','Gaadi number daalo, slip ka <b>print</b> lo.'],src:'Kuch sites 5 January likhti hain. Pehle official site par check karo.'},
+{c:'g',tag:'STEP 2/3',t:['9 JANUARY KO','COURT JAO'],k:1,ref:'court',h:400,y:372,url:'Wahi court jo slip par likha hai',li:['<b>Slip aur challan</b> ka print.','Gaadi ki <b>RC</b> aur <b>driving licence</b>.','Ek <b>ID proof</b>, jaise Aadhaar.']},
+{c:'g',tag:'STEP 3/3',t:['AMOUNT SUNO','PHIR FAISLA LO'],k:1,obj:'loktar',w:640,y:190,url:'Haan ya na, tumhari marzi',li:['Bench tumhe ek <b>amount</b> batayegi.','Theek lage toh <b>bharo</b>, nahi toh mana kar do.','Payment ki <b>receipt</b> zaroor lo.']},
+{c:'r',tag:'SAVDHAAN',t:['SMS WALA CHALLAN','NAKLI HO SAKTA HAI'],k:1,ref:'ech',h:400,y:372,url:'echallan.parivahan.gov.in',li:['SMS ke link par <b>kabhi paisa mat bharo</b>.','Upar wali site <b>khud type karke</b> kholo.','Gaadi number daalo, <b>asli challan</b> dikh jaayega.']},
+{c:'g',tag:'SAVE KARO',t:['DELHI WALE DOST','KO BHEJO'],k:1,obj:'lokcal',w:640,y:190,url:'+ FOLLOW @arshad_76__',li:['<b>4 January:</b> slip nikaalo.','<b>9 January:</b> kaagaz lekar court jao.','Ye post <b>save karo</b>, us din kaam aayegi.'],src:'Sirf jaankari ke liye, ye legal advice nahi hai'},
+]};

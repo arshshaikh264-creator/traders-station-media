@@ -926,7 +926,7 @@ User: "Generate a full 3D version with high quality and 60FPS … best for insta
 - LESSONS: check the hook audio for a line spoken twice (one take did that); reference cards may carry "AI" text, crop it out; music is chosen in the alist.py 'synth' step, not 'mix'.
 
 ## Arshad page carousels (user, 26 Dec 2026)
-"For Arshad We have To create the Carusal Image Post and source will be our Reel only. In a Atleast one with same rule as Traders station": understood as one a day. Source = only our own Arshad reels. Own style, never the Traders Station theme or course slide. How: `pipeline/arshad-carousel/README.md`. Sets: `carousels/<date>-arshad-<topic>/`. First one READY: `carousels/2026-12-26-arshad-six-websites`. The manager schedules.
+"For Arshad We have To create the Carusal Image Post and source will be our Reel only. In a Atleast one with same rule as Traders station": understood as one a day. Source = only our own Arshad reels. Own style, never the Traders Station theme or course slide. How: `pipeline/arshad-carousel/README.md`. Sets: `carousels/<date>-arshad-<topic>/`. READY: `carousels/2026-12-26-arshad-six-websites`, `carousels/2026-12-27-arshad-lok-adalat-challan` (timely: before 4 January, never after 7 January). The manager schedules.
 
 ## r82 · Chhote traders ki community (@arshad_76__, 26 Dec 2026)
 Folder `reels/2026-12-26-arshad-traders-community` (M, A, B, C). Idea DhU5hX0C6fz, sent by the user for both pages; Traders Station's own version is reel 88 (different scripts, covers and style). Only the reference's small icons are used, cut out; its orange mascot is never shown. M/A: a group for trading journal and feedback. B: alone trader or group trader. C: 5 things a good community must not have.
