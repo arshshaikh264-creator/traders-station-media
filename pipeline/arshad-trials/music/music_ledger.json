@@ -376,5 +376,29 @@
   "version": "M",
   "type": "educational",
   "track": "From Page to Practice"
+ },
+ {
+  "reel": "r82",
+  "version": "M",
+  "type": "emotional",
+  "track": "Nostalgic Piano"
+ },
+ {
+  "reel": "r82",
+  "version": "A",
+  "type": "emotional",
+  "track": "Motions"
+ },
+ {
+  "reel": "r82",
+  "version": "B",
+  "type": "story",
+  "track": "Final Step"
+ },
+ {
+  "reel": "r82",
+  "version": "C",
+  "type": "educational",
+  "track": "Fresh Focus"
  }
 ]
