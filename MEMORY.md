@@ -36,12 +36,16 @@ _Last updated: 25 Dec 2026 (night)._
 - Post nothing, on either account, without the user's explicit approval of that exact post.
 
 ## POSTING PLAN FROM SUN 27 DEC 2026 (approved by the user on 26 Dec; replaces the caps, the 3-hour main slots and the Arshad times in the 25 Dec plan below)
-- Traders Station, max 15 a day: main reels (M) 9 AM and 7 PM; carousel 12 PM with music; 12 Trials (A-F), one an hour at 10, 11 AM, 12, 1, 2, 3, 4, 5, 6, 8, 9, 10 PM, one version of a topic a day. Times: pipeline/trial-reels/schedule.json.
-- Arshad, max 14 a day: main reels 9 AM and 7 PM; 12 Trials, one an hour 10 AM to 9 PM. No evening bursts.
+- Traders Station, max 15 a day: main reels (M) 9 AM and 7 PM; carousel 12 PM with music; up to 12 Trials (A-F), one an hour at 10, 11 AM, 12, 1, 2, 3, 4, 5, 6, 8, 9, 10 PM, one version of a topic a day. Times: pipeline/trial-reels/schedule.json.
+- Arshad, max 14 a day: main reels 9 AM and 7 PM; up to 12 Trials, one an hour 10 AM to 9 PM. No evening bursts.
 - If Instagram gives a warning ("Try again later", Trials at 0 views for 12+ hours, Account Status not green), halve everything for 48 hours.
 - Order: deadlines and dated news first, then strongest topics. Mercury to gold is moving news: check for a new lab result before each post.
-- Arshad main: Sun 27 9 AM bank cash, 7 PM Transline IPO; Mon 28 9 AM COVID is back, 7 PM SME IPO; Tue 29 9 AM MedTech, 7 PM RBA gold; Wed 30 9 AM Nifty Wednesday, 7 PM MCX evening; Thu 31 9 AM WhatsApp CTA. Next free: Thu 31 Dec 7 PM. Next free Trial: Sun 3 Jan 3 PM. Moved Trials are listed in queue.json "_moves_2026_12_26".
-- Traders Station next free: main Mon 4 Jan 9 AM, Trial Sun 3 Jan 4 PM. Reels 82-84 are scheduled.
+- Arshad main: Sun 27 9 AM bank cash, 7 PM Transline IPO; Mon 28 9 AM COVID is back, 7 PM SME IPO; Tue 29 9 AM MedTech, 7 PM RBA gold; Wed 30 9 AM Nifty Wednesday, 7 PM MCX evening; Thu 31 9 AM WhatsApp CTA. Next free: Thu 31 Dec 7 PM.
+- Traders Station next free main: Mon 4 Jan 9 AM. Reels 82-84 are scheduled. Trials: see the order rule below.
+- **ARSHAD ON YOUTUBE (user, 26 Dec 2026):** every Arshad reel also goes on the Traders Station YouTube channel at 12 PM, "Maximum Shorts at once", only the M version. Daily task 11:41 AM; record in pipeline/arshad-trials/youtube.json. vidIQ free plan takes 3 YouTube uploads a day, the rest go through Zapier. Instagram accounts stay separate.
+- **TRIAL ORDER RULE, both pages (user, 26 Dec 2026, newest).** Instagram limited nse-vs-jio-ipo-c ("looks like something you've shared before"): only its first seconds differed from B and M, and the 0.90 zoom did not hide it (superstar E got the same on 23 Dec at 0.88). So: Trials with a new body first; a repeat of the same body at least 3 days away from any other post of it, main or Trial; fewer than 12 a day is fine; if repeats keep getting the warning, stop them. Audio check on 26 Dec: Traders Station topics from 24 Dec have 3 bodies (M/A/D, B/E, C/F), older ones have 1; every Arshad topic has 1 body for all letters.
+- Video sessions: for new topics make M, B and C three really different videos (own script, voice and slides). A, D, E, F with only a new hook are repeats.
+- Because of that warning: Traders Station 3 more Trials on 26 Dec and 4 on 27 Dec, normal from 28 Dec. On hold because no slot 3 days apart is left before the topic expires: transline-ipo-company-zero B, F; 31-december-15-kaam D, E, F; december-fall-santa-rally E, F; Arshad Dal Lake C-F and Transline Samsung B-F (vidIQ drafts, not scheduled). Arshad's new Trial times: queue.json "_moves_2026_12_26_b".
 
 ## SOCIAL MEDIA MANAGER PLAN (both accounts, 25 Dec 2026, 1:45 PM IST, newest)
 User rule: the manager decides which video goes first after checking topic, hook and content. All M go on the main page every 3 hours from 3 PM on 25 Dec (9 AM, 12, 3, 6, 9 PM IST; never 12, 3 or 6 AM). A-F go on Trial at the manager's times, as many a day as Instagram's limit allows. Applies to @traders_station____ and @arshad_76__, kept separate.
