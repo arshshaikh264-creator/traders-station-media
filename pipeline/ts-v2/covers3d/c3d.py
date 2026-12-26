@@ -128,6 +128,27 @@ def okphone(m,p=None):
 def candles(m,L,x0=-1.75,dx=.44,y=.1):
     G=mat('cg',(.02,.62,.05),0,.2,emit=.25,coat=.8); R=mat('cr',(.8,.02,.01),0,.2,emit=.15,coat=.8)
     for i,(a,b) in enumerate(L): u=b>a; M=G if u else R; lo,hi=min(a,b),max(a,b); box(x0+i*dx,y,(lo+hi)/2,.3,.3,hi-lo,M,.04); cyl(x0+i*dx,y,(lo+hi)/2,.025,hi-lo+.5,M,bev=0)
+def ball(x,y,z,r,m,p=None,sc=(1,1,1)):
+    bpy.ops.mesh.primitive_uv_sphere_add(radius=r,location=(x,y,z),segments=64,ring_count=32); o=bpy.context.object; o.scale=sc; o.data.materials.append(m); [setattr(f,'use_smooth',True) for f in o.data.polygons]; return par(o,p)
+def robot(m,p=None,eye=None):
+    e=empty(); par(e,p); W=m['white']; D=m['screen']; G=eye or mat('eye',(.05,.9,1),emit=4); J=m['steel']
+    box(0,0,2.55,1.5,1.05,1.12,W,.3,e); box(0,-.47,2.55,1.2,.2,.78,D,.12,e); [cyl(k*.28,-.6,2.6,.13,.05,G,(math.pi/2,0,0),p=e) for k in(-1,1)]; box(0,-.59,2.3,.36,.04,.06,G,.02,e); cyl(0,0,3.25,.05,.3,J,p=e); ball(0,0,3.47,.13,G,e); [cyl(k*.8,0,2.55,.24,.16,J,(0,math.pi/2,0),p=e) for k in(-1,1)]
+    cyl(0,0,1.92,.2,.22,J,p=e); box(0,0,1.22,1.3,.85,1.2,W,.26,e); cyl(0,-.44,1.35,.24,.06,m['gold'],(math.pi/2,0,0),p=e); txt('₹',0,-.48,1.35,.3,m['brz'],ex=.012,p=e)
+    for k in(-1,1): ball(k*.82,0,1.62,.2,J,e); cyl(k*.95,-.12,1.22,.13,.75,W,(-.3,-k*.2,0),.05,e); ball(k*1.03,-.28,.82,.19,D,e); cyl(k*.33,0,.38,.17,.55,J,p=e); box(k*.33,-.12,.12,.46,.75,.24,W,.1,e)
+    return e
+def calen(m,p=None):
+    e=empty(); par(e,p); box(0,0,1.45,2.5,.3,2.7,m['white'],.12,e); box(0,-.03,2.48,2.52,.32,.68,m['red'],.1,e); txt('JANUARY',0,-.2,2.45,.34,m['white'],ex=.012,p=e); txt('2027',0,-.17,1.5,.98,m['dark'],ex=.03,p=e); [cyl(k*.7,-.05,2.88,.07,.4,m['steel'],p=e) for k in(-1,1)]; [box(-.84+i*.42,-.16,.62,.28,.04,.26,m['gold'] if i==2 else m['steel'],.03,e) for i in range(5)]; return e
+def cap(m,x,y,z,s=1,p=None,rot=.35):
+    e=empty(x,y,z,(.12,0,rot),s); par(e,p); K=mat('capk',(.012,.02,.05),0,.35,coat=.5); cyl(0,0,0,.72,.55,K,bev=.05,p=e); box(0,0,.33,2.1,2.1,.1,K,.03,e,(0,0,math.pi/4)); ball(0,0,.41,.09,m['gold'],e); cyl(.62,-.45,.4,.025,1.5,m['gold'],(math.pi/2,0,.94),bev=0,p=e); cyl(1.22,-.88,.08,.03,.62,m['gold'],bev=0,p=e); cyl(1.22,-.88,-.3,.1,.34,m['gold'],bev=.03,p=e); return e
+def pump(m,p=None):
+    e=empty(); par(e,p); box(0,0,.12,1.75,1.05,.24,m['steel'],.05,e); box(0,0,1.65,1.5,.85,2.9,m['red'],.14,e); box(0,-.4,2.4,1.18,.14,.86,m['screen'],.06,e); txt('₹ ?',0,-.5,2.42,.56,mat('dg',(.1,1,.2),emit=2.5),ex=.01,p=e); box(0,-.42,1.42,1.18,.1,.62,m['white'],.05,e); txt('PETROL',0,-.49,1.42,.27,m['red'],ex=.012,p=e); box(0,0,3.16,1.6,.95,.16,m['white'],.06,e)
+    B=m['dark']; box(.83,-.05,1.75,.2,.4,.5,m['steel'],.05,e); arrow=[(.92,2.1),(1.22,2.25),(1.45,2.0),(1.5,1.3),(1.38,.65),(1.05,.4),(.75,.45)]
+    for a,b in zip(arrow,arrow[1:]):
+        A,C=Vector((a[0],-.05,a[1])),Vector((b[0],-.05,b[1])); d=C-A; o=cyl(*((A+C)/2),.055,d.length,B,bev=0,p=e); o.rotation_euler=d.to_track_quat('Z','Y').to_euler(); ball(b[0],-.05,b[1],.055,B,e)
+    box(.98,-.05,2.02,.22,.2,.42,B,.06,e); cyl(1.0,-.28,1.86,.05,.5,m['steel'],(1.2,0,0),p=e); return e
+def mug(m,x,y,z,word,c,s=1,rot=0,p=None):
+    e=empty(x,y,z,(0,0,rot),s); par(e,p); cyl(0,0,.75,.66,1.5,c,bev=.06,p=e); cyl(0,0,1.49,.57,.05,m['brz'],bev=0,p=e); bpy.ops.mesh.primitive_torus_add(major_radius=.4,minor_radius=.1,location=(.78,0,.78),rotation=(math.pi/2,0,0),major_segments=64,minor_segments=24); o=bpy.context.object; o.data.materials.append(c); [setattr(f,'use_smooth',True) for f in o.data.polygons]; par(o,e)
+    return e
 def scene(n,out,spl):
     s=reset(spl=spl); m=mats(); red=n in('bank','bankfam','policyx','policylock','goldfall','goldbank','tfall'); lights((1,.08,.04) if red else (.1,1,.15)); pedestal(m,red)
     if n=='safe': r=empty(.62,.55,0,(0,0,-.12)); r.scale=(.92,)*3; safe(m,r); pile(m,3,13,-1.0,1.7); bundle(1.45,-1.0,0,m,None,.35); coin(.15,-1.15,.5,m,(math.pi/2-.2,0,-.2),.5); cam((0,-10.2,4.2),(0,0,1.0),55)
@@ -165,6 +186,16 @@ def scene(n,out,spl):
         for i in range(10): h=.24*(i+1); box(-1.85+i*.41,.15,h/2,.38,1.0,h,m['gold'] if i%2 else m['white'],.03); txt(str(i+1),-1.85+i*.41,-.37,h-.12,.17,m['brz'],ex=.008)
         coin(1.84,.1,2.75,m,(math.pi/2-.1,0,-.15),.36); pile(m,9,12); cam((0,-10.2,3.2),(0,0,1.3),58)
     if n=='tone': txt('1%',0,.1,1.05,2.5,m['gold'],ex=.22); pile(m,12,16); bundle(1.45,-1.05,0,m,None,.35); coin(-1.6,-.95,.5,m,(math.pi/2-.2,0,.3),.46); cam((0,-10.2,3.2),(0,0,1.2),58)
+    if n=='y27bot': r=empty(0,.75,.02,(0,0,-.12)); robot(m,r); txt('2027',0,-1.0,.62,1.38,m['gold'],ex=.16); pile(m,9,7,-2.1,2.1,-2.1,-1.75); cam((0,-10.2,3.0),(0,0,1.6),54)
+    if n=='cal27': r=empty(0,.3,0,(-.05,0,.24)); calen(m,r); pile(m,4,13); coin(1.65,-.95,.5,m,(math.pi/2-.2,0,-.3),.46); cam((0,-10.2,3.0),(0,0,1.4),58)
+    if n=='botcal': r=empty(-.85,.25,0,(0,0,.22)); r.scale=(.88,)*3; robot(m,r); r=empty(1.15,.3,0,(-.05,0,-.22)); r.scale=(.72,)*3; calen(m,r); pile(m,7,11); cam((0,-10.2,3.0),(0,0,1.4),55)
+    if n=='cap':
+        for i,(w,c) in enumerate(((2.3,m['red']),(2.1,m['green']),(2.2,m['white']))): box((i-1)*.05,.15,.2+i*.4,w,1.5,.38,c,.05,rot=(0,0,(i-1)*.1)); box((i-1)*.05,.12,.2+i*.4,w-.12,1.5,.27,m['band'],.01,rot=(0,0,(i-1)*.1))
+        cap(m,0,.1,1.62,1.05); pile(m,5,12); coin(-1.65,-.95,.48,m,(math.pi/2-.2,0,.3),.44); cam((0,-10.2,3.6),(0,0,1.15),60)
+    if n=='pump': r=empty(-.2,.3,0,(0,0,-.2)); pump(m,r); pile(m,3,12); coin(-1.6,-.9,.5,m,(math.pi/2-.2,0,.3),.46); cam((0,-10.2,2.8),(0,0,1.6),57)
+    if n=='trio': r=empty(1.1,.4,0,(0,0,-.2)); r.scale=(.85,)*3; pump(m,r); r=empty(-1.25,.3,0,(0,0,.25)); r.scale=(.75,)*3; robot(m,r); box(-.05,-1.0,.16,1.15,.8,.3,m['green'],.05); cap(m,-.05,-1.0,.5,.55); pile(m,6,8,-2.0,2.0,-2.1,-1.6); cam((0,-10.2,3.2),(0,0,1.3),55)
+    if n=='mugs':
+        r=empty(0,1.0,0); robot(m,r); mug(m,-1.02,-.75,0,'AI',m['screen'],1.0,.0); txt('AI',-1.1,-1.44,.78,.6,mat('ai',(.05,.9,1),emit=2.5),ex=.03); mug(m,.85,-.75,0,'',m['white'],1.0); txt('INSAAN',.85,-1.44,.78,.29,m['red'],ex=.03); pile(m,8,5,-2,2,-2.1,-1.8); cam((0,-10.2,3.0),(0,0,1.45),56)
     import os; s.render.resolution_percentage=int(os.environ.get('PCT',100)); s.render.filepath=out; bpy.ops.render.render(write_still=True)
 PCT=100
 if __name__=='__main__': scene(sys.argv[1],sys.argv[2],int(sys.argv[3]) if len(sys.argv)>3 else 64)

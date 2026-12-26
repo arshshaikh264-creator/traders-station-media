@@ -15,14 +15,14 @@ SEC=[dict(at="Pehla.",tag="1 · SHOPPING",h1="AI KAREGA",h2="AAPKI SHOPPING",c="
  dict(at="Ek American",tag="6 · INSAAN",h1="68% NE CHUNA",h2="INSAAN KA BANAYA",c="g",clip="mug",foot="SegmentOS survey, 1,017 US adults, June 2026"),
  dict(at="Ab aap",tag="AAP BATAO",h1="COMMENT KARO",h2="AI YA INSAAN?",c="y",clip="pick"),
  dict(at="Video save",tag="SAVE KARO",h1="SAAL KE END MEIN",h2="CHECK KARENGE",c="g",card="follow")]
-HOOK=dict(M=["TODO"],
+HOOK=dict(M=["Do hazaar sattaais ke liye, >> 2027 ke liye,","aath hazaar se zyada >> 8,000 se zyada","experts ki predictions aayi hain,","jo aapki life ko","directly impact karti hain.","Chalo dekhte hain,","aane wale saal mein,","aapki life kaise change","hone wali hai."],
  A=["Aapko bhi lagta hai na,","ki do hazaar sattaais, >> ki 2027,","bas ek aur saal hoga?","Ye chhe cheezein dekh lo. >> Ye 6 cheezein dekh lo."],
  B=["Agar aap fresher ho,","ya aapke ghar mein","koi fresher hai,","toh do hazaar sattaais se pehle, >> toh 2027 se pehle,","ye do number dekh lo."],
  C=["Do hazaar sattaais mein, >> 2027 mein,","petrol sasta hoga ya mehenga?","World Bank ka andaaza sun lo,","par poora sunna."],
  D=["Do hazaar sattaais ko lekar >> 2027 ko lekar","tension hai?","Aaram se suno.","Chhe badlaav hain, >> 6 badlaav hain,","aur sabki taiyaari ho sakti hai."],
  E=["Agar aap do hazaar sattaais mein, >> Agar aap 2027 mein,","naukri karoge, shopping karoge,","ya petrol bharoge,","toh ye video aapke liye hai."],
  F=["AI ka banaya hua,","ya insaan ka banaya hua?","Do hazaar sattaais mein, >> 2027 mein,","log kya chunenge?","Jawab end mein hai."])
-HV=dict(M=[dict(h1="2027 KE LIYE",h2="8,000+ PREDICTIONS",c="y",clip="pred"),dict(at="TODO",h1="AAPKE LIYE",h2="KYA BADLEGA?",c="g",clip="road")],
+HV=dict(M=[dict(h1="2027 KE LIYE",h2="8,000+ PREDICTIONS",c="y",clip="pred"),dict(at="jo aapki",h1="AAPKI LIFE PAR",h2="SEEDHA ASAR",c="r",clip="cal"),dict(at="Chalo dekhte",h1="AAPKE LIYE",h2="KYA BADLEGA?",c="g",clip="road")],
  A=[dict(h1="2027 BAS EK",h2="AUR SAAL?",c="y",clip="road")],B=[dict(h1="FRESHER HO?",h2="YE 2 NUMBER DEKHO",c="r",clip="it")],C=[dict(h1="2027 MEIN PETROL",h2="SASTA YA MEHENGA?",c="y",clip="pump")],
  D=[dict(h1="2027 KI TENSION?",h2="AARAM SE SUNO",c="g",clip="road")],E=[dict(h1="NAUKRI, SHOPPING,",h2="PETROL: 2027",c="y",clip="fac")],F=[dict(h1="AI YA INSAAN?",h2="LOG KYA CHUNENGE",c="y",clip="pick")])
 # B (freshers) and C (petrol) are really different videos (user's approved rule: a new topic gets three different videos, M, B and C)

@@ -103,8 +103,54 @@ def umbrella(m,x,y,z,r=1.9,p=None):
         me=bpy.data.meshes.new('u'); me.from_pydata(v,[],fc); o=bpy.data.objects.new('u',me); bpy.context.collection.objects.link(o); me.materials.append(A if s%2 else B); [setattr(f,'use_smooth',True) for f in me.polygons]
         so=o.modifiers.new('s','SOLIDIFY'); so.thickness=.03; par(o,e)
     cyl(0,0,-.5,.045,3.3,m['steel'],p=e); cyl(0,0,r*.62+.08,.05,.25,m['gold'],p=e); return e
+def ingot(m,x,y,z,L=1.5,W=.75,H=.42,rot=0,p=None,word=None,sz=.3):
+    e=empty(x,y,z,(0,0,rot)); par(e,p); t=.78; v=[(sx*L/2*(k and .88 or 1),sy*W/2*(k and t or 1),k*H) for k in(0,1) for sx,sy in((-1,-1),(1,-1),(1,1),(-1,1))]
+    me=bpy.data.meshes.new('i'); me.from_pydata(v,[],[(3,2,1,0),(4,5,6,7),(0,1,5,4),(1,2,6,5),(2,3,7,6),(3,0,4,7)]); o=bpy.data.objects.new('i',me); bpy.context.collection.objects.link(o); b=o.modifiers.new('b','BEVEL'); b.width=.045; b.segments=5; o.modifiers.new('n','WEIGHTED_NORMAL'); [setattr(f,'use_smooth',True) for f in me.polygons]; me.materials.append(m['gold']); par(o,e)
+    if word: a=math.atan2(W/2*(1-t),H); txt(word,0,-W/2*(1+t)/2-.012,H/2,sz,m['brz'],(math.pi/2-a,0,0),.012,e)
+    return e
+def arrow3(pts,m,y=0,r=.11,p=None):
+    for a,b in zip(pts,pts[1:]):
+        A,B=Vector((a[0],y,a[1])),Vector((b[0],y,b[1])); d=B-A; o=cyl(*((A+B)/2),r,d.length,m,bev=0,p=p); o.rotation_euler=d.to_track_quat('Z','Y').to_euler()
+        bpy.ops.mesh.primitive_uv_sphere_add(radius=r,location=B); q=bpy.context.object; q.data.materials.append(m); [setattr(f,'use_smooth',True) for f in q.data.polygons]; par(q,p)
+    bpy.ops.mesh.primitive_cone_add(radius1=r*3,radius2=0,depth=r*5.5,location=B+d.normalized()*r*2.2,vertices=64); o=bpy.context.object; o.rotation_euler=d.to_track_quat('Z','Y').to_euler(); o.data.materials.append(m); [setattr(f,'use_smooth',True) for f in o.data.polygons]; o.modifiers.new('w','WEIGHTED_NORMAL'); par(o,p)
+def stack(m,x,y,rows=3,word='GOLD',L=1.35,p=None):
+    for k in range(rows):
+        for j in range(rows-k): ingot(m,x+(j-(rows-k-1)/2)*(L+.06),y,k*.43,L,.8,.42,0,p,word,.27)
+def ring(m,x,y,z,s=1,rot=.3):
+    e=empty(x,y,z,(0,0,rot),s); bpy.ops.mesh.primitive_torus_add(major_radius=.62,minor_radius=.085,location=(0,0,.68),rotation=(math.pi/2,0,0),major_segments=96,minor_segments=24); o=bpy.context.object; o.data.materials.append(m['gold']); [setattr(f,'use_smooth',True) for f in o.data.polygons]; par(o,e)
+    g=mat('dia',(.75,.93,1),0,.02,emit=.25,coat=1,tr=.55); bpy.ops.mesh.primitive_cone_add(radius1=0,radius2=.36,depth=.36,location=(0,0,1.52),vertices=8); o=bpy.context.object; o.data.materials.append(g); par(o,e); bpy.ops.mesh.primitive_cone_add(radius1=.36,radius2=.22,depth=.13,location=(0,0,1.765),vertices=8); o=bpy.context.object; o.data.materials.append(g); par(o,e); cyl(0,0,1.36,.16,.12,m['gold'],p=e)
+def lens(m,x,y,z,s=1,rot=.5):
+    e=empty(x,y,z,(0,0,0),s); bpy.ops.mesh.primitive_torus_add(major_radius=.62,minor_radius=.085,location=(0,0,0),rotation=(math.pi/2,0,0),major_segments=96,minor_segments=24); o=bpy.context.object; o.data.materials.append(m['steel']); [setattr(f,'use_smooth',True) for f in o.data.polygons]; par(o,e)
+    g=mat('gls',(.8,1,.95),0,.02,coat=1,tr=.93); cyl(0,0,0,.58,.04,g,(math.pi/2,0,0),p=e); a=rot; cyl(math.sin(a)*1.25,0,-math.cos(a)*1.25,.1,1.15,m['red'],(0,-a,0),p=e); return e
+def okphone(m,p=None):
+    e=empty(); par(e,p); ok=mat('okg',(.02,.6,.06),0,.25,emit=.5,coat=.6); box(0,0,1.55,1.5,.17,3.0,m['steel'],.08,e); box(0,-.08,1.55,1.4,.05,2.9,m['screen'],.03,e); cyl(0,-.12,2.05,.42,.05,ok,(math.pi/2,0,0),p=e)
+    box(-.13,-.17,1.98,.09,.05,.28,m['white'],.01,e,(0,-.75,0)); box(.1,-.17,2.07,.09,.05,.5,m['white'],.01,e,(0,.7,0)); txt('HUID',0,-.12,1.32,.34,m['white'],ex=.008,p=e); box(0,-.11,.95,1.1,.03,.3,m['gold'],.012,e); txt('AB12CD',0,-.135,.95,.2,m['brz'],ex=.005,p=e); txt('CHECK',0,-.12,.5,.24,ok,ex=.008,p=e); return e
+def candles(m,L,x0=-1.75,dx=.44,y=.1):
+    G=mat('cg',(.02,.62,.05),0,.2,emit=.25,coat=.8); R=mat('cr',(.8,.02,.01),0,.2,emit=.15,coat=.8)
+    for i,(a,b) in enumerate(L): u=b>a; M=G if u else R; lo,hi=min(a,b),max(a,b); box(x0+i*dx,y,(lo+hi)/2,.3,.3,hi-lo,M,.04); cyl(x0+i*dx,y,(lo+hi)/2,.025,hi-lo+.5,M,bev=0)
+def ball(x,y,z,r,m,p=None,sc=(1,1,1)):
+    bpy.ops.mesh.primitive_uv_sphere_add(radius=r,location=(x,y,z),segments=64,ring_count=32); o=bpy.context.object; o.scale=sc; o.data.materials.append(m); [setattr(f,'use_smooth',True) for f in o.data.polygons]; return par(o,p)
+def robot(m,p=None,eye=None):
+    e=empty(); par(e,p); W=m['white']; D=m['screen']; G=eye or mat('eye',(.05,.9,1),emit=4); J=m['steel']
+    box(0,0,2.55,1.5,1.05,1.12,W,.3,e); box(0,-.47,2.55,1.2,.2,.78,D,.12,e); [cyl(k*.28,-.6,2.6,.13,.05,G,(math.pi/2,0,0),p=e) for k in(-1,1)]; box(0,-.59,2.3,.36,.04,.06,G,.02,e); cyl(0,0,3.25,.05,.3,J,p=e); ball(0,0,3.47,.13,G,e); [cyl(k*.8,0,2.55,.24,.16,J,(0,math.pi/2,0),p=e) for k in(-1,1)]
+    cyl(0,0,1.92,.2,.22,J,p=e); box(0,0,1.22,1.3,.85,1.2,W,.26,e); cyl(0,-.44,1.35,.24,.06,m['gold'],(math.pi/2,0,0),p=e); txt('₹',0,-.48,1.35,.3,m['brz'],ex=.012,p=e)
+    for k in(-1,1): ball(k*.82,0,1.62,.2,J,e); cyl(k*.95,-.12,1.22,.13,.75,W,(-.3,-k*.2,0),.05,e); ball(k*1.03,-.28,.82,.19,D,e); cyl(k*.33,0,.38,.17,.55,J,p=e); box(k*.33,-.12,.12,.46,.75,.24,W,.1,e)
+    return e
+def calen(m,p=None):
+    e=empty(); par(e,p); box(0,0,1.45,2.5,.3,2.7,m['white'],.12,e); box(0,-.03,2.48,2.52,.32,.68,m['red'],.1,e); txt('JANUARY',0,-.2,2.45,.34,m['white'],ex=.012,p=e); txt('2027',0,-.17,1.5,.98,m['dark'],ex=.03,p=e); [cyl(k*.7,-.05,2.88,.07,.4,m['steel'],p=e) for k in(-1,1)]; [box(-.84+i*.42,-.16,.62,.28,.04,.26,m['gold'] if i==2 else m['steel'],.03,e) for i in range(5)]; return e
+def cap(m,x,y,z,s=1,p=None,rot=.35):
+    e=empty(x,y,z,(.12,0,rot),s); par(e,p); K=mat('capk',(.012,.02,.05),0,.35,coat=.5); cyl(0,0,0,.72,.55,K,bev=.05,p=e); box(0,0,.33,2.1,2.1,.1,K,.03,e,(0,0,math.pi/4)); ball(0,0,.41,.09,m['gold'],e); cyl(.62,-.45,.4,.025,1.5,m['gold'],(math.pi/2,0,.94),bev=0,p=e); cyl(1.22,-.88,.08,.03,.62,m['gold'],bev=0,p=e); cyl(1.22,-.88,-.3,.1,.34,m['gold'],bev=.03,p=e); return e
+def pump(m,p=None):
+    e=empty(); par(e,p); box(0,0,.12,1.75,1.05,.24,m['steel'],.05,e); box(0,0,1.65,1.5,.85,2.9,m['red'],.14,e); box(0,-.4,2.4,1.18,.14,.86,m['screen'],.06,e); txt('₹ ?',0,-.5,2.42,.56,mat('dg',(.1,1,.2),emit=2.5),ex=.01,p=e); box(0,-.42,1.42,1.18,.1,.62,m['white'],.05,e); txt('PETROL',0,-.49,1.42,.27,m['red'],ex=.012,p=e); box(0,0,3.16,1.6,.95,.16,m['white'],.06,e)
+    B=m['dark']; box(.83,-.05,1.75,.2,.4,.5,m['steel'],.05,e); arrow=[(.92,2.1),(1.22,2.25),(1.45,2.0),(1.5,1.3),(1.38,.65),(1.05,.4),(.75,.45)]
+    for a,b in zip(arrow,arrow[1:]):
+        A,C=Vector((a[0],-.05,a[1])),Vector((b[0],-.05,b[1])); d=C-A; o=cyl(*((A+C)/2),.055,d.length,B,bev=0,p=e); o.rotation_euler=d.to_track_quat('Z','Y').to_euler(); ball(b[0],-.05,b[1],.055,B,e)
+    box(.98,-.05,2.02,.22,.2,.42,B,.06,e); cyl(1.0,-.28,1.86,.05,.5,m['steel'],(1.2,0,0),p=e); return e
+def mug(m,x,y,z,word,c,s=1,rot=0,p=None):
+    e=empty(x,y,z,(0,0,rot),s); par(e,p); cyl(0,0,.75,.66,1.5,c,bev=.06,p=e); cyl(0,0,1.49,.57,.05,m['brz'],bev=0,p=e); bpy.ops.mesh.primitive_torus_add(major_radius=.4,minor_radius=.1,location=(.78,0,.78),rotation=(math.pi/2,0,0),major_segments=64,minor_segments=24); o=bpy.context.object; o.data.materials.append(c); [setattr(f,'use_smooth',True) for f in o.data.polygons]; par(o,e)
+    return e
 def scene(n,out,spl):
-    s=reset(spl=spl); m=mats(); red=n in('bank','bankfam','policyx','policylock'); lights((1,.08,.04) if red else (.1,1,.15)); pedestal(m,red)
+    s=reset(spl=spl); m=mats(); red=n in('bank','bankfam','policyx','policylock','goldfall','goldbank','tfall'); lights((1,.08,.04) if red else (.1,1,.15)); pedestal(m,red)
     if n=='safe': r=empty(.62,.55,0,(0,0,-.12)); r.scale=(.92,)*3; safe(m,r); pile(m,3,13,-1.0,1.7); bundle(1.45,-1.0,0,m,None,.35); coin(.15,-1.15,.5,m,(math.pi/2-.2,0,-.2),.5); cam((0,-10.2,4.2),(0,0,1.0),55)
     if n=='safe2': r=empty(.55,.55,0,(0,0,.12)); r.scale=(.92,)*3; safe(m,r); pile(m,8,16,-1.2,1.9); bundle(.9,-1.35,0,m,None,-.3); bundle(.95,-1.33,.34,m,None,-.1); coin(-.35,-1.2,.42,m,(math.pi/2-.2,0,.2),.42); cam((0,-10.2,4.4),(0,0,1.0),55)
     if n=='bank': r=empty(0,.35,0,(0,0,.28)); r.scale=(1.08,)*3; bank(m,True,r); lock(m,.95,-1.15,0,1.25); pile(m,5,7,-1.8,-.3); cam((0,-10.2,3.0),(0,0,1.35),58)
@@ -121,6 +167,35 @@ def scene(n,out,spl):
     if n=='policyx': r=empty(-.15,.3,0,(-.08,0,-.22)); r.scale=(1.08,)*3; policy(m,r,True); pile(m,5,12); coin(1.5,-.8,.45,m,(math.pi/2-.2,0,-.3),.42); cam((0,-10.2,3.0),(0,0,1.4),58)
     if n=='policylock': r=empty(-.45,.35,0,(-.08,0,.2)); policy(m,r); lock(m,1.0,-.75,0,1.25); pile(m,7,9,-1.9,.2); cam((0,-10.2,3.0),(0,0,1.35),58)
     if n=='policygold': r=empty(-1.0,.3,0,(-.08,0,.3)); r.scale=(.86,)*3; policy(m,r); [box(1.05+(j-.5*(2-k))*.62+.31,.1,.13+k*.27,.58,1.0,.25,m['gold'],.05) for k in range(3) for j in range(3-k)]; pile(m,12,13); coin(-.05,-1.05,.5,m,(math.pi/2-.2,0,.1),.42); cam((0,-10.2,3.2),(0,0,1.25),58)
+    if n=='goldfall': stack(m,-.1,.15,3); arrow3([(-1.9,3.35),(-.9,2.55),(-.35,2.95),(1.75,1.25)],m['red'],.75,.13); pile(m,3,13); coin(1.55,-1.0,.5,m,(math.pi/2-.2,0,-.3),.46); cam((0,-10.2,3.4),(0,0,1.35),56)
+    if n=='goldone': r=empty(0,.1,0,(0,0,-.18),1.9); ingot(m,0,0,0,1.75,.95,.62,0,r,'GOLD',.42); pile(m,6,15); coin(-1.5,-.9,.5,m,(math.pi/2-.2,0,.3),.46); cam((0,-10.2,3.6),(0,0,.85),62)
+    if n=='gold123':
+        for i,(x,h) in enumerate(((-1.35,1.5),(0,2.1),(1.35,1.1))): box(x,.1,h/2,1.05,.75,h,m['gold'],.07); txt(str(i+1),x,-.3,h*.52,.85,m['brz'],ex=.03)
+        pile(m,8,14); cam((0,-10.2,3.2),(0,0,1.15),58)
+    if n=='goldring': stack(m,.75,.45,2,L=1.25); ring(m,-1.05,-.45,0,1.25,.35); pile(m,4,12); cam((0,-10.2,3.2),(0,0,1.15),58)
+    if n=='goldbank': r=empty(-.35,.55,0,(0,0,.24)); r.scale=(.98,)*3; bank(m,True,r); ingot(m,1.25,-.85,0,1.25,.75,.42,-.25,None,'GOLD',.25); ingot(m,1.2,-.8,.42,1.25,.75,.42,-.1,None,'GOLD',.25); pile(m,5,9,-1.8,.4); cam((0,-10.2,3.0),(0,0,1.35),58)
+    if n=='hm916': r=empty(0,.25,0,(0,0,-.12),1.75); ingot(m,0,0,0,1.95,.95,.7,0,r,'22K916',.4); lens(m,1.35,-1.1,1.35,1.05,.55); pile(m,6,12,-1.9,.6); cam((0,-10.2,3.4),(0,0,.95),62)
+    if n=='hmphone': r=empty(-.55,.2,0,(-.08,0,.22)); okphone(m,r); ring(m,1.15,-.6,0,1.15,-.3); pile(m,4,11,-1.9,.6); cam((0,-10.2,3.0),(0,0,1.5),58)
+    if n=='hm4':
+        for w,x,y,z in(('995',-.95,.55,.95),('916',.95,.55,.95),('750',-.95,-.35,0),('585',.95,-.35,0)): ingot(m,x,y if z==0 else .15,z*.9,1.75,.95,.85,0,None,w,.52)
+        pile(m,8,14); cam((0,-10.2,3.4),(0,0,1.0),60)
+    if n=='hmring': r=empty(.5,.45,0,(0,0,-.1),1.2); ingot(m,0,0,0,1.8,.9,.62,0,r,'22K916',.36); ring(m,-1.2,-.55,0,1.3,.3); lens(m,1.5,-1.15,1.2,.85,.55); pile(m,4,10,-1.0,.9); cam((0,-10.2,3.2),(0,0,1.1),60)
+    if n=='tup': candles(m,[(.35,.8),(.8,.55),(.55,1.1),(1.1,1.45),(1.45,1.1),(1.1,1.75),(1.75,2.2),(2.2,1.95),(1.95,2.9)]); pile(m,3,15); coin(1.6,-1.0,.5,m,(math.pi/2-.2,0,-.3),.46); cam((0,-10.2,3.0),(0,0,1.45),56)
+    if n=='tfall': candles(m,[(3.0,2.6),(2.6,2.75),(2.75,2.1),(2.1,1.7),(1.7,1.95),(1.95,1.3),(1.3,.9),(.9,1.05),(1.05,.4)]); arrow3([(-.6,3.35),(.35,2.6),(.75,2.95),(1.75,1.75)],m['red'],.6,.1); pile(m,3,13); cam((0,-10.2,3.0),(0,0,1.45),56)
+    if n=='tsteps':
+        for i in range(10): h=.24*(i+1); box(-1.85+i*.41,.15,h/2,.38,1.0,h,m['gold'] if i%2 else m['white'],.03); txt(str(i+1),-1.85+i*.41,-.37,h-.12,.17,m['brz'],ex=.008)
+        coin(1.84,.1,2.75,m,(math.pi/2-.1,0,-.15),.36); pile(m,9,12); cam((0,-10.2,3.2),(0,0,1.3),58)
+    if n=='tone': txt('1%',0,.1,1.05,2.5,m['gold'],ex=.22); pile(m,12,16); bundle(1.45,-1.05,0,m,None,.35); coin(-1.6,-.95,.5,m,(math.pi/2-.2,0,.3),.46); cam((0,-10.2,3.2),(0,0,1.2),58)
+    if n=='y27bot': r=empty(0,.75,.02,(0,0,-.12)); robot(m,r); txt('2027',0,-1.0,.62,1.38,m['gold'],ex=.16); pile(m,9,7,-2.1,2.1,-2.1,-1.75); cam((0,-10.2,3.0),(0,0,1.6),54)
+    if n=='cal27': r=empty(0,.3,0,(-.05,0,.24)); calen(m,r); pile(m,4,13); coin(1.65,-.95,.5,m,(math.pi/2-.2,0,-.3),.46); cam((0,-10.2,3.0),(0,0,1.4),58)
+    if n=='botcal': r=empty(-.85,.25,0,(0,0,.22)); r.scale=(.88,)*3; robot(m,r); r=empty(1.15,.3,0,(-.05,0,-.22)); r.scale=(.72,)*3; calen(m,r); pile(m,7,11); cam((0,-10.2,3.0),(0,0,1.4),55)
+    if n=='cap':
+        for i,(w,c) in enumerate(((2.3,m['red']),(2.1,m['green']),(2.2,m['white']))): box((i-1)*.05,.15,.2+i*.4,w,1.5,.38,c,.05,rot=(0,0,(i-1)*.1)); box((i-1)*.05,.12,.2+i*.4,w-.12,1.5,.27,m['band'],.01,rot=(0,0,(i-1)*.1))
+        cap(m,0,.1,1.62,1.05); pile(m,5,12); coin(-1.65,-.95,.48,m,(math.pi/2-.2,0,.3),.44); cam((0,-10.2,3.6),(0,0,1.15),60)
+    if n=='pump': r=empty(-.2,.3,0,(0,0,-.2)); pump(m,r); pile(m,3,12); coin(-1.6,-.9,.5,m,(math.pi/2-.2,0,.3),.46); cam((0,-10.2,2.8),(0,0,1.6),57)
+    if n=='trio': r=empty(1.1,.4,0,(0,0,-.2)); r.scale=(.85,)*3; pump(m,r); r=empty(-1.25,.3,0,(0,0,.25)); r.scale=(.75,)*3; robot(m,r); box(-.05,-1.0,.16,1.15,.8,.3,m['green'],.05); cap(m,-.05,-1.0,.5,.55); pile(m,6,8,-2.0,2.0,-2.1,-1.6); cam((0,-10.2,3.2),(0,0,1.3),55)
+    if n=='mugs':
+        r=empty(0,1.0,0); robot(m,r); mug(m,-1.02,-.75,0,'AI',m['screen'],1.0,.0); txt('AI',-1.1,-1.44,.78,.6,mat('ai',(.05,.9,1),emit=2.5),ex=.03); mug(m,.85,-.75,0,'',m['white'],1.0); txt('INSAAN',.85,-1.44,.78,.29,m['red'],ex=.03); pile(m,8,5,-2,2,-2.1,-1.8); cam((0,-10.2,3.0),(0,0,1.45),56)
     import os; s.render.resolution_percentage=int(os.environ.get('PCT',100)); s.render.filepath=out; bpy.ops.render.render(write_still=True)
 PCT=100
 if __name__=='__main__': scene(sys.argv[1],sys.argv[2],int(sys.argv[3]) if len(sys.argv)>3 else 64)
