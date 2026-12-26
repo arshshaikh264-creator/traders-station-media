@@ -795,7 +795,8 @@
   "2026-12-25 r66 (Zerodha first IPO, Acko) A-F scheduled Wed 30 Dec 9 AM-2 PM IST. Next free Trial slots: Thu 31 Dec.",
   "2026-12-25 5:15 AM IST: queue reordered, all A versions first (user rule). Fri 25 Dec: 9 r54A, 10 r66A, 11 r64A, 12 r46A, 1 r50A, 2 r58A, 3 r55A, 4 r59A, 5 r62A, 6 r63A, 7 r65A, 8 r55F. r54 B-F and r55 B-E took the freed A slots Sat 26-Wed 30 Dec. Checks now go by time window.",
   "2026-12-25 Top 5 swing trades A/D/G scheduled Thu 31 Dec 9-11 AM IST (user approved). B,C,E,F,H,I,J made but held: only if A/D/G do well and the user says so.",
-  "2026-12-25 USER RULE (final): only the M version goes on the @arshad_76__ page. A-F and all other versions are Trials (MANUAL). The 9 queued A versions were briefly switched to page reels at 11:21 AM and put back to Trial at 11:25 AM IST; none went out as a page reel."
+  "2026-12-25 USER RULE (final): only the M version goes on the @arshad_76__ page. A-F and all other versions are Trials (MANUAL). The 9 queued A versions were briefly switched to page reels at 11:21 AM and put back to Trial at 11:25 AM IST; none went out as a page reel.",
+  "2026-12-26 Top 5 swing: nothing held any more. One version a day 27 Dec to 4 Jan (times in _moves_2026_12_26_e). Same video, no remake (user)."
  ],
  "schedule_2026_12_22_spread": [
   {
@@ -1485,7 +1486,7 @@
   }
  },
  "_moves_2026_12_26_e": {
-  "_about": "NEWEST TIMES, replace every older time and every HELD line for the same post. User, evening of 26 Dec 2026: \"Dont hold them Lined up them aswell , but topic should not repeat in last 24 Hours\". Read back from vidIQ on 26 Dec 2026: 133 posts scheduled, no drafts, 15 Trials a day 27 Dec to 2 Jan, 7 on 3 Jan, then one COVID version a day on 4, 5, 6, 8 Jan. At least 25 hours between two posts of a topic, mains included; the two COVID topics count as one. Format: name: [IST time, vidIQ postId].",
+  "_about": "NEWEST TIMES, replace every older time and every HELD line for the same post. User, evening of 26 Dec 2026: \"Dont hold them Lined up them aswell , but topic should not repeat in last 24 Hours\". Read back from vidIQ on 26 Dec 2026: 133 posts scheduled, no drafts, 15 Trials a day 27 Dec to 2 Jan, 7 on 3 Jan, then one COVID version a day on 4, 5, 6, 8 Jan. At least 25 hours between two posts of a topic, mains included; the two COVID topics count as one. Format: name: [IST time, vidIQ postId]. UPDATE, same evening: user \"use the same video that we created / Just scedule them Apart on each day\": the 9 remaining Top 5 swing versions go one a day, 27 Dec to 4 Jan, 25-26 hours apart, at half-hour times beside the 15 Trials. 28 Dec 10 AM and 3 Jan 8 AM are free. The counts above are from before this.",
   "mains": {
    "transline-samsung-M": [
     "Sun 27 Dec 1:00 PM",
@@ -1628,10 +1629,6 @@
    "smallcap-monopoly-A": [
     "Mon 28 Dec 9:00 AM",
     "13a5d0dc-6848-41ac-8124-a211a387de95"
-   ],
-   "top5-swing-A": [
-    "Mon 28 Dec 10:00 AM",
-    "9d3c1e58-9de4-4263-83e7-5b321dbe44f9"
    ],
    "lok-adalat-B": [
     "Mon 28 Dec 11:00 AM",
@@ -1981,10 +1978,6 @@
     "Sun 3 Jan 7:00 AM",
     "7e0b0f25-af4b-493a-a918-4f3e8839e831"
    ],
-   "top5-swing-G": [
-    "Sun 3 Jan 8:00 AM",
-    "b64ce8be-38b4-4f0f-a557-d1637a3fa98e"
-   ],
    "medtech-sector-F": [
     "Sun 3 Jan 9:00 AM",
     "37818de3-9f07-4d0f-823a-615b51e66191"
@@ -2020,6 +2013,42 @@
    "covid-perijove-F": [
     "Fri 8 Jan 7:00 AM",
     "de0717fa-c9e2-4c8d-8287-76a05e35ff3d"
+   ],
+   "top5-swing-A": [
+    "Sun 27 Dec 2:30 PM",
+    "9d3c1e58-9de4-4263-83e7-5b321dbe44f9"
+   ],
+   "top5-swing-C": [
+    "Mon 28 Dec 3:30 PM",
+    "f8f76f54-c2c5-4c1d-966e-82480da60aa4"
+   ],
+   "top5-swing-G": [
+    "Tue 29 Dec 4:30 PM",
+    "b64ce8be-38b4-4f0f-a557-d1637a3fa98e"
+   ],
+   "top5-swing-B": [
+    "Wed 30 Dec 5:30 PM",
+    "88afcee3-dbe5-40ec-9d55-e1ca81574eb5"
+   ],
+   "top5-swing-E": [
+    "Thu 31 Dec 6:30 PM",
+    "354ab300-eab7-4079-8fde-2ca786b68975"
+   ],
+   "top5-swing-F": [
+    "Fri 1 Jan 7:30 PM",
+    "e8465e6e-727c-4b99-a9c7-18ffb4e477ed"
+   ],
+   "top5-swing-H": [
+    "Sat 2 Jan 9:30 PM",
+    "4559f107-0fc1-4b22-8144-7495867a4527"
+   ],
+   "top5-swing-J": [
+    "Sun 3 Jan 10:30 PM",
+    "a0d4a5bb-1c8d-485c-87ff-69c894eb3b78"
+   ],
+   "top5-swing-I": [
+    "Mon 4 Jan 11:30 PM",
+    "70294a1f-9740-4377-9e47-b7fda7639e62"
    ]
   }
  }
