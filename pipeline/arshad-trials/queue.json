@@ -1316,6 +1316,16 @@
         "status": "DONE: r82 is Trial only (user, 26 Dec 2026: \"R82 all reels will go On Trail Only\"), M too: no main feed, no Story, not on YouTube. M Sun 27 Dec 9:30 PM, B Mon 4 Jan 9 PM, C Tue 5 Jan 10 PM, A Wed 6 Jan 11 PM IST. Do not schedule again.",
         "note": "Every version asks for the comment JOIN and promises a joining link: someone must reply with the link. Same idea as Traders Station's reel 88, but different scripts, covers and style: keep the two pages' posts on different days if possible. M, B and C are three different videos; A is M's body after a new hook. Covers in covers/. Captions in captions/.",
         "trials_status": "ready: M and A-C, use video/arshad_traders_community_<M,A-C>_kw.mp4"
+      },
+      {
+        "folder": "reels/2026-12-27-arshad-stop-loss-bheed",
+        "account": "arshad_76__",
+        "page_version": "M",
+        "trial_versions": "A-C",
+        "timely": "Evergreen.",
+        "status": "READY, not scheduled.",
+        "note": "Education only: no stock, no trade, no profit claim. M, B and C are three different videos; A is M's body after a new hook. Covers in covers/. Captions in captions/.",
+        "trials_status": "ready: M and A-C, use video/arshad_stop_loss_bheed_<M,A-C>_kw.mp4"
       }
     ]
   },

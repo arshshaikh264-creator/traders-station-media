@@ -928,6 +928,13 @@ User: "Generate a full 3D version with high quality and 60FPS … best for insta
 ## Arshad page carousels (user, 26 Dec 2026)
 "For Arshad We have To create the Carusal Image Post and source will be our Reel only. In a Atleast one with same rule as Traders station": understood as one a day. Source = only our own Arshad reels. Own style, never the Traders Station theme or course slide. How: `pipeline/arshad-carousel/README.md`. Sets: `carousels/<date>-arshad-<topic>/`. READY: `carousels/2026-12-26-arshad-six-websites`, `carousels/2026-12-27-arshad-lok-adalat-challan` (timely: before 4 January, never after 7 January). The manager schedules.
 
+## r83 · Stop loss kahan lagayein (@arshad_76__, 27 Dec 2026)
+Folder `reels/2026-12-27-arshad-stop-loss-bheed` (M, A, B, C). Idea DhaheJLA04s (univest.in); only its moving example chart is used, cropped, no host, name or page name. M/A: why the stop loss just under the last low gets hit, and the volume block. B: volume as a mandi crowd, with target. C: quantity from the stop loss distance (1 lakh account, 1% risk example).
+- Education only: every version says it does not always work and asks for paper trading first.
+- New 3D objects in c3d.py: slhit, mandi, qty.
+- Music: M Inventing Flight, A Dreams of Vain, B Goodnightmare, C Arpent.
+- Not posted or scheduled by the maker. Next Arshad reel: r84.
+
 ## r82 · Chhote traders ki community (@arshad_76__, 26 Dec 2026)
 Folder `reels/2026-12-26-arshad-traders-community` (M, A, B, C). Idea DhU5hX0C6fz, sent by the user for both pages; Traders Station's own version is reel 88 (different scripts, covers and style). Only the reference's small icons are used, cut out; its orange mascot is never shown. M/A: a group for trading journal and feedback. B: alone trader or group trader. C: 5 things a good community must not have.
 - Every version says "comment JOIN, joining link bhej dunga": someone must reply with the link. No automatic reply is set up.
