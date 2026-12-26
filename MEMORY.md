@@ -919,6 +919,14 @@ User: "Generate a full 3D version with high quality and 60FPS … best for insta
 - LESSON: before saying a trend is still going on, check the latest quarter too.
 - LESSONS: check the hook audio for a line spoken twice (one take did that); reference cards may carry "AI" text, crop it out; music is chosen in the alist.py 'synth' step, not 'mix'.
 
+## r77 · 9 January Lok Adalat, challan (@arshad_76__, 26 Dec 2026)
+- Reference: legitfinancials DhUY6Jfs_xg. M uses the creator's hook as a question, then corrects it (only Delhi, only some challans). Folder reels/2026-12-26-arshad-lok-adalat-challan/. Facts: build/SOURCES.md.
+- First reel with 4 versions only: M (64 s) and A (60 s, M's body with a new hook), B (64 s, 5 myths), C (51 s, 3 phone checks before paying).
+- TIMELY: best before 4 Jan 2027, stop after 8 Jan. Re-check the slip date on the Delhi Traffic Police site first.
+- Music: M From Page to Practice, A Fresh Focus, B Desert Fox Underscore, C Inventing Flight.
+- New 3D objects in c3d.py: gavel, challan, car, scales, e-challan phone.
+- Not posted or scheduled by the maker. Next Arshad reel: r78.
+
 ## r76 · 2027 mein kya badlega (@arshad_76__, 26 Dec 2026)
 - Reference: finfactswithmanoj DhZbV5Kpcwj. M uses the creator's hook. Folder reels/2026-12-26-arshad-2027-predictions/ (video, covers, captions, build). Facts, sources and what we left out: build/SOURCES.md.
 - THREE different scripts: M (90 s, 6 changes), B (64 s, jobs for freshers) and C (64 s, petrol price). A, D, E, F = M's body after a new hook.
@@ -936,7 +944,7 @@ User: "Generate a full 3D version with high quality and 60FPS … best for insta
 
 ## r74 · Kai desh bol rahe hain, cash ghar par rakho (@arshad_76__, 26 Dec 2026)
 - Reference DhYCICrxHZy (finfactswithmanoj). Folder reels/2026-12-26-arshad-cash-ghar-par: M + A-F, covers, captions, _kw copies. Timely news. Facts and what we changed: build/SOURCES.md.
-- User, 26 Dec: creators for this page's reels are factsbyadvait, finanshu69, stocklifters, unfiltered_pranavv, vivekonpoint, dhruvbatra.ai, dollarswithprasad, finfactswithmanoj, univest.in, abhishekxfinance, legitfinancials. M uses the creator's same hook; their images and clips are fine but never the face; no crypto; background music method, no repeated sound.
+- User, 26 Dec: creators for this page's reels are (stocklifters removed by the user, 26 Dec) factsbyadvait, finanshu69, unfiltered_pranavv, vivekonpoint, dhruvbatra.ai, dollarswithprasad, finfactswithmanoj, univest.in, abhishekxfinance, legitfinancials. M uses the creator's same hook; their images and clips are fine but never the face; no crypto; background music method, no repeated sound.
 - User, 26 Dec, both pages: high quality 3D covers (pipeline/video-tools/covers3d) and sound effects from the house library in every reel. The two pages keep different editing styles.
 - Arshad renderer, sound effects and how-to: pipeline/arshad-trials/kit/README.md.
 - LESSON: Whisper can place the first word after a pause too early; build.py snaps it to the end of the pause. Map clips use `warp` so each country shows when it is spoken.
