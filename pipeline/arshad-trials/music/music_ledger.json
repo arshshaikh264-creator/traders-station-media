@@ -166,5 +166,47 @@
   "version": "F",
   "type": "educational",
   "track": "Arpent"
+ },
+ {
+  "reel": "r75",
+  "version": "M",
+  "type": "educational",
+  "track": "Funky Energy Loop"
+ },
+ {
+  "reel": "r75",
+  "version": "A",
+  "type": "story",
+  "track": "Guerilla Tactics"
+ },
+ {
+  "reel": "r75",
+  "version": "B",
+  "type": "story",
+  "track": "Beginning of Conflict"
+ },
+ {
+  "reel": "r75",
+  "version": "C",
+  "type": "story",
+  "track": "Action Strike"
+ },
+ {
+  "reel": "r75",
+  "version": "D",
+  "type": "story",
+  "track": "Mothership"
+ },
+ {
+  "reel": "r75",
+  "version": "E",
+  "type": "educational",
+  "track": "Driving Concern"
+ },
+ {
+  "reel": "r75",
+  "version": "F",
+  "type": "educational",
+  "track": "City Sunshine"
  }
 ]

@@ -1224,6 +1224,16 @@
     "status": "ALL SCHEDULED (M and A-F), do not schedule again",
     "note": "v2 of M (25 Dec, cash flow line corrected). Do not use the M file from commit 4441bdd. Education only, no apply/avoid call. AI label on. Different from the other account's transline-ipo-company-zero reel.",
     "trials_status": "scheduled Mon 28 and Tue 29 Dec"
+   },
+   {
+    "folder": "reels/2026-12-26-arshad-cash-ghar-par",
+    "account": "arshad_76__",
+    "page_version": "M",
+    "trial_versions": "A-F",
+    "timely": "News of December 2026 (bank outages, Australia online services closed until 4 January 2027). Best before 4 January.",
+    "status": "ready",
+    "note": "Education only. New 3D covers in covers/. Captions in captions/.",
+    "trials_status": "ready: M and A-F, use video/arshad_cash_ghar_par_<M,A-F>_kw.mp4"
    }
   ]
  },

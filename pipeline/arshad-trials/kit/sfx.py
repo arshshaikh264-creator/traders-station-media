@@ -9,5 +9,6 @@ W=['quick_whoosh','swish_zoom']
 for i,s in enumerate(d['secs']):
     if i==0: put('deep_whoosh',0,.5)
     elif s['h2']!=d['secs'][i-1]['h2'] or not s.get('hook'): put(W[i%2],s['t0']-.08,.42)
-    for n,t,g in FX.get(s.get('clip') or s.get('card'),[]): put(n,s['t0']+(d[t] if isinstance(t,str) else t),g)
+    for n,t,g in FX.get(s.get('clip') or s.get('card'),[]): put(n,s['t0']+((d[t] if t in d else s.get('d',{}).get(t,.9)) if isinstance(t,str) else t),g)
+    for it in s.get('d',{}).get('items',[]): put('click',s['t0']+it[2],.6)
 o=np.clip(o[:int(d['duration']*SR)],-1,1);w=wave.open(f'{R}/audio/sfx_{V}.wav','wb');w.setnchannels(1);w.setsampwidth(2);w.setframerate(SR);w.writeframes((o*32767).astype('<i2').tobytes());w.close();print(V,len(log),'sounds',sorted(log))

@@ -80,8 +80,31 @@ def lock(m,x,y,z,s=1,p=None):
 def phone(m,p=None):
     e=empty(); par(e,p); box(0,0,1.55,1.5,.17,3.0,m['steel'],.08,e); box(0,-.08,1.55,1.4,.05,2.9,m['screen'],.03,e); cyl(0,-.12,2.0,.4,.05,m['redg'],(math.pi/2,0,0),p=e); txt('!',0,-.17,2.0,.6,m['white'],ex=.02,p=e)
     txt('PAYMENT',0,-.12,1.3,.21,m['white'],ex=.008,p=e); txt('FAILED',0,-.12,1.05,.25,m['redg'],ex=.008,p=e); box(0,-.11,.55,.95,.03,.26,m['red'],.012,e); txt('RETRY',0,-.14,.55,.15,m['white'],ex=.005,p=e); return e
+def policy(m,p=None,bad=False):
+    e=empty(); par(e,p); blue=mat('pblue',(.02,.09,.5),.1,.22,coat=.6); pg=m['white']
+    box(0,.1,1.3,1.9,.05,2.6,blue,.02,e); box(.03,.02,1.3,1.8,.12,2.48,pg,.01,e); box(0,-.07,1.3,1.9,.05,2.6,blue,.02,e); box(-.95,.015,1.3,.07,.22,2.6,blue,.03,e)
+    g=m['redg'] if bad else m['gold']; a=(math.pi/2,0,0)
+    txt('POLICY',0.02,-.11,2.18,.42,mat('plt',(.98,.98,.95),0,.3,emit=.25),ex=.012,p=e); box(0.02,-.1,1.86,1.3,.02,.03,m['gold'],0,e)
+    for i,w in enumerate((1.25,1.0)): box(-.62+w/2,-.1,.62-i*.2,w,.02,.06,pg,0,e)
+    if bad:
+        for r in(.78,-.78): box(0.02,-.16,1.28,1.05,.1,.2,m['red'],.04,e,(0,r,0))
+    else: cyl(.02,-.12,1.28,.4,.09,m['gold'],a,p=e); txt('₹',.02,-.18,1.28,.55,m['brz'],ex=.02,p=e)
+    return e
+def umbrella(m,x,y,z,r=1.9,p=None):
+    import bmesh; e=empty(x,y,z,(-.1,.12,0)); par(e,p); N=8; K=10; A=mat('ua',(.02,.55,.08),.05,.25,coat=.7); B=mat('ub',(.92,.94,.9),.05,.25,coat=.7)
+    for s in range(N):
+        v=[];fc=[];Q=8
+        for i in range(K+1):
+            t=i/K*1.25
+            for j in range(Q+1):
+                q=j/Q; an=(s+q)*2*math.pi/N; sag=1-.07*math.sin(math.pi*q)*(i/K); v.append((r*math.sin(t)/math.sin(1.25)*math.cos(an)*sag,r*math.sin(t)/math.sin(1.25)*math.sin(an)*sag,r*.62*(math.cos(t)-math.cos(1.25))/(1-math.cos(1.25))+.1*math.sin(math.pi*q)*(i/K)**3))
+        for i in range(K):
+            for j in range(Q): a=i*(Q+1)+j; fc.append((a,a+1,a+Q+2,a+Q+1))
+        me=bpy.data.meshes.new('u'); me.from_pydata(v,[],fc); o=bpy.data.objects.new('u',me); bpy.context.collection.objects.link(o); me.materials.append(A if s%2 else B); [setattr(f,'use_smooth',True) for f in me.polygons]
+        so=o.modifiers.new('s','SOLIDIFY'); so.thickness=.03; par(o,e)
+    cyl(0,0,-.5,.045,3.3,m['steel'],p=e); cyl(0,0,r*.62+.08,.05,.25,m['gold'],p=e); return e
 def scene(n,out,spl):
-    s=reset(spl=spl); m=mats(); red=n in('bank','bankfam'); lights((1,.08,.04) if red else (.1,1,.15)); pedestal(m,red)
+    s=reset(spl=spl); m=mats(); red=n in('bank','bankfam','policyx','policylock'); lights((1,.08,.04) if red else (.1,1,.15)); pedestal(m,red)
     if n=='safe': r=empty(.62,.55,0,(0,0,-.12)); r.scale=(.92,)*3; safe(m,r); pile(m,3,13,-1.0,1.7); bundle(1.45,-1.0,0,m,None,.35); coin(.15,-1.15,.5,m,(math.pi/2-.2,0,-.2),.5); cam((0,-10.2,4.2),(0,0,1.0),55)
     if n=='safe2': r=empty(.55,.55,0,(0,0,.12)); r.scale=(.92,)*3; safe(m,r); pile(m,8,16,-1.2,1.9); bundle(.9,-1.35,0,m,None,-.3); bundle(.95,-1.33,.34,m,None,-.1); coin(-.35,-1.2,.42,m,(math.pi/2-.2,0,.2),.42); cam((0,-10.2,4.4),(0,0,1.0),55)
     if n=='bank': r=empty(0,.35,0,(0,0,.28)); r.scale=(1.08,)*3; bank(m,True,r); lock(m,.95,-1.15,0,1.25); pile(m,5,7,-1.8,-.3); cam((0,-10.2,3.0),(0,0,1.35),58)
@@ -92,6 +115,12 @@ def scene(n,out,spl):
         pile(m,4,14,-1.8,1.9); coin(-.9,-.55,1.05,m,(math.pi/2-.15,0,.25),.62); cam((0,-10.2,3.8),(0,0,1.15),60)
     if n=='phone': r=empty(-.1,.2,0,(-.1,0,.25)); phone(m,r); pile(m,6,12); bundle(1.3,-.75,0,m,None,.5); bundle(-1.35,-.7,0,m,None,-.4); cam((0,-10.2,3.0),(0,0,1.5),58)
     if n=='versus': r=empty(-1.0,.25,0,(-.08,0,.32)); r.scale=(.88,)*3; phone(m,r); [bundle(1.05,.05,i*.335,m,None,(i%3-1)*.08) for i in range(6)]; pile(m,12,13); coin(1.0,-.95,.62,m,(math.pi/2-.2,0,-.2),.55); cam((0,-10.2,3.2),(0,0,1.35),58)
+    if n=='umbrella':
+        umbrella(m,.1,.25,2.35,2.0); [bundle(-.75,.1,i*.335,m,None,(i%3-1)*.07) for i in range(4)]; [bundle(.85,.2,i*.335,m,None,(i%2)*.09) for i in range(5)]; pile(m,3,15); coin(.05,-.95,.62,m,(math.pi/2-.2,0,.1),.56); cam((0,-10.6,2.6),(0,0,1.75),50)
+    if n=='policy': r=empty(-.35,.3,0,(-.08,0,.28)); policy(m,r); [bundle(1.35,-.2,i*.335,m,None,-.35+i*.05) for i in range(3)]; pile(m,9,14); coin(-1.45,-.85,.5,m,(math.pi/2-.2,0,.3),.45); cam((0,-10.2,3.0),(0,0,1.35),58)
+    if n=='policyx': r=empty(-.15,.3,0,(-.08,0,-.22)); r.scale=(1.08,)*3; policy(m,r,True); pile(m,5,12); coin(1.5,-.8,.45,m,(math.pi/2-.2,0,-.3),.42); cam((0,-10.2,3.0),(0,0,1.4),58)
+    if n=='policylock': r=empty(-.45,.35,0,(-.08,0,.2)); policy(m,r); lock(m,1.0,-.75,0,1.25); pile(m,7,9,-1.9,.2); cam((0,-10.2,3.0),(0,0,1.35),58)
+    if n=='policygold': r=empty(-1.0,.3,0,(-.08,0,.3)); r.scale=(.86,)*3; policy(m,r); [box(1.05+(j-.5*(2-k))*.62+.31,.1,.13+k*.27,.58,1.0,.25,m['gold'],.05) for k in range(3) for j in range(3-k)]; pile(m,12,13); coin(-.05,-1.05,.5,m,(math.pi/2-.2,0,.1),.42); cam((0,-10.2,3.2),(0,0,1.25),58)
     import os; s.render.resolution_percentage=int(os.environ.get('PCT',100)); s.render.filepath=out; bpy.ops.render.render(write_still=True)
 PCT=100
 if __name__=='__main__': scene(sys.argv[1],sys.argv[2],int(sys.argv[3]) if len(sys.argv)>3 else 64)
