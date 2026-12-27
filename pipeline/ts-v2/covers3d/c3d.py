@@ -451,6 +451,13 @@ def scene(n,out,spl):
             fil(-.35,.2,1.45,1.3,.15); [box(-.35,-.15,1.45,2.3,.14,.24,m['red'],.05,None,(0,q,0)) for q in(.85,-.85)]; lock(m,1.3,-.7,0,1.15); pile(m,5,8,-1.9,.3); cam((0,-10.2,3.0),(0,0,1.4),57)
         if n=='apfive':
             txt('5',-.55,.1,1.6,3.4,m['gold'],ex=.2); [box((.75,1.45,1.1,.8,1.55)[i],-.6+(i%2)*.3,(.3,.3,.92,1.55,1.5)[i],.58,.5,.58,cols[i],.09,None,(0,0,(-.2,.15,.1,-.1,.2)[i])) for i in range(5)]; pile(m,5,8,-1.9,.1); cam((0,-10.2,3.0),(0,0,1.45),56)
+    if n in('slbar','slfall','slrs','slpit','slq4'):
+        S=dict(m); S['gold']=mat('sil',(.82,.87,.93),1,.17,coat=.5); S['brz']=mat('sbz',(.16,.2,.27),.6,.3)
+        if n=='slbar': stack(S,0,.1,3,'SILVER',1.5); [coin(x,-1.35,.42,S,(math.pi/2-.2,0,r),.4) for x,r in((-1.2,.3),(1.15,-.3))]; cam((0,-10.2,3.4),(0,0,.95),52)
+        if n=='slfall': stack(S,-.1,-.3,2,'SILVER',1.6); arrow3([(-1.9,3.1),(-.8,3.75),(-.1,2.6),(.6,3.0),(1.75,1.35)],m['redg'],.75,.1); coin(-1.6,-1.35,.4,S,(math.pi/2-.2,0,.3),.38); cam((0,-10.2,3.2),(0,0,1.6),58)
+        if n=='slrs': [bundle(-1.05,.2,i*.34,m,None,.12*(-1)**i) for i in range(6)]; bundle(1.2,-.4,0,m,None,-.2); bundle(1.2,-.4,.34,m,None,.05); ingot(S,.3,-1.35,0,1.3,.7,.4,.2,None,'SILVER',.24); arrow3([(-.1,2.7),(1.25,1.45)],m['redg'],.3,.1); cam((0,-10.2,3.2),(0,0,1.15),56)
+        if n=='slpit': arrow3([(-1.9,2.6),(-.9,.5)],m['redg'],.2,.11); arrow3([(-.35,.35),(1.75,3.9)],m['green'],.2,.11); ingot(S,-.5,-1.1,0,1.5,.8,.45,.1,None,'SILVER',.28); coin(1.2,-1.1,.42,S,(math.pi/2-.2,0,-.3),.42); cam((0,-10.2,3.2),(0,0,1.7),60)
+        if n=='slq4': txt('4',-.7,.2,1.5,3.2,m['gold'],ex=.2); txt('?',1.15,.0,1.25,2.3,m['redg'],ex=.16); ingot(S,.3,-1.3,0,1.4,.75,.42,.12,None,'SILVER',.26); cam((0,-10.2,3.2),(0,0,1.45),56)
     import os; s.render.resolution_percentage=int(os.environ.get('PCT',100)); s.render.filepath=out; bpy.ops.render.render(write_still=True)
 PCT=100
 if __name__=='__main__': scene(sys.argv[1],sys.argv[2],int(sys.argv[3]) if len(sys.argv)>3 else 64)
