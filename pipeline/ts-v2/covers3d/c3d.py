@@ -399,11 +399,40 @@ def scene(n,out,spl):
     if n=='uprbi': r=empty(-.1,.45,0,(0,0,.18)); r.scale=(1.05,)*3; bank(m,False,r); box(-.1,-1.35,.42,1.75,.2,.72,m['green'],.08); txt('RBI',-.1,-1.48,.42,.55,m['white'],ex=.02); pile(m,5,8,-2.0,2.0,-1.9,-1.4); cam((0,-10.2,3.0),(0,0,1.4),57)
     if n=='uputr':
         r=empty(-.35,.3,0,(-.08,0,.2)); r.scale=(1.05,)*3; blank(m,r); txt('SCREENSHOT',0,-.12,2.6,.19,m['white'],ex=.006,p=r); box(0,-.115,1.95,1.15,.04,.62,m['red'],.04,r); txt('FAILED',0,-.15,1.95,.25,m['white'],ex=.006,p=r); box(0,-.115,1.12,1.2,.04,.55,m['white'],.04,r); txt('UTR  NUMBER',0,-.145,1.25,.15,m['dark'],ex=.004,p=r); txt('4123 XXXX',0,-.145,1.0,.18,m['dark'],ex=.004,p=r); box(0,-.115,.45,1.0,.04,.32,m['green'],.04,r); txt('SAVE',0,-.145,.45,.21,m['white'],ex=.006,p=r); lens(m,1.1,-.95,1.35,.95,.45,False); pile(m,6,9,-1.9,.4); cam((0,-10.2,3.0),(0,0,1.5),57)
+    if n=='ybdeal': r=empty(-.1,.5,0,(0,0,.18)); r.scale=(1.05,)*3; bank(m,False,r); box(-.1,-1.3,.5,2.6,.2,.85,m['red'],.08); txt('DEAL?',-.1,-1.43,.5,.66,m['white'],ex=.02); lens(m,1.45,-1.0,1.75,.85,.45,False); pile(m,5,8,-2.0,2.0,-1.9,-1.55); cam((0,-10.2,3.0),(0,0,1.45),57)
+    if n=='ybopen': c=pm(); person(-1.0,.1,0,c['b'],1.3); bubble(.85,-.2,2.75,2.1,.95,m['green'],'OPEN',m['white'],.58,None,-.05,-1); arrow3([(.1,.35),(.65,.95),(1.0,.7),(1.75,1.75)],m['green'],-.35,.11); pile(m,5,11); cam((0,-10.2,3.0),(0,0,1.65),55)
+    if n=='yb3':
+        e=empty(-.3,.25,1.65,(-.1,0,.14)); box(0,0,0,2.7,.1,2.9,m['white'],.06,e); box(0,-.04,1.05,2.4,.08,.6,m['red'],.05,e); txt('KHABAR',0,-.1,1.05,.42,m['white'],ex=.01,p=e)
+        for i,w in enumerate(('SHABD','SOURCE','MANZOORI')): z=.38-i*.62; box(-.95,-.07,z,.34,.05,.34,m['green'],.05,e); txt(str(i+1),-.95,-.11,z,.27,m['white'],ex=.006,p=e); txt(w,.25,-.07,z,.31,m['dark'],ex=.008,p=e)
+        lens(m,1.35,-1.0,1.35,1.0,.45,False); pile(m,6,11,-1.9,.4); cam((0,-10.2,3.0),(0,0,1.5),56)
+    if n=='yb2499': r=empty(-.0,1.0,0,(0,0,.15)); r.scale=(.95,)*3; bank(m,False,r); txt('24.99%',0,-.95,.62,1.02,m['gold'],ex=.16); box(0,-1.62,.16,2.6,.1,.3,m['green'],.05); txt('25% KYUN NAHI?',0,-1.69,.16,.2,m['white'],ex=.008); cam((0,-10.2,3.2),(0,0,1.25),57)
+    if n=='ybsrc': bubble(-.7,.35,2.75,2.3,.85,m['red'],'SUTRON SE?',m['white'],.34,None,.05,-1); e=empty(.55,-.35,1.0,(-.12,0,-.12)); box(0,0,0,2.3,.1,1.5,m['white'],.06,e); box(0,-.04,.5,2.3,.08,.42,m['green'],.05,e); txt('EXCHANGE',0,-.1,.5,.29,m['white'],ex=.01,p=e); txt('COMPANY KA',0,-.07,.02,.24,m['dark'],ex=.008,p=e); txt('BAYAAN',0,-.07,-.38,.36,m['dark'],ex=.008,p=e); lens(m,-1.25,-.85,1.0,.85,.45,False); pile(m,6,10,-1.9,1.9,-1.9,-1.5); cam((0,-10.2,3.0),(0,0,1.65),56)
+    if n=='ybnse':
+        r=empty(-.2,.3,0,(-.08,0,.18)); r.scale=(1.1,)*3; blank(m,r); box(0,-.115,2.55,1.2,.03,.4,m['green'],.03,r); txt('NSE / BSE',0,-.14,2.55,.22,m['white'],ex=.006,p=r)
+        for i,w in enumerate(('ANNOUNCEMENT','PRICE','RESULTS')): z=1.95-i*.45; box(0,-.115,z,1.18,.04,.34,m['gold'] if i==0 else m['white'],.04,r); txt(w,0,-.145,z,.135 if i==0 else .17,m['dark'],ex=.005,p=r)
+        box(0,-.115,.55,1.0,.04,.32,m['green'],.04,r); txt('MUFT',0,-.145,.55,.2,m['white'],ex=.006,p=r); lens(m,1.25,-.9,1.7,1.0,.45,False); pile(m,6,10,-1.9,.4); cam((0,-10.2,3.0),(0,0,1.55),57)
+    if n=='ybmauka': c=pm(); person(-1.2,.1,0,c['o'],1.05); person(1.2,.2,0,c['b'],1.4); arrow3([(-.6,2.55),(.35,2.55)],m['green'],-.3,.1); e=empty(-.05,-.5,1.35,(-.1,0,.05)); box(0,0,0,1.5,.1,.95,m['white'],.05,e); txt('OPEN',0,-.07,.2,.34,m['dark'],ex=.008,p=e); txt('OFFER',0,-.07,-.2,.34,m['red'],ex=.008,p=e); bundle(1.3,-1.0,0,m,None,.3); bundle(1.3,-1.0,.335,m,None,.2); pile(m,5,9,-1.9,.4); cam((0,-10.2,3.0),(0,0,1.55),55)
     if n=='sbbot': r=empty(-.75,.35,0,(0,0,.2)); r.scale=(.95,)*3; robot(m,r); bubble(1.0,-.15,2.75,1.7,.62,m['green'],'BUY!',m['white'],.38,None,-.06,-1); bubble(1.05,-.3,1.8,1.7,.62,m['red'],'SELL!',m['white'],.38,None,.05,-1); pile(m,4,9,-1.9,1.9,-2.0,-1.5); cam((0,-10.2,3.0),(0,0,1.55),56)
     if n=='sbgav': r=empty(-1.0,.5,0,(0,0,.2)); r.scale=(.85,)*3; robot(m,r,m['red']); gavel(m,.95,-.65,0,1.35,-.35); pile(m,4,7,-2.0,.1); cam((0,-10.2,3.2),(0,0,1.45),56)
     if n=='sbreg':
         e=empty(-.2,.2,1.6,(-.1,0,.12)); box(0,0,0,3.1,.1,2.0,m['white'],.08,e); box(0,-.03,.75,3.1,.1,.5,m['green'],.06,e); txt('SEBI REGISTRATION',0,-.1,.75,.23,m['white'],ex=.008,p=e); box(-1.0,-.06,-.12,.75,.04,.9,m['steel'],.04,e); cyl(-1.0,-.1,.08,.17,.05,m['dark'],(math.pi/2,0,0),p=e); box(-1.0,-.1,-.32,.5,.05,.24,m['dark'],.08,e); txt('INA / INH',.5,-.07,.15,.38,m['dark'],ex=.01,p=e); txt('000000XXX',.5,-.07,-.3,.28,m['dark'],ex=.008,p=e); lens(m,1.3,-1.0,1.25,1.0,.45,False); pile(m,6,11,-1.9,.4); cam((0,-10.2,3.0),(0,0,1.4),57)
     if n=='sb18': [bundle(-1.3+i*1.3,.25,k*.335,m,None,(k%3-1)*.07) for i in range(3) for k in range(3+i)]; txt('18',-.0,-1.0,.62,1.1,m['gold'],ex=.14); box(0,-1.62,.16,2.3,.1,.3,m['red'],.05); txt('BANK ACCOUNTS',0,-1.69,.16,.2,m['white'],ex=.008); cam((0,-10.2,3.2),(0,0,1.0),57)
+    def ptag(x,y,z,s,M,big,small='',rot=(0,0,0),sz=.62):
+        e=empty(x,y,z,rot); e.scale=(s,)*3; w=1.35
+        import bmesh
+        me=bpy.data.meshes.new('tg'); o=bpy.data.objects.new('tg',me); bpy.context.collection.objects.link(o); bm=bmesh.new(); vs=[bm.verts.new(v) for v in((-w-.55,0,0),(-w,0,-.72),(w,0,-.72),(w,0,.72),(-w,0,.72))]; f=bm.faces.new(vs); r=bmesh.ops.extrude_face_region(bm,geom=[f]); bmesh.ops.translate(bm,vec=(0,.16,0),verts=[v for v in r['geom'] if isinstance(v,bmesh.types.BMVert)]); bmesh.ops.recalc_face_normals(bm,faces=bm.faces); bm.to_mesh(me); bm.free(); b=o.modifiers.new('b','BEVEL'); b.width=.06; b.segments=4; me.materials.append(M); o.parent=e
+        cyl(-w-.1,-.02,0,.13,.06,m['dark'],(math.pi/2,0,0),p=e); txt(big,.08,-.05,-.04 if not small else .13,sz,m['white'],ex=.03,p=e); small and txt(small,.08,-.05,-.42,.26,m['white'],ex=.012,p=e)
+        return e
+    def parcel(x,y,s=1,rot=0,torn=False):
+        e=empty(x,y,0,(0,0,rot)); e.scale=(s,)*3; K=mat('krd',(.5,.27,.1),0,.6); T=mat('tape',(.8,.62,.35),0,.3,coat=.6); box(0,0,.62,1.5,1.3,1.24,K,.05,e); box(0,0,.62,.3,1.32,1.26,T,.03,e)
+        if torn: [box(a,-.68,c,l,.05,.05,m['dark'],.01,e,(0,r,0)) for a,c,l,r in((-.42,.95,.4,.8),(-.18,.75,.42,-.7),(-.42,.52,.45,.75),(-.2,.3,.35,-.8))]
+        return e
+    if n=='shtag': parcel(-.95,.75,.95,.3); parcel(.75,.95,1.15,-.25); ptag(.15,-.75,1.75,.98,m['red'],'70% OFF','',(-.06,-.1,.05),.72); pile(m,5,9); cam((0,-10.2,3.0),(0,0,1.3),55)
+    if n=='shjump': ptag(-.55,-.55,.78,.68,m['green'],'₹1,600','',(-.05,0,.08),.72); ptag(.35,.25,2.55,.98,m['red'],'₹5,000','',(-.05,-.08,-.05),.74); arrow3([(1.45,.55),(1.85,1.0),(1.6,1.5)],m['glow'],-.7,.1); pile(m,6,9); cam((0,-10.2,3.0),(0,0,1.65),54)
+    if n=='shsix': ptag(-.15,.3,2.35,1.0,m['red'],'70% OFF','',(-.05,-.08,.05),.72); ptag(.55,-.75,.82,.72,m['green'],'6% OFF','ASLI',(-.05,.05,-.08),.62); pile(m,7,9,-2.0,.2); cam((0,-10.2,3.0),(0,0,1.6),54)
+    if n=='sh1915':
+        parcel(1.0,-.35,.95,-.3,True); r=empty(-.65,.35,0,(-.08,0,.2)); r.scale=(1.08,)*3; blank(m,r); txt('CONSUMER',0,-.12,2.65,.2,m['white'],ex=.006,p=r); txt('HELPLINE',0,-.12,2.4,.22,m['white'],ex=.006,p=r); txt('1915',0,-.13,1.6,.62,mat('nm',(1,.7,.05),emit=1.6),ex=.012,p=r); cyl(0,-.12,.72,.3,.07,m['green'],(math.pi/2,0,0),p=r); txt('CALL',0,-.17,.72,.19,m['white'],ex=.006,p=r); pile(m,6,8,-1.9,.1); cam((0,-10.2,3.0),(0,0,1.55),57)
+    if n=='shgavel': gavel(m,.9,-.3,0,1.4,-.35); parcel(-.9,.4,1.05,.3); ptag(-.75,-.85,.75,.6,m['red'],'70% OFF','',(-.05,0,.08),.7); pile(m,4,7); cam((0,-10.2,3.2),(0,0,1.3),57)
     import os; s.render.resolution_percentage=int(os.environ.get('PCT',100)); s.render.filepath=out; bpy.ops.render.render(write_still=True)
 PCT=100
 if __name__=='__main__': scene(sys.argv[1],sys.argv[2],int(sys.argv[3]) if len(sys.argv)>3 else 64)
