@@ -1,6 +1,6 @@
 {
  "next": {
-  "educational": 6,
+  "educational": 1,
   "engaging": 1,
   "emotional": 1,
   "vlog": 1,
@@ -32,6 +32,7 @@
   "94": "educational-3",
   "95": "educational-4",
   "96": "engaging-6",
-  "97": "educational-5"
+  "97": "educational-5",
+  "carousel bank-app-down": "educational-6"
  }
 }

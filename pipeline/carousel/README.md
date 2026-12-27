@@ -7,4 +7,4 @@ Locked theme (user, 19 and 26 Dec 2026). Creators for carousels only: stockmarke
 - `build.cjs` + a data file (`c01.cjs`): `node build.cjs c01.cjs` makes the slides; the course slide is added last. It warns when text overflows.
 - Fonts go in fonts/: Montserrat (normal, italic) and JetBrains Mono variable files from google/fonts.
 - Finished sets: `carousels/<date>-<topic>/` with slide-N.jpg, caption.txt, notes.md. Never in `reels/`.
-Done up to carousel 2 (UPI fraud, 27 Dec 2026). Next: 3.
+Done up to carousel 3 (bank app shuts down, 5 things, 28 Dec 2026; its reference pictures could not be downloaded, so own 3D). Next: 4.
