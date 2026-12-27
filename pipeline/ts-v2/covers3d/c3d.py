@@ -458,6 +458,26 @@ def scene(n,out,spl):
         if n=='slrs': [bundle(-1.05,.2,i*.34,m,None,.12*(-1)**i) for i in range(6)]; bundle(1.2,-.4,0,m,None,-.2); bundle(1.2,-.4,.34,m,None,.05); ingot(S,.3,-1.35,0,1.3,.7,.4,.2,None,'SILVER',.24); arrow3([(-.1,2.7),(1.25,1.45)],m['redg'],.3,.1); cam((0,-10.2,3.2),(0,0,1.15),56)
         if n=='slpit': arrow3([(-1.9,2.6),(-.9,.5)],m['redg'],.2,.11); arrow3([(-.35,.35),(1.75,3.9)],m['green'],.2,.11); ingot(S,-.5,-1.1,0,1.5,.8,.45,.1,None,'SILVER',.28); coin(1.2,-1.1,.42,S,(math.pi/2-.2,0,-.3),.42); cam((0,-10.2,3.2),(0,0,1.7),60)
         if n=='slq4': txt('4',-.7,.2,1.5,3.2,m['gold'],ex=.2); txt('?',1.15,.0,1.25,2.3,m['redg'],ex=.16); ingot(S,.3,-1.3,0,1.4,.75,.42,.12,None,'SILVER',.26); cam((0,-10.2,3.2),(0,0,1.45),56)
+    if n in('nfred','nfq','nfstk','nf4','dmsafe','dmkey','dmshut','dm5'):
+        H=[3.0,28.6,3.2,12,14.9,24.1,4.3,20,8.8,10.5]
+        def bars(k=1,x0=-1.85,dx=.33,y=.1):
+            for i,h in enumerate(H): z=(.25+h*.075)*k; box(x0+i*dx,y,z/2,.25,.42,z,m['green'],.05)
+        if n=='nfred': bars(); box(1.62,.1,.3,.34,.46,.6,m['red'],.05); arrow3([(.75,3.3),(1.2,2.45),(1.45,2.75),(1.62,1.2)],m['redg'],.0,.1); [coin(x,-1.3,.38,m,(math.pi/2-.2,0,r),.36) for x,r in((-1.3,.3),(.6,-.2))]; cam((0,-10.2,3.2),(0,0,1.45),57)
+        if n=='nfq': txt('10',-.75,.2,1.45,2.9,m['green'],ex=.2); txt('1',1.25,-.1,1.05,2.1,m['redg'],ex=.16); arrow3([(1.95,2.7),(1.95,.7)],m['redg'],.1,.07); pile(m,6,9,-1.9,.3); cam((0,-10.2,3.2),(0,0,1.4),56)
+        if n=='nfstk':
+            bundle(-1.5,-.3,0,m,None,.15); [bundle(.85,.2,i*.34,m,None,.12*(-1)**i) for i in range(7)]; [bundle(1.55,-.75,i*.34,m,None,-.1) for i in range(2)]
+            arrow3([(-1.7,1.0),(-1.0,1.9),(-.6,1.35),(.0,2.7),(.35,2.3),(1.35,3.9)],m['green'],.5,.1); cam((0,-10.2,3.2),(0,0,1.7),58)
+        def safe(p,t='SHARES'): box(0,0,1.35,2.7,1.6,2.6,m['steel'],.12,p); box(0,-.82,1.35,2.3,.1,2.2,m['green'],.08,p); txt(t,0,-.9,2.02,.46,m['white'],ex=.02,p=p); cyl(0,-.95,1.15,.44,.12,m['gold'],(math.pi/2,0,0),p=p); [box(0,-1.05,1.15,1.15,.08,.11,m['steel'],.03,p,(0,q,0)) for q in(.785,-.785)]
+        if n=='dmsafe': r=empty(-.1,.4,0,(0,0,.2)); safe(r); pile(m,6,10,-2.0,2.0,-1.9,-1.4); cam((0,-10.2,3.2),(0,0,1.4),56)
+        if n=='dmkey':
+            r=empty(-.55,.45,0,(0,0,.22)); safe(r); e=empty(1.35,-1.0,1.35,(0,-.35,-.15)); bpy.ops.mesh.primitive_torus_add(major_radius=.4,minor_radius=.11,location=(0,0,.75),rotation=(math.pi/2,0,0),major_segments=64); o=bpy.context.object; o.data.materials.append(m['gold']); [setattr(f,'use_smooth',True) for f in o.data.polygons]; par(o,e)
+            cyl(0,0,-.35,.1,1.45,m['gold'],p=e); box(.22,0,-.95,.36,.14,.16,m['gold'],.03,e); box(.18,0,-.65,.28,.14,.14,m['gold'],.03,e); pile(m,5,8,-1.9,.2); cam((0,-10.2,3.2),(0,0,1.45),56)
+        if n=='dmshut': r=empty(-.05,.55,0,(0,0,.16)); r.scale=(1.05,)*3; bank(m,False,r); box(-.1,-1.25,.62,2.6,.2,.95,m['red'],.08); txt('BROKER',-.1,-1.38,.8,.42,m['white'],ex=.02); txt('BAND?',-.1,-1.38,.38,.42,m['white'],ex=.02); pile(m,5,8,-2.0,2.0,-1.9,-1.55); cam((0,-10.2,3.0),(0,0,1.45),57)
+        if n=='dm5':
+            txt('5',-.95,.2,1.5,3.2,m['gold'],ex=.2); e=empty(1.0,-.1,1.45,(-.08,0,-.14)); box(0,0,0,1.9,.12,2.5,m['white'],.06,e); box(0,-.08,1.25,.8,.14,.24,m['steel'],.05,e)
+            for i in range(5): box(-.6,-.09,.8-i*.42,.24,.06,.24,m['green'],.04,e); box(.2,-.09,.8-i*.42,1.05,.05,.1,m['dark'],.03,e)
+            pile(m,5,9,-1.9,.3); cam((0,-10.2,3.2),(0,0,1.45),56)
+        if n=='nf4': txt('4',-.75,.1,1.5,3.2,m['gold'],ex=.2); e=empty(1.15,-.2,1.15,(0,0,-.15)); [box(0,0,0,1.75,.22,.34,m['red'],.07,e,(0,q,0)) for q in(.785,-.785)]; pile(m,6,9,-1.9,.5); cam((0,-10.2,3.2),(0,0,1.45),56)
     import os; s.render.resolution_percentage=int(os.environ.get('PCT',100)); s.render.filepath=out; bpy.ops.render.render(write_still=True)
 PCT=100
 if __name__=='__main__': scene(sys.argv[1],sys.argv[2],int(sys.argv[3]) if len(sys.argv)>3 else 64)

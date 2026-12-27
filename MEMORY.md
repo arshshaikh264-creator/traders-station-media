@@ -935,6 +935,13 @@ User: "Generate a full 3D version with high quality and 60FPS … best for insta
 ## Arshad page carousels (user, 26 Dec 2026)
 "For Arshad We have To create the Carusal Image Post and source will be our Reel only. In a Atleast one with same rule as Traders station": understood as one a day. Source = only our own Arshad reels. Own style, never the Traders Station theme or course slide. How: `pipeline/arshad-carousel/README.md`. Sets: `carousels/<date>-arshad-<topic>/`. READY: `carousels/2026-12-26-arshad-six-websites`, `carousels/2026-12-27-arshad-lok-adalat-challan` (timely: before 4 January, never after 7 January). The manager schedules.
 
+## r87 · Silver FOMO (@arshad_76__, 27 Dec 2026)
+Folder `reels/2026-12-27-arshad-silver-fomo` (M, A, B, C). Idea DhcxW8shWLH (pratikchn), creator never shown. Facts and photo sources in build/SOURCES.md.
+- **New standard style for this page's reels (user, 27 Dec 2026): photo story with the full proper script.** Engine: `pipeline/arshad-trials/story/` (index.html, tl2.py, sfx, prev.sh, ren.sh, mix.sh, fin.sh, file.py; fonts and photos are not in the repo). Each topic gets its own photos and colours. Traders Station keeps its own style.
+- Prices are of 24 December 2026: recheck before posting late.
+- Music: M After the End, A The Drama, B Inventing Flight, C Goodnightmare.
+- Not posted or scheduled by the maker.
+
 ## r86 · YES Bank: open ya deal? (@arshad_76__, 27 Dec 2026)
 Folder `reels/2026-12-27-arshad-yes-bank-open-ya-deal` (M, A, B, C). Idea DhaPFh0gjeS (factsbyadvait); its title scene, price chart, "OPEN is not DEAL" cards, shareholding ring, vault door and hourglass are used, creator never shown. Left out: the CEO's photo, the mock newspaper card, the unconfirmed 51% and the price prediction. M/A: what happened on 24 December. B: 3 checks before buying on a headline. C: why 24.99%, open offer explained.
 - M and A are news: check for newer YES Bank / SMBC news before posting.

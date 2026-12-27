@@ -1362,6 +1362,15 @@
         "note": "Education only: no buy or sell view on the share, and no 51% claim (not confirmed). M, B and C are three different videos; A is M's body after a new hook. Covers in covers/. Captions in captions/.",
         "trials_status": "ready: M and A-C, use video/arshad_yes_bank_<M,A-C>_kw.mp4",
         "status": "DONE: M main Mon 28 Dec 8 PM, Trials B Tue 29 Dec 9:30 PM, A Wed 30 Dec 10:30 PM (its voice says \"Guruvaar ko\", so before Thu 31 Dec), C Fri 1 Jan 12:30 PM IST. Do not schedule again."
+      },
+      {
+        "folder": "reels/2026-12-27-arshad-silver-fomo",
+        "account": "arshad_76__",
+        "page_version": "M",
+        "trial_versions": "A-C",
+        "timely": "Silver prices as of 24 December 2026, best in the next 1 to 2 weeks. If silver moves a lot, recheck the \"aaj\" numbers in M and A first.",
+        "note": "Education only: no view on buying or selling silver. M says \"37% se zyada\" because the exact figure of the source could not be confirmed. M, B and C are three different videos; A is M's body after a new hook. Covers in covers/. Captions in captions/.",
+        "trials_status": "ready: M and A-C, use video/arshad_silver_fomo_<M,A-C>_kw.mp4"
       }
     ]
   },

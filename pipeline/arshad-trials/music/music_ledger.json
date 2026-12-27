@@ -502,5 +502,77 @@
   "version": "C",
   "type": "educational",
   "track": "Fresh Focus"
+ },
+ {
+  "reel": "r87",
+  "version": "M",
+  "type": "emotional",
+  "track": "After the End"
+ },
+ {
+  "reel": "r87",
+  "version": "A",
+  "type": "story",
+  "track": "The Drama"
+ },
+ {
+  "reel": "r87",
+  "version": "B",
+  "type": "educational",
+  "track": "Inventing Flight"
+ },
+ {
+  "reel": "r87",
+  "version": "C",
+  "type": "educational",
+  "track": "Goodnightmare"
+ },
+ {
+  "reel": "r88",
+  "version": "M",
+  "type": "story",
+  "track": "Guerilla Tactics"
+ },
+ {
+  "reel": "r88",
+  "version": "A",
+  "type": "story",
+  "track": "Beginning of Conflict"
+ },
+ {
+  "reel": "r88",
+  "version": "B",
+  "type": "educational",
+  "track": "Arpent"
+ },
+ {
+  "reel": "r88",
+  "version": "C",
+  "type": "educational",
+  "track": "Funky Energy Loop"
+ },
+ {
+  "reel": "r89",
+  "version": "M",
+  "type": "educational",
+  "track": "Driving Concern"
+ },
+ {
+  "reel": "r89",
+  "version": "A",
+  "type": "educational",
+  "track": "City Sunshine"
+ },
+ {
+  "reel": "r89",
+  "version": "B",
+  "type": "story",
+  "track": "Action Strike"
+ },
+ {
+  "reel": "r89",
+  "version": "C",
+  "type": "educational",
+  "track": "Beat One"
  }
 ]
