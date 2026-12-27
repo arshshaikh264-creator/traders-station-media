@@ -1,5 +1,5 @@
 # r88 · Nifty ka pehla laal saal
-Idea: factsbyadvait reel Dhc0j6ZRF_d. M uses its hook. Used from it: its question mark compass picture, stock exchange photo, the happy and worried friend drawings and its year chart (redrawn). The creator is never shown.
+Idea: factsbyadvait reel Dhc0j6ZRF_d. M uses its hook. Used from it as the main pictures: its Nifty 50 card and falling city chart, green and red arrow art, 2015 crash art, West Asia map, question mark compass picture, stock exchange photo, the happy and worried friend drawings and its year chart (redrawn). The creator is never shown.
 - 24 December 2026: Nifty 25,280.40; 2025 close 26,129.60 = -3.25% (Business Today, 25 December, says about 3.31%). First yearly fall since 2015.
 - November 2026: about +13.4%, best month since April 2020; close 26,150.55, just above the 2025 close (Multibagg, Oquilia).
 - 2015: about -4.1%; fear of a US rate rise, China slowdown, 24 August "Black Monday".
