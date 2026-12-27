@@ -1336,6 +1336,16 @@
         "status": "READY, not scheduled.",
         "note": "Education only. M, B and C are three different videos; A is M's body after a new hook. Covers in covers/. Captions in captions/.",
         "trials_status": "ready: M and A-C, use video/arshad_upi_100_roz_<M,A-C>_kw.mp4"
+      },
+      {
+        "folder": "reels/2026-12-27-arshad-sebi-algo-47-crore",
+        "account": "arshad_76__",
+        "page_version": "M",
+        "trial_versions": "A-C",
+        "timely": "News: SEBI order of 23 December 2026, post soon. Check for a newer SEBI update before posting. B (4 checks) is evergreen.",
+        "status": "READY, not scheduled.",
+        "note": "Education only: no stock, broker or software suggested, no names. The order is interim; keep \"SEBI ke mutabik\". M, B and C are three different videos; A is M's body after a new hook. Covers in covers/. Captions in captions/.",
+        "trials_status": "ready: M and A-C, use video/arshad_sebi_algo_<M,A-C>_kw.mp4"
       }
     ]
   },

@@ -930,6 +930,13 @@ User: "Generate a full 3D version with high quality and 60FPS … best for insta
 ## Arshad page carousels (user, 26 Dec 2026)
 "For Arshad We have To create the Carusal Image Post and source will be our Reel only. In a Atleast one with same rule as Traders station": understood as one a day. Source = only our own Arshad reels. Own style, never the Traders Station theme or course slide. How: `pipeline/arshad-carousel/README.md`. Sets: `carousels/<date>-arshad-<topic>/`. READY: `carousels/2026-12-26-arshad-six-websites`, `carousels/2026-12-27-arshad-lok-adalat-challan` (timely: before 4 January, never after 7 January). The manager schedules.
 
+## r85 · SEBI, algo software, ₹47.59 crore (@arshad_76__, 27 Dec 2026)
+Folder `reels/2026-12-27-arshad-sebi-algo-47-crore` (M, A, B, C). Idea DhX1gprIGX0 (financebyankita); its SEBI picture and headline card are used, cropped, creator never shown. M/A: the interim order of 23 December. B: 4 checks before buying algo software. C: how it worked, according to SEBI.
+- Allegations only, final decision pending: every version stays with "SEBI ke mutabik" or says so; nobody is named. Check for a newer SEBI update before posting.
+- New 3D objects in c3d.py: sbbot, sbgav, sbreg, sb18.
+- Music: M Adding the Sun, A Desert Fox Underscore, B Meditating Beat, C Abstract Anxiety.
+- Not posted or scheduled by the maker. Next Arshad reel: r86.
+
 ## r84 · UPI fail, ₹100 roz (@arshad_76__, 27 Dec 2026)
 Folder `reels/2026-12-27-arshad-upi-fail-100-roz` (M, A, B, C). Idea DhXo0e_o9jA (financebyankita); only its "Payment Failed" picture is used, cropped, creator never shown. M/A: the RBI rule (person T+1, shop, online and ATM T+5, then ₹100 a day, in force from 24 December 2026). B: day-by-day count for ₹2,000 sent on Monday. C: when the ₹100 does not apply (wrong UPI ID, fraud, money back on time).
 - New 3D objects in c3d.py: upfail, up100, upatm, updost, upwrong, uprbi, uputr.
