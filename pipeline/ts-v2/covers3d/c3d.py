@@ -191,7 +191,7 @@ def cheque(m,x,y,z,s=1,rot=(0,0,0),p=None,name='Rahul Sharma',words='Twenty Five
 def pen(m,x,y,z,s=1,rot=(0,0,0),p=None):
     e=empty(x,y,z,rot,s); par(e,p); B=mat('pen',(.01,.02,.09),0,.15,coat=1); cyl(0,0,1.35,.14,2.0,B,bev=.04,p=e); cyl(0,0,.95,.15,.07,m['gold'],p=e); cyl(0,0,1.75,.15,.07,m['gold'],p=e); bpy.ops.mesh.primitive_cone_add(radius1=.012,radius2=.12,depth=.4,location=(0,0,.17),vertices=48); o=bpy.context.object; o.data.materials.append(m['gold']); par(o,e); return e
 def scene(n,out,spl):
-    s=reset(spl=spl); m=mats(); red=n in('bank','bankfam','policyx','policylock','goldfall','goldbank','tfall','cardlock','scamcall','wscam','xcrash','x3'); lights((1,.08,.04) if red else (.1,1,.15)); pedestal(m,red)
+    s=reset(spl=spl); m=mats(); red=n in('bank','bankfam','policyx','policylock','goldfall','goldbank','tfall','cardlock','scamcall','wscam','xcrash','x3','jpbank','jpmule','bkdown'); lights((1,.08,.04) if red else (.1,1,.15)); pedestal(m,red)
     if n=='safe': r=empty(.62,.55,0,(0,0,-.12)); r.scale=(.92,)*3; safe(m,r); pile(m,3,13,-1.0,1.7); bundle(1.45,-1.0,0,m,None,.35); coin(.15,-1.15,.5,m,(math.pi/2-.2,0,-.2),.5); cam((0,-10.2,4.2),(0,0,1.0),55)
     if n=='safe2': r=empty(.55,.55,0,(0,0,.12)); r.scale=(.92,)*3; safe(m,r); pile(m,8,16,-1.2,1.9); bundle(.9,-1.35,0,m,None,-.3); bundle(.95,-1.33,.34,m,None,-.1); coin(-.35,-1.2,.42,m,(math.pi/2-.2,0,.2),.42); cam((0,-10.2,4.4),(0,0,1.0),55)
     if n=='bank': r=empty(0,.35,0,(0,0,.28)); r.scale=(1.08,)*3; bank(m,True,r); lock(m,.95,-1.15,0,1.25); pile(m,5,7,-1.8,-.3); cam((0,-10.2,3.0),(0,0,1.35),58)
@@ -437,6 +437,23 @@ def scene(n,out,spl):
     if n=='rfcalc': ptag(-.25,.3,2.45,1.0,m['red'],'₹40,000','GAYE',(-.05,-.08,.05),.6); ptag(.5,-.75,.85,.76,m['green'],'₹25,000','WAPAS (MAX)',(-.05,.05,-.08),.58); pile(m,7,10,-2.0,.2); cam((0,-10.2,3.0),(0,0,1.65),54)
     if n=='rffive': r=empty(-.35,.35,0,(-.06,0,.2)); r.scale=(1.02,)*3; calen(m,r,'5',1.7,'SIRF'); lock(m,1.25,-.7,0,1.1); pile(m,5,9,-1.9,.3); cam((0,-10.2,3.0),(0,0,1.45),57)
     if n=='rfphone': r=empty(-.6,.35,0,(-.08,0,.22)); r.scale=(1.08,)*3; blank(m,r); txt('CYBER FRAUD',0,-.12,2.65,.19,m['white'],ex=.006,p=r); txt('HELPLINE',0,-.12,2.4,.22,m['white'],ex=.006,p=r); txt('1930',0,-.13,1.6,.6,mat('nm',(1,.7,.05),emit=1.6),ex=.012,p=r); cyl(0,-.12,.72,.3,.07,m['green'],(math.pi/2,0,0),p=r); txt('CALL',0,-.17,.72,.19,m['white'],ex=.006,p=r); lock(m,1.1,-.6,0,1.2); pile(m,6,8,-1.9,.1); cam((0,-10.2,3.0),(0,0,1.55),57)
+    if n=='bkdown':
+        r=empty(-.55,.3,0,(0,0,.2)); box(0,0,1.55,1.75,.17,3.1,m['steel'],.08,r); box(0,-.08,1.55,1.65,.05,3.0,m['screen'],.03,r); txt('YOUR BANK',0,-.14,2.65,.2,m['white'],ex=.006,p=r); box(0,-.12,1.75,1.45,.05,.95,m['red'],.06,r)
+        for t,z in(('SERVICE',1.92),('PAUSED',1.6)): txt(t,0,-.16,z,.25,m['white'],ex=.006,p=r)
+        txt('TRY LATER',0,-.14,.85,.17,m['white'],ex=.006,p=r); lock(m,1.2,-.7,0,1.35); pile(m,5,8,-1.9,.2); cam((0,-10.2,3.0),(0,0,1.5),56)
+    if n=='dmbill':
+        r=empty(-.35,.3,0,(0,0,.15)); box(0,0,1.6,2.1,.1,2.7,m['white'],.06,r); txt('CHARGES',0,-.07,2.6,.27,m['dark'],ex=.01,p=r)
+        for t,z in(('BROKERAGE',2.12),('DP CHARGE',1.72),('TAX',1.32)): txt(t,-.18,-.07,z,.18,m['dark'],ex=.006,p=r); box(.78,-.06,z,.3,.04,.12,m['red'],.02,r)
+        box(0,-.06,.75,1.75,.06,.38,m['red'],.05,r); txt('TOTAL ?',0,-.1,.75,.24,m['white'],ex=.01,p=r); pile(m,6,9,1.35,-.4); pile(m,4,8,-1.9,.2); cam((0,-10.2,3.0),(0,0,1.5),56)
+    if n in('jpbank','jpvault','jpmule','jprbi'):
+        if n=='jpbank':
+            r=empty(-.4,.5,0,(0,0,.2)); bank(m,True,r); box(1.15,-1.0,.62,1.75,.24,1.15,m['red'],.1); txt('17',1.15,-1.15,.76,.72,m['white'],ex=.02); txt('MINUTE',1.15,-1.15,.27,.27,m['white'],ex=.012); pile(m,5,9,-1.9,.1); cam((0,-10.2,3.0),(0,0,1.4),56)
+        if n=='jpvault': r=empty(-.35,.5,0,(0,0,.22)); globals()['safe'](m,r); txt('?',1.35,-.9,1.0,2.0,m['red'],ex=.12); pile(m,5,8,-1.9,.5); cam((0,-10.2,3.2),(0,0,1.4),56)
+        if n=='jpmule':
+            r=empty(-.55,.3,0,(0,0,.2)); box(0,0,1.55,1.75,.17,3.1,m['steel'],.08,r); box(0,-.08,1.55,1.65,.05,3.0,m['screen'],.03,r); box(0,-.12,2.6,1.4,.05,.36,m['green'],.05,r); txt('MESSAGE',0,-.16,2.6,.19,m['white'],ex=.006,p=r); box(0,-.12,1.5,1.45,.05,1.5,m['white'],.06,r)
+            for t,z in(('ACCOUNT',1.95),('KIRAAYE PAR',1.6),('10,000',1.2)): txt(t,0,-.16,z,.2,m['dark'],ex=.006,p=r)
+            lock(m,1.2,-.7,0,1.35); pile(m,5,8,-1.9,.2); cam((0,-10.2,3.0),(0,0,1.5),56)
+        if n=='jprbi': r=empty(-.45,.3,0,(-.05,0,.18)); calen(m,r,'22',1.35,'RBI ALERT'); lock(m,1.25,-.8,0,1.2); pile(m,6,9,-1.9,.3); cam((0,-10.2,3.0),(0,0,1.45),56)
     if n in('apstore','apapk','apfile','apfive'):
         Q=pm(); cols=[Q['o'],Q['g'],Q['b'],Q['r'],Q['y'],Q['t']]
         def fil(x,y,z,s=1,rot=0,wd='APK',c='red',p=None):
