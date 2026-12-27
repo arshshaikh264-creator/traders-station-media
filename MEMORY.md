@@ -930,6 +930,12 @@ User: "Generate a full 3D version with high quality and 60FPS … best for insta
 ## Arshad page carousels (user, 26 Dec 2026)
 "For Arshad We have To create the Carusal Image Post and source will be our Reel only. In a Atleast one with same rule as Traders station": understood as one a day. Source = only our own Arshad reels. Own style, never the Traders Station theme or course slide. How: `pipeline/arshad-carousel/README.md`. Sets: `carousels/<date>-arshad-<topic>/`. READY: `carousels/2026-12-26-arshad-six-websites`, `carousels/2026-12-27-arshad-lok-adalat-challan` (timely: before 4 January, never after 7 January). The manager schedules.
 
+## r84 · UPI fail, ₹100 roz (@arshad_76__, 27 Dec 2026)
+Folder `reels/2026-12-27-arshad-upi-fail-100-roz` (M, A, B, C). Idea DhXo0e_o9jA (financebyankita); only its "Payment Failed" picture is used, cropped, creator never shown. M/A: the RBI rule (person T+1, shop, online and ATM T+5, then ₹100 a day, in force from 24 December 2026). B: day-by-day count for ₹2,000 sent on Monday. C: when the ₹100 does not apply (wrong UPI ID, fraud, money back on time).
+- New 3D objects in c3d.py: upfail, up100, upatm, updost, upwrong, uprbi, uputr.
+- Music: M Driving Concern, A Evil Incoming, B City Sunshine, C Beat One.
+- Not posted or scheduled by the maker. Next Arshad reel: r85.
+
 ## r83 · Stop loss kahan lagayein (@arshad_76__, 27 Dec 2026)
 Folder `reels/2026-12-27-arshad-stop-loss-bheed` (M, A, B, C). Idea DhaheJLA04s (univest.in); only its moving example chart is used, cropped, no host, name or page name. M/A: why the stop loss just under the last low gets hit, and the volume block. B: volume as a mandi crowd, with target. C: quantity from the stop loss distance (1 lakh account, 1% risk example).
 - Education only: every version says it does not always work and asks for paper trading first.

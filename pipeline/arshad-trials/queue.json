@@ -1326,6 +1326,16 @@
         "status": "DONE: B Trial Mon 28 Dec 10 AM, C Trial Sun 3 Jan 11 AM, M main Mon 4 Jan 8 PM, A Trial Wed 6 Jan 2 PM IST. Do not schedule again.",
         "note": "Education only: no stock, no trade, no profit claim. M, B and C are three different videos; A is M's body after a new hook. Covers in covers/. Captions in captions/.",
         "trials_status": "ready: M and A-C, use video/arshad_stop_loss_bheed_<M,A-C>_kw.mp4"
+      },
+      {
+        "folder": "reels/2026-12-27-arshad-upi-fail-100-roz",
+        "account": "arshad_76__",
+        "page_version": "M",
+        "trial_versions": "A-C",
+        "timely": "News: the RBI rules started 24 December 2026, best in the next days. Stays true later too.",
+        "status": "READY, not scheduled.",
+        "note": "Education only. M, B and C are three different videos; A is M's body after a new hook. Covers in covers/. Captions in captions/.",
+        "trials_status": "ready: M and A-C, use video/arshad_upi_100_roz_<M,A-C>_kw.mp4"
       }
     ]
   },
