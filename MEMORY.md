@@ -1066,3 +1066,4 @@ Folder `reels/2026-12-26-arshad-six-websites` (M, A, B, C). Idea DhX2spBoCPd, on
 **Arshad r82 (traders community): Trial only**, user 26 Dec 2026: "R82 all reels will go On Trail Only". M is a Trial too, never main feed, Story or YouTube. Times in queue.json `_moves_2026_12_26_e`.
 
 - Status Sun 27 Dec 2:15 PM IST (@arshad_76__, since Sat 8:20 PM): 11 posts LIVE, 0 failures. Page: MSEDCL M (Sat 9 PM), Transline IPO M v2 (Sun 1 PM). Links in queue.json. Old check lists (r54-C, r58 B-F) no longer match: the manager re-planned those slots.
+- Status Sun 27 Dec 8:15 PM IST (@arshad_76__, since 2:15 PM): 7 posts LIVE, 0 failures. Page: bank cyber attack (8 PM). MCX evening Trial due 9 PM. Links in queue.json.
