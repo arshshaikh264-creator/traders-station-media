@@ -952,10 +952,11 @@ Folder `reels/2026-12-27-arshad-nifty-pehla-laal-saal` (M, A, B, C). Idea Dhc0j6
 
 ## r87 · Silver FOMO (@arshad_76__, 27 Dec 2026)
 Folder `reels/2026-12-27-arshad-silver-fomo` (M, A, B, C). Idea DhcxW8shWLH (pratikchn), creator never shown. Facts and photo sources in build/SOURCES.md.
-- **New standard style for this page's reels (user, 27 Dec 2026): photo story with the full proper script.** Engine: `pipeline/arshad-trials/story/` (index.html, tl2.py, sfx, prev.sh, ren.sh, mix.sh, fin.sh, file.py; fonts and photos are not in the repo). Each topic gets its own photos and colours. Traders Station keeps its own style.
+- **New standard style for this page's reels (user, 27 Dec 2026): photo story with the full proper script.** Engine: `pipeline/arshad-trials/story/` (index.html, tl2.py, sfx, prev.sh, ren.sh, mix.sh, fin.sh, file.py; fonts and photos are not in the repo). **The reference reel's own photos and video lead the look, only the creator left out (user, 27 Dec, later); other stock photos only fill gaps.** Each topic gets its own colours. Traders Station keeps its own style.
 - Prices are of 24 December 2026: recheck before posting late.
 - Music: M After the End, A The Drama, B Inventing Flight, C Goodnightmare.
 - Not posted or scheduled by the maker.
+- M and A rebuilt the same evening on the reference's own pictures (silver bar, coin background, charts, FOMO meter), no stock people; B and C are own scripts with stock photos.
 
 ## r86 · YES Bank: open ya deal? (@arshad_76__, 27 Dec 2026)
 Folder `reels/2026-12-27-arshad-yes-bank-open-ya-deal` (M, A, B, C). Idea DhaPFh0gjeS (factsbyadvait); its title scene, price chart, "OPEN is not DEAL" cards, shareholding ring, vault door and hourglass are used, creator never shown. Left out: the CEO's photo, the mock newspaper card, the unconfirmed 51% and the price prediction. M/A: what happened on 24 December. B: 3 checks before buying on a headline. C: why 24.99%, open offer explained.
