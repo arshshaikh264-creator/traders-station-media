@@ -30,7 +30,7 @@ for i, l in enumerate(lines):                         # one filter per line keep
     y = H - round(H/110) - (len(lines)-i)*round(size*1.3)
     vf.append(f'drawtext=textfile={p}:expansion=none:fontsize={size}:fontcolor={ink}@0.30:x=(w-text_w)/2:y={y}')
 vf.append('format=yuv420p')
-subprocess.check_call(['ffmpeg','-v','error','-y','-i',src,'-vf',','.join(vf),'-c:v','libx264','-preset','veryfast','-crf','16' if zoom == 1 else '20','-c:a','copy','-movflags','+faststart',out])
+subprocess.check_call(['ffmpeg','-v','error','-y','-i',src,'-vf',','.join(vf),'-c:v','libx264','-preset','veryfast','-crf','16' if zoom == 1 else '20',*(['-maxrate',os.environ['KW_MAXRATE'],'-bufsize','18M'] if os.environ.get('KW_MAXRATE') else []),'-c:a','copy','-movflags','+faststart',out])
 w2, h2, d2 = probe(out)
 if (w2, h2) != (W, H) or abs(d2-dur) > 0.1:
     os.remove(out); sys.exit('bad output')
