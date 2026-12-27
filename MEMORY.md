@@ -935,12 +935,20 @@ User: "Generate a full 3D version with high quality and 60FPS … best for insta
 ## Arshad page carousels (user, 26 Dec 2026)
 "For Arshad We have To create the Carusal Image Post and source will be our Reel only. In a Atleast one with same rule as Traders station": understood as one a day. Source = only our own Arshad reels. Own style, never the Traders Station theme or course slide. How: `pipeline/arshad-carousel/README.md`. Sets: `carousels/<date>-arshad-<topic>/`. READY: `carousels/2026-12-26-arshad-six-websites`, `carousels/2026-12-27-arshad-lok-adalat-challan` (timely: before 4 January, never after 7 January). The manager schedules.
 
+## r89 · Demat account kya hai (@arshad_76__, 27 Dec 2026)
+Folder `reels/2026-12-27-arshad-demat-account-kya-hai` (M, A, B, C). Idea Dhcg9IsPkn_ (dollarswithprasad); the video is made from the reference's own whiteboard drawing clips, timed to our voice; no stock photos. Facts in build/SOURCES.md.
+- **User, 27 Dec 2026, on the first stock-photo version: use the photos and video that are in the reference, only without the creator; do not change the whole look.** So: use every usable clip of the reference first, stock photos only for what is missing. Engine: `wb` mode and `fr(n)` (reference frames in web/wf) in story/index.html.
+- Evergreen. BSDA numbers (zero yearly charge up to Rs 4 lakh, one demat account only) are SEBI's of June 2024: recheck if posted after mid 2027.
+- Music: M Driving Concern, A City Sunshine, B Action Strike, C Beat One.
+- Not posted or scheduled by the maker. Next Arshad reel: r90.
+
 ## r88 · Nifty ka pehla laal saal (@arshad_76__, 27 Dec 2026)
 Folder `reels/2026-12-27-arshad-nifty-pehla-laal-saal` (M, A, B, C). Idea Dhc0j6ZRF_d (factsbyadvait); its compass, exchange photo, friend drawings and year chart are used, creator never shown. Facts in build/SOURCES.md.
 - Numbers are up to 24 December 2026 (-3.25% on the 2025 close). M and A best before 31 December; after that check the final number.
 - Left out: "7 weeks in a row" (not confirmed).
 - Music: M Guerilla Tactics, A Beginning of Conflict, B Arpent, C Funky Energy Loop.
 - Not posted or scheduled by the maker.
+- M, A and B rebuilt the same evening on the reference's own pictures (Nifty card, green and red arrow art, crash art, West Asia map, compass, friend drawings).
 
 ## r87 · Silver FOMO (@arshad_76__, 27 Dec 2026)
 Folder `reels/2026-12-27-arshad-silver-fomo` (M, A, B, C). Idea DhcxW8shWLH (pratikchn), creator never shown. Facts and photo sources in build/SOURCES.md.

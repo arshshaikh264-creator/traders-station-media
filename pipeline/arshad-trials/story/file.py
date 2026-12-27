@@ -12,6 +12,9 @@ p=T+'pipeline/arshad-trials/queue.json'; q=json.load(open(p)); L=q['ready_for_ma
 if not any(e.get('folder')==f for e in L):
     L.append({"folder":f,"account":"arshad_76__","page_version":"M","trial_versions":"A-C","timely":J['timely'],"note":J['note']+" Covers in covers/. Captions in captions/.","trials_status":f"ready: M and A-C, use video/{n}_<M,A-C>_kw.mp4"}); open(p,'w').write(json.dumps(q,ensure_ascii=False,indent=2))
 p=T+'MEMORY.md'; s=open(p).read(); a=f"## r{J['n']-1} ·"
-if f"## r{J['n']} ·" not in s:
+import re
+m=re.search(rf"## r{J['n']} ·.*?(?=\n## )",s,re.S)
+if m: open(p,"w").write(s[:m.start()]+J["memory"].strip()+"\n"+s[m.end():])
+else:
     assert s.count(a)==1,s.count(a); open(p,'w').write(s.replace(a,J['memory'].strip()+'\n\n'+a))
 print('filed',f)

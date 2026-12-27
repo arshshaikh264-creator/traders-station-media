@@ -1380,6 +1380,15 @@
         "timely": "NEWS: post M and A before 31 December 2026. After the year closes check the final 2026 number first (also for B). C is evergreen.",
         "note": "Education only: no buy or sell view. M, B and C are three different videos (what happened / Rs 1 lakh since 2015 year by year / 4 mistakes in a red market); A is M's body after a new hook. Covers in covers/. Captions in captions/.",
         "trials_status": "ready: M and A-C, use video/arshad_nifty_pehla_laal_saal_<M,A-C>_kw.mp4"
+      },
+      {
+        "folder": "reels/2026-12-27-arshad-demat-account-kya-hai",
+        "account": "arshad_76__",
+        "page_version": "M",
+        "trial_versions": "A-C",
+        "timely": "Evergreen, any day.",
+        "note": "Education only, no broker is named or promoted. M, B and C are three different videos (what a demat account is / broker shuts down / 5 checks before opening); A is M's body after a new hook. Covers in covers/. Captions in captions/.",
+        "trials_status": "ready: M and A-C, use video/arshad_demat_account_kya_hai_<M,A-C>_kw.mp4"
       }
     ]
   },
