@@ -952,6 +952,7 @@ Folder `reels/2026-12-27-arshad-upi-fail-100-roz` (M, A, B, C). Idea DhXo0e_o9jA
 - New 3D objects in c3d.py: upfail, up100, upatm, updost, upwrong, uprbi, uputr.
 - Music: M Driving Concern, A Evil Incoming, B City Sunshine, C Beat One.
 - Not posted or scheduled by the maker. Next Arshad reel: r85.
+- 27 Dec 2026: M and A remade as a photo story and replaced here. The page owner liked this style and wants it for new @arshad_76__ reels: full script (never shortened), real stock photos of people (Pexels, never the creator, faces not changed), people cut out in front of big titles, a cut about every 1 to 1.5 s, large word-by-word captions, own phone screens, colour and photos different per topic. Build files: `build/photo-story/`. Not for Traders Station unless the owner says so.
 
 ## r83 · Stop loss kahan lagayein (@arshad_76__, 27 Dec 2026)
 Folder `reels/2026-12-27-arshad-stop-loss-bheed` (M, A, B, C). Idea DhaheJLA04s (univest.in); only its moving example chart is used, cropped, no host, name or page name. M/A: why the stop loss just under the last low gets hit, and the volume block. B: volume as a mandi crowd, with target. C: quantity from the stop loss distance (1 lakh account, 1% risk example).

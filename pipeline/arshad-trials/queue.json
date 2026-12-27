@@ -1339,6 +1339,7 @@
         "trial_versions": "A-C",
         "timely": "News: the RBI rules started 24 December 2026, best in the next days. Stays true later too.",
         "status": "DONE: M main Wed 30 Dec 8 PM, B Trial Thu 31 Dec 9:30 PM, C Fri 1 Jan 10:30 PM, A Sun 3 Jan 3 PM IST. Do not schedule again.",
+        "video_update": "27 Dec 2026: M and A replaced with a new photo-story version (same file names, same covers and captions). The page owner approved it. The posts already lined up (M Wed 30 Dec 8 PM, A Sun 3 Jan 3 PM) still hold the OLD files, please swap in the new M_kw and A_kw. B and C did not change.",
         "note": "Education only. M, B and C are three different videos; A is M's body after a new hook. Covers in covers/. Captions in captions/.",
         "trials_status": "ready: M and A-C, use video/arshad_upi_100_roz_<M,A-C>_kw.mp4"
       },
