@@ -574,5 +574,29 @@
   "version": "C",
   "type": "educational",
   "track": "Beat One"
+ },
+ {
+  "reel": "r90",
+  "version": "A",
+  "type": "story",
+  "track": "Mothership"
+ },
+ {
+  "reel": "r90",
+  "version": "B",
+  "type": "story",
+  "track": "Final Step"
+ },
+ {
+  "reel": "r90",
+  "version": "M",
+  "type": "educational",
+  "track": "Adding the Sun"
+ },
+ {
+  "reel": "r90",
+  "version": "C",
+  "type": "educational",
+  "track": "Meditating Beat"
  }
 ]

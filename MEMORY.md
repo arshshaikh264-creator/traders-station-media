@@ -935,6 +935,15 @@ User: "Generate a full 3D version with high quality and 60FPS … best for insta
 ## Arshad page carousels (user, 26 Dec 2026)
 "For Arshad We have To create the Carusal Image Post and source will be our Reel only. In a Atleast one with same rule as Traders station": understood as one a day. Source = only our own Arshad reels. Own style, never the Traders Station theme or course slide. How: `pipeline/arshad-carousel/README.md`. Sets: `carousels/<date>-arshad-<topic>/`. READY: `carousels/2026-12-26-arshad-six-websites`, `carousels/2026-12-27-arshad-lok-adalat-challan` (timely: before 4 January, never after 7 January). The manager schedules.
 
+## r90 · Chhote traders ki community, photo and video story (@arshad_76__, 27 Dec 2026)
+Folder `reels/2026-12-27-arshad-community-photo-story` (M, A, B, C). The user sent this page's own live reel DhdUBWmNhpk (r82 M) and asked for it again in the mixed stock photo and stock video style.
+- **M goes on Trial too for this reel, not on the main feed** (user, 27 Dec 2026: "M version will also go on trail for this video"). A, B, C are Trials as usual.
+- Same full scripts as r82, new voice recording, all new pictures. r82 itself is not touched.
+- First reel with stock VIDEO: clips from videos.pexels.com cut to 1080x1920, 30 fps frames in web/wf (clips.py makes them, web/clips.json has the start frames, `vid()` in scenes.js plays them). Sources in build/SOURCES.md.
+- Do not post close to r82's versions of the same letter. JOIN comments need a reply with the link.
+- Music: M Adding the Sun, A Mothership, B Final Step, C Meditating Beat.
+- Not posted or scheduled by the maker. Next Arshad reel: r91.
+
 ## r89 · Demat account kya hai (@arshad_76__, 27 Dec 2026)
 Folder `reels/2026-12-27-arshad-demat-account-kya-hai` (M, A, B, C). Idea Dhcg9IsPkn_ (dollarswithprasad); the video is made from the reference's own whiteboard drawing clips, timed to our voice; no stock photos. Facts in build/SOURCES.md.
 - **User, 27 Dec 2026, on the first stock-photo version: use the photos and video that are in the reference, only without the creator; do not change the whole look.** So: use every usable clip of the reference first, stock photos only for what is missing. Engine: `wb` mode and `fr(n)` (reference frames in web/wf) in story/index.html.
