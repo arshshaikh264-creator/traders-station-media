@@ -1,5 +1,5 @@
 {
- "_about": "Arshad M reels on the Traders Station YouTube channel (user, 26 Dec 2026: all Arshad reels go there at 12 PM, maximum Shorts at once, only M versions). Topic -> YouTube link, or the vidIQ draft with title and description while waiting. vidIQ free plan: 3 YouTube uploads a day; the rest go through Zapier.",
+ "_about": "STOPPED (user, 27 Dec 2026: \"Dont Post Arshad Videos On Youtube\"). Upload no Arshad video to YouTube. Old rule for the record: Arshad M reels on the Traders Station YouTube channel (user, 26 Dec 2026: all Arshad reels go there at 12 PM, maximum Shorts at once, only M versions). Topic -> YouTube link, or the vidIQ draft with title and description while waiting. vidIQ free plan: 3 YouTube uploads a day; the rest go through Zapier.",
  "topics": {
   "2027-market-holidays": {
    "vidiq_draft": "792793d0-ae42-43fe-a987-1d8e8a5e3c1a",
@@ -15,19 +15,19 @@
   },
   "covid-is-back": {
    "vidiq_draft": "9c5b0a0b-fcfc-4331-80f2-cc1c3ea1ddeb",
-   "youtube": "uploaded, public Sun 27 Dec 12:00 PM IST https://www.youtube.com/shorts/kcOE5R3ueFc"
+   "youtube": "KEPT PRIVATE, never public (publish time removed 27 Dec 2026) https://www.youtube.com/shorts/kcOE5R3ueFc"
   },
   "bank-cash-crunch": {
    "vidiq_draft": "e4b74a82-a759-4e80-b820-76cd1473259f",
-   "youtube": "uploaded, public Sun 27 Dec 12:00 PM IST https://www.youtube.com/shorts/sZtCbxXy2Iw"
+   "youtube": "KEPT PRIVATE, never public (publish time removed 27 Dec 2026) https://www.youtube.com/shorts/sZtCbxXy2Iw"
   },
   "sme-ipo-new-rules": {
    "vidiq_draft": "4d457323-78ba-4864-9901-8523efbe8b3e",
-   "youtube": "uploaded, public Sun 27 Dec 12:00 PM IST https://www.youtube.com/shorts/z9k_bE4ud7Y"
+   "youtube": "KEPT PRIVATE, never public (publish time removed 27 Dec 2026) https://www.youtube.com/shorts/z9k_bE4ud7Y"
   },
   "upi-mdr-scout": {
    "vidiq_draft": "071a21e3-01ce-4a71-9df3-2966f9367d88",
-   "youtube": "uploaded, public Sun 27 Dec 12:00 PM IST https://www.youtube.com/shorts/ncae82FneX4"
+   "youtube": "KEPT PRIVATE, never public (publish time removed 27 Dec 2026) https://www.youtube.com/shorts/ncae82FneX4"
   },
   "gold-3-events": {
    "vidiq_draft": "51799160-9c6f-4db1-9474-f2e00449e659",
@@ -70,7 +70,7 @@
    "youtube": ""
   },
   "cash-ghar-par": {
-   "youtube": "uploaded, public Sun 27 Dec 12:00 PM IST https://www.youtube.com/shorts/5583lq9xwDk"
+   "youtube": "KEPT PRIVATE, never public (publish time removed 27 Dec 2026) https://www.youtube.com/shorts/5583lq9xwDk"
   },
   "2027-predictions": {
    "title": "2027 Mein Aapki Life Mein Kya Badlega? AI, Jobs, Robots Aur Tel 🔮 #Shorts",
@@ -92,23 +92,5 @@
   }
  },
  "_limits": "26 Dec 2026, just after the 1:30 PM IST reset: Zapier took 2 uploads, then \"throttled without retry\" (also after a 1 minute pause); vidIQ took its 3. private + publish_at works through Zapier. Send Zapier uploads one at a time.",
- "_next": [
-  "2027-predictions",
-  "lok-adalat-challan",
-  "cash-ghar-par",
-  "gold-3-events",
-  "smallcap-monopoly",
-  "zerodha-pehla-ipo",
-  "msedcl-ipo",
-  "covid-perijove",
-  "echallan-scam",
-  "lic-kamaai",
-  "swp-ka-sach",
-  "medtech-sector",
-  "commodity-evening",
-  "nifty-wednesday",
-  "rba-gold-sale",
-  "whatsapp-cta",
-  "day03"
- ]
+ "_next": []
 }
