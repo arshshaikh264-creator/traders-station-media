@@ -1333,7 +1333,7 @@
         "page_version": "M",
         "trial_versions": "A-C",
         "timely": "News: the RBI rules started 24 December 2026, best in the next days. Stays true later too.",
-        "status": "READY, not scheduled.",
+        "status": "DONE: M main Wed 30 Dec 8 PM, B Trial Thu 31 Dec 9:30 PM, C Fri 1 Jan 10:30 PM, A Sun 3 Jan 3 PM IST. Do not schedule again.",
         "note": "Education only. M, B and C are three different videos; A is M's body after a new hook. Covers in covers/. Captions in captions/.",
         "trials_status": "ready: M and A-C, use video/arshad_upi_100_roz_<M,A-C>_kw.mp4"
       },
@@ -1343,7 +1343,7 @@
         "page_version": "M",
         "trial_versions": "A-C",
         "timely": "News: SEBI order of 23 December 2026, post soon. Check for a newer SEBI update before posting. B (4 checks) is evergreen.",
-        "status": "READY, not scheduled.",
+        "status": "DONE: M main Tue 29 Dec 1 PM, C Trial Wed 30 Dec 2:30 PM, B Thu 31 Dec 4:30 PM, A Sun 3 Jan 2 PM IST. Do not schedule again.",
         "note": "Education only: no stock, broker or software suggested, no names. The order is interim; keep \"SEBI ke mutabik\". M, B and C are three different videos; A is M's body after a new hook. Covers in covers/. Captions in captions/.",
         "trials_status": "ready: M and A-C, use video/arshad_sebi_algo_<M,A-C>_kw.mp4"
       }
@@ -1546,7 +1546,7 @@
         "9e39c610-1deb-4626-a00e-3f48429e50a0"
       ],
       "medtech-sector-M": [
-        "Tue 29 Dec 1:00 PM",
+        "Tue 5 Jan 1:00 PM",
         "db1d6bea-00ab-45b6-a76f-2ee0427e0eee"
       ],
       "rba-gold-sale-M": [
@@ -1558,7 +1558,7 @@
         "3dc914bd-ae8e-4862-88c5-caedd612664e"
       ],
       "commodity-evening-M": [
-        "Wed 30 Dec 8:00 PM",
+        "Tue 5 Jan 8:00 PM",
         "3e6286df-09ad-4ae7-8c13-f2fe5f38c45b"
       ],
       "bank-cash-crunch-M": [
@@ -1600,6 +1600,14 @@
       "2026-12-27-stop-loss-bheed-M": [
         "Mon 4 Jan 8:00 PM",
         "d37abb2f-b211-4751-91db-74065b08bd41"
+      ],
+      "2026-12-27-sebi-algo-47-crore-M": [
+        "Tue 29 Dec 1:00 PM",
+        "1c0ad300-f46a-40a3-b80b-df086df9d54b"
+      ],
+      "2026-12-27-upi-fail-100-roz-M": [
+        "Wed 30 Dec 8:00 PM",
+        "cf536de4-ca4f-41f9-ac40-be8a848881fc"
       ]
     },
     "trials": {
@@ -2122,6 +2130,30 @@
       "r83-stop-loss-A": [
         "Wed 6 Jan 2:00 PM",
         "32c5e8bc-0f9b-4029-a8ef-c759f35ba8ee"
+      ],
+      "r85-sebi-algo-C": [
+        "Wed 30 Dec 2:30 PM",
+        "a0144fa1-fb9d-449a-9755-98a4e1c9cefb"
+      ],
+      "r85-sebi-algo-B": [
+        "Thu 31 Dec 4:30 PM",
+        "d090d2e6-ec14-43ba-8680-2b466e9f34c1"
+      ],
+      "r85-sebi-algo-A": [
+        "Sun 3 Jan 2:00 PM",
+        "ce02c693-d253-4303-9003-2a771c6c698a"
+      ],
+      "r84-upi-fail-B": [
+        "Thu 31 Dec 9:30 PM",
+        "c609349b-251c-4577-887c-c0466bb24074"
+      ],
+      "r84-upi-fail-C": [
+        "Fri 1 Jan 10:30 PM",
+        "e7e47997-7de4-4649-b969-6df945d1d03e"
+      ],
+      "r84-upi-fail-A": [
+        "Sun 3 Jan 3:00 PM",
+        "a8f19c33-f5e4-4c03-a8d2-2d74a60bbfce"
       ]
     }
   }
