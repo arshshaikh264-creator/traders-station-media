@@ -1,3 +1,5 @@
+> **MUSIC ON EVERY SLIDE (user, 27 Dec 2026: "In carousel music is only on first slide ? Why. Make this correct").** This replaces every "slide 1 with music, the rest photos" line. Every slide is a 15 s video with the same track: `bash pipeline/carousel/music_all.sh <track or slide-1-music.mp4> <out dir> <slide 1> <slide 2> ...` makes slide-1-music.mp4, slide-2-music.mp4 and so on. Push them all, and post them all as `video_url` items, never as `image_url`.
+
 # Music for the five "TS post" carousels (27 to 31 Dec 2026)
 User, 26 Dec 2026: music on every carousel before posting. Instagram's API cannot add a song to a photo carousel, so slide 1 becomes a 15 s video with our own music; the other slides stay photos.
 
