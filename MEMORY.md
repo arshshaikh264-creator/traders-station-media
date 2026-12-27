@@ -938,6 +938,14 @@ User: "Generate a full 3D version with high quality and 60FPS … best for insta
 "For Arshad We have To create the Carusal Image Post and source will be our Reel only. In a Atleast one with same rule as Traders station": understood as one a day. Source = only our own Arshad reels. Own style, never the Traders Station theme or course slide. How: `pipeline/arshad-carousel/README.md`. Sets: `carousels/<date>-arshad-<topic>/`. READY: `carousels/2026-12-26-arshad-six-websites`, `carousels/2026-12-27-arshad-lok-adalat-challan` (timely: before 4 January, never after 7 January). The manager schedules.
 - 28 Dec 2026: carousels/2026-12-28-arshad-demat-5-cheezein (READY, evergreen), from our reel r89.
 
+## r91 · 3-2-1 rule, overtrading rokne wala (@arshad_76__, 28 Dec 2026)
+Folder `reels/2026-12-28-arshad-321-overtrading-rule` (M, A, B, C). From dollarswithprasad DhdN0lfPYlV; M uses the same hook. Whole video on the reference's own cartoon clips (cut.py paints out its caption band; frames are not pushed), our headings and captions on top. No creator face or name.
+- The reference had no sound track, so M uses a library track too.
+- B is brokerage maths on a Rs 20 per order example, C is 4 signs and 3 limits.
+- Music: M Screen Saver, A Dreams of Vain, B From Page to Practice, C Evil Incoming.
+- render.cjs: the zoomed-out A to C copy now has a soft edge, so no frame line shows on light pictures; `export const top` in scenes.js sets the top shade.
+- Evergreen. Not posted or scheduled by the maker. Next Arshad reel: r92.
+
 ## r90 · Chhote traders ki community, photo and video story (@arshad_76__, 27 Dec 2026)
 Folder `reels/2026-12-27-arshad-community-photo-story` (M, A, B, C). The user sent this page's own live reel DhdUBWmNhpk (r82 M) and asked for it again in the mixed stock photo and stock video style.
 - **M goes on Trial too for this reel, not on the main feed** (user, 27 Dec 2026: "M version will also go on trail for this video"). A, B, C are Trials as usual.
