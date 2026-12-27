@@ -1371,6 +1371,15 @@
         "timely": "Silver prices as of 24 December 2026, best in the next 1 to 2 weeks. If silver moves a lot, recheck the \"aaj\" numbers in M and A first.",
         "note": "Education only: no view on buying or selling silver. M says \"37% se zyada\" because the exact figure of the source could not be confirmed. M, B and C are three different videos; A is M's body after a new hook. Covers in covers/. Captions in captions/.",
         "trials_status": "ready: M and A-C, use video/arshad_silver_fomo_<M,A-C>_kw.mp4"
+      },
+      {
+        "folder": "reels/2026-12-27-arshad-nifty-pehla-laal-saal",
+        "account": "arshad_76__",
+        "page_version": "M",
+        "trial_versions": "A-C",
+        "timely": "NEWS: post M and A before 31 December 2026. After the year closes check the final 2026 number first (also for B). C is evergreen.",
+        "note": "Education only: no buy or sell view. M, B and C are three different videos (what happened / Rs 1 lakh since 2015 year by year / 4 mistakes in a red market); A is M's body after a new hook. Covers in covers/. Captions in captions/.",
+        "trials_status": "ready: M and A-C, use video/arshad_nifty_pehla_laal_saal_<M,A-C>_kw.mp4"
       }
     ]
   },
