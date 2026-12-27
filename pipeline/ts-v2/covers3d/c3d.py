@@ -433,6 +433,24 @@ def scene(n,out,spl):
     if n=='sh1915':
         parcel(1.0,-.35,.95,-.3,True); r=empty(-.65,.35,0,(-.08,0,.2)); r.scale=(1.08,)*3; blank(m,r); txt('CONSUMER',0,-.12,2.65,.2,m['white'],ex=.006,p=r); txt('HELPLINE',0,-.12,2.4,.22,m['white'],ex=.006,p=r); txt('1915',0,-.13,1.6,.62,mat('nm',(1,.7,.05),emit=1.6),ex=.012,p=r); cyl(0,-.12,.72,.3,.07,m['green'],(math.pi/2,0,0),p=r); txt('CALL',0,-.17,.72,.19,m['white'],ex=.006,p=r); pile(m,6,8,-1.9,.1); cam((0,-10.2,3.0),(0,0,1.55),57)
     if n=='shgavel': gavel(m,.9,-.3,0,1.4,-.35); parcel(-.9,.4,1.05,.3); ptag(-.75,-.85,.75,.6,m['red'],'70% OFF','',(-.05,0,.08),.7); pile(m,4,7); cam((0,-10.2,3.2),(0,0,1.3),57)
+    if n=='rfback': r=empty(-.75,.45,0,(-.06,0,.22)); r.scale=(.92,)*3; calen(m,r,'1 JAN',.72,'2027'); [bundle(1.15,.05,i*.335,m,None,(i%3-1)*.08) for i in range(5)]; pile(m,6,12); coin(1.1,-1.0,.62,m,(math.pi/2-.2,0,-.2),.58); arrow3([(-.2,.35),(.35,.35),(.35,1.0)],m['glow'],-1.15,.1); cam((0,-10.2,3.1),(0,0,1.4),56)
+    if n=='rfcalc': ptag(-.25,.3,2.45,1.0,m['red'],'₹40,000','GAYE',(-.05,-.08,.05),.6); ptag(.5,-.75,.85,.76,m['green'],'₹25,000','WAPAS (MAX)',(-.05,.05,-.08),.58); pile(m,7,10,-2.0,.2); cam((0,-10.2,3.0),(0,0,1.65),54)
+    if n=='rffive': r=empty(-.35,.35,0,(-.06,0,.2)); r.scale=(1.02,)*3; calen(m,r,'5',1.7,'SIRF'); lock(m,1.25,-.7,0,1.1); pile(m,5,9,-1.9,.3); cam((0,-10.2,3.0),(0,0,1.45),57)
+    if n=='rfphone': r=empty(-.6,.35,0,(-.08,0,.22)); r.scale=(1.08,)*3; blank(m,r); txt('CYBER FRAUD',0,-.12,2.65,.19,m['white'],ex=.006,p=r); txt('HELPLINE',0,-.12,2.4,.22,m['white'],ex=.006,p=r); txt('1930',0,-.13,1.6,.6,mat('nm',(1,.7,.05),emit=1.6),ex=.012,p=r); cyl(0,-.12,.72,.3,.07,m['green'],(math.pi/2,0,0),p=r); txt('CALL',0,-.17,.72,.19,m['white'],ex=.006,p=r); lock(m,1.1,-.6,0,1.2); pile(m,6,8,-1.9,.1); cam((0,-10.2,3.0),(0,0,1.55),57)
+    if n in('apstore','apapk','apfile','apfive'):
+        Q=pm(); cols=[Q['o'],Q['g'],Q['b'],Q['r'],Q['y'],Q['t']]
+        def fil(x,y,z,s=1,rot=0,wd='APK',c='red',p=None):
+            e=empty(x,y,z,(-.06,0,rot)); par(e,p); e.scale=(s,)*3; box(0,0,0,1.5,.12,2.0,m['white'],.06,e); box(0,-.07,-.05,1.3,.06,.55,m[c],.05,e); txt(wd,0,-.12,-.05,.42,m['white'],ex=.012,p=e); [box(-.15,-.07,.72-i*.2,.8,.03,.07,m['steel'],.01,e) for i in range(2)]; return e
+        if n=='apstore':
+            r=empty(-.3,.35,0,(-.08,0,.2)); r.scale=(1.08,)*3; blank(m,r); txt('SARKARI',0,-.12,2.72,.22,m['white'],ex=.006,p=r); txt('APP STORE',0,-.12,2.45,.2,m['white'],ex=.006,p=r); [box(-.42+(i%3)*.42,-.14,1.95-(i//3)*.48,.32,.1,.32,cols[i%6],.05,r) for i in range(9)]
+            cyl(1.35,-.75,.75,.62,.16,m['green'],(math.pi/2,0,0)); box(1.17,-.88,.66,.13,.08,.4,m['white'],.02,None,(0,-.75,0)); box(1.47,-.88,.79,.13,.08,.72,m['white'],.02,None,(0,.7,0)); pile(m,6,8,-1.9,.2); cam((0,-10.2,3.0),(0,0,1.55),57)
+        if n=='apapk':
+            r=empty(-.75,.4,0,(-.08,0,.22)); r.scale=(1.05,)*3; blank(m,r); txt('CHALLAN',0,-.12,2.55,.25,m['white'],ex=.006,p=r); txt('PENDING!',0,-.12,2.25,.24,m['redg'],ex=.006,p=r); box(0,-.11,1.3,1.1,.04,.5,m['red'],.04,r); txt('INSTALL',0,-.15,1.3,.22,m['white'],ex=.006,p=r)
+            fil(1.05,-.55,1.1,1.0,-.2); pile(m,6,8,-1.9,.1); cam((0,-10.2,3.0),(0,0,1.5),57)
+        if n=='apfile':
+            fil(-.35,.2,1.45,1.3,.15); [box(-.35,-.15,1.45,2.3,.14,.24,m['red'],.05,None,(0,q,0)) for q in(.85,-.85)]; lock(m,1.3,-.7,0,1.15); pile(m,5,8,-1.9,.3); cam((0,-10.2,3.0),(0,0,1.4),57)
+        if n=='apfive':
+            txt('5',-.55,.1,1.6,3.4,m['gold'],ex=.2); [box((.75,1.45,1.1,.8,1.55)[i],-.6+(i%2)*.3,(.3,.3,.92,1.55,1.5)[i],.58,.5,.58,cols[i],.09,None,(0,0,(-.2,.15,.1,-.1,.2)[i])) for i in range(5)]; pile(m,5,8,-1.9,.1); cam((0,-10.2,3.0),(0,0,1.45),56)
     import os; s.render.resolution_percentage=int(os.environ.get('PCT',100)); s.render.filepath=out; bpy.ops.render.render(write_still=True)
 PCT=100
 if __name__=='__main__': scene(sys.argv[1],sys.argv[2],int(sys.argv[3]) if len(sys.argv)>3 else 64)
