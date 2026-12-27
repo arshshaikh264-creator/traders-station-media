@@ -1359,7 +1359,8 @@
         "trial_versions": "A-C",
         "timely": "News of 24 December 2026, post M and A soon. First check for newer YES Bank / SMBC news: if a deal is announced or denied, do not post M and A. B (3 checks) and C (open offer) are evergreen.",
         "note": "Education only: no buy or sell view on the share, and no 51% claim (not confirmed). M, B and C are three different videos; A is M's body after a new hook. Covers in covers/. Captions in captions/.",
-        "trials_status": "ready: M and A-C, use video/arshad_yes_bank_<M,A-C>_kw.mp4"
+        "trials_status": "ready: M and A-C, use video/arshad_yes_bank_<M,A-C>_kw.mp4",
+        "status": "DONE: M main Mon 28 Dec 8 PM, Trials B Tue 29 Dec 9:30 PM, A Wed 30 Dec 10:30 PM (its voice says \"Guruvaar ko\", so before Thu 31 Dec), C Fri 1 Jan 12:30 PM IST. Do not schedule again."
       }
     ]
   },
@@ -1556,7 +1557,7 @@
         "d44197d4-381f-4079-8ecc-dafc4b049a9b"
       ],
       "sme-ipo-new-rules-M": [
-        "Mon 28 Dec 8:00 PM",
+        "Wed 6 Jan 1:00 PM",
         "9e39c610-1deb-4626-a00e-3f48429e50a0"
       ],
       "medtech-sector-M": [
@@ -1622,6 +1623,10 @@
       "2026-12-27-upi-fail-100-roz-M": [
         "Wed 30 Dec 8:00 PM",
         "cf536de4-ca4f-41f9-ac40-be8a848881fc"
+      ],
+      "2026-12-27-yes-bank-open-ya-deal-M": [
+        "Mon 28 Dec 8:00 PM",
+        "bef442ef-5d4e-4eb9-a95c-1d7b7f334f03"
       ]
     },
     "trials": {
@@ -2168,6 +2173,18 @@
       "r84-upi-fail-A": [
         "Sun 3 Jan 3:00 PM",
         "a8f19c33-f5e4-4c03-a8d2-2d74a60bbfce"
+      ],
+      "2026-12-27-yes-bank-open-ya-deal-B": [
+        "Tue 29 Dec 9:30 PM",
+        "2e30f9bd-a11d-4e36-9b0c-83f7abc5a434"
+      ],
+      "2026-12-27-yes-bank-open-ya-deal-A": [
+        "Wed 30 Dec 10:30 PM",
+        "be4680c2-b0dc-4a91-bb78-27d5f4f78d94"
+      ],
+      "2026-12-27-yes-bank-open-ya-deal-C": [
+        "Fri 1 Jan 12:30 PM",
+        "ae4b321d-3495-4ee1-bfc1-95552a36e0fd"
       ]
     }
   }
