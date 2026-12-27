@@ -1,7 +1,7 @@
 {
  "next": {
   "educational": 5,
-  "engaging": 6,
+  "engaging": 1,
   "emotional": 1,
   "vlog": 1,
   "ad": 1
@@ -30,6 +30,7 @@
   "92": "educational-1",
   "93": "educational-2",
   "94": "educational-3",
-  "95": "educational-4"
+  "95": "educational-4",
+  "96": "engaging-6"
  }
 }
