@@ -936,6 +936,7 @@ User: "Generate a full 3D version with high quality and 60FPS … best for insta
 
 ## Arshad page carousels (user, 26 Dec 2026)
 "For Arshad We have To create the Carusal Image Post and source will be our Reel only. In a Atleast one with same rule as Traders station": understood as one a day. Source = only our own Arshad reels. Own style, never the Traders Station theme or course slide. How: `pipeline/arshad-carousel/README.md`. Sets: `carousels/<date>-arshad-<topic>/`. READY: `carousels/2026-12-26-arshad-six-websites`, `carousels/2026-12-27-arshad-lok-adalat-challan` (timely: before 4 January, never after 7 January). The manager schedules.
+- 28 Dec 2026: carousels/2026-12-28-arshad-demat-5-cheezein (READY, evergreen), from our reel r89.
 
 ## r90 · Chhote traders ki community, photo and video story (@arshad_76__, 27 Dec 2026)
 Folder `reels/2026-12-27-arshad-community-photo-story` (M, A, B, C). The user sent this page's own live reel DhdUBWmNhpk (r82 M) and asked for it again in the mixed stock photo and stock video style.

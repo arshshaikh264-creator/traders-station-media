@@ -5,5 +5,5 @@
 - `node build.cjs a01.cjs` makes the slides in out/; it warns when text overflows. Objects in img/ come from pipeline/video-tools/covers3d (c3d.py).
 - Slides: cover, one point per slide (title, 3D object, web address or label pill, 3 short lines), save, share and follow slide last. Hinglish, words of the reel.
 - Music: next track from pipeline/arshad-trials/music.
-Reels already used: r81 (six websites), r77 (Lok Adalat, 27 Dec 2026). Done up to a02. Next: a03.
+Reels already used: r81 (six websites), r77 (Lok Adalat, 27 Dec 2026), r89 (Demat account, 28 Dec 2026). Done up to a03. Next: a04.
 - Fonts (DrukX, Inter) and the small profile picture (img/av.png) are not stored in this repo: take them from the working copy of the latest reel (web/fonts, web/img), or ask the user.
