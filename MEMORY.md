@@ -931,6 +931,14 @@ User: "Generate a full 3D version with high quality and 60FPS … best for insta
 ## Arshad page carousels (user, 26 Dec 2026)
 "For Arshad We have To create the Carusal Image Post and source will be our Reel only. In a Atleast one with same rule as Traders station": understood as one a day. Source = only our own Arshad reels. Own style, never the Traders Station theme or course slide. How: `pipeline/arshad-carousel/README.md`. Sets: `carousels/<date>-arshad-<topic>/`. READY: `carousels/2026-12-26-arshad-six-websites`, `carousels/2026-12-27-arshad-lok-adalat-challan` (timely: before 4 January, never after 7 January). The manager schedules.
 
+## r86 · YES Bank: open ya deal? (@arshad_76__, 27 Dec 2026)
+Folder `reels/2026-12-27-arshad-yes-bank-open-ya-deal` (M, A, B, C). Idea DhaPFh0gjeS (factsbyadvait); its title scene, price chart, "OPEN is not DEAL" cards, shareholding ring, vault door and hourglass are used, creator never shown. Left out: the CEO's photo, the mock newspaper card, the unconfirmed 51% and the price prediction. M/A: what happened on 24 December. B: 3 checks before buying on a headline. C: why 24.99%, open offer explained.
+- M and A are news: check for newer YES Bank / SMBC news before posting.
+- build.py now times section titles from the listened words (lt), not the aligner; keep this in the next reels.
+- New 3D objects in c3d.py: ybdeal, ybopen, yb3, yb2499, ybsrc, ybnse, ybmauka.
+- Music: M Spec Ops, A Screen Saver, B From Page to Practice, C Fresh Focus.
+- Not posted or scheduled by the maker. Next Arshad reel: r87.
+
 ## r85 · SEBI, algo software, ₹47.59 crore (@arshad_76__, 27 Dec 2026)
 Folder `reels/2026-12-27-arshad-sebi-algo-47-crore` (M, A, B, C). Idea DhX1gprIGX0 (financebyankita); its SEBI picture and headline card are used, cropped, creator never shown. M/A: the interim order of 23 December. B: 4 checks before buying algo software. C: how it worked, according to SEBI.
 - Allegations only, final decision pending: every version stays with "SEBI ke mutabik" or says so; nobody is named. Check for a newer SEBI update before posting.

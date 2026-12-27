@@ -1346,6 +1346,15 @@
         "status": "DONE: M main Tue 29 Dec 1 PM, C Trial Wed 30 Dec 2:30 PM, B Thu 31 Dec 4:30 PM, A Sun 3 Jan 2 PM IST. Do not schedule again.",
         "note": "Education only: no stock, broker or software suggested, no names. The order is interim; keep \"SEBI ke mutabik\". M, B and C are three different videos; A is M's body after a new hook. Covers in covers/. Captions in captions/.",
         "trials_status": "ready: M and A-C, use video/arshad_sebi_algo_<M,A-C>_kw.mp4"
+      },
+      {
+        "folder": "reels/2026-12-27-arshad-yes-bank-open-ya-deal",
+        "account": "arshad_76__",
+        "page_version": "M",
+        "trial_versions": "A-C",
+        "timely": "News of 24 December 2026, post M and A soon. First check for newer YES Bank / SMBC news: if a deal is announced or denied, do not post M and A. B (3 checks) and C (open offer) are evergreen.",
+        "note": "Education only: no buy or sell view on the share, and no 51% claim (not confirmed). M, B and C are three different videos; A is M's body after a new hook. Covers in covers/. Captions in captions/.",
+        "trials_status": "ready: M and A-C, use video/arshad_yes_bank_<M,A-C>_kw.mp4"
       }
     ]
   },

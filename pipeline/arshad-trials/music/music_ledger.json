@@ -478,5 +478,29 @@
   "version": "C",
   "type": "story",
   "track": "Abstract Anxiety"
+ },
+ {
+  "reel": "r86",
+  "version": "M",
+  "type": "story",
+  "track": "Spec Ops"
+ },
+ {
+  "reel": "r86",
+  "version": "A",
+  "type": "educational",
+  "track": "Screen Saver"
+ },
+ {
+  "reel": "r86",
+  "version": "B",
+  "type": "educational",
+  "track": "From Page to Practice"
+ },
+ {
+  "reel": "r86",
+  "version": "C",
+  "type": "educational",
+  "track": "Fresh Focus"
  }
 ]
