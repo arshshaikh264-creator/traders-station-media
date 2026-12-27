@@ -1313,7 +1313,7 @@
         "page_version": "M",
         "trial_versions": "A-C",
         "timely": "Evergreen.",
-        "status": "DONE: r82 is Trial only (user, 26 Dec 2026: \"R82 all reels will go On Trail Only\"), M too: no main feed, no Story, not on YouTube. M Sun 27 Dec 9:30 PM, B Mon 4 Jan 9 PM, C Tue 5 Jan 10 PM, A Wed 6 Jan 11 PM IST. Do not schedule again.",
+        "status": "DONE: r82 is Trial only (user, 26 Dec 2026: \"R82 all reels will go On Trail Only\"), M too: no main feed, no Story, not on YouTube. M Sun 27 Dec 9:30 PM, B Mon 4 Jan 10 PM, C Tue 5 Jan 11 PM, A Thu 7 Jan 11 AM IST. Do not schedule again.",
         "note": "Every version asks for the comment JOIN and promises a joining link: someone must reply with the link. Same idea as Traders Station's reel 88, but different scripts, covers and style: keep the two pages' posts on different days if possible. M, B and C are three different videos; A is M's body after a new hook. Covers in covers/. Captions in captions/.",
         "trials_status": "ready: M and A-C, use video/arshad_traders_community_<M,A-C>_kw.mp4"
       },
@@ -1323,7 +1323,7 @@
         "page_version": "M",
         "trial_versions": "A-C",
         "timely": "Evergreen.",
-        "status": "READY, not scheduled.",
+        "status": "DONE: B Trial Mon 28 Dec 10 AM, C Trial Sun 3 Jan 11 AM, M main Mon 4 Jan 8 PM, A Trial Wed 6 Jan 2 PM IST. Do not schedule again.",
         "note": "Education only: no stock, no trade, no profit claim. M, B and C are three different videos; A is M's body after a new hook. Covers in covers/. Captions in captions/.",
         "trials_status": "ready: M and A-C, use video/arshad_stop_loss_bheed_<M,A-C>_kw.mp4"
       }
@@ -1576,6 +1576,10 @@
       "nifty-wednesday-M": [
         "Mon 4 Jan 1:00 PM",
         "1d8ce640-9eac-42ba-a549-122e210c3eee"
+      ],
+      "2026-12-27-stop-loss-bheed-M": [
+        "Mon 4 Jan 8:00 PM",
+        "d37abb2f-b211-4751-91db-74065b08bd41"
       ]
     },
     "trials": {
@@ -2076,16 +2080,28 @@
         "b0edee39-21e5-48a8-884c-23b95bf0eb1d"
       ],
       "r82-traders-community-B": [
-        "Mon 4 Jan 9:00 PM",
+        "Mon 4 Jan 10:00 PM",
         "15224e51-eb23-4297-a5be-cf17d9dac869"
       ],
       "r82-traders-community-C": [
-        "Tue 5 Jan 10:00 PM",
+        "Tue 5 Jan 11:00 PM",
         "ff1f3add-2d0d-408c-aea4-959b8c7f4c9a"
       ],
       "r82-traders-community-A": [
-        "Wed 6 Jan 11:00 PM",
+        "Thu 7 Jan 11:00 AM",
         "18848c59-f4ea-493a-814b-d327262ead6b"
+      ],
+      "r83-stop-loss-B": [
+        "Mon 28 Dec 10:00 AM",
+        "e1a68cb4-1b8f-475d-a21e-8287102b4357"
+      ],
+      "r83-stop-loss-C": [
+        "Sun 3 Jan 11:00 AM",
+        "921737f9-c840-4817-a81f-83e4e4bbd1fc"
+      ],
+      "r83-stop-loss-A": [
+        "Wed 6 Jan 2:00 PM",
+        "32c5e8bc-0f9b-4029-a8ef-c759f35ba8ee"
       ]
     }
   }

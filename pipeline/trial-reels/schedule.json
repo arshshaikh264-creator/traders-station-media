@@ -1,5 +1,5 @@
 {
-  "_about": "Fixed IST post time for each Traders Station reel. The hourly Windsor task posts a folder only once its time here has passed, oldest first. Folders without a time here are NOT posted. RULE FROM SUN 27 DEC 2026 (user, 26 Dec 2026, evening: \"In a day we have to Go minimum 15 to maximum 18\", \"just talking about Trails 15-18 Trails\", \"A of every topic Then B of every Topic then C\", \"the repeat trail should not go on Same day\"): \"slots\" = 15 to 18 Trials a day, one an hour from 7 AM to 11 PM except 9 AM and 7 PM; more than 15 = a second one in an hour. \"main_slots\" = -m versions on the main page, 9 AM and 7 PM, cover_main.jpg as the cover. Plus 1 carousel at 12 PM (separate task). ORDER: rounds, A of every topic, then B of every topic, then C, then D, E, F. A TOPIC NEVER REPEATS WITHIN 24 HOURS of its last post, main included (user, 26 Dec 2026: \"Dont hold them Lined up them aswell , but topic should not repeat in last 24 Hours\"); plan at least 25 hours so a late run still keeps it. D, E and F are lined up, not held. IPO, news and dated topics may jump the round before they expire. Never at 12, 3 or 6 AM. If Instagram gives a new warning, tell the user at once and halve for 48 hours.",
+  "_about": "Fixed IST post time for each Traders Station reel. The hourly Windsor task posts a folder only once its time here has passed, oldest first. Folders without a time here are NOT posted. RULE FROM SUN 27 DEC 2026 (user, 26 Dec 2026, evening: \"In a day we have to Go minimum 15 to maximum 18\", \"just talking about Trails 15-18 Trails\", \"A of every topic Then B of every Topic then C\", \"the repeat trail should not go on Same day\"): \"slots\" = 15 to 18 Trials a day, one an hour from 7 AM to 11 PM except 9 AM and 7 PM; more than 15 = a second one in an hour. \"main_slots\" = -m versions on the main page, 9 AM and 7 PM, cover_main.jpg as the cover. Plus 1 carousel at 12 PM (separate task). ORDER: rounds, A of every topic, then B of every topic, then C, then D, E, F. A TOPIC NEVER REPEATS WITHIN 24 HOURS of its last post, main included (user, 26 Dec 2026: \"Dont hold them Lined up them aswell , but topic should not repeat in last 24 Hours\"); plan at least 25 hours so a late run still keeps it. D, E and F are lined up, not held. IPO, news and dated topics may jump the round before they expire. Never at 12, 3 or 6 AM. If Instagram gives a new warning, tell the user at once and halve for 48 hours. FROM 27 DEC 2026 (user: \"Go as per your suggestions\"): the best 2 new topics a day get the main feed; the M of every other topic goes in \"slots\" as a TRIAL (an -m folder in \"slots\" is a Trial, not main feed). Up to 18 Trials a day.",
   "slots": {
     "2026-12-21-ghar-lene-se-pehle-5-words-e": "2026-12-22T18:00:00+05:30",
     "2026-12-21-ghar-lene-se-pehle-5-words-f": "2026-12-22T18:30:00+05:30",
@@ -200,7 +200,21 @@
     "2026-12-16-groups-full-new-groups-a": "2027-01-06T11:00:00+05:30",
     "2026-12-19-ai-backup-plan-b": "2027-01-06T14:00:00+05:30",
     "2026-12-16-groups-full-new-groups-b": "2027-01-07T12:00:00+05:30",
-    "2026-12-16-groups-full-new-groups-c": "2027-01-08T13:00:00+05:30"
+    "2026-12-16-groups-full-new-groups-c": "2027-01-08T13:00:00+05:30",
+    "2026-12-27-whatsapp-sim-binding-rule-a": "2026-12-29T10:30:00+05:30",
+    "2026-12-27-whatsapp-sim-binding-rule-b": "2026-12-30T12:30:00+05:30",
+    "2026-12-27-whatsapp-sim-binding-rule-c": "2026-12-31T14:30:00+05:30",
+    "2026-12-27-jane-street-expiry-kahani-a": "2026-12-28T15:30:00+05:30",
+    "2026-12-27-jane-street-expiry-kahani-b": "2026-12-30T16:30:00+05:30",
+    "2026-12-27-jane-street-expiry-kahani-c": "2027-01-01T15:30:00+05:30",
+    "2026-12-27-gold-kharidne-ke-4-tarike-m": "2026-12-28T17:30:00+05:30",
+    "2026-12-27-gold-kharidne-ke-4-tarike-b": "2026-12-31T12:30:00+05:30",
+    "2026-12-27-gold-kharidne-ke-4-tarike-c": "2027-01-01T12:30:00+05:30",
+    "2026-12-27-gold-kharidne-ke-4-tarike-a": "2027-01-03T17:30:00+05:30",
+    "2026-12-26-chhote-traders-community-join-m": "2027-01-09T10:00:00+05:30",
+    "2026-12-26-chhote-traders-community-join-b": "2027-01-10T11:00:00+05:30",
+    "2026-12-26-chhote-traders-community-join-c": "2027-01-11T12:00:00+05:30",
+    "2026-12-26-chhote-traders-community-join-a": "2027-01-12T13:00:00+05:30"
   },
   "main_slots": {
     "2026-12-22-31-december-15-kaam-m": "2026-12-25T12:00:00+05:30",
@@ -208,7 +222,7 @@
     "2026-12-24-demat-freeze-proposal-m": "2026-12-25T18:00:00+05:30",
     "2026-12-23-gold-crash-byaaj-dar-m": "2026-12-26T15:00:00+05:30",
     "2026-12-24-defence-4-charts-budget-m": "2026-12-26T12:00:00+05:30",
-    "2026-12-23-sebi-sme-1-share-m": "2026-12-28T09:00:00+05:30",
+    "2026-12-23-sebi-sme-1-share-m": "2026-12-29T09:00:00+05:30",
     "2026-12-23-nse-vs-jio-ipo-m": "2026-12-26T09:00:00+05:30",
     "2026-12-24-restaurant-gst-bill-check-m": "2026-12-25T21:00:00+05:30",
     "2026-12-25-five-banks-cyber-attack-m": "2026-12-26T18:00:00+05:30",
@@ -216,7 +230,7 @@
     "2026-12-25-transline-ipo-company-zero-m": "2026-12-27T19:00:00+05:30",
     "2026-12-26-365-day-saving-challenge-m": "2026-12-30T19:00:00+05:30",
     "2026-12-26-mercury-to-gold-claim-m": "2026-12-27T09:00:00+05:30",
-    "2026-12-26-ayushman-70-plus-free-cover-m": "2026-12-29T09:00:00+05:30",
+    "2026-12-26-ayushman-70-plus-free-cover-m": "2027-01-06T09:00:00+05:30",
     "2026-12-21-chhote-traders-group-comment-in-m": "2027-01-04T09:00:00+05:30",
     "2026-12-25-flight-cancel-refund-rights-m": "2026-12-30T09:00:00+05:30",
     "2026-12-22-parents-phone-5-sarkari-apps-m": "2026-12-26T21:00:00+05:30",
@@ -230,6 +244,8 @@
     "2026-12-21-whatsapp-cta-traders-station-m": "2027-01-03T19:00:00+05:30",
     "2026-12-26-sona-1-lakh-ke-neeche-m": "2026-12-29T19:00:00+05:30",
     "2026-12-26-hallmark-asli-ya-nakli-m": "2026-12-31T19:00:00+05:30",
-    "2026-12-26-trading-seekho-10-steps-m": "2027-01-01T09:00:00+05:30"
+    "2026-12-26-trading-seekho-10-steps-m": "2027-01-01T09:00:00+05:30",
+    "2026-12-27-whatsapp-sim-binding-rule-m": "2026-12-28T09:00:00+05:30",
+    "2026-12-27-jane-street-expiry-kahani-m": "2027-01-05T19:00:00+05:30"
   }
 }
