@@ -676,5 +676,53 @@
   "version": "M",
   "type": "ad",
   "track": "Inspiration"
+ },
+ {
+  "reel": "r94",
+  "version": "M",
+  "type": "educational",
+  "track": "Funky Energy Loop"
+ },
+ {
+  "reel": "r94",
+  "version": "A",
+  "type": "story",
+  "track": "The Drama"
+ },
+ {
+  "reel": "r94",
+  "version": "B",
+  "type": "educational",
+  "track": "Driving Concern"
+ },
+ {
+  "reel": "r94",
+  "version": "C",
+  "type": "emotional",
+  "track": "Hidden Truth"
+ },
+ {
+  "reel": "r95",
+  "version": "M",
+  "type": "story",
+  "track": "Guerilla Tactics"
+ },
+ {
+  "reel": "r95",
+  "version": "A",
+  "type": "educational",
+  "track": "City Sunshine"
+ },
+ {
+  "reel": "r95",
+  "version": "B",
+  "type": "emotional",
+  "track": "Piano Magic Motive"
+ },
+ {
+  "reel": "r95",
+  "version": "C",
+  "type": "ad",
+  "track": "Advertime"
  }
 ]

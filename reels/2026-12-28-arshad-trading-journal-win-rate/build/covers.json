@@ -1,0 +1,50 @@
+{
+ "M": {
+  "t": [
+   "50% SE 80%",
+   "WIN RATE",
+   "KAISE?"
+  ],
+  "k": 0,
+  "c": "y",
+  "p": "Sirf ek aadat",
+  "o": "img/c_j_50.png",
+  "y": 760
+ },
+ "A": {
+  "t": [
+   "10 JEETE",
+   "10 HAARE",
+   "KAMAAI ₹0?"
+  ],
+  "k": 2,
+  "c": "r",
+  "p": "Galti kahan hai",
+  "o": "img/c_j_zero.png",
+  "y": 760
+ },
+ "B": {
+  "t": [
+   "HAR TRADE KI",
+   "5 CHEEZEIN",
+   "LIKHO"
+  ],
+  "k": 1,
+  "c": "y",
+  "p": "Trading journal",
+  "o": "img/c_cjournal.png",
+  "y": 760
+ },
+ "C": {
+  "t": [
+   "2 LOSS HUE",
+   "STRATEGY BADLI?",
+   "PEHLE RUKO"
+  ],
+  "k": 1,
+  "c": "r",
+  "p": "4 hafte ka plan",
+  "o": "img/c_j_30.png",
+  "y": 760
+ }
+}
