@@ -1452,7 +1452,8 @@
         "trial_versions": "A-C",
         "timely": "Evergreen, any day.",
         "note": "Education only, no buy or sell. Three different videos: M and A (20 trades, what the journal showed), B (5 things to write), C (4 week plan). Covers in covers/. Captions in captions/.",
-        "trials_status": "ready: M and A-C, use video/arshad_trading_journal_win_rate_<M,A-C>_kw.mp4"
+        "trials_status": "ready: M and A-C, use video/arshad_trading_journal_win_rate_<M,A-C>_kw.mp4",
+        "status": "DONE: M main Tue 5 Jan 2 PM, B/C/A Trials 4, 6, 8 Jan, booked 28 Dec, see _moves_2026_12_26_e"
       }
     ]
   },
@@ -1743,6 +1744,10 @@
       "2026-12-28-top-50-share-list-M": [
         "Tue 5 Jan 10:00 AM",
         "e5dad783-e577-466c-a6dc-3dc977923315"
+      ],
+      "2026-12-28-trading-journal-M": [
+        "Tue 5 Jan 2:00 PM",
+        "fcdbda6a-e2ac-43fc-9fae-de125428bf9e"
       ]
     },
     "trials": {
@@ -2389,6 +2394,18 @@
       "2026-12-28-top-50-share-list-A": [
         "Sat 9 Jan 11:00 AM",
         "b209dcf9-69d1-42c9-ab48-3d2939929338"
+      ],
+      "2026-12-28-trading-journal-B": [
+        "Mon 4 Jan 1:00 PM",
+        "cbe013e9-ac75-4985-9313-b5ccfc452190"
+      ],
+      "2026-12-28-trading-journal-C": [
+        "Wed 6 Jan 4:00 PM",
+        "d76623e4-3a4c-4e8f-9a93-80382854b8a6"
+      ],
+      "2026-12-28-trading-journal-A": [
+        "Fri 8 Jan 12:00 PM",
+        "b49baa29-8916-43a9-b538-82b9882e3ee2"
       ]
     }
   },
