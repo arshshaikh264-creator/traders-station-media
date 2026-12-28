@@ -939,12 +939,21 @@ User: "Generate a full 3D version with high quality and 60FPS … best for insta
 "For Arshad We have To create the Carusal Image Post and source will be our Reel only. In a Atleast one with same rule as Traders station": understood as one a day. Source = only our own Arshad reels. Own style, never the Traders Station theme or course slide. How: `pipeline/arshad-carousel/README.md`. Sets: `carousels/<date>-arshad-<topic>/`. READY: `carousels/2026-12-26-arshad-six-websites`, `carousels/2026-12-27-arshad-lok-adalat-challan` (timely: before 4 January, never after 7 January). The manager schedules.
 - 28 Dec 2026: carousels/2026-12-28-arshad-demat-5-cheezein (READY, evergreen), from our reel r89.
 
+## r93 · Top 50 share list aur uska sach (@arshad_76__, 28 Dec 2026)
+Folder `reels/2026-12-28-arshad-top-50-share-list-sach` (M, A, B, C). From finanshu69 DhetLi8uouF; M opens like it. NEW from this reel (user, 28 Dec 2026: "try to capture the 100% reference image", "with very high quality"): the reference's picture is used whole and full screen, its scene is softly continued above and below (cut.py), nothing is boxed, cropped or cut out; its small % line is replaced by our checked number on the card.
+- B is one star share 45% below its high (FOMO), C is survivorship bias and 3 questions. A = M's body.
+- Numbers: NSE closing prices of 24 December 2026. No stock is recommended.
+- Voice: the user's cloned voice. One track per version.
+- Best in the next 2 to 3 weeks. Not posted or scheduled by the maker. Next Arshad reel: r94.
+- Look fix, for every next Arshad reel: film grain is full size and light (lib index.html, was 4x enlarged and blotchy), and the shade behind the titles starts from nothing at the top (it left a straight line under the handle).
+
 ## r92 · Emotions, fear aur greed (@arshad_76__, 28 Dec 2026)
 Folder `reels/2026-12-28-arshad-emotions-fear-greed` (M, A, B, C). From dollarswithprasad DhdZP6Kva7D; M uses the same hook. Whole video on the reference's own glossy animation clips (cut.py paints out its captions and titles; frames are not pushed), our headings and captions on top. No creator face or name.
 - FIRST Arshad reel in the user's cloned voice (AI Awaaz My Voice, v2, speed 1), because the Speko balance no longer covers a reel. One voice in all four versions.
 - B is the SEBI August 2026 F&O study, C is position size maths on an example.
 - Music: M Inventing Flight, A Desert Fox Underscore, B Abstract Anxiety, C Goodnightmare.
 - Evergreen. Not posted or scheduled by the maker. Next Arshad reel: r93.
+- **BEING REPLACED on 28 Dec 2026 (afternoon; done when a commit "Arshad r92: new voice speed" is there): same names, same scripts, new files.** The voice went very slow on some lines (user, 28 Dec 2026), so all four were made again with an even speaking speed and a finer, lighter film grain. The copies booked at 11:20 AM are the OLD ones: the manager must swap them for the files in this folder.
 - SCHEDULED 28 Dec 11:20 AM check: M main Mon 4 Jan 8 PM; Trials B Sun 3 Jan 9:30 AM, C Tue 5 Jan 9 PM, A Thu 7 Jan 1 PM.
 
 ## r91 · 3-2-1 rule, overtrading rokne wala (@arshad_76__, 28 Dec 2026)

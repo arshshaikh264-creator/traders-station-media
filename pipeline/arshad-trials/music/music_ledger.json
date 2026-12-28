@@ -652,5 +652,29 @@
   "version": "C",
   "type": "educational",
   "track": "Goodnightmare"
+ },
+ {
+  "reel": "r93",
+  "version": "A",
+  "type": "story",
+  "track": "Spec Ops"
+ },
+ {
+  "reel": "r93",
+  "version": "B",
+  "type": "emotional",
+  "track": "Isolation Waltz"
+ },
+ {
+  "reel": "r93",
+  "version": "C",
+  "type": "educational",
+  "track": "Arpent"
+ },
+ {
+  "reel": "r93",
+  "version": "M",
+  "type": "ad",
+  "track": "Inspiration"
  }
 ]
