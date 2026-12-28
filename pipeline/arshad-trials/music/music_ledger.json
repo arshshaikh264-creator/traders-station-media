@@ -724,5 +724,29 @@
   "version": "C",
   "type": "ad",
   "track": "Advertime"
+ },
+ {
+  "reel": "r96",
+  "version": "M",
+  "type": "educational",
+  "track": "Beat One"
+ },
+ {
+  "reel": "r96",
+  "version": "A",
+  "type": "story",
+  "track": "Beginning of Conflict"
+ },
+ {
+  "reel": "r96",
+  "version": "B",
+  "type": "ad",
+  "track": "Groovin"
+ },
+ {
+  "reel": "r96",
+  "version": "C",
+  "type": "emotional",
+  "track": "Nostalgic Piano"
  }
 ]

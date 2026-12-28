@@ -939,6 +939,12 @@ User: "Generate a full 3D version with high quality and 60FPS … best for insta
 "For Arshad We have To create the Carusal Image Post and source will be our Reel only. In a Atleast one with same rule as Traders station": understood as one a day. SOURCE changed by the user on 28 Dec 2026 ("ok shift 2 to arshad for carousels"): the creator aismmarkets first, and our own Arshad reels when it has nothing new that fits. Own style, never the Traders Station theme or course slide. How: `pipeline/arshad-carousel/README.md`. Sets: `carousels/<date>-arshad-<topic>/`. READY: `carousels/2026-12-26-arshad-six-websites`, `carousels/2026-12-27-arshad-lok-adalat-challan` (timely: before 4 January, never after 7 January). The manager schedules.
 - 28 Dec 2026: carousels/2026-12-28-arshad-demat-5-cheezein (READY, evergreen), from our reel r89.
 
+## r95 · 50 pips ka kitna paisa? Lot size (@arshad_76__, 28 Dec 2026)
+Folder `reels/2026-12-28-arshad-lot-size-50-pips` (M, A, B, C). From dollarswithprasad DhfSsD2Bfxj; M opens with the same hook. The reference's own scenes are used whole and full screen, never its creator, name or handle.
+- M and A: gold 3,600 to 3,605 = $5 = 50 pips: 0.01 lot $5, 0.1 lot $50, 1 lot $500, and the loss is the same size. It tells people to look at the RBI Alert List before any forex app.
+- B: MCX gold 1 kg, mini 100 g, ten 10 g: a ₹100 move = ₹10,000, ₹1,000, ₹100. C: risk divided by the loss on 1 lot.
+- Voice: the user's cloned voice, even speed. One track per version. Not posted or scheduled by the maker. Next Arshad reel: r96.
+
 ## r94 · Trading journal: 50% se 71% win rate (@arshad_76__, 28 Dec 2026)
 Folder `reels/2026-12-28-arshad-trading-journal-win-rate` (M, A, B, C). From dollarswithprasad DhfX2ppBafv; M opens with the same hook. The reference's own scenes are used whole and full screen, never its creator, name or handle.
 - M and A: 20 trades, 10 and 10 = 50%, ₹0; without 6 trades that had no setup it is 10 of 14 = 71%, ₹6,000 (an example, charges apart). B: 5 things to write. C: a 4 week plan.

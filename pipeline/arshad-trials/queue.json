@@ -1454,6 +1454,15 @@
         "note": "Education only, no buy or sell. Three different videos: M and A (20 trades, what the journal showed), B (5 things to write), C (4 week plan). Covers in covers/. Captions in captions/.",
         "trials_status": "ready: M and A-C, use video/arshad_trading_journal_win_rate_<M,A-C>_kw.mp4",
         "status": "DONE: M main Tue 5 Jan 2 PM, B/C/A Trials 4, 6, 8 Jan, booked 28 Dec, see _moves_2026_12_26_e"
+      },
+      {
+        "folder": "reels/2026-12-28-arshad-lot-size-50-pips",
+        "account": "arshad_76__",
+        "page_version": "M",
+        "trial_versions": "A-C",
+        "timely": "Evergreen, any day.",
+        "note": "Education only, no buy or sell, no app or broker named. Three different videos: M and A (pips and lot size, RBI Alert List), B (MCX gold contracts), C (lot size formula). Covers in covers/. Captions in captions/.",
+        "trials_status": "ready: M and A-C, use video/arshad_lot_size_50_pips_<M,A-C>_kw.mp4"
       }
     ]
   },
