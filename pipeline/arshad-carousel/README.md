@@ -5,5 +5,5 @@ One carousel a day. SOURCE (changed by the user on 28 Dec 2026: "ok shift 2 to a
 - `node build.cjs a01.cjs` makes the slides in out/; it warns when text overflows. Objects in img/ come from pipeline/video-tools/covers3d (c3d.py).
 - Slides: cover, one point per slide (title, 3D object, web address or label pill, 3 short lines), save, share and follow slide last. Hinglish, words of the reel.
 - Music: next track from pipeline/arshad-trials/music.
-Reels already used: r81 (six websites), r77 (Lok Adalat, 27 Dec 2026), r89 (Demat account, 28 Dec 2026). Done up to a03. Next: a04.
+Reels already used: r81 (six websites), r77 (Lok Adalat, 27 Dec 2026), r89 (Demat account, 28 Dec 2026). From aismmarkets: a04 bank data claim and 4 locks (DhephbEo7qM, 29 Dec 2026). Done up to a04. Next: a05. Pictures of a reference go full width with `fb:[top,height,position]`, not in a small box.
 - Fonts (DrukX, Inter) and the small profile picture (img/av.png) are not stored in this repo: take them from the working copy of the latest reel (web/fonts, web/img), or ask the user.

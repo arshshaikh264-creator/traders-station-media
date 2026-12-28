@@ -820,5 +820,35 @@
   "version": "C",
   "type": "emotional",
   "track": "After the End"
+ },
+ {
+  "reel": "carousel a04",
+  "version": "all",
+  "type": "educational",
+  "track": "From Page to Practice"
+ },
+ {
+  "reel": "r100",
+  "version": "M",
+  "type": "educational",
+  "track": "Fresh Focus"
+ },
+ {
+  "reel": "r100",
+  "version": "A",
+  "type": "story",
+  "track": "Evil Incoming"
+ },
+ {
+  "reel": "r100",
+  "version": "B",
+  "type": "ad",
+  "track": "Funkeriffic"
+ },
+ {
+  "reel": "r100",
+  "version": "C",
+  "type": "emotional",
+  "track": "Isolation Waltz"
  }
 ]
