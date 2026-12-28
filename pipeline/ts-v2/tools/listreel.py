@@ -131,7 +131,7 @@ def synth():
             if V == 'C': s = (np.sign(np.sin(2*np.pi*fq*t))*.6)*np.exp(-t*9)*.06
             return s
         def pad(fs, d): t = tt(d); s = sum(np.sin(2*np.pi*q*t)+np.sin(2*np.pi*q*1.006*t+1) for q in fs); return lpf(s, 1200)*np.minimum(1, t/.8)*np.minimum(1, (d-t)/.8)*.035
-        import beds; root = N[:2] if len(N) == 3 and int(N[:2]) >= 79 else N; bid = beds.load()['reels'].get(root)
+        import beds; root = N[:3] if len(N) == 4 else N[:2] if len(N) == 3 and int(N[:2]) >= 79 else N; bid = beds.load()['reels'].get(root)
         if bid: beds.save(f'{R}/audio/music_{V}.wav', beds.render(bid, DUR, B(getattr(S, 'TURN', 1e9)), B(getattr(S, 'Q', 1e9))))
         else:
             bpm = {'A': 100, 'B': 112, 'C': 96}.get(V, 104); beat = 60/bpm

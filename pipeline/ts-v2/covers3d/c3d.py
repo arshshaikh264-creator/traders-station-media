@@ -559,6 +559,37 @@ def scene(n,out,spl):
             [bundle(-1.2,-.7,i*.335,m,None,(i%2)*.1) for i in range(2)]; [bundle(1.2,-.7,i*.335,m,None,(i%2)*.1) for i in range(4)]; pile(m,5,7,-.5,.5); cam((0,-10.2,3.2),(0,0,1.6),56)
         if n=='osgmp':
             e=empty(-.35,.45,1.95,(-.04,0,.14)); box(0,0,0,2.7,.24,2.0,m['dark'],.12,e); txt('GMP',0,-.42,-.02,1.1,m['gold'],ex=.07,p=e); [box(0,-.2,0,3.0,.1,.2,m['redg'],.04,e,(0,a,0)) for a in(.55,-.55)]; gavel(m,1.1,-.85,0,1.3,-.35); pile(m,5,8,-1.9,-.1); cam((0,-10.2,3.0),(0,0,1.4),56)
+    if n.startswith('aa'):   # asset allocation covers (TS reel 100)
+        W=m['white']; H=(math.pi/2,0,0); bl=mat('bl',(.03,.13,.6),.05,.18,coat=1); gy=mat('gy',(.12,.14,.2),.2,.25,coat=1); L0=(0,-9.9,3.4); T0=(0,0,1.5)
+        def bucket(x,y,M,s=1,word='',fill=True):
+            e=empty(x,y,0); bpy.ops.mesh.primitive_cone_add(vertices=96,radius1=.62*s,radius2=.86*s,depth=1.35*s,location=(0,0,.68*s)); o=bpy.context.object; [setattr(f,'use_smooth',len(f.vertices)==4) for f in o.data.polygons]; o.data.materials.append(M); par(o,e)
+            bpy.ops.mesh.primitive_torus_add(major_radius=.87*s,minor_radius=.07*s,location=(0,0,1.36*s),major_segments=96,minor_segments=20); o=bpy.context.object; [setattr(f,'use_smooth',True) for f in o.data.polygons]; o.data.materials.append(m['steel']); par(o,e)
+            bpy.ops.mesh.primitive_torus_add(major_radius=.86*s,minor_radius=.045*s,location=(0,.1*s,1.36*s),rotation=(math.pi/2-.35,0,0),major_segments=96,minor_segments=16); o=bpy.context.object; [setattr(f,'use_smooth',True) for f in o.data.polygons]; o.data.materials.append(m['steel']); par(o,e)
+            if fill: [coin(math.cos(i*2.4)*.45*s,math.sin(i*2.4)*.45*s,1.45*s+.05*(i%3),m,(.5*math.sin(i),.5*math.cos(i*1.7),i),.32*s,e) for i in range(9)]
+            if word: txt(word,0,-.86*s,.66*s,.42*s,W,(math.pi/2-.17,0,0),ex=.03,p=e)
+        if n=='aaone':
+            bucket(0,.2,m['red'],1.55); box(0,-1.35,.62,2.5,.24,.78,m['dark'],.1); txt('SAB YAHIN?',0,-1.49,.62,.46,m['gold'],ex=.03); [coin(-1.5+i*.75,.2,3.6-.35*abs(i-2)+.2*(i%2),m,(1.2,.4*i,.3),.36) for i in range(5)]
+        if n=='aafour':
+            for X,Y,M,q in((-.98,.75,bl,'EQUITY'),(.98,.75,m['green'],'DEBT'),(-.98,-1.0,m['gold'],'GOLD'),(.98,-1.0,gy,'CASH')): bucket(X,Y,M,1.0,q)
+            L0=(0,-9.6,6.0); T0=(0,0,1.0)
+        if n=='aarisk':
+            for i,h in enumerate((.6,1.1,1.8,2.7)): box(-1.75+i*.78,.3,h/2,.58,.7,h,m['green'],.08)
+            arrow3([(-2.0,1.2),(-.9,1.95),(-.2,2.5),(.95,3.7)],m['glow'],-.35,.1); e=empty(1.35,-.7,1.05,(0,0,-.12)); bpy.ops.mesh.primitive_cone_add(vertices=3,radius1=1.12,radius2=1.12,depth=.3,location=(0,0,0),rotation=(math.pi/2,0,0)); o=bpy.context.object; o.data.materials.append(m['redg']); b=o.modifiers.new('b','BEVEL'); b.width=.1; b.segments=6; par(o,e); txt('!',0,-.2,-.05,1.15,W,ex=.05,p=e); pile(m,5,7,-1.9,.2)
+        if n=='aafall':
+            arrow3([(-1.95,3.6),(-.9,2.5),(-.3,2.95),(1.0,1.3)],m['redg'],.3,.15); bundle(-.95,-.5,0,m,None,.15); bundle(-.95,-.5,.34,m,None,-.05); box(.75,-1.1,.55,2.0,.28,.92,m['red'],.1); txt('-40%',.75,-1.27,.55,.72,W,ex=.05); pile(m,5,8,-1.9,-.3)
+        if n=='aalots':   # lot size covers (Arshad r95)
+            bucket(-1.62,-.6,bl,.55); bucket(-.62,-.35,bl,.85,'0.1'); bucket(1.02,.1,bl,1.42,'1 LOT'); txt('0.01',-1.62,-1.12,.36,.3,W,(math.pi/2-.17,0,0),ex=.03)
+            box(1.3,.2,3.35,1.6,.2,.74,m['green'],.1); txt('$500',1.3,.07,3.35,.52,W,ex=.03); box(-1.62,-.6,1.45,.72,.16,.5,m['green'],.08); txt('$5',-1.62,-.7,1.45,.36,W,ex=.03)
+        if n=='aatwo':
+            person(-1.15,.1,0,mat('or',(1,.35,.02),0,.18,coat=1),1.1); person(1.15,.1,0,bl,1.1); box(-1.15,-.75,3.0,1.35,.26,.86,m['red'],.12); txt('$5',-1.15,-.92,3.0,.62,W,ex=.03); box(1.15,-.75,3.0,1.8,.26,.86,m['green'],.12); txt('$500',1.15,-.92,3.0,.6,W,ex=.03); pile(m,5,14,.2,1.9)
+        if n=='aamcx':
+            ingot(m,-.75,.35,0,2.3,1.1,.8,0,None,'1 KG',.42); ingot(m,1.35,-.15,0,1.15,.6,.42,-.1,None,'100 G',.2); ingot(m,1.5,-1.35,0,.62,.36,.24,-.1)
+            box(-.75,.35,1.75,2.3,.24,.8,m['green'],.12); txt('₹10,000',-.75,.19,1.75,.52,W,ex=.03); box(1.4,-.15,1.2,1.35,.2,.55,m['green'],.1); txt('₹1,000',1.4,-.28,1.2,.34,W,ex=.03); box(.5,-1.4,.3,.85,.18,.46,m['red'],.08); txt('₹100',.5,-1.52,.3,.28,W,ex=.03); L0=(0,-9.6,3.6)
+        if n=='aadice':
+            for X,Y,Z,r,k,M in((-.65,.1,1.0,.35,1.75,m['red']),(1.15,-.5,.62,-.3,1.15,bl)):
+                e=empty(X,Y,Z,(0,0,r)); box(0,0,0,k,k,k,M,.22*k,e); txt('?',0,-.5*k-.02,-.02,1.05*k,W,ex=.05,p=e); txt('LOT',0,-.1*k,.5*k+.02,.42*k,W,(0,0,0),ex=.03,p=e)
+            pile(m,5,9,-1.9,1.9)
+        pile(m,7,5,-2.0,2.0,-2.1,-1.8) if n=='aaone' else None; cam(L0,T0,54)
     if n.startswith('ir'):   # 2026 IPO report card covers (TS reel 99)
         W=m['white']; H=(math.pi/2,0,0); bl=mat('bl',(.03,.13,.6),.05,.18,coat=1); paper=mat('paper',(.93,.94,.95),0,.35,coat=.2); L0=(0,-9.9,2.9); T0=(0,0,1.5)
         if n=='ircard':
