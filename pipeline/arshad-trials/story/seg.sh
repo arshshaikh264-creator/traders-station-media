@@ -1,0 +1,4 @@
+# seg.sh <rNN> <V> <first frame> <end frame> : re-render only these frames and lay them on the finished video (final_V.mp4)
+cd /home/user/arshad/$1; export NODE_PATH=$(npm root -g); V=$2; D=seg$V; mkdir -p $D; O=$PWD/$D R=$PWD V=$V node ../lib/render.cjs seg $3 $4
+cp out/final_$V.mp4 out/old_$V.mp4; a=$(python3 -c "print($3/30)"); b=$(python3 -c "print(($4-.5)/30)")
+ffmpeg -nostdin -v error -y -i out/old_$V.mp4 -framerate 30 -start_number 0 -i $D/%04d.jpg -frames:v 99999 -filter_complex "[1:v]scale=in_range=full:out_range=tv:out_color_matrix=bt709,format=yuv420p,setpts=PTS+$a/TB[s];[0:v][s]overlay=enable='between(t,$a-0.001,$b)':eof_action=pass[v]" -map "[v]" -map 0:a -c:a copy -c:v libx264 -preset veryfast -crf 19 -maxrate 10M -bufsize 16M -pix_fmt yuv420p -movflags +faststart out/new_$V.mp4 && mv out/new_$V.mp4 out/final_$V.mp4 && echo "SEG $V"
