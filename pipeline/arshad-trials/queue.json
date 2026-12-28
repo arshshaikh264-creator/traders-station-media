@@ -2444,6 +2444,7 @@
       "reels/2026-12-27-arshad-upi-fail-100-roz/video/arshad_upi_100_roz_M_kw.mp4",
       "reels/2026-12-27-arshad-yes-bank-open-ya-deal/video/arshad_yes_bank_M_kw.mp4",
       "reels/2026-12-28-arshad-321-overtrading-rule/video/arshad_321_overtrading_rule_M_kw.mp4"
-    ]
+    ],
+    "_status": "DONE 28 Dec 2026, about 11 AM IST: all 22 scheduled mains now hold the new file with the cover on the first frames. Same post ids, times and captions, all confirmed scheduled in vidIQ. Live check on the page: SME IPO M after 2 PM. From now on, before scheduling any new main, check that its first frame is the designed cover (else run story/cover_first.sh)."
   }
 }
