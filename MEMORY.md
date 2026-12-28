@@ -944,6 +944,7 @@ Folder `reels/2026-12-28-arshad-emotions-fear-greed` (M, A, B, C). From dollarsw
 - B is the SEBI August 2026 F&O study, C is position size maths on an example.
 - Music: M Inventing Flight, A Desert Fox Underscore, B Abstract Anxiety, C Goodnightmare.
 - Evergreen. Not posted or scheduled by the maker. Next Arshad reel: r93.
+- SCHEDULED 28 Dec 11:20 AM check: M main Mon 4 Jan 8 PM; Trials B Sun 3 Jan 9:30 AM, C Tue 5 Jan 9 PM, A Thu 7 Jan 1 PM.
 
 ## r91 · 3-2-1 rule, overtrading rokne wala (@arshad_76__, 28 Dec 2026)
 Folder `reels/2026-12-28-arshad-321-overtrading-rule` (M, A, B, C). From dollarswithprasad DhdN0lfPYlV; M uses the same hook. Whole video on the reference's own cartoon clips (cut.py paints out its caption band; frames are not pushed), our headings and captions on top. No creator face or name.

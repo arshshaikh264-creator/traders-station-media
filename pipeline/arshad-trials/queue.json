@@ -1421,7 +1421,8 @@
         "trial_versions": "A-C",
         "timely": "Evergreen. B uses SEBI data for FY 2025-26, best in the next few months.",
         "note": "Education only, no stock is named. Three different videos: M and A (fear and greed, make a plan), B (SEBI data: 88 of 100 F&O traders in loss), C (trade plan maths in 1 minute). Covers in covers/. Captions in captions/.",
-        "trials_status": "ready: M and A-C, use video/arshad_emotions_fear_greed_<M,A-C>_kw.mp4"
+        "trials_status": "ready: M and A-C, use video/arshad_emotions_fear_greed_<M,A-C>_kw.mp4",
+        "status": "DONE: M main Mon 4 Jan 8 PM, B/C/A Trials, booked 28 Dec, see _moves_2026_12_26_e"
       }
     ]
   },
@@ -1704,6 +1705,10 @@
       "2026-12-28-321-overtrading-M": [
         "Mon 4 Jan 10:00 AM",
         "287a81d4-2874-4cb6-8f4e-0a2052cc58a8"
+      ],
+      "2026-12-28-fear-greed-M": [
+        "Mon 4 Jan 8:00 PM",
+        "364da830-7d4b-4064-90d5-8d9530d72772"
       ]
     },
     "trials": {
@@ -2326,6 +2331,18 @@
       "r90-community-photo-A": [
         "Thu 14 Jan 1:00 PM",
         "e0376adb-d317-407a-ba90-6dc3ccbc76a2"
+      ],
+      "2026-12-28-fear-greed-B": [
+        "Sun 3 Jan 9:30 AM",
+        "8c556f9d-f04c-41ff-8b81-516c9098a490"
+      ],
+      "2026-12-28-fear-greed-C": [
+        "Tue 5 Jan 9:00 PM",
+        "a6778c84-7c8e-4876-a749-52bccdadd20d"
+      ],
+      "2026-12-28-fear-greed-A": [
+        "Thu 7 Jan 1:00 PM",
+        "51f42a29-4233-44ec-b26c-c384d0b38415"
       ]
     }
   },
