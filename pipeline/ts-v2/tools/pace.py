@@ -45,11 +45,14 @@ def wsola(x,sr,ti,to):
                 r=X[nat:nat+N]; seg=X[c-S:c+S+N]; cc=np.correlate(seg,r,'valid'); en=np.sqrt(np.convolve(seg**2,np.ones(N),'valid')+1e-6); c=c-S+int(np.argmax(cc/en))
         y[k:k+N]+=X[c:c+N]*win; nrm[k:k+N]+=win; prev=c
     return (y/np.maximum(nrm,.2))[:M]
-def even(src,dst,ph,end=None,floor=.97,target=None,mx=1.5,gap=.26,log=True):
+MEDIUM=5.2 # user, 29 Dec 2026: 'You are also going very fast , pace should be medium' (was the clone's own 6.1): fast lines are slowed down too
+def even(src,dst,ph,end=None,floor=.97,target=None,mx=1.2,gap=.36,log=True):
+    target=min(target or MEDIUM,MEDIUM)
     x,sr=load(src); D=len(x)/sr; R,v=rates(x,sr,ph,end); med=target or np.average([r[4] for r in R],weights=[r[3] for r in R]); n=len(v); f=np.ones(n); rep=[]
     for (a,b,s,sp,r),(t,tx) in zip(R,ph):
         k=1.0
         if s>=3 and r<med*floor: k=min(mx,med*floor/r)
+        elif s>=3 and r>med*1.04: k=max(.84,med*1.04/r)
         f[int(a*100):int(b*100)]=k; rep.append((round(a,1),round(r,1),round(k,2),tx[:30]))
     f=np.convolve(np.pad(f,8,'edge'),np.ones(17)/17,'valid')[:n]; step=.01/f; i=0
     while i<n:
@@ -62,5 +65,5 @@ def even(src,dst,ph,end=None,floor=.97,target=None,mx=1.5,gap=.26,log=True):
         else: i+=1
     ti=np.arange(n+1)*.01; to=np.r_[0,np.cumsum(step)]; ti[-1]=max(ti[-1],0); y=wsola(x,sr,ti,to)
     o=wave.open(dst,'wb'); o.setnchannels(1); o.setsampwidth(2); o.setframerate(sr); o.writeframes((np.clip(y,-1,1)*32767).astype(np.int16).tobytes()); o.close()
-    if log: print(dst.split('/')[-1],f'{D:.2f}s -> {to[-1]:.2f}s, normal {med:.1f} syl/s, slowest {min(r[4] for r in R if r[2]>=3):.1f}, sped up:',[q for q in rep if q[2]>1.03])
+    if log: print(dst.split('/')[-1],f'{D:.2f}s -> {to[-1]:.2f}s, normal {med:.1f} syl/s, slowest {min(r[4] for r in R if r[2]>=3):.1f}, changed:',[q for q in rep if abs(q[2]-1)>.03])
     return lambda t: float(np.interp(t,ti,to))

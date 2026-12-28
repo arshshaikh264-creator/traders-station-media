@@ -1,14 +1,17 @@
 """hqfull.py video outdir clips.json mode(paint|board) : WHOLE reference frames (full 9:16, nothing cropped) for the full-screen HQ look.
 Only the creator's title, captions, handle, progress line and follow button are painted out; our own title and captions sit there.
-clips.json: {name:[start,seconds,...]}. Frames where the creator, mascot or avatar shows must not be listed. Out: v_<name>_NNN.jpg 1080x1920 30 fps + strip.jpg"""
+clips.json: {name:[start,seconds,title 1/0,caption top y]}. Frames where the creator, mascot or avatar shows must not be listed. Out: v_<name>_NNN.jpg 1080x1920 30 fps + strip.jpg"""
 import subprocess,sys,json,os,glob,numpy as np,cv2
 from concurrent.futures import ProcessPoolExecutor as P
 cv2.setNumThreads(1); src,out,C,mode=sys.argv[1],sys.argv[2],json.load(open(sys.argv[3])),sys.argv[4]; FOL=sys.argv[5].split(',') if len(sys.argv)>5 else []; os.makedirs(out,exist_ok=True)
 W,H=(720,1280) if mode=='paint' else (1080,1920); q=W/1080
 Z=[(40,95,470,200),(0,175,1080,480),(60,1420,1020,1720)]           # logo, label + title, captions + line + handle
-def paint(f,fol=0):
+def paint(f,fol=0,top=1,cy=1420):
     M=np.zeros((H,W),np.uint8); g=f.max(2)
     for i,(x0,y0,x1,y1) in enumerate(Z):
+        if i==1 and not top: continue                              # clip without a creator title
+        if i==1 and top==2: M[int(195*q):int(410*q),int(190*q):int(900*q)]=255; continue   # gold title on a bright sky: whole box
+        if i==2: y0=cy                                             # two-line caption starts higher
         x0,y0,x1,y1=[int(v*q) for v in(x0,y0,x1,y1)]; r=g[y0:y1,x0:x1]
         if i==0: M[y0:y1,x0:int(300*q)]=255 if (r.max()>150) else 0; continue
         t=cv2.subtract(r,cv2.morphologyEx(r,cv2.MORPH_OPEN,np.ones((37,37),np.uint8))); m=((t>38)&(r>120)).astype(np.uint8)
@@ -35,7 +38,7 @@ def one(k):
     t,d=C[k][:2]; b=subprocess.run(['ffmpeg','-v','error','-threads','1','-ss',str(t),'-t',str(d),'-i',src,'-vf',f'fps=30,scale={W}:{H}:flags=lanczos','-f','rawvideo','-pix_fmt','bgr24','-'],capture_output=True).stdout
     F=np.frombuffer(b,np.uint8).reshape(-1,H,W,3)
     for i,f in enumerate(F):
-        a=paint(f,k in FOL) if mode=='paint' else board(f)
+        a=paint(f,k in FOL,*C[k][2:4]) if mode=='paint' else board(f)
         if W!=1080: a=cv2.resize(a,(1080,1920),interpolation=cv2.INTER_LANCZOS4)
         a=cv2.bilateralFilter(a,5,14,3) if mode=='paint' else a; a=cv2.addWeighted(a,1.65,cv2.GaussianBlur(a,(0,0),1.6),-.65,0); cv2.imwrite(f'{out}/v_{k}_{i:03d}.jpg',a,[cv2.IMWRITE_JPEG_QUALITY,93])
     return k,len(F)
