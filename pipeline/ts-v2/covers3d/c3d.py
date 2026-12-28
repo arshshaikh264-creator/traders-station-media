@@ -524,6 +524,24 @@ def scene(n,out,spl):
             for i in range(5): box(-.6,-.09,.8-i*.42,.24,.06,.24,m['green'],.04,e); box(.2,-.09,.8-i*.42,1.05,.05,.1,m['dark'],.03,e)
             pile(m,5,9,-1.9,.3); cam((0,-10.2,3.2),(0,0,1.45),56)
         if n=='nf4': txt('4',-.75,.1,1.5,3.2,m['gold'],ex=.2); e=empty(1.15,-.2,1.15,(0,0,-.15)); [box(0,0,0,1.75,.22,.34,m['red'],.07,e,(0,q,0)) for q in(.785,-.785)]; pile(m,6,9,-1.9,.5); cam((0,-10.2,3.2),(0,0,1.45),56)
+    if n=='cvsme':
+        r=empty(-.7,.35,0,(-.06,0,.2)); box(0,0,1.6,2.2,.16,3.0,m['white'],.07,r); box(0,-.08,2.75,2.2,.12,.62,m['red'],.05,r); txt('SME IPO',0,-.17,2.73,.42,m['white'],ex=.012,p=r); txt('NEW RULES',0,-.12,2.1,.3,m['dark'],ex=.01,p=r)
+        for i in range(3): box(-.78,-.1,1.6-i*.42,.24,.06,.24,mat('okc',(.02,.6,.06),0,.25,emit=.4,coat=.6),.04,r); box(.2,-.1,1.6-i*.42,1.35,.05,.11,m['steel'],.03,r)
+        [bundle(1.35,.1,i*.335,m,None,(i%3-1)*.08) for i in range(3)]; coin(1.25,-.75,.62,m,(math.pi/2-.2,0,-.2),.55); pile(m,5,9,-1.9,.6); cam((0,-10.2,3.2),(0,0,1.45),56)
+    if n=='cvmed':
+        r=empty(-.35,.35,1.55,(0,0,.25)); g=mat('mdg',(.02,.62,.08),0,.2,emit=.25,coat=1); box(0,0,0,.95,.6,2.7,m['white'],.14,r); box(0,0,0,2.7,.6,.95,m['white'],.14,r); box(0,-.3,0,.6,.12,2.25,g,.06,r); box(0,-.306,0,2.25,.12,.58,g,.06,r)
+        arrow3([(.75,.55),(1.25,1.2),(1.5,1.0),(1.95,2.15)],m['gold'],-.55,.09)
+        for x,y,a in((1.35,-1.05,.5),(-1.5,-1.0,-.4)): e=empty(x,y,.24,(0,0,a)); cyl(-.22,0,0,.2,.46,m['red'],(0,math.pi/2,0),bev=.01,p=e); ball(-.45,0,0,.2,m['red'],e); cyl(.22,0,0,.2,.46,m['white'],(0,math.pi/2,0),bev=.01,p=e); ball(.45,0,0,.2,m['white'],e)
+        pile(m,7,7,-.8,.8,-1.9,-1.4); cam((0,-10.2,3.0),(0,0,1.45),56)
+    if n=='cvrba': stack(m,-.45,.25,3,L=1.25); e=empty(1.35,-.55,1.0,(-.05,0,-.15)); box(0,0,0,1.35,.2,.95,m['red'],.1,e); txt('36',0,-.12,.17,.5,m['white'],ex=.02,p=e); txt('TONNE',0,-.12,-.24,.27,m['white'],ex=.015,p=e); pile(m,5,13,-1.8,1.7); cam((0,-10.2,3.4),(0,0,1.3),56)
+    if n=='cvmcx':
+        r=empty(-.25,.45,1.75,(0,0,.14)); W=m['white']; cyl(0,0,0,1.42,.34,m['gold'],(math.pi/2,0,0),bev=.06,p=r,v=128); cyl(0,-.15,0,1.24,.1,m['screen'],(math.pi/2,0,0),p=r,v=128)
+        for i in range(12): a=i*math.pi/6; box(math.sin(a)*1.05,-.22,math.cos(a)*1.05,.07 if i%3 else .12,.05,.2 if i%3 else .28,W,.015,r,(0,a,0))
+        a=math.radians(357.5); box(math.sin(a)*.32,-.26,math.cos(a)*.32,.13,.05,.72,W,.03,r,(0,a,0)); a=math.radians(330); box(math.sin(a)*.46,-.3,math.cos(a)*.46,.09,.05,1.0,m['red'],.03,r,(0,a,0)); cyl(0,-.32,0,.1,.08,m['gold'],(math.pi/2,0,0),p=r)
+        ingot(m,1.15,-.85,0,1.35,.75,.42,-.2,None,'GOLD',.27); B=mat('oil',(.02,.03,.04),.5,.25,coat=.8); cyl(-1.55,-.55,.58,.42,1.15,B,bev=.05); [cyl(-1.55,-.55,z,.44,.07,m['red'],bev=.02) for z in(.3,.86)]; txt('OIL',-1.55,-.99,.58,.25,W,ex=.01); pile(m,5,7,-.9,.4,-1.9,-1.5); cam((0,-10.2,3.1),(0,0,1.5),56)
+    if n=='cvwa':
+        c=pm(); person(-1.05,.2,0,c['b'],1.15); person(1.1,.2,0,c['o'],1.15); bubble(-.85,.0,2.75,1.7,.8,m['white'],'HELP?',m['dark'],.38,tail=-1); bubble(.95,-.05,2.55,1.5,.75,mat('wg',(.02,.55,.1),0,.25,emit=.3,coat=.8),'HAAN!',m['white'],.36,tail=1); pile(m,5,12,-1.9,1.9); cam((0,-10.2,3.0),(0,0,1.5),56)
+    if n=='cvwed': r=empty(-.5,.35,0,(-.05,0,.2)); r.scale=(1.05,)*3; calen(m,r,'WED',1.0,'NIFTY'); arrow3([(.75,.4),(1.25,1.15),(1.5,.9),(2.0,2.3)],m['gold'],-.5,.1); [bundle(1.35,-.45,i*.335,m,None,(i%2)*.1) for i in range(1)]; pile(m,5,11,-1.9,1.6); cam((0,-10.2,3.1),(0,0,1.5),56)
     import os; s.render.resolution_percentage=int(os.environ.get('PCT',100)); s.render.filepath=out; bpy.ops.render.render(write_still=True)
 PCT=100
 if __name__=='__main__': scene(sys.argv[1],sys.argv[2],int(sys.argv[3]) if len(sys.argv)>3 else 64)

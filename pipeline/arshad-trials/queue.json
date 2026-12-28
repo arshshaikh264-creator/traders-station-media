@@ -2328,5 +2328,122 @@
         "e0376adb-d317-407a-ba90-6dc3ccbc76a2"
       ]
     }
+  },
+  "_cover_fix_2026_12_28": {
+    "_about": "User, 28 Dec 2026: 'Cover is not going as per plan'. vidIQ has no cover field, so Instagram showed each video's first frame on the grid. The *_M_kw.mp4 files listed here now carry the designed 3D cover on their first 3 frames (same length, same sound). The scheduled vidIQ posts still hold the OLD upload: replace the media with the new file, keep the time. For Trials: story/cover_first.sh in.mp4 cover.jpg out.mp4 before upload (after the zoom-out). New reels from r92 on carry the cover already in every _kw file.",
+    "posts_to_swap": {
+      "sme-ipo-new-rules-M": [
+        "Mon 28 Dec 2:00 PM",
+        "9e39c610-1deb-4626-a00e-3f48429e50a0"
+      ],
+      "medtech-sector-M": [
+        "Mon 4 Jan 2:00 PM",
+        "db1d6bea-00ab-45b6-a76f-2ee0427e0eee"
+      ],
+      "rba-gold-sale-M": [
+        "Tue 29 Dec 8:00 PM",
+        "3835819f-1e18-4b61-9e12-4623ab68b9ce"
+      ],
+      "us-job-M": [
+        "Wed 30 Dec 10:00 AM",
+        "3dc914bd-ae8e-4862-88c5-caedd612664e"
+      ],
+      "commodity-evening-M": [
+        "Sun 3 Jan 2:00 PM",
+        "3e6286df-09ad-4ae7-8c13-f2fe5f38c45b"
+      ],
+      "bank-cash-crunch-M": [
+        "Thu 31 Dec 10:00 AM",
+        "0259476e-a817-40ae-9057-00b9e4b5dbab"
+      ],
+      "predictions-M": [
+        "Thu 31 Dec 8:00 PM",
+        "6f09bae2-8627-46c0-9c23-9e6699fad937"
+      ],
+      "cash-ghar-M": [
+        "Fri 1 Jan 10:00 AM",
+        "7f3ce7eb-3b55-4072-bd1f-ea792547ed0e"
+      ],
+      "lok-adalat-M": [
+        "Fri 1 Jan 8:00 PM",
+        "1bfb2afa-ff27-4cc0-ae0f-74b369f0646b"
+      ],
+      "lic-M": [
+        "Fri 1 Jan 2:00 PM",
+        "6fcce8e4-af63-433f-a9da-16db84867719"
+      ],
+      "swp-M": [
+        "Sat 2 Jan 8:00 PM",
+        "887dbdee-f907-4a5b-8d20-7ca8ec0c1efe"
+      ],
+      "six-websites-M": [
+        "Sat 2 Jan 2:00 PM",
+        "fc230072-7a91-4b42-a80a-89c37fb2c335"
+      ],
+      "whatsapp-cta-M": [
+        "Sun 3 Jan 8:00 PM",
+        "e0b90a72-94b3-4ed3-9ba7-8844c37abd47"
+      ],
+      "nifty-wednesday-M": [
+        "Sat 2 Jan 10:00 AM",
+        "1d8ce640-9eac-42ba-a549-122e210c3eee"
+      ],
+      "2026-12-27-stop-loss-bheed-M": [
+        "Thu 31 Dec 2:00 PM",
+        "d37abb2f-b211-4751-91db-74065b08bd41"
+      ],
+      "2026-12-27-sebi-algo-47-crore-M": [
+        "Tue 29 Dec 10:00 AM",
+        "1c0ad300-f46a-40a3-b80b-df086df9d54b"
+      ],
+      "2026-12-27-upi-fail-100-roz-M": [
+        "Wed 30 Dec 8:00 PM",
+        "cf536de4-ca4f-41f9-ac40-be8a848881fc"
+      ],
+      "2026-12-27-yes-bank-open-ya-deal-M": [
+        "Mon 28 Dec 8:00 PM",
+        "bef442ef-5d4e-4eb9-a95c-1d7b7f334f03"
+      ],
+      "nifty-laal-saal-M": [
+        "Tue 29 Dec 2:00 PM",
+        "185fdafd-603d-47ab-8b25-cfa1c40a21ab"
+      ],
+      "silver-fomo-M": [
+        "Wed 30 Dec 2:00 PM",
+        "31fe4dc9-8e1f-4621-96c0-ebb2f711fd8f"
+      ],
+      "demat-account-M": [
+        "Sun 3 Jan 10:00 AM",
+        "aa1363f3-84a1-4546-ba3a-08e7952dfb3a"
+      ],
+      "2026-12-28-321-overtrading-M": [
+        "Mon 4 Jan 10:00 AM",
+        "287a81d4-2874-4cb6-8f4e-0a2052cc58a8"
+      ]
+    },
+    "files": [
+      "reels/2026-12-21-arshad-rba-gold-sale/arshad_rba-gold-sale_M_kw.mp4",
+      "reels/2026-12-21-arshad-whatsapp-cta/arshad_whatsapp-cta_M_kw.mp4",
+      "reels/2026-12-22-arshad-commodity-evening/arshad_commodity-evening_M_kw.mp4",
+      "reels/2026-12-23-arshad-bank-cash-crunch/arshad_bank-cash-crunch_M_kw.mp4",
+      "reels/2026-12-25-arshad-medtech-sector/video/arshad_medtech_sector_M_kw.mp4",
+      "reels/2026-12-25-arshad-nifty-wednesday/arshad_nifty-wednesday_M_kw.mp4",
+      "reels/2026-12-25-arshad-sme-ipo-new-rules/arshad_sme-ipo-new-rules_M_kw.mp4",
+      "reels/2026-12-26-arshad-2027-predictions/video/arshad_2027_predictions_M_kw.mp4",
+      "reels/2026-12-26-arshad-cash-ghar-par/video/arshad_cash_ghar_par_M_kw.mp4",
+      "reels/2026-12-26-arshad-lic-kamaai/video/arshad_lic_kamaai_M_kw.mp4",
+      "reels/2026-12-26-arshad-lok-adalat-challan/video/arshad_lok_adalat_challan_M_kw.mp4",
+      "reels/2026-12-26-arshad-six-websites/video/arshad_six_websites_M_kw.mp4",
+      "reels/2026-12-26-arshad-swp-ka-sach/video/arshad_swp_ka_sach_M_kw.mp4",
+      "reels/2026-12-26-arshad-us-company-job/video/arshad_us_company_job_M_kw.mp4",
+      "reels/2026-12-27-arshad-demat-account-kya-hai/video/arshad_demat_account_kya_hai_M_kw.mp4",
+      "reels/2026-12-27-arshad-nifty-pehla-laal-saal/video/arshad_nifty_pehla_laal_saal_M_kw.mp4",
+      "reels/2026-12-27-arshad-sebi-algo-47-crore/video/arshad_sebi_algo_M_kw.mp4",
+      "reels/2026-12-27-arshad-silver-fomo/video/arshad_silver_fomo_M_kw.mp4",
+      "reels/2026-12-27-arshad-stop-loss-bheed/video/arshad_stop_loss_bheed_M_kw.mp4",
+      "reels/2026-12-27-arshad-upi-fail-100-roz/video/arshad_upi_100_roz_M_kw.mp4",
+      "reels/2026-12-27-arshad-yes-bank-open-ya-deal/video/arshad_yes_bank_M_kw.mp4",
+      "reels/2026-12-28-arshad-321-overtrading-rule/video/arshad_321_overtrading_rule_M_kw.mp4"
+    ]
   }
 }
