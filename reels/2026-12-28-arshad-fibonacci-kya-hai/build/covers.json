@@ -1,0 +1,50 @@
+{
+ "M": {
+  "t": [
+   "FIBONACCI",
+   "KYA HAI?",
+   "TRADING MEIN"
+  ],
+  "k": 0,
+  "c": "y",
+  "p": "Zero se samjho",
+  "o": "img/c_j_spi.png",
+  "y": 760
+ },
+ "A": {
+  "t": [
+   "SUNFLOWER",
+   "AUR CHART",
+   "EK HI NUMBER"
+  ],
+  "k": 2,
+  "c": "y",
+  "p": "0.618 ka raaz",
+  "o": "img/c_j_sun.png",
+  "y": 760
+ },
+ "B": {
+  "t": [
+   "FIBONACCI",
+   "3 GALTIYAN",
+   "SAB KARTE HAIN"
+  ],
+  "k": 1,
+  "c": "r",
+  "p": "Level kaam kyun nahi karta",
+  "o": "img/c_j_three.png",
+  "y": 760
+ },
+ "C": {
+  "t": [
+   "FIBONACCI",
+   "BINA TOOL",
+   "NIKALO"
+  ],
+  "k": 1,
+  "c": "y",
+  "p": "Sirf calculator se",
+  "o": "img/c_j_calc.png",
+  "y": 760
+ }
+}

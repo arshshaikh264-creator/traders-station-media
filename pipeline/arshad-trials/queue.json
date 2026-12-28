@@ -1481,6 +1481,15 @@
         "timely": "M and A are best before 31 January 2027 (last day for the public's views). B and C are evergreen.",
         "note": "Awareness only. Three different videos: M and A (cybersquatting and the government paper), B (5 checks before paying), C (what to do in the first hour, 1930). Covers in covers/. Captions in captions/.",
         "trials_status": "ready: M and A-C, use video/arshad_nakli_website_cybersquatting_<M,A-C>_kw.mp4"
+      },
+      {
+        "folder": "reels/2026-12-28-arshad-fibonacci-kya-hai",
+        "account": "arshad_76__",
+        "page_version": "M",
+        "trial_versions": "A-C",
+        "timely": "Evergreen, any day.",
+        "note": "Education only, no buy or sell. Three different videos: M and A (what Fibonacci is), B (3 mistakes), C (levels with a calculator). Covers in covers/. Captions in captions/.",
+        "trials_status": "ready: M and A-C, use video/arshad_fibonacci_kya_hai_<M,A-C>_kw.mp4"
       }
     ]
   },
