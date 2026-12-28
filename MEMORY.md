@@ -1102,3 +1102,4 @@ Folder `reels/2026-12-26-arshad-six-websites` (M, A, B, C). Idea DhX2spBoCPd, on
 - Traders Station: Jio Payments Bank M main today 3 PM (C 30 Dec, B 1 Jan, A 4 Jan); five-banks Trials moved later to stay apart; index fund M moved to Mon 4 Jan 7 PM. Community photo story (reel 96) all Trials 5, 7, 13, 15 Jan.
 - Arshad: 3-2-1 overtrading B 2 Jan, C 3 Jan, M main Mon 4 Jan 10 AM, A 6 Jan. Community photo story (r90) all Trials 2, 10, 12, 14 Jan. The two pages' community photo reels are never on the same day: the evening fill must not pull them forward.
 - Carousels: Arshad demat today 5:30 PM; Traders Station bank-app-down Sat 2 Jan 12 PM (goes out of date: re-check first).
+- Status Mon 28 Dec 2:15 PM IST (@arshad_76__, since Sun 8:15 PM): 14 posts LIVE, 0 failures. Page: COVID is back M (10 AM), SME IPO rules M (2 PM). r82 community M went as a Trial. US job/GCC Trial due 3 PM. Links in queue.json.
