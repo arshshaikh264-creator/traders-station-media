@@ -1,0 +1,50 @@
+{
+ "M": {
+  "t": [
+   "PAYMENT SE",
+   "PEHLE",
+   "VERIFY KARO"
+  ],
+  "k": 2,
+  "c": "y",
+  "p": "Nakli website se bacho",
+  "o": "img/c_j_fake.png",
+  "y": 760
+ },
+ "A": {
+  "t": [
+   "SAB ASLI",
+   "WEBSITE NAKLI",
+   "PAISA GAAYAB"
+  ],
+  "k": 1,
+  "c": "r",
+  "p": "Cybersquatting",
+  "o": "img/c_j_hook.png",
+  "y": 760
+ },
+ "B": {
+  "t": [
+   "WEBSITE ASLI",
+   "YA NAKLI?",
+   "5 CHECK"
+  ],
+  "k": 1,
+  "c": "y",
+  "p": "Payment se pehle dekho",
+  "o": "img/c_j_five.png",
+  "y": 760
+ },
+ "C": {
+  "t": [
+   "PAISE GAYE?",
+   "1930 PAR",
+   "CALL KARO"
+  ],
+  "k": 1,
+  "c": "r",
+  "p": "Agla 1 ghanta keemti",
+  "o": "img/c_rfphone.png",
+  "y": 760
+ }
+}

@@ -939,6 +939,12 @@ User: "Generate a full 3D version with high quality and 60FPS … best for insta
 "For Arshad We have To create the Carusal Image Post and source will be our Reel only. In a Atleast one with same rule as Traders station": understood as one a day. SOURCE changed by the user on 28 Dec 2026 ("ok shift 2 to arshad for carousels"): the creator aismmarkets first, and our own Arshad reels when it has nothing new that fits. Own style, never the Traders Station theme or course slide. How: `pipeline/arshad-carousel/README.md`. Sets: `carousels/<date>-arshad-<topic>/`. READY: `carousels/2026-12-26-arshad-six-websites`, `carousels/2026-12-27-arshad-lok-adalat-challan` (timely: before 4 January, never after 7 January). The manager schedules.
 - 28 Dec 2026: carousels/2026-12-28-arshad-demat-5-cheezein (READY, evergreen), from our reel r89.
 
+## r97 · Nakli website, cybersquatting aur 1930 (@arshad_76__, 28 Dec 2026)
+Folder `reels/2026-12-28-arshad-nakli-website-cybersquatting` (M, A, B, C). From a watched creator (DhfaKzoSphk); M opens with the same hook. The reference's own scenes are used whole and full screen, never its creator, name or handle.
+- Facts: the IT Ministry (MeitY) put out a consultation paper on online safety on 24 December 2026, views till 31 January 2027 on MyGov; it is NOT a law. Helpline 1930, cybercrime.gov.in.
+- M and A: best before 31 January 2027.
+- Voice: the user's cloned voice, even speed. One track per version. Not posted or scheduled by the maker. Next Arshad reel: r98.
+
 ## r96 · Support aur resistance kya hota hai (@arshad_76__, 28 Dec 2026)
 Folder `reels/2026-12-28-arshad-support-resistance-kya-hai` (M, A, B, C). From dollarswithprasad Dhe98tlPh6P; M opens with the same hook. The reference's own scenes are used whole and full screen, never its creator, name or handle.
 - M and A: what support and resistance are, zone and not one number, a level can break. B: role reversal and fake breakout. C: draw zones in 4 steps.
