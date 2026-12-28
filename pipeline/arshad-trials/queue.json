@@ -1401,7 +1401,8 @@
         "trial_versions": "M, A-C",
         "timely": "Evergreen, any day.",
         "note": "M GOES ON TRIAL TOO, not on the main feed (user, 27 Dec 2026: \"M version will also go on trail for this video\"). New look for r82 (its M went live on 27 Dec, reel DhdUBWmNhpk): same script, new voice, all new pictures. Keep it some days away from r82's posts, and do not post both looks of the same version close together. Says 'comment JOIN, joining link bhej dunga': someone must reply with the link. Covers in covers/. Captions in captions/.",
-        "trials_status": "ready: M and A-C, use video/arshad_community_photo_story_<M,A-C>_kw.mp4"
+        "trials_status": "ready: M and A-C, use video/arshad_community_photo_story_<M,A-C>_kw.mp4",
+        "status": "DONE: all booked as Trials 28 Dec, see _moves_2026_12_26_e. B, C, A kept from 10 Jan on purpose, away from r82 (4, 5, 7 Jan) and from Traders Station reel 96 (5, 7, 13, 15 Jan): do not pull forward"
       },
       {
         "folder": "reels/2026-12-28-arshad-321-overtrading-rule",
@@ -1410,7 +1411,8 @@
         "trial_versions": "A-C",
         "timely": "Evergreen, any day.",
         "note": "Education only, no stock is named. Three different videos: M and A (the 3-2-1 rule), B (what 10 trades a day cost), C (4 signs and 3 limits). Covers in covers/. Captions in captions/.",
-        "trials_status": "ready: M and A-C, use video/arshad_321_overtrading_rule_<M,A-C>_kw.mp4"
+        "trials_status": "ready: M and A-C, use video/arshad_321_overtrading_rule_<M,A-C>_kw.mp4",
+        "status": "DONE: M main Mon 4 Jan 10 AM, B/C/A Trials, booked 28 Dec, see _moves_2026_12_26_e"
       }
     ]
   },
@@ -1689,6 +1691,10 @@
       "demat-account-M": [
         "Sun 3 Jan 10:00 AM",
         "aa1363f3-84a1-4546-ba3a-08e7952dfb3a"
+      ],
+      "2026-12-28-321-overtrading-M": [
+        "Mon 4 Jan 10:00 AM",
+        "287a81d4-2874-4cb6-8f4e-0a2052cc58a8"
       ]
     },
     "trials": {
@@ -2283,6 +2289,34 @@
       "demat-account-A": [
         "Wed 6 Jan 5:00 PM",
         "dff70275-4c25-41b6-9feb-488dbca47c7e"
+      ],
+      "2026-12-28-321-overtrading-B": [
+        "Sat 2 Jan 7:30 AM",
+        "f46a85c3-f804-4405-90fc-f2db58cc9b92"
+      ],
+      "2026-12-28-321-overtrading-C": [
+        "Sun 3 Jan 8:30 AM",
+        "31dfbfd7-4dec-406e-a2fa-ff7400cce95e"
+      ],
+      "2026-12-28-321-overtrading-A": [
+        "Wed 6 Jan 11:00 AM",
+        "abd6248d-8e39-4b76-8300-82457f8cbc59"
+      ],
+      "r90-community-photo-M-as-trial": [
+        "Sat 2 Jan 4:30 PM",
+        "f529077c-a0b7-48bb-8c3d-965e30f4a91c"
+      ],
+      "r90-community-photo-B": [
+        "Sun 10 Jan 12:00 PM",
+        "7e0ec31d-d00e-4867-9e9c-cd2d2c749ef4"
+      ],
+      "r90-community-photo-C": [
+        "Tue 12 Jan 5:00 PM",
+        "097943c1-4070-4111-a29f-b3531a2dbb47"
+      ],
+      "r90-community-photo-A": [
+        "Thu 14 Jan 1:00 PM",
+        "e0376adb-d317-407a-ba90-6dc3ccbc76a2"
       ]
     }
   }
