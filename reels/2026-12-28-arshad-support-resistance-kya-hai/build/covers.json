@@ -1,0 +1,50 @@
+{
+ "M": {
+  "t": [
+   "SUPPORT AUR",
+   "RESISTANCE",
+   "KYA HOTA HAI?"
+  ],
+  "k": 1,
+  "c": "y",
+  "p": "Sabse aasaan bhasha",
+  "o": "img/c_j_two.png",
+  "y": 760
+ },
+ "A": {
+  "t": [
+   "PRICE HAR BAAR",
+   "YAHIN SE",
+   "PALTA KYUN?"
+  ],
+  "k": 2,
+  "c": "y",
+  "p": "Ye ittefaq nahi hai",
+  "o": "img/c_j_zone.png",
+  "y": 760
+ },
+ "B": {
+  "t": [
+   "SUPPORT",
+   "TOOT GAYA!",
+   "AB KYA?"
+  ],
+  "k": 1,
+  "c": "r",
+  "p": "Role reversal samjho",
+  "o": "img/c_j_brk.png",
+  "y": 760
+ },
+ "C": {
+  "t": [
+   "LEVEL KHUD",
+   "BANAO",
+   "4 STEP MEIN"
+  ],
+  "k": 2,
+  "c": "y",
+  "p": "Support-resistance",
+  "o": "img/c_j_four.png",
+  "y": 760
+ }
+}
