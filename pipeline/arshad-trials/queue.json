@@ -1429,7 +1429,7 @@
         "timely": "Evergreen. B uses SEBI data for FY 2025-26, best in the next few months.",
         "note": "Education only, no stock is named. Three different videos: M and A (fear and greed, make a plan), B (SEBI data: 88 of 100 F&O traders in loss), C (trade plan maths in 1 minute). Covers in covers/. Captions in captions/.",
         "trials_status": "ready: M and A-C, use video/arshad_emotions_fear_greed_<M,A-C>_kw.mp4",
-        "status": "DONE: M main Mon 4 Jan 8 PM, B/C/A Trials, booked 28 Dec, see _moves_2026_12_26_e"
+        "status": "DONE: M main Mon 4 Jan 8 PM, B/C/A Trials, booked 28 Dec, see _moves_2026_12_26_e; media of all 4 posts replaced with the new-voice files 28 Dec 5:25 PM"
       },
       {
         "folder": "reels/2026-12-28-arshad-top-50-share-list-sach",
@@ -1438,7 +1438,8 @@
         "trial_versions": "A-C",
         "timely": "Prices are of 24 Dec 2026: M, A and B best in the next 2 to 3 weeks. C stays good for longer.",
         "note": "Education only, no buy or sell. Three different videos: M and A (the list and why it is only a lesson), B (Sterlite Technologies: +467% in a year but 45% below its high), C (survivorship bias, 3 questions). Covers in covers/. Captions in captions/.",
-        "trials_status": "ready: M and A-C, use video/arshad_top_50_share_list_sach_<M,A-C>_kw.mp4"
+        "trials_status": "ready: M and A-C, use video/arshad_top_50_share_list_sach_<M,A-C>_kw.mp4",
+        "status": "DONE: M main Tue 5 Jan 10 AM, B/C/A Trials 6, 7, 9 Jan, booked 28 Dec, see _moves_2026_12_26_e. Returns run from 29 Dec 2025 to 24 Dec 2026; the posted captions say so"
       }
     ]
   },
@@ -1725,6 +1726,10 @@
       "2026-12-28-fear-greed-M": [
         "Mon 4 Jan 8:00 PM",
         "364da830-7d4b-4064-90d5-8d9530d72772"
+      ],
+      "2026-12-28-top-50-share-list-M": [
+        "Tue 5 Jan 10:00 AM",
+        "e5dad783-e577-466c-a6dc-3dc977923315"
       ]
     },
     "trials": {
@@ -2359,6 +2364,18 @@
       "2026-12-28-fear-greed-A": [
         "Thu 7 Jan 1:00 PM",
         "51f42a29-4233-44ec-b26c-c384d0b38415"
+      ],
+      "2026-12-28-top-50-share-list-B": [
+        "Wed 6 Jan 12:00 PM",
+        "1102a98e-a68f-4c60-9057-a6f041627acf"
+      ],
+      "2026-12-28-top-50-share-list-C": [
+        "Thu 7 Jan 3:00 PM",
+        "69f5dd16-b037-4384-b4dc-a2f21e3a9b27"
+      ],
+      "2026-12-28-top-50-share-list-A": [
+        "Sat 9 Jan 11:00 AM",
+        "b209dcf9-69d1-42c9-ab48-3d2939929338"
       ]
     }
   },
