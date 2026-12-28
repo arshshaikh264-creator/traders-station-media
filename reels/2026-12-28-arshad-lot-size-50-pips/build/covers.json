@@ -1,0 +1,50 @@
+{
+ "M": {
+  "t": [
+   "50 PIPS",
+   "KITNA PAISA",
+   "BANEGA?"
+  ],
+  "k": 0,
+  "c": "y",
+  "p": "Lot size ka khel",
+  "o": "img/c_aalots.png",
+  "y": 760
+ },
+ "A": {
+  "t": [
+   "SAME GOLD",
+   "$5 YA $500?",
+   "AISA KAISE"
+  ],
+  "k": 1,
+  "c": "y",
+  "p": "Farq sirf ek cheez ka",
+  "o": "img/c_aatwo.png",
+  "y": 760
+ },
+ "B": {
+  "t": [
+   "GOLD ₹100 HILA",
+   "₹10,000 BANE?",
+   "MCX KA SACH"
+  ],
+  "k": 1,
+  "c": "y",
+  "p": "3 contract, 3 hisaab",
+  "o": "img/c_aamcx.png",
+  "y": 760
+ },
+ "C": {
+  "t": [
+   "LOT SIZE",
+   "ANDAAZE SE",
+   "MAT LO"
+  ],
+  "k": 2,
+  "c": "r",
+  "p": "1 formula likh lo",
+  "o": "img/c_aadice.png",
+  "y": 760
+ }
+}
