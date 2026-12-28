@@ -1,0 +1,50 @@
+{
+ "M": {
+  "t": [
+   "MUTUAL FUND",
+   "KA SABSE BADA",
+   "RED FLAG?"
+  ],
+  "k": 2,
+  "c": "r",
+  "p": "Rapid fire: 6 sawaal",
+  "o": "img/c_j_mfred.png",
+  "y": 760
+ },
+ "A": {
+  "t": [
+   "MUTUAL FUND",
+   "6 SAWAAL",
+   "KITNE SAHI?"
+  ],
+  "k": 1,
+  "c": "y",
+  "p": "Teesre par sab atakte hain",
+  "o": "img/c_j_six.png",
+  "y": 760
+ },
+ "B": {
+  "t": [
+   "₹500 KI SIP",
+   "CROREPATI",
+   "BANOGE?"
+  ],
+  "k": 1,
+  "c": "y",
+  "p": "Sachcha hisaab",
+  "o": "img/c_j_sip.png",
+  "y": 760
+ },
+ "C": {
+  "t": [
+   "₹10 KA NFO",
+   "SASTA HAI?",
+   "GALAT!"
+  ],
+  "k": 2,
+  "c": "r",
+  "p": "NAV ka asli matlab",
+  "o": "img/c_j_nav.png",
+  "y": 760
+ }
+}

@@ -945,6 +945,12 @@ Folder `reels/2026-12-28-arshad-fibonacci-kya-hai` (M, A, B, C). From dollarswit
 - It asks for "part 2" in the comments: make a part 2 only if the user says so.
 - Voice: the user's cloned voice, even speed. One track per version. Not posted or scheduled by the maker. Next Arshad reel: r100.
 
+## r98 · Mutual fund rapid fire: 6 sawaal (@arshad_76__, 28 Dec 2026)
+Folder `reels/2026-12-28-arshad-mutual-fund-rapid-fire` (M, A, B, C). From univest.in DhfeTD4JfUk; M opens with the same hook. The reference is only a person talking at a desk, so there were no pictures or clips to take: all visuals are our own cards, charts and 3D objects in the page's style.
+- Sums (12% a year is only an example, money added monthly): ₹500 a month = ₹1.16 lakh in 10 years, ₹5 lakh in 20, ₹17.65 lakh in 30, 1 crore in about 44 years. 1 crore needs about ₹10,000 a month for 20 years or ₹2,833 for 30.
+- No fund, app or company is named.
+- Voice: the user's cloned voice, even speed. One track per version. Not posted or scheduled by the maker. Next Arshad reel: r99.
+
 ## r97 · Nakli website, cybersquatting aur 1930 (@arshad_76__, 28 Dec 2026)
 Folder `reels/2026-12-28-arshad-nakli-website-cybersquatting` (M, A, B, C). From a watched creator (DhfaKzoSphk); M opens with the same hook. The reference's own scenes are used whole and full screen, never its creator, name or handle.
 - Facts: the IT Ministry (MeitY) put out a consultation paper on online safety on 24 December 2026, views till 31 January 2027 on MyGov; it is NOT a law. Helpline 1930, cybercrime.gov.in.
