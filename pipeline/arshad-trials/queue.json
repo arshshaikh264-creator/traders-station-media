@@ -1413,6 +1413,15 @@
         "note": "Education only, no stock is named. Three different videos: M and A (the 3-2-1 rule), B (what 10 trades a day cost), C (4 signs and 3 limits). Covers in covers/. Captions in captions/.",
         "trials_status": "ready: M and A-C, use video/arshad_321_overtrading_rule_<M,A-C>_kw.mp4",
         "status": "DONE: M main Mon 4 Jan 10 AM, B/C/A Trials, booked 28 Dec, see _moves_2026_12_26_e"
+      },
+      {
+        "folder": "reels/2026-12-28-arshad-emotions-fear-greed",
+        "account": "arshad_76__",
+        "page_version": "M",
+        "trial_versions": "A-C",
+        "timely": "Evergreen. B uses SEBI data for FY 2025-26, best in the next few months.",
+        "note": "Education only, no stock is named. Three different videos: M and A (fear and greed, make a plan), B (SEBI data: 88 of 100 F&O traders in loss), C (trade plan maths in 1 minute). Covers in covers/. Captions in captions/.",
+        "trials_status": "ready: M and A-C, use video/arshad_emotions_fear_greed_<M,A-C>_kw.mp4"
       }
     ]
   },
