@@ -1,0 +1,50 @@
+{
+ "M": {
+  "t": [
+   "LOSS? PROFIT?",
+   "PEHLE HI",
+   "PATA CHALEGA"
+  ],
+  "k": 1,
+  "c": "y",
+  "p": "Free tool se",
+  "o": "img/c_rrtool.png",
+  "y": 760
+ },
+ "A": {
+  "t": [
+   "STOP LOSS",
+   "LAGATE HO?",
+   "RATIO DEKHA?"
+  ],
+  "k": 2,
+  "c": "y",
+  "p": "Risk aur reward",
+  "o": "img/c_rrratio.png",
+  "y": 760
+ },
+ "B": {
+  "t": [
+   "6 GALAT",
+   "4 SAHI",
+   "PHIR BHI PROFIT"
+  ],
+  "k": 2,
+  "c": "y",
+  "p": "Risk to reward ka kamaal",
+  "o": "img/c_rrten.png",
+  "y": 760
+ },
+ "C": {
+  "t": [
+   "LONG POSITION",
+   "3 GALTIYAN",
+   "SAB KARTE HAIN"
+  ],
+  "k": 1,
+  "c": "r",
+  "p": "Teesri sabse mehngi",
+  "o": "img/c_rrthree.png",
+  "y": 760
+ }
+}

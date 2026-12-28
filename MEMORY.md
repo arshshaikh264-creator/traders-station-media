@@ -943,6 +943,11 @@ User: "Generate a full 3D version with high quality and 60FPS … best for insta
 "For Arshad We have To create the Carusal Image Post and source will be our Reel only. In a Atleast one with same rule as Traders station": understood as one a day. SOURCE changed by the user on 28 Dec 2026 ("ok shift 2 to arshad for carousels"): the creator aismmarkets first, and our own Arshad reels when it has nothing new that fits. Own style, never the Traders Station theme or course slide. How: `pipeline/arshad-carousel/README.md`. Sets: `carousels/<date>-arshad-<topic>/`. READY: `carousels/2026-12-26-arshad-six-websites`, `carousels/2026-12-27-arshad-lok-adalat-challan` (timely: before 4 January, never after 7 January). The manager schedules.
 - 28 Dec 2026: carousels/2026-12-28-arshad-demat-5-cheezein (READY, evergreen), from our reel r89.
 
+## r100 · Risk to reward tool (@arshad_76__, 29 Dec 2026)
+Folder `reels/2026-12-29-arshad-risk-reward-tool` (M, A, B, C). From DhfuJ8xhmAd; M opens with its hook, lifted to level 5. The reference's own scenes are used whole and full screen, never its creator, name, photo or handle.
+- M and A: TradingView's free long and short position tool; example gold 3,600, stop loss 3,590, target 3,620, so 1:2. B: ten trades, 6 wrong and 4 right, still +₹200, and the reverse. C: 3 mistakes (the tool is only a drawing, not a stop loss order).
+- MEDIUM PACE (user, 29 Dec 2026). Voice: the user's cloned voice. One track per version. Not posted or scheduled by the maker. Next Arshad reel: r101.
+
 ## r99 · Fibonacci kya hai (@arshad_76__, 28 Dec 2026)
 Folder `reels/2026-12-28-arshad-fibonacci-kya-hai` (M, A, B, C). From dollarswithprasad DhfdAe3BMML; M opens with the same hook. The reference's own scenes are used whole and full screen, never its creator, name or handle.
 - M and A: the series, 0.618, retracement, gold 3,500 to 3,700 and the 0.786 level near 3,543. B: 3 mistakes. C: ₹100 to ₹200: 162, 150, 138 with a calculator.
