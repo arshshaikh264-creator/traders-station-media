@@ -939,6 +939,12 @@ User: "Generate a full 3D version with high quality and 60FPS … best for insta
 "For Arshad We have To create the Carusal Image Post and source will be our Reel only. In a Atleast one with same rule as Traders station": understood as one a day. SOURCE changed by the user on 28 Dec 2026 ("ok shift 2 to arshad for carousels"): the creator aismmarkets first, and our own Arshad reels when it has nothing new that fits. Own style, never the Traders Station theme or course slide. How: `pipeline/arshad-carousel/README.md`. Sets: `carousels/<date>-arshad-<topic>/`. READY: `carousels/2026-12-26-arshad-six-websites`, `carousels/2026-12-27-arshad-lok-adalat-challan` (timely: before 4 January, never after 7 January). The manager schedules.
 - 28 Dec 2026: carousels/2026-12-28-arshad-demat-5-cheezein (READY, evergreen), from our reel r89.
 
+## r94 · Trading journal: 50% se 71% win rate (@arshad_76__, 28 Dec 2026)
+Folder `reels/2026-12-28-arshad-trading-journal-win-rate` (M, A, B, C). From dollarswithprasad DhfX2ppBafv; M opens with the same hook. The reference's own scenes are used whole and full screen, never its creator, name or handle.
+- M and A: 20 trades, 10 and 10 = 50%, ₹0; without 6 trades that had no setup it is 10 of 14 = 71%, ₹6,000 (an example, charges apart). B: 5 things to write. C: a 4 week plan.
+- No promise: "80% ki guarantee koi nahi de sakta".
+- Voice: the user's cloned voice, even speed. One track per version. Not posted or scheduled by the maker. Next Arshad reel: r95.
+
 ## r93 · Top 50 share list aur uska sach (@arshad_76__, 28 Dec 2026)
 Folder `reels/2026-12-28-arshad-top-50-share-list-sach` (M, A, B, C). From finanshu69 DhetLi8uouF; M opens like it. NEW from this reel (user, 28 Dec 2026: "try to capture the 100% reference image", "with very high quality"): the reference's picture is used whole and full screen, its scene is softly continued above and below (cut.py), nothing is boxed, cropped or cut out; its small % line is replaced by our checked number on the card.
 - B is one star share 45% below its high (FOMO), C is survivorship bias and 3 questions. A = M's body.
