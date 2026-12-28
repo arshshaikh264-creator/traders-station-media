@@ -939,6 +939,12 @@ User: "Generate a full 3D version with high quality and 60FPS … best for insta
 "For Arshad We have To create the Carusal Image Post and source will be our Reel only. In a Atleast one with same rule as Traders station": understood as one a day. SOURCE changed by the user on 28 Dec 2026 ("ok shift 2 to arshad for carousels"): the creator aismmarkets first, and our own Arshad reels when it has nothing new that fits. Own style, never the Traders Station theme or course slide. How: `pipeline/arshad-carousel/README.md`. Sets: `carousels/<date>-arshad-<topic>/`. READY: `carousels/2026-12-26-arshad-six-websites`, `carousels/2026-12-27-arshad-lok-adalat-challan` (timely: before 4 January, never after 7 January). The manager schedules.
 - 28 Dec 2026: carousels/2026-12-28-arshad-demat-5-cheezein (READY, evergreen), from our reel r89.
 
+## r99 · Fibonacci kya hai (@arshad_76__, 28 Dec 2026)
+Folder `reels/2026-12-28-arshad-fibonacci-kya-hai` (M, A, B, C). From dollarswithprasad DhfdAe3BMML; M opens with the same hook. The reference's own scenes are used whole and full screen, never its creator, name or handle.
+- M and A: the series, 0.618, retracement, gold 3,500 to 3,700 and the 0.786 level near 3,543. B: 3 mistakes. C: ₹100 to ₹200: 162, 150, 138 with a calculator.
+- It asks for "part 2" in the comments: make a part 2 only if the user says so.
+- Voice: the user's cloned voice, even speed. One track per version. Not posted or scheduled by the maker. Next Arshad reel: r100.
+
 ## r97 · Nakli website, cybersquatting aur 1930 (@arshad_76__, 28 Dec 2026)
 Folder `reels/2026-12-28-arshad-nakli-website-cybersquatting` (M, A, B, C). From a watched creator (DhfaKzoSphk); M opens with the same hook. The reference's own scenes are used whole and full screen, never its creator, name or handle.
 - Facts: the IT Ministry (MeitY) put out a consultation paper on online safety on 24 December 2026, views till 31 January 2027 on MyGov; it is NOT a law. Helpline 1930, cybercrime.gov.in.
