@@ -4,7 +4,7 @@ b='''
 const coins=(R,y=900,r=88)=>(u,d,A)=>R.forEach(([t,at],i)=>{const n=R.length,q=P(u,A2(A,at),.22);if(q<=0)return;const k=bk(q),X=540+(i-(n-1)/2)*(n>1?Math.min(172,900/n):0);x.save();x.translate(X,y);x.scale(k,k);x.fillStyle="#8a5a00";x.beginPath();x.arc(0,10,r,0,7);x.fill();const g=x.createLinearGradient(-r,-r,r,r);g.addColorStop(0,"#FFE68A");g.addColorStop(.5,"#FFC52E");g.addColorStop(1,"#C98500");x.fillStyle=g;x.beginPath();x.arc(0,0,r,0,7);x.fill();x.strokeStyle="#A86E00";x.lineWidth=r*.07;x.beginPath();x.arc(0,0,r*.76,0,7);x.stroke();T(t,0,r*.36,r*1.05,"#5b3a00",{f:"IN",w:900});x.restore();});
 const HM=[
 ["hM",0,all(ref(0,2.2),H("SAAL 1913","MONTE CARLO",YL,{at:N,at2:"monte"})),[["deep_whoosh",0,.35]]],
-["hM",1,all(ref(3.75,4.9),H("BALL AAYI","BLACK PAR",WH,{at2:"black"})),[SW,["click","black",.5]],C],
+["hM",1,all(ref(3.75,4.9),tsh,H("BALL AAYI","BLACK PAR",WH,{at2:"black"})),[SW,["click","black",.5]],C],
 ["hM",2,all(ref(6.0,6.9),H("PHIR","BLACK, BLACK",WH,{at2:"black"})),[["click","black",.45]],C],
 ["hM",3,all(ref(7.0,7.9),H("LAGATAAR","15 BAAR BLACK",YL,{at2:"15"})),[["vine_boom","15",.4]],{cut:1,shake:"15"}],
 ["hM",4,all(ref(8.0,8.9),H("SABKO LAGA, AB TOH","RED PAKKA!",RR,{at2:"red"})),[SW,["riser",.05,.2]],C],
@@ -16,13 +16,13 @@ const HA=[
 ["hA",3,all(ref(6.0,7.9),H("CASINO MEIN","15 BAAR BLACK",WH,{at2:"15"})),[["vine_boom","15",.4]],{cut:1,shake:"15"}]];
 const BM=[
 ["bM",0,all(ref(13.0,14.9),H("SABNE LAGAYA PAISA","RED PAR",RR,{at2:"red"})),[["cash_register","paisa",.4]],C],
-["bM",1,all(ref(14.75,15.9),H("AUR AAYA","PHIR BLACK",WH,{at2:"black"})),[["click","black",.5]],C],
+["bM",1,all(ref(14.75,15.9),tsh,H("AUR AAYA","PHIR BLACK",WH,{at2:"black"})),[["click","black",.5]],C],
 ["bM",2,all(ref(16.0,17.8),H("UNHONE LAGAYA AUR","BADA PAISA",YL,{at2:"bada"})),[["cash_register","bada",.4]],C],
 ["bM",3,all(ref(21.7,22.7),H("AUR AAYA","PHIR BLACK!",WH,{at2:"black"})),[["vine_boom","black",.4]],{cut:1,shake:"black"}],
 ["bM",4,all(ref(23.0,24.9),H("US RAAT LAGATAAR","26 BAAR BLACK",YL,{at2:"26"})),[SW,["click","26",.5]],C],
 ["bM",5,all(ref(25.0,27.9),H("LOG GANWA CHUKE THE","LAAKHON",RR,{at2:"laakhon"})),[["wrong","laakhon",.4]],C],
 ["bM",6,all(ref(28.0,28.9),H("DIKKAT","KYA THI?",YL,{at2:.15})),[["riser",.05,.2]],C],
-["bM",7,all(ref(29.0,31.9),H("BALL KO PICHLA","YAAD NAHI REHTA",YL,{at2:"yaad"})),[SW,["click","yaad",.4]],C],
+["bM",7,all(ref(29.0,31.9),tsh,H("BALL KO PICHLA","YAAD NAHI REHTA",YL,{at2:"yaad"})),[SW,["click","yaad",.4]],C],
 ["bM",9,all(ref(32.0,33.9),H("HAR BAAR CHANCE","WAHI REHTA HAI",GL,{at2:"wahi"})),[["right","wahi",.4]],C],
 ["bM",10,all(ref(37.0,38.9),H("AAP BOLOGE, MAIN TOH","CASINO JAATA HI NAHI",YL,{at2:"casino"})),[SW],C],
 ["bM",11,all(ref(39.0,39.9),H("","SACH MEIN?",RR,{at2:.05})),[["vine_boom",.1,.4]],{cut:1,shake:.1}],
@@ -51,7 +51,7 @@ const BB=[
 ["bB",5,all(dim(17.5),H("CHHATHI BAAR LAGANE HAIN","₹32,000",YL,{at2:"₹32,000"}),bars([[310,1,RD,"LAGAYE","₹32,000","₹32,000"],[770,.06,GN,"KAMAANA","₹1,000",[2.4]]])),[SW,["click","₹32,000",.45],["wrong",2.5,.35]],C],
 ["bB",7,all(ref(37.0,38.9),H("AAP BOLOGE, 5 HAAR","LAGATAAR KAHAN?",YL,{at2:"lagataar"})),[SW],C],
 ["bB",8,all(ref(32.0,33.9),H("MAAN LO JEET KA CHANCE","AADHA HAI",YL,{at2:"aadha"})),[["click","aadha",.4]],C],
-["bB",9,all(ref(29.0,31.9),H("100 TRADE MEIN CHANCE","KAREEB 80%",RR,{at2:"80%"})),[["riser",.05,.2],["vine_boom","80%",.4]],{cut:1,shake:"80%"}],
+["bB",9,all(ref(29.0,31.9),tsh,H("100 TRADE MEIN CHANCE","KAREEB 80%",RR,{at2:"80%"})),[["riser",.05,.2],["vine_boom","80%",.4]],{cut:1,shake:"80%"}],
 ["bB",11,all(ref(60.0,60.9),H("LOSS KE BAAD","LOT MAT BADHAO",RR,{at2:"lot"})),[["wrong","mat",.4]],C],
 ["bB",12,all(ref(61.6,62.6),H("HAR TRADE MEIN","RISK EK JAISA",GL,{at2:"risk"})),[["right","risk",.4]],C],
 ["bB",13,all(dim(26.5),H("WAHI 5 HAAR","SIRF ₹5,000",GL,{at2:"₹5,000"}),bars([[310,1,RD,"HAR BAAR DOUBLE","₹31,000",.1],[770,.16,GN,"RISK EK JAISA","₹5,000","₹5,000"]])),[SW,["cash_register","₹5,000",.4]],C],
@@ -66,7 +66,7 @@ const HC=[
 ["hC",3,all(ref(62.0,65.5),H("YAHI SOCH TRADING MEIN","LOSS KARAATI HAI",RR,{at2:"loss"})),[["wrong","loss",.4]],{cut:1,shake:"loss"}]];
 const BC=[
 ["bC",0,all(dim(33.5,.55),H("SAHI JAWAAB","50%",GL,{at2:"50%"}),coins([["H",.05],["T",.2]],1000,170)),[SW,["right","50%",.45]],C],
-["bC",1,all(ref(29.0,31.9),H("SIKKE KO PICHLA","YAAD NAHI REHTA",YL,{at2:"yaad"})),[["click","yaad",.4]],C],
+["bC",1,all(ref(29.0,31.9),tsh,H("SIKKE KO PICHLA","YAAD NAHI REHTA",YL,{at2:"yaad"})),[["click","yaad",.4]],C],
 ["bC",2,all(ref(10.0,11.9),H("HAMARA DIMAAG DHOONDHTA HAI","PATTERN",YL,{at2:"pattern"})),[SW],C],
 ["bC",3,all(ref(40.0,41.0),H("TRADING MEIN","3 JAGAH",YL,{at2:"3"})),[["click","3",.45]],C],
 ["bC",4,all(ref(52.0,55.5),H("5 LAAL CANDLE, TOH","AB HARI AAYEGI?",GL,{at2:"ab"})),[["wrong","hari",.35]],C],

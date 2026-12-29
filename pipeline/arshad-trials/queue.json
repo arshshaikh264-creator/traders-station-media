@@ -1561,6 +1561,15 @@
         "timely": "Evergreen.",
         "note": "Education only. Three different videos: M and A (write 4 things after every trade), B (6 of 10 right and still a loss), C (5 question score). Covers in covers/. Captions in captions/.",
         "trials_status": "ready: M and A-C, use video/arshad_bhagwan_bharose_trading_<M,A-C>_kw.mp4"
+      },
+      {
+        "folder": "reels/2026-12-30-arshad-casino-gamblers-fallacy-lot-double",
+        "account": "arshad_76__",
+        "page_version": "M",
+        "trial_versions": "A-C",
+        "timely": "Evergreen.",
+        "note": "Education only. Three different videos: M and A (1913 casino night and buying only because it fell a lot), B (doubling the lot, the sums), C (coin question and 3 places in trading). Covers in covers/. Captions in captions/.",
+        "trials_status": "ready: M and A-C, use video/arshad_casino_gamblers_fallacy_lot_double_<M,A-C>_kw.mp4"
       }
     ]
   },
