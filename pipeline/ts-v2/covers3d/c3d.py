@@ -289,6 +289,35 @@ def reel100a(n,m):
         arrow3([(-1.6,2.6),(-.5,3.0),(.1,2.75),(1.6,3.75)],m['glow'],.2,.1); pile(m,5,12,-1.9,1.9)
     if n=='rrthree': e=empty(-.2,.6,0,(0,0,.12),.92); tool(e,False); [ (box(-1.25+i*1.25,-1.15,.5,1.0,.7,1.0,R,.14), txt(str(i+1),-1.25+i*1.25,-1.55,.5,.75,m['white'],ex=.03)) for i in range(3)]; pile(m,5,5,-1.9,1.9)
     cam(L,T,54)
+def reel101a(n,m):
+    B=mat('eb',(.01,.09,.95),0,.18,emit=.7,coat=1); O=mat('eo',(1,.3,.01),0,.18,emit=.55,coat=1); RR=mat('rb',(.8,.02,.015),0,.2,coat=1); L,T=(0,-10.2,3.2),(0,0,1.65)
+    def curve(pts,M,r,y=0,p=None):
+        c=bpy.data.curves.new('c','CURVE'); c.dimensions='3D'; c.bevel_depth=r; c.bevel_resolution=12; c.resolution_u=16; c.use_fill_caps=True; q=c.splines.new('NURBS'); q.points.add(len(pts)-1); q.order_u=4; q.use_endpoint_u=True
+        for t,a in zip(q.points,pts): t.co=(a[0],y,a[1],1)
+        o=bpy.data.objects.new('c',c); bpy.context.collection.objects.link(o); c.materials.append(M); return par(o,p)
+    def tube(pts,M,y=-.35,r=.095,p=None): curve(pts,M,r,y,p); ball(pts[0][0],y,pts[0][1],r,M,p); ball(pts[-1][0],y,pts[-1][1],r*2.1,M,p)
+    def tag(w,x,z,M,W): box(x,-.2,z,W,.22,.78,M,.12); txt(w,x,-.33,z,.56,m['white'],ex=.02)
+    def ch(k=1,e20=.3,sc=1,lines='b',step=False):
+        C=[(.6,1.0),(1.0,.8),(.8,1.35),(1.35,1.65),(1.65,1.3),(1.3,1.95),(1.95,2.4),(2.4,2.1),(2.1,3.0)] if not step else [(.75,.95),(.95,.75),(.75,.95),(.95,.78),(.78,.98),(.98,2.5),(2.5,2.75),(2.75,2.6),(2.6,2.9)]
+        candles(m,C,y=.25); X=[-1.75+i*.44 for i in range(9)]
+        def e(a): 
+            v=C[0][0]; o=[]
+            for c in C: v+=a*(c[1]-v); o.append(v)
+            return [(x,z-.02) for x,z in zip(X,o)]
+        def fine(P): return [(P[i][0]+(P[i+1][0]-P[i][0])*t/4,P[i][1]+(P[i+1][1]-P[i][1])*(t/4)**2*(3-t/2)) for i in range(len(P)-1) for t in range(4)]+[P[-1]]
+        if 'o' in lines: tube(fine(e(.14)),O,-.3)
+        if 'b' in lines: tube(fine(e(.34)),B,-.42)
+    if n=='emaline': ch(); tag('EMA',-1.0,3.0,B,1.7); pile(m,5,14,-1.9,1.9)
+    if n=='emavs': ch(lines='ob',step=True); tag('EMA',-1.0,3.2,B,1.7); tag('MA',-1.0,2.25,O,1.7); pile(m,6,12,-1.9,1.9)
+    if n=='emamag':
+        e=empty(.05,.1,1.75,(0,-.25,.1),1.12); D=mat('mb',(.01,.1,.95),0,.16,coat=1); W=m['steel']; P=[(-.95,0)]+[(-.95*math.cos(a),-.95*math.sin(a)) for a in [i*math.pi/20 for i in range(1,20)]]+[(.95,0)]
+        curve([(-.95,.35)]+[(x*1.0,z*1.0) for x,z in P]+[(.95,.35)],D,.36,0,e)
+        for sx in(-1,1): cyl(sx*.95,0,.4,.36,.8,D,bev=.01,p=e); cyl(sx*.95,0,1.0,.365,.45,W,bev=.03,p=e)
+        txt('EMA',0,-.37,-.95,.42,m['white'],ex=.02,p=e)
+        for x,z,c in((-1.15,3.55,'g'),(.6,3.75,'g'),(-.2,3.25,'r')): M=mat('m'+c,(.02,.62,.05) if c=='g' else (.8,.02,.01),0,.2,emit=.25,coat=.8); box(x,.1,z,.3,.3,.62,M,.04); cyl(x,.1,z,.025,1.0,M,bev=0)
+        pile(m,5,14,-1.9,1.9)
+    if n=='emathree': ch(); [(box(-1.25+i*1.25,-1.15,.5,1.0,.7,1.0,RR,.14),txt(str(i+1),-1.25+i*1.25,-1.55,.5,.75,m['white'],ex=.03)) for i in range(3)]; pile(m,5,5,-1.9,1.9)
+    cam(L,T,54)
 def scene(n,out,spl):
     s=reset(spl=spl); m=mats(); red=n in('bank','bankfam','policyx','policylock','goldfall','goldbank','tfall','cardlock','scamcall','wscam','xcrash','x3','jpbank','jpmule','bkdown','j_brk','j_hook','j_three','j_zero','j_fake','j_mfred'); lights((1,.08,.04) if red else (.1,1,.15)); pedestal(m,red)
     if n=='safe': r=empty(.62,.55,0,(0,0,-.12)); r.scale=(.92,)*3; safe(m,r); pile(m,3,13,-1.0,1.7); bundle(1.45,-1.0,0,m,None,.35); coin(.15,-1.15,.5,m,(math.pi/2-.2,0,-.2),.5); cam((0,-10.2,4.2),(0,0,1.0),55)
@@ -820,6 +849,7 @@ def scene(n,out,spl):
     if n[:2]=='cn': reel102(n,m)
     if n[:2]=='sg': reel103(n,m)
     if n[:2]=='rr': reel100a(n,m)
+    if n in('emaline','emavs','emamag','emathree'): reel101a(n,m)
     import os; s.render.resolution_percentage=int(os.environ.get('PCT',100)); s.render.filepath=out; bpy.ops.render.render(write_still=True)
 PCT=100
 if __name__=='__main__': scene(sys.argv[1],sys.argv[2],int(sys.argv[3]) if len(sys.argv)>3 else 64)

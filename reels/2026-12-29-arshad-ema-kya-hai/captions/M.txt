@@ -1,0 +1,19 @@
+EMA kya hai? Ek line mein samjho 📈
+
+EMA = Exponential Moving Average. Chart par ek line, jo price ka average dikhati hai.
+
+MA har candle ko barabar weight deta hai. EMA nayi candle ko lagbhag double weight deta hai, isliye price ke saath jaldi mudta hai.
+
+🧲 Price EMA se door jaata hai, phir aksar wapas paas aata hai
+🟢 Price EMA ke upar: trend mostly up
+🔴 Price EMA ke neeche: trend mostly down
+
+⚠️ EMA buy ya sell nahi batata. Ye sirf trend samajhne mein help karta hai.
+
+Aap kaun sa EMA lagate ho: 9, 20 ya 50? Comment karo 👇
+
+➕ Follow @arshad_76__
+
+Sirf seekhne ke liye. Trading mein loss ho sakta hai. Koi tip, call ya nivesh ki salah nahi. Saare chart aur number sirf example hain.
+
+#ema #movingaverage #technicalanalysis #tradinghindi #stockmarketindia
