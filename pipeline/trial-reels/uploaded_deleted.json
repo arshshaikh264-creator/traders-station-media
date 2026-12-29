@@ -1223,6 +1223,16 @@
    "files": 5,
    "restore_commit": "9ddada866a3936715c2f6cd24100351b2fbca885",
    "why": "older video without an M version; user, 29 Dec 2026: delete them and their data"
+  },
+  "2026-12-24-defence-4-charts-budget-c": {
+   "live": "https://www.instagram.com/reel/Dhh--TNo220/ | M on YouTube: https://www.youtube.com/shorts/5dPE8Rj2HHY",
+   "files": 6,
+   "restore_commit": "f62dcbbc9fff11939d36a478b235f6eecdea0553"
+  },
+  "2026-12-25-transline-ipo-company-zero-b": {
+   "live": "https://www.instagram.com/reel/Dhiaa2xlMcV/ | M on YouTube: https://www.youtube.com/shorts/BXaWNjTU22E",
+   "files": 6,
+   "restore_commit": "f62dcbbc9fff11939d36a478b235f6eecdea0553"
   }
  }
 }
