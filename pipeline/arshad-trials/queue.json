@@ -1517,6 +1517,15 @@
         "timely": "Evergreen, any day.",
         "note": "Education only, no buy or sell. Three different videos: M and A (what EMA is), B (MA against EMA with a worked example), C (3 EMA mistakes). Covers in covers/. Captions in captions/.",
         "trials_status": "ready: M and A-C, use video/arshad_ema_kya_hai_<M,A-C>_kw.mp4"
+      },
+      {
+        "folder": "reels/2026-12-29-arshad-cuba-cobalt",
+        "account": "arshad_76__",
+        "page_version": "M",
+        "trial_versions": "A-C",
+        "timely": "TIMELY: news of 28 Dec 2026. Best as early as possible, 29 or 30 Dec. If later, check the news again first.",
+        "note": "Claim against proof, neutral, no side taken. Three different videos: M and A (is cobalt the reason?), B (cobalt in your phone, India), C (5 viral claims checked). Covers in covers/. Captions in captions/.",
+        "trials_status": "ready: M and A-C, use video/arshad_cuba_cobalt_<M,A-C>_kw.mp4"
       }
     ]
   },
