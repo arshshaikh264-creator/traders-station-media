@@ -1,0 +1,184 @@
+{
+ "_about": "Folders deleted after upload (user, 29 Dec 2026). To get one back: git checkout <restore_commit> -- reels/<folder>",
+ "folders": {
+  "2026-12-24-demat-freeze-proposal-a": {
+   "live": "https://www.instagram.com/reel/DhXfnUKBlcB/ | M on YouTube: https://www.youtube.com/shorts/UYlDr2A2v8o",
+   "files": 6,
+   "restore_commit": "e4319d9bab873b6d95cc70141d2830908e53da36"
+  },
+  "2026-12-24-demat-freeze-proposal-b": {
+   "live": "https://www.instagram.com/reel/DhZ1eWxRnsN/ | M on YouTube: https://www.youtube.com/shorts/UYlDr2A2v8o",
+   "files": 6,
+   "restore_commit": "e4319d9bab873b6d95cc70141d2830908e53da36"
+  },
+  "2026-12-24-demat-freeze-proposal-c": {
+   "live": "https://www.instagram.com/reel/DhfFvrrBdoi/ | M on YouTube: https://www.youtube.com/shorts/UYlDr2A2v8o",
+   "files": 6,
+   "restore_commit": "e4319d9bab873b6d95cc70141d2830908e53da36"
+  },
+  "2026-12-24-demat-freeze-proposal-m": {
+   "live": "https://www.instagram.com/reel/DhX0d_yhUBL/ | M on YouTube: https://www.youtube.com/shorts/UYlDr2A2v8o",
+   "files": 6,
+   "restore_commit": "e4319d9bab873b6d95cc70141d2830908e53da36"
+  },
+  "2026-12-24-defence-4-charts-budget-a": {
+   "live": "https://www.instagram.com/reel/DhVoh8nHtVB/ | M on YouTube: https://www.youtube.com/shorts/5dPE8Rj2HHY",
+   "files": 6,
+   "restore_commit": "e4319d9bab873b6d95cc70141d2830908e53da36"
+  },
+  "2026-12-24-defence-4-charts-budget-b": {
+   "live": "https://www.instagram.com/reel/DhYItSihnN7/ | M on YouTube: https://www.youtube.com/shorts/5dPE8Rj2HHY",
+   "files": 6,
+   "restore_commit": "e4319d9bab873b6d95cc70141d2830908e53da36"
+  },
+  "2026-12-24-defence-4-charts-budget-m": {
+   "live": "https://www.instagram.com/reel/DhZuQCtRHPY/ | M on YouTube: https://www.youtube.com/shorts/5dPE8Rj2HHY",
+   "files": 6,
+   "restore_commit": "e4319d9bab873b6d95cc70141d2830908e53da36"
+  },
+  "2026-12-25-five-banks-cyber-attack-a": {
+   "live": "https://www.instagram.com/reel/DhdLGW7nHNh/ | M on YouTube: https://www.youtube.com/shorts/45PjC1NScqs",
+   "files": 6,
+   "restore_commit": "e4319d9bab873b6d95cc70141d2830908e53da36"
+  },
+  "2026-12-25-five-banks-cyber-attack-m": {
+   "live": "https://www.instagram.com/reel/DhaXqu6JduW/ | M on YouTube: https://www.youtube.com/shorts/45PjC1NScqs",
+   "files": 6,
+   "restore_commit": "e4319d9bab873b6d95cc70141d2830908e53da36"
+  },
+  "2026-12-25-transline-ipo-company-zero-a": {
+   "live": "https://www.instagram.com/reel/DhfvS7eFZhd/ | M on YouTube: https://www.youtube.com/shorts/BXaWNjTU22E",
+   "files": 6,
+   "restore_commit": "e4319d9bab873b6d95cc70141d2830908e53da36"
+  },
+  "2026-12-25-transline-ipo-company-zero-d": {
+   "live": "https://www.instagram.com/reel/DhZaX2qwodn/ | M on YouTube: https://www.youtube.com/shorts/BXaWNjTU22E",
+   "files": 6,
+   "restore_commit": "e4319d9bab873b6d95cc70141d2830908e53da36"
+  },
+  "2026-12-25-transline-ipo-company-zero-m": {
+   "live": "https://www.instagram.com/reel/DhdD2xiBqBt/ | M on YouTube: https://www.youtube.com/shorts/BXaWNjTU22E",
+   "files": 6,
+   "restore_commit": "e4319d9bab873b6d95cc70141d2830908e53da36"
+  },
+  "2026-12-27-whatsapp-sim-binding-rule-a": {
+   "live": "https://www.instagram.com/reel/DhhVqs-Ax3-/ | M on YouTube: https://www.youtube.com/shorts/pfvK8H_5yAM",
+   "files": 6,
+   "restore_commit": "e4319d9bab873b6d95cc70141d2830908e53da36"
+  },
+  "2026-12-27-whatsapp-sim-binding-rule-m": {
+   "live": "https://www.instagram.com/reel/DhejXishB9w/ | M on YouTube: https://www.youtube.com/shorts/pfvK8H_5yAM",
+   "files": 6,
+   "restore_commit": "e4319d9bab873b6d95cc70141d2830908e53da36"
+  },
+  "2026-12-26-mercury-to-gold-claim-a": {
+   "live": "https://www.instagram.com/reel/DheqRaSHoQa/ | M on YouTube: https://www.youtube.com/shorts/7bbIy_GrpX0",
+   "files": 6,
+   "restore_commit": "e4319d9bab873b6d95cc70141d2830908e53da36"
+  },
+  "2026-12-26-mercury-to-gold-claim-b": {
+   "live": "https://www.instagram.com/reel/DhhV_CqhR2_/ | M on YouTube: https://www.youtube.com/shorts/7bbIy_GrpX0",
+   "files": 6,
+   "restore_commit": "e4319d9bab873b6d95cc70141d2830908e53da36"
+  },
+  "2026-12-26-mercury-to-gold-claim-m": {
+   "live": "https://www.instagram.com/reel/Dhb-7WslnaL/ | M on YouTube: https://www.youtube.com/shorts/7bbIy_GrpX0",
+   "files": 7,
+   "restore_commit": "e4319d9bab873b6d95cc70141d2830908e53da36"
+  },
+  "2026-12-28-jio-payments-bank-17-minute-m": {
+   "live": "https://www.instagram.com/reel/DhfM3VYvDHP/ | M on YouTube: https://www.youtube.com/shorts/q3uj-KZ-OCs",
+   "files": 7,
+   "restore_commit": "e4319d9bab873b6d95cc70141d2830908e53da36"
+  },
+  "2026-12-27-70-off-naye-shopping-niyam-m": {
+   "live": "https://www.instagram.com/reel/DhhNNpzKjga/ | M on YouTube: https://www.youtube.com/shorts/_yCNgBnlDOE",
+   "files": 7,
+   "restore_commit": "e4319d9bab873b6d95cc70141d2830908e53da36"
+  },
+  "2026-12-21-arshad-eu-deal-cars": {
+   "live": {
+    "A": "https://www.instagram.com/reel/DhP14OVNQV2/",
+    "B": "https://www.instagram.com/reel/DhP5jFQMsOC/",
+    "C": "https://www.instagram.com/reel/DhP80Z4twzW/",
+    "D": "https://www.instagram.com/reel/DhZZCGGMN0M/",
+    "E": "https://www.instagram.com/reel/DhZf5BBM3N_/",
+    "F": "https://www.instagram.com/reel/DhZmvOnOOHr/"
+   },
+   "files": 22,
+   "restore_commit": "e4319d9bab873b6d95cc70141d2830908e53da36"
+  },
+  "2026-12-21-arshad-trader-community": {
+   "live": {
+    "A": "https://www.instagram.com/reel/DhNe5TDA5yO/",
+    "B": "https://www.instagram.com/reel/DhNghxHuYvd/",
+    "C": "https://www.instagram.com/reel/DhgCt0SThpD/",
+    "D": "https://www.instagram.com/reel/DhN1Bervl9Z/",
+    "E": "https://www.instagram.com/reel/DhN1BoqNcl5/",
+    "F": "https://www.instagram.com/reel/DhaCNRUowcl/"
+   },
+   "files": 30,
+   "restore_commit": "e4319d9bab873b6d95cc70141d2830908e53da36"
+  },
+  "2026-12-21-arshad-us-week-events": {
+   "live": {
+    "A": "https://www.instagram.com/reel/DhPTjN_qw4D/",
+    "B": "https://www.instagram.com/reel/DhPXA6MIIU3/",
+    "C": "https://www.instagram.com/reel/DhPaajYhoLw/",
+    "D": "https://www.instagram.com/reel/DhPeFr2ByRG/",
+    "E": "https://www.instagram.com/reel/DhPhSk8B5Ax/",
+    "F": "https://www.instagram.com/reel/DhPk0OlvQmT/"
+   },
+   "files": 31,
+   "restore_commit": "e4319d9bab873b6d95cc70141d2830908e53da36"
+  },
+  "2026-12-22-arshad-iran-us-kuwait": {
+   "live": {
+    "A": "https://www.instagram.com/reel/DhSGK_YpEMd/",
+    "B": "https://www.instagram.com/reel/DhSM8QFNEaa/",
+    "C": "https://www.instagram.com/reel/DhST4X5tTHM/",
+    "D": "https://www.instagram.com/reel/DhSarc7BJYP/",
+    "E": "https://www.instagram.com/reel/DhShnrZhgBl/",
+    "F": "https://www.instagram.com/reel/DhSog2HuHYN/"
+   },
+   "files": 33,
+   "restore_commit": "e4319d9bab873b6d95cc70141d2830908e53da36"
+  },
+  "2026-12-22-arshad-nifty-recap": {
+   "live": {
+    "A": "https://www.instagram.com/reel/DhRc9fxBvdd/",
+    "B": "https://www.instagram.com/reel/DhRj2LZssOR/",
+    "C": "https://www.instagram.com/reel/DhRqtQeToYl/",
+    "D": "https://www.instagram.com/reel/DhRxextoO8l/",
+    "E": "https://www.instagram.com/reel/DhR4Vrytf_j/",
+    "F": "https://www.instagram.com/reel/DhR_NwZJoeS/"
+   },
+   "files": 35,
+   "restore_commit": "e4319d9bab873b6d95cc70141d2830908e53da36"
+  },
+  "2026-12-22-arshad-sector-2027": {
+   "live": {
+    "A": "https://www.instagram.com/reel/DhU4miBplE9/",
+    "B": "https://www.instagram.com/reel/DhU_eQVq5fa/",
+    "C": "https://www.instagram.com/reel/DhVGWKIBFS7/",
+    "D": "https://www.instagram.com/reel/DhVNPNHsU92/",
+    "E": "https://www.instagram.com/reel/DhVUH94isUE/",
+    "F": "https://www.instagram.com/reel/DhVa8OYxjfb/"
+   },
+   "files": 33,
+   "restore_commit": "e4319d9bab873b6d95cc70141d2830908e53da36"
+  },
+  "2026-12-23-arshad-4-ipo-24dec": {
+   "live": {
+    "A": "https://www.instagram.com/reel/DhUPaLrCPzW/",
+    "B": "https://www.instagram.com/reel/DhUWRfgTlT_/",
+    "C": "https://www.instagram.com/reel/DhUdNXLhZuL/",
+    "D": "https://www.instagram.com/reel/DhUkHNVw0vT/",
+    "E": "https://www.instagram.com/reel/DhUq_Exh94J/",
+    "F": "https://www.instagram.com/reel/DhUxvRMBFyI/"
+   },
+   "files": 26,
+   "restore_commit": "e4319d9bab873b6d95cc70141d2830908e53da36"
+  }
+ }
+}
