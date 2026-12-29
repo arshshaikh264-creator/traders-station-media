@@ -318,6 +318,35 @@ def reel101a(n,m):
         pile(m,5,14,-1.9,1.9)
     if n=='emathree': ch(); [(box(-1.25+i*1.25,-1.15,.5,1.0,.7,1.0,RR,.14),txt(str(i+1),-1.25+i*1.25,-1.55,.5,.75,m['white'],ex=.03)) for i in range(3)]; pile(m,5,5,-1.9,1.9)
     cam(L,T,54)
+def _cobalt(m,x,y,z,s=1,p=None,lab=True,rot=.3):
+    # polished cobalt cube with its symbol, on rough metal lumps
+    e=empty(x,y,z,(0,0,rot),s); par(e,p); cm=mat('cob',(.30,.40,.62),1,.2,coat=.4); box(0,0,.62,1.2,1.2,1.2,cm,.07,e)
+    if lab: txt('Co',0,-.62,.66,.68,m['white'],ex=.03,p=e); txt('27',-.36,-.62,1.02,.2,m['white'],ex=.02,p=e)
+    return e
+def _lump(x,y,z,r,seed,M):
+    from mathutils import noise,Vector as V
+    bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=6,radius=1,location=(x,y,z)); o=bpy.context.object
+    for v in o.data.vertices:
+        d=v.co.normalized(); k=1+.28*noise.noise(d*1.4+V((seed,0,0)))+.13*noise.noise(d*4+V((0,seed,0)))+.05*noise.noise(d*11+V((0,0,seed))); v.co=d*k
+    o.scale=(r*1.15,r,r*.8); o.data.materials.append(M); [setattr(f,'use_smooth',True) for f in o.data.polygons]; return o
+def _drone(m,x,y,z,s,rot):
+    e=empty(x,y,z,rot,s); D=mat('dr',(.035,.04,.055),.35,.3,coat=.8); G=mat('drb',(.05,.055,.07),0,.12,tr=0,coat=1); box(0,0,0,1.15,.75,.34,D,.13,e); ball(0,-.42,-.12,.17,m['steel'],e); ball(0,-.54,-.12,.1,mat('le',(.9,.03,.02),emit=2.5),e)
+    for a in(-1,1):
+        for b in(-1,1):
+            r=math.atan2(b*.8,a*1.0); box(a*.62,b*.5,.05,.95,.12,.1,D,.04,e,(0,0,r)); cyl(a*1.0,b*.82,.12,.13,.3,m['steel'],p=e); cyl(a*1.0,b*.82,.3,.55,.025,G,bev=.008,p=e); ball(a*1.0,b*.82-.13,.02,.05,mat('lg',(.05,1,.2) if a>0 else (1,.05,.03),emit=3),e)
+    return e
+def reel102a(n,m):
+    L,T=(0,-10.2,3.3),(0,0,1.45); R=mat('ro',(.36,.38,.42),.95,.36); R2=mat('ro2',(.16,.2,.32),.9,.3); RR=mat('rb',(.8,.02,.015),0,.2,coat=1)
+    if n=='cbdrone': _drone(m,.05,.2,3.0,1.12,(.22,.1,.22)); _cobalt(m,.0,-.35,0,.95); _lump(-1.35,-.2,.42,.62,3,R); _lump(1.4,-.1,.45,.66,8,R2); _lump(.95,-1.3,.2,.3,5,R); pile(m,5,7,-1.9,1.9)
+    if n=='cbmetal': _cobalt(m,.05,-.25,.72,1.45); _lump(-1.15,.25,.5,.85,3,R); _lump(1.2,.2,.52,.9,8,R2); _lump(0,.1,.35,.8,12,R); _lump(-.75,-1.15,.22,.36,5,R2); _lump(.95,-1.2,.24,.4,7,R); pile(m,6,9,-1.9,1.9)
+    if n=='cbphone':
+        e=empty(-.6,.35,0,(-.08,0,.24),1.12); blank(m,e); box(0,-.12,1.75,.62,.04,1.05,m['white'],.05,e); box(0,-.12,2.33,.26,.04,.12,m['white'],.02,e); box(0,-.15,1.75,.5,.03,.93,m['dark'],.04,e); [box(0,-.18,1.42+i*.3,.4,.03,.22,mat('okg',(.02,.6,.06),0,.25,emit=.8),.03,e) for i in range(3)]; txt('BATTERY',0,-.12,.8,.24,m['white'],ex=.008,p=e)
+        _cobalt(m,1.15,-.65,0,.98,rot=-.2); _lump(.2,-1.35,.2,.32,5,R); pile(m,8,8,-1.9,1.9)
+    if n=='cbfive':
+        _cobalt(m,0,.7,1.0,1.3); _lump(-1.0,.75,.55,.75,3,R); _lump(1.05,.75,.55,.78,8,R2)
+        for i in range(5): box(-1.6+i*.8,-1.15,.36,.68,.6,.72,RR if i==4 else m['green'],.1); txt(str(i+1),-1.6+i*.8,-1.48,.38,.5,m['white'],ex=.03)
+        pile(m,5,5,-1.9,1.9)
+    cam(L,T,54)
 def scene(n,out,spl):
     s=reset(spl=spl); m=mats(); red=n in('bank','bankfam','policyx','policylock','goldfall','goldbank','tfall','cardlock','scamcall','wscam','xcrash','x3','jpbank','jpmule','bkdown','j_brk','j_hook','j_three','j_zero','j_fake','j_mfred'); lights((1,.08,.04) if red else (.1,1,.15)); pedestal(m,red)
     if n=='safe': r=empty(.62,.55,0,(0,0,-.12)); r.scale=(.92,)*3; safe(m,r); pile(m,3,13,-1.0,1.7); bundle(1.45,-1.0,0,m,None,.35); coin(.15,-1.15,.5,m,(math.pi/2-.2,0,-.2),.5); cam((0,-10.2,4.2),(0,0,1.0),55)
@@ -850,6 +879,7 @@ def scene(n,out,spl):
     if n[:2]=='sg': reel103(n,m)
     if n[:2]=='rr': reel100a(n,m)
     if n in('emaline','emavs','emamag','emathree'): reel101a(n,m)
+    if n in('cbdrone','cbmetal','cbphone','cbfive'): reel102a(n,m)
     import os; s.render.resolution_percentage=int(os.environ.get('PCT',100)); s.render.filepath=out; bpy.ops.render.render(write_still=True)
 PCT=100
 if __name__=='__main__': scene(sys.argv[1],sys.argv[2],int(sys.argv[3]) if len(sys.argv)>3 else 64)
