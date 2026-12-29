@@ -948,7 +948,7 @@ User: "Generate a full 3D version with high quality and 60FPS … best for insta
 Folder `reels/2026-12-29-arshad-cuba-cobalt` (M, A, B, C). From DhgJWBkz3wM; geopolitics with a money link is now made for this page (user, 29 Dec 2026). M opens with its idea, lifted to level 5.
 - TIMELY: news of 28 Dec 2026, post early or check the news again.
 - Cuba 5 lakh ton, US 70 hazaar ton, Cuba 4% of the world, China refines 80%+, Congo mines 70%+, Moa mine shut since June. Cobalt as the reason for the strike is only a claim, no official proof.
-- Third voice version, 29 Dec: the user's cloned voice at the default speed, a more spoken script, and the reference reel's own music (voice removed) in all four versions; the earlier files were replaced. Not posted or scheduled by the maker. Next Arshad reel: r103.
+- Third voice version, 29 Dec: the user's cloned voice at the default speed, a more spoken script, and in all four versions the music the user picked, from reel Dg7yO5szzQ9 (Christopher Lennertz, I Can Do Anything / Finale, voice removed). User, 29 Dec: "now this is perfect". A commercial track inside the video: Instagram may mute it or limit reach. The earlier files were replaced. Not posted or scheduled by the maker. Next Arshad reel: r103.
 
 ## r101 · EMA kya hai (@arshad_76__, 29 Dec 2026)
 Folder `reels/2026-12-29-arshad-ema-kya-hai` (M, A, B, C). From Dhf5DfRPTsT; M opens with its hook, lifted to level 5. The reference's own scenes are used whole and full screen, never its creator, name, photo or handle.
