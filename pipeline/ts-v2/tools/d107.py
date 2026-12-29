@@ -61,19 +61,19 @@ c=mk('bodyC','reel1073/audio/body.wav','''Tax का rule सीधा है >>
 और follow कर लो >> aur *FOLLOW* kar lo''')
 #SCENES#
 C=[a.caps,b.caps,c.caps]; g=.05
-v=lambda n,t0,t1,st=None: ['refp',t0,t1,'v_'+n,540,0,0,0,(t0 if st is None else st)]
+v=lambda n,t0,t1,st=None: ['sc',t0,t1,{}.get(n,n),t0]
 p,q,r=[[t for t,_ in s.caps] for s in (a,b,c)]
 def em(P,i,j,e): return ['emo',P[i],P[j]-g,e,540,900,300]
 E=[[v('bike',.05,p[1]-g),v('rank',p[1],p[3]-g),v('eq',p[3],p[4]-g),v('cov',p[4],p[5]-g,p[4]-.8),v('neeche',p[5],p[7]-g,p[5]-1.1),v('time',p[7],p[8]-g),v('p1',p[8],p[10]-g),v('risk',p[10],p[11]-g),v('p2',p[11],p[13]-g),v('split',p[13],p[14]-g),v('p3',p[14],p[16]-g),
  ['clist',p[16],p[17]-g,'PAISA KAB CHAHIYE?',540,700,860,[['3 SAAL KE ANDAR',1,p[16]+.3],['3 SE 5 SAAL',1,p[16]+.7],['5 SAAL SE ZYADA',1,p[16]+1.1]]],['pill',p[17],p[18]-g,'COMMENT KARO 👇',540,900,60,'y'],['follow',p[18],None]],[
  v('cov',.05,q[1]-g,-1.0),['rows',q[1],q[5]-g,740,[['💵','SHURU MEIN','₹1,00,000','w',q[1]],['📉','38% GIRA','₹62,000','r',q[2]],['📈','38% BADHA','₹85,560','y',q[4]]],190],['num',q[5],q[7]-g,'+61%',540,860,250,'g'],['stamp',q[6]+.35,q[7]-g,'TAB BARABAR',540,1120,84,'g'],
- ['rows',q[7],q[11]-g,800,[['🦠','COVID, 2020','10 MAHINE','y',q[7]],['📉','2008 WALI','3 SAAL','r',q[9]]],205],v('eq',q[11],q[12]-g),em(q,12,13,'🙋'),v('kab',q[13],q[14]-g),['stamp',q[14],q[15]-g,'10 BAAR SOCHO',540,860,110,'r'],em(q,15,16,'⏳'),['pill',q[16],q[17]-g,'COMMENT KARO 👇',540,900,60,'y'],['follow',q[17],None]],[
+ ['rows',q[7],q[11]-g,800,[['🦠','COVID, 2020','10 MAHINE','y',q[7]],['📉','2008 WALI','3 SAAL','r',q[9]]],205],v('eq',q[11],q[12]-g),v('time',q[12],q[13]-g),v('kab',q[13],q[14]-g),['stamp',q[14],q[15]-g,'10 BAAR SOCHO',540,860,110,'r'],em(q,15,16,'⏳'),['pill',q[16],q[17]-g,'COMMENT KARO 👇',540,900,60,'y'],['follow',q[17],None]],[
  v('donut',.05,r[1]-g),v('taxb',r[1],r[3]-g),v('free',r[3],r[6]-g),['num',r[6],r[7]-g,'₹9,375',540,860,220,'g'],['rows',r[7],r[11]-g,740,[['📗','EQUITY FUND','₹9,375','g',r[7]],['📕','DEBT FUND','INCOME MEIN JUDA','y',r[8]],['💸','30% SLAB','₹60,000','r',r[10]]],190],v('eq',r[11],r[12]-g),v('cov',r[12],r[13]-g,r[12]-1.0),
  ['clist',r[13],r[16]-g,'FUND SE PEHLE',540,700,860,[['PAISA KAB CHAHIYE',1,r[13]+.1],['KITNA RISK',1,r[14]],['TAX SABSE AAKHIR',1,r[15]]]],v('dost',r[16],r[18]-g),['follow',r[18],None]]]
 for L in E:
     for e in L:
         e[1]=round(max(.05,e[1]),2); e[2]=None if e[2] is None else round(e[2],2); assert e[2] is None or e[2]>e[1]+.2,e
-        if e[0]=='refp': e[8]=round(e[8],2)
+        if e[0]=='sc': e[4]=round(e[1],2)
 B=[[(0,'MISAAL','1 SAAL BAAD','BIKE LENI HAI','b'),(p[1]-g,'GALTI','PICHLE SAAL KA','NO. 1 FUND','r'),(p[3]-g,'DIKKAT','CHHOTA TIME','BADA RISK','r'),(p[5]-g,'NATEEJA','₹1 LAKH KE','₹62,000','r'),(p[7]-g,'SAHI TAREEKA','FUND KO','TIME SE CHUNO','g'),(p[8]-g,'3 SAAL KE ANDAR','LIQUID YA','SHORT DEBT','b'),(p[11]-g,'3 SE 5 SAAL','THODA THODA','HYBRID FUND','y'),(p[14]-g,'5 SAAL SE ZYADA','LAMBA TIME','EQUITY FUND','g'),(p[16]-g,'SAWAAL','TUMHE PAISA','KAB CHAHIYE?','y')],
  [(0,'HISAAB','38% GIRA','38% BADHA?','y'),(q[5]-g,'BARABAR HONE KO','38% NAHI','61% CHAHIYE','g'),(q[7]-g,'WAPAS KAB AAYA','NIFTY KO LAGA','KITNA TIME?','b'),(q[11]-g,'ASLI SAWAAL','TUM TAB TAK','RUK SAKTE HO?','y'),(q[13]-g,'DHYAN DO','1-2 SAAL KA PAISA','EQUITY MEIN?','r'),(q[15]-g,'SAWAAL','TUM KITNE SAAL','RUK SAKTE HO?','y')],
  [(0,'TAX KA RULE','65% SHARES','EQUITY TAX','g'),(r[3]-g,'1 SAAL BAAD','₹1.25 LAKH TAK','TAX FREE','g'),(r[6]-g,'₹2 LAKH PROFIT','EQUITY FUND KA','TAX ₹9,375','g'),(r[7]-g,'WAHI ₹2 LAKH','DEBT FUND KA','TAX ₹60,000','r'),(r[11]-g,'PAR RUKO','TAX KE CHAKKAR','MEIN MAT PADO','r'),(r[13]-g,'SAHI ORDER','PEHLE TIME','TAX AAKHIR MEIN','y'),(r[16]-g,'BHEJO','US DOST KO','JO RETURN DEKHE','g')]]

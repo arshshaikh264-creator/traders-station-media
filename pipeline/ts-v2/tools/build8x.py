@@ -4,7 +4,7 @@ T='/home/user/traders_station/'; sys.path[:0]=[T,T+'tools']
 from build82 import fit,EL,SRC
 import align
 N=sys.argv[1]; D=importlib.import_module('d'+N)
-EL2=EL+''.join(f'  else if (k === "{k}") {fn};\n' for k,fn in dict(hcard='hcardX(g, p, t, conv)',phoney='phoneyX(g, p, t, conv)',clist='clistX(g, p, t, conv)',atom='atomX(g, p, t, conv)',drop='dropX(g, p, t)',gbar='gbarX(g, p, t)',beam='beamX(g, p, t, conv)',flask='flaskX(g, p, t)',fall='fallX(g, p, t, conv)',pool='poolX(g, p, t, conv)',gline='glineX(g, p, t, conv)',hmark='hmarkX(g, p, t, conv)',hphone='hphoneX(g, p, t, conv)',cchart='cchartX(g, p, t, conv)',ten='tenX(g, p, t, conv)',refp='refpX(g, p, t, conv)').items())
+EL2=EL+''.join(f'  else if (k === "{k}") {fn};\n' for k,fn in dict(sc='scX(g, p, t, conv)',iform='iformX(g, p, t, conv)',gauge='gaugeX(g, p, t, conv)',bal='balX(g, p, t, conv)',lock='lockX(g, p, t, conv)',two='twoX(g, p, t, conv)',hcard='hcardX(g, p, t, conv)',phoney='phoneyX(g, p, t, conv)',clist='clistX(g, p, t, conv)',atom='atomX(g, p, t, conv)',drop='dropX(g, p, t)',gbar='gbarX(g, p, t)',beam='beamX(g, p, t, conv)',flask='flaskX(g, p, t)',fall='fallX(g, p, t, conv)',pool='poolX(g, p, t, conv)',gline='glineX(g, p, t, conv)',hmark='hmarkX(g, p, t, conv)',hphone='hphoneX(g, p, t, conv)',cchart='cchartX(g, p, t, conv)',ten='tenX(g, p, t, conv)',refp='refpX(g, p, t, conv)').items())
 def hookcaps(n,v):
     s=align.Script(f'{T}reel{n}/audio/hook{v}.wav',[c.strip() for c in D.HOOK[v].split('|')]); return [(max(0 if i==0 else .05,t),d) for i,(t,d) in enumerate(s.caps)]
 for i,vs in enumerate(getattr(D,'VS',('MAD','BE','CF'))):
@@ -21,7 +21,7 @@ for i,vs in enumerate(getattr(D,'VS',('MAD','BE','CF'))):
     for k,val in (('BEATS',BE),('HD',HD),('HOOKH',HH),('HOOKE',he),('BODYE',EE)):
         s,c=re.subn(rf'^const {k} = .*;$',lambda m:f'const {k} = {json.dumps(val,ensure_ascii=False)};',s,count=1,flags=re.M); assert c==1,k
     s=s.replace('// ===== Reel 81 · Flight cancel refund',f'// ===== Reel {N} · {D.TITLE}').replace('FLIGHT CANCEL REFUND',D.LABEL).replace('o: () => "#FF9F43"','o: () => "#FF9F43", k: () => "#FF6EC1"')
-    s=re.sub(r'total: \d+',f'total: {len(B0)}',s); s=s.replace('function el(e, t, conv, end) {',open(T+'tools/patch_x82.js').read()+open(T+'tools/patch_x83.js').read()+open(T+'tools/patch_x85.js').read()+open(T+'tools/patch_x86.js').read()+open(T+'tools/patch_x87.js').read()+open(T+'tools/patch_x88.js').read()+'function el(e, t, conv, end) {',1)
+    s=re.sub(r'total: \d+',f'total: {len(B0)}',s); s=s.replace('function el(e, t, conv, end) {',open(T+'tools/patch_x82.js').read()+open(T+'tools/patch_x83.js').read()+open(T+'tools/patch_x85.js').read()+open(T+'tools/patch_x86.js').read()+open(T+'tools/patch_x87.js').read()+open(T+'tools/patch_x88.js').read()+open(T+'tools/patch_x110.js').read()+open(T+'tools/patch_sc.js').read()+'function el(e, t, conv, end) {',1)
     s=s.replace('T(mo, 0, -100, 40,','T(mo, 0, -100, fitA(mo, 40, 262),').replace('T(dy, 0, 108, 190, "#111"','T(dy, 0, dy.length > 2 ? 78 : 108, dy.length > 2 ? 98 : 190, "#111"')
     s=s.replace('  else if (k === "follow")',EL2+'  else if (k === "follow")',1); open(f'{T}reel{n}/web/scenes.js','w').write(s)
     open(f'{T}reel{n}/spec.py','w').write(f'TITLE={D.TITLE!r}\nBEATS={BE!r}\nBODY0={C0!r}\nHOOK={hk!r}\nHOOKE={he!r}\nBODYE={EE!r}\nHEADS={{}}\nHOOKH={{}}\nTURN={ry[1]}\nQ={ry[2]}\nRISERS={ry[0]!r}\n')
