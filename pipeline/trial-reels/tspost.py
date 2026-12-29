@@ -24,6 +24,7 @@ def due():
 c=sys.argv[1]
 if c=='due':
     for x in due():print(*x)
+    print('NOTE: after a timeout the Windsor history can show the post only 2-4 min later: check for up to 5 min before calling it failed, never repost before that')
     print('left: main',sum(not done(k) for k in s['main_slots']),'trial',sum(not done(k) for k in s['slots']))
     print('next',sorted((v[:16],l,k) for l in('main_slots','slots') for k,v in s[l].items() if v>ist().isoformat() and not done(k))[:4]);sys.exit()
 f=sys.argv[2];main=f in s['main_slots']
