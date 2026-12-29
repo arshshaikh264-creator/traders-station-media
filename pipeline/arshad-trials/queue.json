@@ -1552,6 +1552,15 @@
         "note": "Education only. Company names are examples, no recommendation. Three different videos: M and A (order book is not profit), B (cable demand and its other side), C (4 questions before an order headline). Covers in covers/. Captions in captions/.",
         "trials_status": "ready: M and A-C, use video/arshad_order_book_cable_<M,A-C>_kw.mp4",
         "status": "DONE: M main Fri 8 Jan 2:00 PM, Trials B Sun 10 Jan 1:00 PM, C Mon 11 Jan 3:00 PM, A Tue 12 Jan 6:00 PM (29 Dec)"
+      },
+      {
+        "folder": "reels/2026-12-30-arshad-bhagwan-bharose-trading",
+        "account": "arshad_76__",
+        "page_version": "M",
+        "trial_versions": "A-C",
+        "timely": "Evergreen.",
+        "note": "Education only. Three different videos: M and A (write 4 things after every trade), B (6 of 10 right and still a loss), C (5 question score). Covers in covers/. Captions in captions/.",
+        "trials_status": "ready: M and A-C, use video/arshad_bhagwan_bharose_trading_<M,A-C>_kw.mp4"
       }
     ]
   },

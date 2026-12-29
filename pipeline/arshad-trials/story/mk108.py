@@ -16,12 +16,12 @@ const HM=[
 ["hM",5,all(G_(),H("YE TRADING HAI","BHAGWAN BHAROSE",YL,{at:N,at2:"bhagwan"})),[["riser",.05,.22],["vine_boom","bhagwan",.4]]]];
 const BM=[
 ["bM",0,all(G_(300,900,1.15),H("KHUD SE","EK SAWAAL POOCHHO",YL,{at:N,at2:"sawaal"})),[["riser",.05,.22]]],
-["bM",1,all(bg("r"),H("PICHLE 5 LOSS","KYUN HUE THE?",RD,{at:N,at2:"kyun"}),chips([["Loss 1: ?",.1,0,0],["Loss 2: ?",.2,0,0],["Loss 3: ?",.3,0,0],["Loss 4: ?",.4,0,0]],740,185)),[["click","5",.45]]],
+["bM",1,all(bg("r"),H("PICHLE 5 LOSS","KYUN HUE THE?",RD,{at:N,at2:"kyun"}),chips([["Loss 1: ?",.1,0,0],["Loss 2: ?",.2,0,0],["Loss 3: ?",.3,0,0],["Loss 4: ?",.4,0,0],["Loss 5: ?",.5,0,0]],570,150)),[["click","5",.45]]],
 ["bM",2,all(bg("p"),H("JAWAAB YAAD NAHI, TOH","WAHI GALTI PHIR",RD,{at:N,at2:"galti"}),O("stangry",980,840,.02)),[SW,["wrong","galti",.35]]],
 ["bM",4,all(S_(),HI("LOSS HONA","DIKKAT NAHI HAI",DG,{at2:"dikkat"})),[["click","dikkat",.4]]],
 ["bM",5,all(S_(300,800,1.18),HI("DIKKAT YE HAI KI","WAJAH NAHI PATA",DR,{at2:"wajah"})),[["vine_boom","wajah",.35]],C],
 ["bM",6,all(bg("g"),H("ILAAJ AASAAN HAI","4 CHEEZEIN LIKHO",GN,{at:N,at2:"4"}),O("strule",980,840,.02)),[SW,["right","likho",.4]]],
-["bM",8,all(bg("b"),H("HAR TRADE KE BAAD","4 CHEEZEIN",YL,{at:N,at2:N}),chips([["1. Entry kyun li","entry",0,1],["2. Stop loss kahan tha","stop",0,1],["3. Risk kitna liya","risk",0,1],["4. Plan maana ya toda","plan",0,1]],740,195)),[["click","entry",.45],["click","stop",.45],["click","risk",.45],["click","plan",.45]]],
+["bM",8,all(bg("b"),H("HAR TRADE KE BAAD","4 CHEEZEIN",YL,{at:N,at2:N}),chips([["1. Entry kyun li","entry",0,1],["2. Stop loss kahan tha","stop",0,1],["3. Risk kitna liya","risk",0,1],["4. Plan maana ya toda","plan",0,1]],600,185)),[["click","entry",.45],["click","stop",.45],["click","risk",.45],["click","plan",.45]]],
 ["bM",12,all(bg("g"),H("ISE KHOLKAR DEKHO","30 TRADE KE BAAD",GN,{at:N,at2:"30"}),count(0,30,1150,WH,"30",{z:440,f:v=>String(Math.round(v))})),[["riser",.05,.2],["click","30",.45]]],
 ["bM",13,all(bg("r"),H("20 LOSS MEIN SE 12","PLAN TODNE SE",RD,{at:N,at2:"12"}),bars([[310,.5,DR,"BAAKI WAJAH","8 LOSS",.2],[770,.75,"#FF8A1F","PLAN TODA","12 LOSS","12"]])),[SW,["vine_boom","12",.35]]],
 ["bM",15,all(bg("b"),H("STRATEGY BADALNE KI","ZAROORAT NAHI",YL,{at:N,at2:"zaroorat"}),chips([["Strategy badlo",.1,0,0],["Wo ek aadat roko",[2.2],0,1]],900,240)),[["wrong",.15,.3],["right",2.2,.4]]],
@@ -45,12 +45,12 @@ const BB=[
 ["bB",4,all(bg("r"),H("ZYADA JEETKAR BHI","₹1,000 KA LOSS",RD,{at:N,at2:"₹1,000"}),bars([[310,.62,DG,"6 JEET","+ ₹3,000",.1],[770,.83,DR,"4 HAAR","− ₹4,000",.3]])),[["vine_boom","₹1,000",.4]],{shake:"₹1,000"}],
 ["bB",5,all(bg("p"),H("JEET CHHOTI","HAAR BADI",YL,{at:N,at2:"badi"}),bars([[310,.45,DG,"EK JEET","₹500",.1],[770,.9,DR,"EK HAAR","₹1,000","badi"]])),[SW,["click","badi",.45]]],
 ["bB",7,all(G_(300,900,1.12),H("YE TABHI DIKHEGA, JAB","HAR TRADE LIKHOGE",YL,{at:N,at2:"har"})),[["right","likhoge",.4]]],
-["bB",9,all(bg("b"),H("MAHINE KE AAKHIR MEIN","3 NUMBER NIKAALO",YL,{at:N,at2:"3"}),chips([["1. Kitne trade jeete","kitne",0,1],["2. Ek jeet mein ausat aaya",[4],0,1],["3. Ek haar mein ausat gaya",[6.2],0,1]],780,215)),[["click","3",.45],["click","kitne",.45],["click",4,.45],["click",6.2,.45]]],
+["bB",9,all(bg("b"),H("MAHINE KE AAKHIR MEIN","3 NUMBER NIKAALO",YL,{at:N,at2:"3"}),chips([["1. Kitne trade jeete","kitne",0,1],["2. Ek jeet mein ausat aaya",[3],0,1],["3. Ek haar mein ausat gaya",[4.6],0,1]],700,200)),[["click","3",.45],["click","kitne",.45],["click",3,.45],["click",4.6,.45]]],
 ["bB",13,all(bg("g"),H("AB HAR HAAR KO ROKA","₹500 PAR",GN,{at:N,at2:"₹500"}),bars([[310,.62,DG,"6 JEET","+ ₹3,000",.2],[770,.42,DR,"4 HAAR","− ₹2,000","₹500"]])),[SW,["click","₹500",.45]]],
 ["bB",14,all(bg("g"),H("WAHI 10 TRADE","₹1,000 PROFIT",GN,{at:N,at2:"₹1,000"}),big("+₹1,000",1120,GN,"₹1,000",{z:300})),[["cash_register","₹1,000",.45]]],
 ["bB",15,all(bg("y"),H("ISMEIN SE KATENGE","CHARGES AUR TAX",YL,{at:N,at2:"charges"}),chips([["Brokerage aur charges",.2,0,0],["Tax",.6,0,0]],900,240)),[["click","charges",.4]]],
 ["bB",16,all(S_(),HI("SAB KUCH MAT BADLO","STOP LOSS PAR NIKLO",DR,{at2:[1.9]})),[SW,["right",1.9,.4]]],
-["bB",18,all(bg("p"),H("AAPKI BADI KYA HAI","JEET YA HAAR?",YL,{at:N,at2:"jeet"}),O("stratio",980,840,.02)),[SW]],
+["bB",18,all(bg("p"),H("AAPKI BADI KYA HAI","JEET YA HAAR?",YL,{at:N,at2:"jeet"}),big("?",1200,YL,"jeet",{z:520})),[SW]],
 fol("bB",20)];
 const HC=[
 ["hC",0,all(G_(),H("PLAN SE TRADE, YA","BHAGWAN BHAROSE?",YL,{at:N,at2:"bhagwan"})),[["deep_whoosh",0,.35],["vine_boom","bhagwan",.35]]],
