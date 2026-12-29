@@ -1549,7 +1549,8 @@
         "trial_versions": "A-C",
         "timely": "EVERGREEN, but the numbers are as of 31 March 2026: best in the next 3 to 4 weeks, before the new results.",
         "note": "Education only. Company names are examples, no recommendation. Three different videos: M and A (order book is not profit), B (cable demand and its other side), C (4 questions before an order headline). Covers in covers/. Captions in captions/.",
-        "trials_status": "ready: M and A-C, use video/arshad_order_book_cable_<M,A-C>_kw.mp4"
+        "trials_status": "ready: M and A-C, use video/arshad_order_book_cable_<M,A-C>_kw.mp4",
+        "status": "DONE: M main Fri 8 Jan 2:00 PM, Trials B Sun 10 Jan 1:00 PM, C Mon 11 Jan 3:00 PM, A Tue 12 Jan 6:00 PM (29 Dec)"
       }
     ]
   },
@@ -1876,6 +1877,10 @@
       "2026-12-29-risk-reward-tool-M": [
         "Fri 8 Jan 10:00 AM",
         "a339f67d-bc15-43e1-8ab7-b51db5888cb3"
+      ],
+      "2026-12-29-order-book-cable-M": [
+        "Fri 8 Jan 2:00 PM",
+        "cd76f523-91d9-4af0-8cc3-be157a84af11"
       ]
     },
     "trials": {
@@ -2630,6 +2635,18 @@
       "2026-12-29-risk-reward-tool-A": [
         "Sun 10 Jan 6:00 PM",
         "c08fbf2d-9792-4e93-884d-ba93c827dba5"
+      ],
+      "2026-12-29-order-book-cable-B": [
+        "Sun 10 Jan 1:00 PM",
+        "923cdbba-3039-48f2-9e26-c1ea1d5d8cf6"
+      ],
+      "2026-12-29-order-book-cable-C": [
+        "Mon 11 Jan 3:00 PM",
+        "0939a8ba-8148-4ba7-80b0-5b3b073182ac"
+      ],
+      "2026-12-29-order-book-cable-A": [
+        "Tue 12 Jan 6:00 PM",
+        "4819e9a8-8a7b-4a25-98b4-9c536fcab85d"
       ]
     }
   },
