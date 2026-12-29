@@ -1,14 +1,14 @@
 # Reel 107 · Mutual fund ka pehla sawaal
 
 Reference: https://www.instagram.com/reel/DhhpxeUB2Q9/ (genzfinancer). M uses its hook, lifted to the level 5 formula.
-- Used from the reference: its fund cards, rocket chart, calendar, bike story, ranking, COVID chart, time buckets, hybrid and tax scenes, shown whole on our green. Its title, handle, captions and mascot are left out.
+- Used from the reference: its fund cards, rocket chart, calendar, bike story, ranking, COVID chart, time buckets, hybrid and tax scenes, drawn again big by us in the older plain theme. Its title, handle, captions and mascot are left out.
 - Changed: the reference says the COVID fall was about 40%. We say about 38% (Nifty about 12,362 to 7,610), and its 40% label is removed.
 - Added: B (why a 38% fall needs 61%) and C (tax worked out on a ₹2 lakh gain).
 
 Timing: evergreen. C is right for FY 2026-27; check the tax rules again after the Union Budget on 1 February 2027.
 Format: M, A, B, C over 3 DIFFERENT bodies (A = M's body with a new hook). Voice: the user's cloned voice at its default speed. Instagram AI label: ON for every version.
 Music: M uses the reference reel's own music with the voice removed; A, B and C use library track educational-4.
-Sound effects from the house library. Covers: 3D scenes and neon titles, one per version.
+Sound effects from the house library. Covers: own cartoon drawings, one per version.
 
 Fact base (29 Dec 2026):
 - Equity-oriented funds (65% or more in Indian shares), held over 12 months: 12.5% on gains above ₹1.25 lakh a year. ₹2 lakh: 0.75 lakh x 12.5% = ₹9,375. Debt funds: slab rate, so 30% of ₹2 lakh = ₹60,000 (before cess).
