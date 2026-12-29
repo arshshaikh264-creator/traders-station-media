@@ -265,6 +265,35 @@ def _house(m,e):
     [box(x,-.8,.78,.03,.04,.46,m['white'],0,e) for x in(-.85,.85)]
 def _sun(m,x,y,z,r,p=None): su=mat('sun',(1,.55,.02),emit=1.5); ball(x,y,z,r,su,p); [box(x+math.cos(t)*r*1.5,y,z+math.sin(t)*r*1.5,r*.42,r*.14,r*.14,su,.02,p,(0,-t,0)) for t in [i*math.pi/5 for i in range(10)]]
 def _batt(m,x,y,z,s,p=None): e=empty(x,y,z,(0,0,-.15),s); par(e,p); box(0,0,.75,.85,.5,1.5,m['dark'],.1,e); box(0,0,1.56,.36,.3,.14,m['steel'],.03,e); [box(0,-.25,.3+i*.36,.62,.05,.27,m['glow'],.03,e) for i in range(3)]
+def _sack(m,x,y,z,s=1,rot=0,word='',col='red',n=520):
+    """open jute bag full of rice, optional label"""
+    e=empty(x,y,z,(0,0,rot),s); J=mat('jute',(.56,.36,.15),0,.85); R=mat('rice',(.93,.84,.62),0,.3,coat=.6)
+    P=[(0,0),(.7,0),(.93,.08),(1.04,.35),(1.08,.8),(1.03,1.25),(.93,1.6),(.9,1.72),(1.02,1.74),(1.06,1.84),(1.02,1.94),(.9,1.95),(.84,1.8),(.8,1.5)]; N=72; V=[]; F=[]
+    for r,h in P:
+        for i in range(N):
+            a=2*math.pi*i/N; w=1+.022*math.sin(a*9+h*3)*(h>.05)+.02*math.sin(a*5-h*5); V.append((r*w*math.cos(a)*1.04,r*w*math.sin(a)*.86,h))
+    for j in range(len(P)-1):
+        for i in range(N): F.append((j*N+i,j*N+(i+1)%N,(j+1)*N+(i+1)%N,(j+1)*N+i))
+    me=bpy.data.meshes.new('sack'); me.from_pydata(V,[],F); o=bpy.data.objects.new('sack',me); bpy.context.collection.objects.link(o); me.materials.append(J); [setattr(f,'use_smooth',True) for f in me.polygons]; d=o.modifiers.new('s','SUBSURF'); d.levels=d.render_levels=1; par(o,e)
+    nt=J.node_tree; w=nt.nodes.new('ShaderNodeTexWave'); w.inputs['Scale'].default_value=26; w.inputs['Distortion'].default_value=1.2; c=nt.nodes.new('ShaderNodeTexCoord'); nt.links.new(c.outputs['Object'],w.inputs['Vector']); b=nt.nodes.new('ShaderNodeBump'); b.inputs['Strength'].default_value=.35; nt.links.new(w.outputs['Fac'],b.inputs['Height']); nt.links.new(b.outputs['Normal'],nt.nodes['Principled BSDF'].inputs['Normal'])
+    bpy.ops.mesh.primitive_uv_sphere_add(radius=.84,location=(0,0,1.72),segments=48,ring_count=24); h=bpy.context.object; h.scale=(1,.83,.42); h.data.materials.append(R); par(h,e); g=_grain(R); random.seed(4)
+    for i in range(n):
+        a=random.uniform(0,6.283); r=math.sqrt(random.random())*.84; q=bpy.data.objects.new('g',g); bpy.context.collection.objects.link(q); q.location=(r*math.cos(a),r*.83*math.sin(a),1.73+.355*math.sqrt(max(0,1-(r/.85)**2))); q.rotation_euler=(random.uniform(-.35,.35),random.uniform(-.35,.35),random.uniform(0,6.28)); q.parent=e
+    if word: box(0,-.9,.92,1.25,.1,.62,m[col],.07,e,(-.04,0,0)); txt(word,0,-.965,.92,.5 if len(word)<5 else .33,m['white'],(math.pi/2-.04,0,0),.02,e)
+    return e
+def _grain(R):
+    bpy.ops.mesh.primitive_uv_sphere_add(radius=1,segments=14,ring_count=8,location=(0,0,-50)); o=bpy.context.object; me=o.data
+    for v in me.vertices: v.co=(v.co.x*.105,v.co.y*.034,v.co.z*.032)
+    me.materials.clear(); me.materials.append(R); [setattr(f,'use_smooth',True) for f in me.polygons]; return me
+def _spill(n=70,x0=-1.8,x1=1.8,y0=-1.9,y1=-1.1,seed=8):
+    g=_grain(mat('rice2',(.93,.84,.62),0,.3,coat=.6)); random.seed(seed)
+    for i in range(n): q=bpy.data.objects.new('g',g); bpy.context.collection.objects.link(q); q.location=(random.uniform(x0,x1),random.uniform(y0,y1),.03); q.rotation_euler=(0,0,random.uniform(0,6.28))
+def reel104(n,m):
+    """Shriram Food IPO covers: sack, falling profit, China stop, mill split"""
+    if n=='rcsack': _sack(m,-.45,.35,0,1.22,.12,'IPO','red'); bubble(1.15,-.55,2.2,1.75,.8,m['green'],'₹780?',m['white'],.5,None,-.05,-1); _spill(60,-1.9,.2); pile(m,5,9,-.2,1.9); cam((0,-10.2,3.4),(0,0,1.35),56)
+    if n=='rcfall': _sack(m,-.85,.35,0,1.05,.15,'₹43 CR','green'); _sack(m,1.05,-.25,0,.74,-.1,'₹32 CR','red'); arrow3([(-.1,2.95),(.5,2.55),(.75,2.75),(1.55,1.95)],m['red'],-.55,.09); _spill(50,-1.8,.3); pile(m,5,7,-.4,1.8,-1.9,-1.5); cam((0,-10.2,3.3),(0,0,1.45),55)
+    if n=='rcchina': _ship(m,empty(-.1,.5,.02,(0,0,-.45),.9)); e=empty(.75,-1.05,1.15,(-.08,0,-.1)); cyl(0,0,0,.95,.14,m['white'],(math.pi/2,math.pi/8,0),.03,e,8); cyl(0,-.03,0,.87,.14,m['red'],(math.pi/2,math.pi/8,0),.03,e,8); txt('CHINA',0,-.12,.16,.4,m['white'],ex=.02,p=e); txt('STOP',0,-.12,-.26,.4,m['white'],ex=.02,p=e); cyl(0,.06,-1.05,.06,1.2,m['steel'],p=e); _sack(m,-1.25,-1.0,0,.52,.2,'',n=320); _spill(40,-1.9,.0,-1.95,-1.5); cam((0,-10.2,3.2),(0,0,1.25),56)
+    if n=='rcmill': _sack(m,-.8,.3,0,1.16,.15,'83%','red'); _sack(m,1.2,-.35,0,.62,-.1,'17%','green'); _spill(60,-1.9,1.7); pile(m,5,5,.2,1.9,-1.9,-1.6); cam((0,-10.2,3.3),(0,0,1.3),56)
 def reel103(n,m):
     L,T=(0,-10.2,3.4),(0,0,1.45)
     if n=='sghouse': _house(m,empty(-.1,.15,0,(0,0,.28),1.12)); _sun(m,1.55,.6,3.45,.4); _batt(m,1.55,-1.0,0,.72); pile(m,5,10,-1.9,.9)
@@ -877,6 +906,7 @@ def scene(n,out,spl):
     if n[:3]=='bg_': budget27(n,m)
     if n[:2]=='cn': reel102(n,m)
     if n[:2]=='sg': reel103(n,m)
+    if n[:2]=='rc': reel104(n,m)
     if n[:2]=='rr': reel100a(n,m)
     if n in('emaline','emavs','emamag','emathree'): reel101a(n,m)
     if n in('cbdrone','cbmetal','cbphone','cbfive'): reel102a(n,m)

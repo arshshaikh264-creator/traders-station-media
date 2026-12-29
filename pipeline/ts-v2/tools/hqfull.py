@@ -10,6 +10,8 @@ def paint(f,fol=0,top=1,cy=1420):
     M=np.zeros((H,W),np.uint8); g=f.max(2)
     for i,(x0,y0,x1,y1) in enumerate(Z):
         if i==1 and not top: continue                              # clip without a creator title
+        if i==1 and top==3: M[int(165*q):int(420*q),int(40*q):int(880*q)]=255; continue   # left title on a bright sky: whole box
+        if i==1 and top==4: M[int(165*q):int(490*q),int(330*q):int(750*q)]=255; continue   # small centred title: whole box
         if i==1 and top==2: M[int(195*q):int(410*q),int(190*q):int(900*q)]=255; continue   # gold title on a bright sky: whole box
         if i==2: y0=cy                                             # two-line caption starts higher
         x0,y0,x1,y1=[int(v*q) for v in(x0,y0,x1,y1)]; r=g[y0:y1,x0:x1]
