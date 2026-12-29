@@ -5,3 +5,4 @@ Idea: dollarswithprasad reel DhfX2ppBafv (https://www.instagram.com/reel/DhfX2pp
 - Not used: any promise that a journal gives an 80% win rate.
 - Education only: no buy or sell.
 - Voice: the user's own cloned voice. Cards, charts and lists are drawn by us, cover objects are made by us in 3D.
+- 29 Dec 2026: every shot of the man with the mic was replaced by the wide crowd shot, in all four versions (user's ask). Voice, music, captions, length and covers did not change.

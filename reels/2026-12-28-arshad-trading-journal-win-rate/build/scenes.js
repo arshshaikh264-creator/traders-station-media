@@ -2,7 +2,7 @@
 export const top=.3,acc="#FFD60A",foot="Education only. Not advice to buy or sell.",imgs=["av.png","c_journal.png"],blur=[];
 export function scenes(V,K){const{x,I,T,P,eo,bk,mix,cl,fr,card,fit,tick,obj}=K,RD="#FF3B3B",INK="#1b2030",WH="#fff",YL="#FFD60A",GN="#2BE86A",DG="#12833a",DR="#d42222",C={cut:1};
 const A2=(A,v)=>typeof v=="string"?A(v):v;
-const SEG=[[60,819],[983,1055],[1057,1117],[1118,1187]];
+const SEG=[[983,1055],[1118,1187]];
 // plays the shot from frame a; at the end of a short shot it runs back again
 const ref=(a,{z0=1.03,z1=1.08,cx=540,cy=850,dim=0}={})=>{const g=SEG.find(s=>a<=s[1]),n=g[1]-g[0];return(u,d)=>{let k=(a-g[0]+30*u)%(2*n);if(k>n)k=2*n-k;const i=fr(g[0]+k);if(i){const z=mix(z0,z1,u/d);x.drawImage(i,cx-cx*z,cy-cy*z,1080*z,1920*z);}if(dim){x.fillStyle=`rgba(6,8,14,${dim})`;x.fillRect(0,0,1080,1920);}};};
 const all=(...f)=>(u,d,A)=>f.forEach(g=>g(u,d,A));
@@ -26,17 +26,17 @@ const fol=(p,n)=>[p,n,(u,d)=>{ref(1118)(u,d);card(540,860,900,470,bk(P(u,0,.3)),
 const J=(X,Y,w,at=0)=>(u,d,A)=>obj("c_journal",X,Y,w,u,P(u,A2(A,at),.35));
 const D=.74,D2=.8;
 const BM=[
-["bM",0,all(ref(1057),H("BAAT HAI","WIN RATE KI",YL,{at2:"win"})),[["deep_whoosh",0,.3],["vine_boom","win",.35]],{shake:"win"}],
+["bM",0,all(ref(1118,{z0:1.02,z1:1.07,cx:540}),H("BAAT HAI","WIN RATE KI",YL,{at2:"win"})),[["deep_whoosh",0,.3],["vine_boom","win",.35]],{shake:"win"}],
 ["bM",1,all(ref(990),H("ISKE LIYE","NAYI STRATEGY",WH,{at2:.2}),(u,d,A)=>K.cross(540,430,980,P(u,A("nahi"),.3))),[["swish_zoom",.05,.3],["wrong","nahi",.45]]],
 ["bM",3,all(ref(1140,{dim:.55}),H("BAS","EK AADAT",YL,{at2:"ek"}),J(540,960,860,"ek")),[["click","ek",.45]]],
 ["bM",4,all(ref(1155,{dim:.55}),H("NAAM HAI","TRADING JOURNAL",GN,{at2:0}),J(540,960,980,-1)),[["magic_reveal",0,.4]],{cut:1}],
 ["bM",5,all(ref(1125,{dim:D}),H("YAANI","HAR TRADE LIKHO",YL,{at2:"har"}),page("TRADE JOURNAL",[["Trade 1: setup tha, +₹1,000",.05,DG],["Trade 2: jaldi entry, −₹1,000",.45,DR],["Trade 3: setup tha, +₹1,000",.85,DG]])),[["click",.1,.4],["click",.5,.4],["click",.9,.4]]],
-["bM",6,all(ref(60),H("EK TRADER NE","KHUD BATAYA",YL,{at2:"bataya"})),[["swish_zoom",.05,.3]]],
-["bM",7,all(ref(105),H("PEHLE KIYA","VIDEOS + SETUPS",WH,{at2:"videos"})),[["click","videos",.45],["click",["setups"],.45]],C],
-["bM",9,all(ref(200),H("PHIR BHI","LOSS PE LOSS",RD,{at2:"loss"})),[["wrong","loss",.5]],{cut:1,shake:"loss"}],
-["bM",10,all(ref(340),H("BAAKI SAB CHHODA","SIRF JOURNALING",GN,{at2:"sirf"})),[["click","baaki",.4],["cash_register","sirf",.4]]],
-["bM",12,all(ref(470),H("TAB PATA CHALA","EK HI GALTI",YL,{at2:"ek"})),[["riser",.05,.2],["vine_boom","ek",.45]]],
-["bM",14,all(ref(520),H("AUR WO BHI","BAAR BAAR!",RD,{at2:0})),[["click",.05,.5],["click",.35,.5]],{cut:1,shake:0}],
+["bM",6,all(ref(1135,{z0:1.16,z1:1.24,cx:300}),H("EK TRADER NE","KHUD BATAYA",YL,{at2:"bataya"})),[["swish_zoom",.05,.3]]],
+["bM",7,all(ref(1122,{z0:1.1,z1:1.03,cx:540}),H("PEHLE KIYA","VIDEOS + SETUPS",WH,{at2:"videos"})),[["click","videos",.45],["click",["setups"],.45]],C],
+["bM",9,all(ref(1140,{z0:1.2,z1:1.13,cx:800}),H("PHIR BHI","LOSS PE LOSS",RD,{at2:"loss"})),[["wrong","loss",.5]],{cut:1,shake:"loss"}],
+["bM",10,all(ref(1128,{z0:1.12,z1:1.2,cx:540}),H("BAAKI SAB CHHODA","SIRF JOURNALING",GN,{at2:"sirf"})),[["click","baaki",.4],["cash_register","sirf",.4]]],
+["bM",12,all(ref(1118,{z0:1.24,z1:1.16,cx:420}),H("TAB PATA CHALA","EK HI GALTI",YL,{at2:"ek"})),[["riser",.05,.2],["vine_boom","ek",.45]]],
+["bM",14,all(ref(1145,{z0:1.05,z1:1.12,cx:640}),H("AUR WO BHI","BAAR BAAR!",RD,{at2:0})),[["click",.05,.5],["click",.35,.5]],{cut:1,shake:0}],
 ["bM",15,all(ref(985,{dim:D}),H("AB DEKHO","EK EXAMPLE",YL,{at2:"example"}),board({pop:1,w:99,l:99,y:720})),[["quick_whoosh",.05,.3],["click","20",.5]]],
 ["bM",17,all(ref(985,{dim:D}),H("20 TRADE","10 PROFIT · 10 LOSS",WH,{at:-1,at2:"10"}),board({w:"10",l:"loss",y:720})),[["cash_register","profit",.4],["wrong","loss",.4]],C],
 ["bM",19,all(ref(1010,{dim:D}),H("YAANI WIN RATE","50%",YL,{at2:"50%"}),board({y:720})),[["vine_boom","50%",.4]],C],
@@ -48,11 +48,11 @@ const BM=[
 ["bM",29,all(ref(1020,{dim:D}),H("14 TRADE MEIN","10 PROFIT · 4 LOSS",WH,{at2:"10"}),board({y:720,g:-9})),[["cash_register","profit",.4],["click","4",.5]],C],
 ["bM",31,all(ref(1118,{dim:D}),H("NAYA WIN RATE","",WH),cnt(50,71,960,GN,"71%"),line("14 mein se 10 trade profit mein",1130,WH,"71%",56)),[["riser",.05,.25],["cash_register","71%",.5]],{shake:"71%"}],
 ["bM",33,all(ref(1130,{dim:D}),H("₹0 KI JAGAH","",WH),big("+₹6,000",950,GN,"₹6,000",{z:330}),line("₹10,000 profit − ₹4,000 loss",1110,WH,"₹6,000",56)),[["cash_register","₹6,000",.55]]],
-["bM",35,all(ref(600),H("STRATEGY WAHI","GALTI HATI!",GN,{at:"wahi",at2:"galti"})),[["click","wahi",.4],["magic_reveal","galti",.4]]],
+["bM",35,all(ref(1118,{z0:1.02,z1:1.07,cx:540}),H("STRATEGY WAHI","GALTI HATI!",GN,{at:"wahi",at2:"galti"})),[["click","wahi",.4],["magic_reveal","galti",.4]]],
 ["bM",37,all(ref(1035),H("80% KI GUARANTEE?","KOI NAHI DETA",RD,{at:"80%",at2:"nahi"})),[["riser",.05,.2],["wrong","nahi",.45]]],
-["bM",39,all(ref(690),H("GALTI DIKHEGI","TABHI SUDHREGI",YL,{at:"galti",at2:"sudhregi"})),[["click","galti",.45],["magic_reveal","sudhregi",.35]]],
+["bM",39,all(ref(1135,{z0:1.16,z1:1.24,cx:300}),H("GALTI DIKHEGI","TABHI SUDHREGI",YL,{at:"galti",at2:"sudhregi"})),[["click","galti",.45],["magic_reveal","sudhregi",.35]]],
 ["bM",41,all(ref(1125,{dim:D}),H("AAJ SE","HAR TRADE LIKHO",YL,{at2:"apna"}),page("AAJ KA TRADE",[["Kyun liya?",.2],["Entry, SL, target?",.6],["Plan follow kiya?",1.0]])),[["click",.25,.4],["click",.65,.4],["click",1.05,.4]]],
-["bM",42,all(ref(1118),H("AAP JOURNAL BANATE HO?","HAAN YA NA?",YL,{at2:"haan"})),[["swish_zoom",.05,.3],["click","comment",.55]]],
+["bM",42,all(ref(1118),H("AAP JOURNAL BANATE HO?","HAAN YA NA?",YL,{at2:"haan"})),[["swish_zoom",.05,.3]]],
 fol("bM",44)];
 const R5=n=>{const t=["1. Kyun: support par bounce","2. Entry, SL, target","3. Risk: ₹500","4. Mood: darr ya laalach?","5. Plan follow: haan / nahi"];return i=>t.slice(0,n+1).map((s,j)=>[s,j<n?-1:i]);};
 const BB=[
@@ -63,7 +63,7 @@ const BB=[
 ["bB",7,all(ref(1010,{dim:D}),H("TEESRI CHEEZ","KITNA RISK?",YL,{at2:"kitna"}),page("TRADE JOURNAL",R5(2)("risk"))),[["click",.05,.5],["cash_register","risk",.35]]],
 ["bB",9,all(ref(1130,{dim:D}),H("RISK LIKHO","RUPAYE MEIN",GN,{at2:"rupaye"}),chips([["₹500 risk","rupaye",0,1],["\"Thoda sa risk\"","andaaze",0,0]],830,220)),[["cash_register","rupaye",.4],["wrong","andaaze",.45]]],
 ["bB",11,all(ref(1000,{dim:D}),H("CHAUTHI CHEEZ","DIMAAG MEIN KYA THA?",YL,{at2:"dimaag"}),page("TRADE JOURNAL",R5(3)("dimaag"))),[["click",.05,.5],["riser","dimaag",.2]]],
-["bB",13,all(ref(1057,{dim:.45}),H("SACH SACH LIKHO","",WH),chips([["Darr","darr","#7b3ff2",0],["Laalach","laalach","#e08a00",0],["Loss waapas laana","pichla",DR,0]],760)),[["click","darr",.5],["click","laalach",.5],["wrong","pichla",.45]]],
+["bB",13,all(ref(1122,{z0:1.1,z1:1.03,cx:540,dim:.45}),H("SACH SACH LIKHO","",WH),chips([["Darr","darr","#7b3ff2",0],["Laalach","laalach","#e08a00",0],["Loss waapas laana","pichla",DR,0]],760)),[["click","darr",.5],["click","laalach",.5],["wrong","pichla",.45]]],
 ["bB",15,all(ref(1020,{dim:D}),H("PAANCHVI","SABSE ZAROORI!",RD,{at2:"sabse"}),page("TRADE JOURNAL",R5(3)(-1))),[["deep_whoosh",.05,.35],["vine_boom","sabse",.4]],{shake:"sabse"}],
 ["bB",17,all(ref(1000,{dim:D}),H("TRADE BAND HONE PAR","PLAN FOLLOW KIYA?",YL,{at2:"plan"}),page("TRADE JOURNAL",R5(4)("plan"))),[["click","plan",.45]],C],
 ["bB",19,all(ref(1118,{dim:.4}),H("DHYAAN DO!","",WH),chips([["Profit ya loss?","profit",0,0],["Plan follow kiya?","nahi","#1fbf55",1]],800,230)),[["riser",.05,.2],["wrong","profit",.35],["cash_register","nahi",.35]]],
@@ -90,17 +90,17 @@ const BC=[
 ["bC",18,all(ref(1125,{dim:.45}),H("KAM HUI?","AGLI PAKDO!",GN,{at:"kam",at2:"agli"}),big("6 → 2",990,GN,"kam",{z:360})),[["cash_register","kam",.4],["click","agli",.45]]],
 ["bC",20,all(ref(1140,{dim:.45}),H("NAHI HUI?","QUANTITY AADHI",RD,{at2:"quantity"}),big("100 → 50",990,YL,"aadhi",{z:300}),line("jab tak sudhar na jaaye",1150,WH,"sudhar",60)),[["wrong",.05,.4],["click","aadhi",.45]]],
 ["bC",23,all(ref(985),H("AUR","EK SACH SUNO",YL,{at2:"ek"})),[["riser",.05,.25]]],
-["bC",24,all(ref(1057),H("BREAKEVEN PAR AANA","BURI BAAT NAHI",GN,{at2:"buri"})),[["click","breakeven",.45],["magic_reveal","buri",.35]]],
+["bC",24,all(ref(1140,{z0:1.2,z1:1.13,cx:800}),H("BREAKEVEN PAR AANA","BURI BAAT NAHI",GN,{at2:"buri"})),[["click","breakeven",.45],["magic_reveal","buri",.35]]],
 ["bC",26,all(ref(1130,{dim:.5}),H("MATLAB AAPNE","PAISE BAHANA ROKA",GN,{at2:"paise"}),chips([["Pehle: −₹10,000","aapne",0,0],["Ab: ₹0","rok",0,1]],830,220)),[["wrong","aapne",.3],["cash_register","rok",.4]]],
 ["bC",28,all(ref(1020),H("MARKET MEIN","TIKE RAHOGE",YL,{at2:"tike"}),line("TABHI SEEKHOGE",610,WH,"seekhoge",74)),[["click","tike",.45],["click","seekhoge",.45]]],
 ["bC",30,all(ref(1118,{dim:.6}),H("4 HAFTE BAAD BHI","LOSS HI LOSS?",RD,{at2:"loss"}),(u,d,A)=>K.line([[0,1],[.12,.9],[.2,.95],[.35,.7],[.45,.76],[.6,.45],[.7,.5],[.85,.2],[1,.06]],P(u,.2,1.6),130,1290,820,560,RD)),[["deep_whoosh",.1,.3],["wrong","loss",.4]]],
 ["bC",32,all(ref(1135,{dim:.6}),H("TOH RUK JAO","PAPER TRADING",GN,{at2:"asli"}),chips([["Asli paisa","asli",0,0],["Bina paise practice","practice",0,1]],830,220)),[["vine_boom","ruk",.35],["wrong","asli",.35],["cash_register","practice",.35]],{shake:"ruk"}],
 ["bC",35,all(ref(990),H("AAPKI SABSE BADI","GALTI KAUN SI?",YL,{at2:"galti"})),[["swish_zoom",.05,.3],["click","galti",.45]]],
-["bC",37,all(ref(1118),H("COMMENT MEIN LIKHO","PEHLA KADAM YAHI",GN,{at2:"pehla"})),[["click",.1,.55],["magic_reveal","pehla",.35]],C],
+["bC",37,all(ref(1118),H("NEECHE COMMENT KARO","PEHLA KADAM YAHI",GN,{at2:"pehla"})),[["magic_reveal","pehla",.35]],C],
 fol("bC",39)];
 const HK={
-M:[["hM",0,all(ref(60,{z0:1.04,z1:1.1}),H("WIN RATE","50% → 80%",YL,{at:-1,at2:-1})),[["deep_whoosh",0,.4],["riser",.2,.2]]],["hM",1,all(ref(300),H("50% → 80%","KAISE?",GN,{at:-1,at2:"kaise"})),[["vine_boom","kaise",.4]],{cut:1,shake:"kaise"}]],
-A:[["hA",0,all(ref(985,{dim:.7}),H("10 JEETE · 10 HAARE","10 vs 10",YL,{at:-1,at2:-1}),board({y:720,w:-9,l:"haare"})),[["cash_register",.1,.4],["wrong","haare",.45]]],["hA",2,all(ref(1118,{dim:.6}),H("JEB MEIN AAYA","",WH,{at:-1}),big("₹0!",980,RD,"₹0",{z:560})),[["vine_boom","₹0",.5]],{shake:"₹0"}],["hA",3,all(ref(1057),H("GALTI","KAHAN HAI?",YL,{at:-1,at2:"kahan"})),[["riser",.05,.25]]]],
+M:[["hM",0,all(ref(1128,{z0:1.12,z1:1.2,cx:540}),H("WIN RATE","50% → 80%",YL,{at:-1,at2:-1})),[["deep_whoosh",0,.4],["riser",.2,.2]]],["hM",1,all(ref(1118,{z0:1.24,z1:1.16,cx:420}),H("50% → 80%","KAISE?",GN,{at:-1,at2:"kaise"})),[["vine_boom","kaise",.4]],{cut:1,shake:"kaise"}]],
+A:[["hA",0,all(ref(985,{dim:.7}),H("10 JEETE · 10 HAARE","10 vs 10",YL,{at:-1,at2:-1}),board({y:720,w:-9,l:"haare"})),[["cash_register",.1,.4],["wrong","haare",.45]]],["hA",2,all(ref(1118,{dim:.6}),H("JEB MEIN AAYA","",WH,{at:-1}),big("₹0!",980,RD,"₹0",{z:560})),[["vine_boom","₹0",.5]],{shake:"₹0"}],["hA",3,all(ref(1145,{z0:1.05,z1:1.12,cx:640}),H("GALTI","KAHAN HAI?",YL,{at:-1,at2:"kahan"})),[["riser",.05,.25]]]],
 B:[["hB",0,all(ref(1118),H("TRADE TOH ROZ","LIKHTE HO KYA?",YL,{at:-1,at2:-1})),[["deep_whoosh",0,.4],["click","likhte",.45]]],["hB",2,all(ref(990),H("","NAHI?",RD,{at2:0})),[["wrong",.02,.5]],{shake:0}],["hB",3,all(ref(1125,{dim:D}),H("AAJ SE LIKHO","YE 5 CHEEZEIN",GN,{at:-1,at2:"5"}),page("TRADE JOURNAL",[["1.",.1],["2.",.25],["3.",.4],["4.",.55],["5.",.7]],{pen:0})),[["magic_reveal","5",.4]]]],
-C:[["hC",0,all(ref(1000),H("2 LOSS HUE,","STRATEGY BADAL DI?",RD,{at:-1,at2:-1})),[["wrong",.1,.5],["swish_zoom","strategy",.4]]],["hC",2,all(ref(1057),H("","RUKO!",YL,{at2:0})),[["vine_boom",.02,.5]],{shake:0}],["hC",3,all(ref(1130),H("DIKKAT STRATEGY MEIN NAHI","KAHIN AUR HAI",GN,{at2:"kahin"})),[["wrong","nahi",.4],["riser","kahin",.25]],C]]};
+C:[["hC",0,all(ref(1000),H("2 LOSS HUE,","STRATEGY BADAL DI?",RD,{at:-1,at2:-1})),[["wrong",.1,.5],["swish_zoom","strategy",.4]]],["hC",2,all(ref(1118,{z0:1.02,z1:1.07,cx:540}),H("","RUKO!",YL,{at2:0})),[["vine_boom",.02,.5]],{shake:0}],["hC",3,all(ref(1130),H("DIKKAT STRATEGY MEIN NAHI","KAHIN AUR HAI",GN,{at2:"kahin"})),[["wrong","nahi",.4],["riser","kahin",.25]],C]]};
 return [...HK[V],...(V=="M"||V=="A"?BM:V=="B"?BB:BC)];}

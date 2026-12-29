@@ -991,6 +991,7 @@ Folder `reels/2026-12-28-arshad-lot-size-50-pips` (M, A, B, C). From dollarswith
 
 ## r94 · Trading journal: 50% se 71% win rate (@arshad_76__, 28 Dec 2026)
 Folder `reels/2026-12-28-arshad-trading-journal-win-rate` (M, A, B, C). From dollarswithprasad DhfX2ppBafv; M opens with the same hook. The reference's own scenes are used whole and full screen, never its creator, name or handle.
+- 29 Dec 2026, user's ask: the man with the mic is gone from M, A, B and C (wide crowd shot instead). New files under the same names; sound, captions, length and covers are the same.
 - M and A: 20 trades, 10 and 10 = 50%, ₹0; without 6 trades that had no setup it is 10 of 14 = 71%, ₹6,000 (an example, charges apart). B: 5 things to write. C: a 4 week plan.
 - No promise: "80% ki guarantee koi nahi de sakta".
 - Voice: the user's cloned voice, even speed. One track per version. Not posted or scheduled by the maker. Next Arshad reel: r95.
