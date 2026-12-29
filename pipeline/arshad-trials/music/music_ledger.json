@@ -850,5 +850,29 @@
   "version": "C",
   "type": "emotional",
   "track": "Isolation Waltz"
+ },
+ {
+  "reel": "r101",
+  "version": "M",
+  "type": "educational",
+  "track": "Inventing Flight"
+ },
+ {
+  "reel": "r101",
+  "version": "A",
+  "type": "story",
+  "track": "Desert Fox Underscore"
+ },
+ {
+  "reel": "r101",
+  "version": "B",
+  "type": "ad",
+  "track": "Inspiration"
+ },
+ {
+  "reel": "r101",
+  "version": "C",
+  "type": "emotional",
+  "track": "Hidden Truth"
  }
 ]

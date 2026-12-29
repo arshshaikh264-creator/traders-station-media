@@ -943,6 +943,11 @@ User: "Generate a full 3D version with high quality and 60FPS … best for insta
 "For Arshad We have To create the Carusal Image Post and source will be our Reel only. In a Atleast one with same rule as Traders station": understood as one a day. SOURCE changed by the user on 28 Dec 2026 ("ok shift 2 to arshad for carousels"): the creator aismmarkets first, and our own Arshad reels when it has nothing new that fits. Own style, never the Traders Station theme or course slide. How: `pipeline/arshad-carousel/README.md`. Sets: `carousels/<date>-arshad-<topic>/`. READY: `carousels/2026-12-26-arshad-six-websites`, `carousels/2026-12-27-arshad-lok-adalat-challan` (timely: before 4 January, never after 7 January). The manager schedules.
 - 28 Dec 2026: carousels/2026-12-28-arshad-demat-5-cheezein (READY, evergreen), from our reel r89.
 
+## r101 · EMA kya hai (@arshad_76__, 29 Dec 2026)
+Folder `reels/2026-12-29-arshad-ema-kya-hai` (M, A, B, C). From Dhf5DfRPTsT; M opens with its hook, lifted to level 5. The reference's own scenes are used whole and full screen, never its creator, name, photo or handle.
+- M and A: EMA is a line of the average price, new candles count about double, magnet idea, above mostly up, below mostly down, no buy or sell call. B: 20 candles at 100 then 110, after 5 candles MA 102.5 and EMA 103.9 (weights 5% and 9.5%). C: 3 mistakes (touch and buy, sideways market, taking it for the future).
+- Medium pace. Voice: the user's cloned voice. One track per version. Not posted or scheduled by the maker. Next Arshad reel: r102.
+
 ## r100 · Risk to reward tool (@arshad_76__, 29 Dec 2026)
 Folder `reels/2026-12-29-arshad-risk-reward-tool` (M, A, B, C). From DhfuJ8xhmAd; M opens with its hook, lifted to level 5. The reference's own scenes are used whole and full screen, never its creator, name, photo or handle.
 - M and A: TradingView's free long and short position tool; example gold 3,600, stop loss 3,590, target 3,620, so 1:2. B: ten trades, 6 wrong and 4 right, still +₹200, and the reverse. C: 3 mistakes (the tool is only a drawing, not a stop loss order).
