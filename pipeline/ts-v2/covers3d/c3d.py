@@ -294,6 +294,44 @@ def reel104(n,m):
     if n=='rcfall': _sack(m,-.85,.35,0,1.05,.15,'₹43 CR','green'); _sack(m,1.05,-.25,0,.74,-.1,'₹32 CR','red'); arrow3([(-.1,2.95),(.5,2.55),(.75,2.75),(1.55,1.95)],m['red'],-.55,.09); _spill(50,-1.8,.3); pile(m,5,7,-.4,1.8,-1.9,-1.5); cam((0,-10.2,3.3),(0,0,1.45),55)
     if n=='rcchina': _ship(m,empty(-.1,.5,.02,(0,0,-.45),.9)); e=empty(.75,-1.05,1.15,(-.08,0,-.1)); cyl(0,0,0,.95,.14,m['white'],(math.pi/2,math.pi/8,0),.03,e,8); cyl(0,-.03,0,.87,.14,m['red'],(math.pi/2,math.pi/8,0),.03,e,8); txt('CHINA',0,-.12,.16,.4,m['white'],ex=.02,p=e); txt('STOP',0,-.12,-.26,.4,m['white'],ex=.02,p=e); cyl(0,.06,-1.05,.06,1.2,m['steel'],p=e); _sack(m,-1.25,-1.0,0,.52,.2,'',n=320); _spill(40,-1.9,.0,-1.95,-1.5); cam((0,-10.2,3.2),(0,0,1.25),56)
     if n=='rcmill': _sack(m,-.8,.3,0,1.16,.15,'83%','red'); _sack(m,1.2,-.35,0,.62,-.1,'17%','green'); _spill(60,-1.9,1.7); pile(m,5,5,.2,1.9,-1.9,-1.6); cam((0,-10.2,3.3),(0,0,1.3),56)
+def reel105(n,m):
+    """Paise ke 6 rules covers: rule book, salary gone on the 20th, UPI scan, loan to a friend"""
+    c=pm()
+    if n=='prbook':
+        e=empty(0,.45,1.55,(-.12,0,.08)); [box(k*.92,0,0,1.8,.16,2.3,c['g'],.08,e,(0,0,k*.16)) for k in(-1,1)]; [box(k*.9,-.13,0,1.62,.12,2.1,m['white'],.05,e,(0,0,k*.16)) for k in(-1,1)]
+        txt('6',-.92,-.3,.22,1.35,m['red'],ex=.05,p=e); txt('RULES',-.92,-.28,-.68,.36,m['dark'],ex=.02,p=e)
+        for i in range(6): cyl(.38,-.22,.8-i*.32,.1,.05,[c['b'],c['r'],c['g'],c['o'],c['t'],m['red']][i],(math.pi/2,0,.16),p=e); box(1.05,-.26,.8-i*.32,.95,.03,.1,m['steel'],.02,e,(0,0,.16))
+        bundle(1.35,-1.05,0,m,None,.3); bundle(1.35,-1.05,.335,m,None,.2); pile(m,5,11,-1.9,.8); cam((0,-10.2,3.1),(0,0,1.45),56)
+    if n=='prtwenty':
+        r=empty(-.55,.4,0,(-.05,0,.18)); r.scale=(1.02,)*3; calen(m,r,'20',1.6,'TAREEKH'); e=empty(1.05,-.85,.62,(-.1,0,-.2)); box(0,0,0,1.55,.42,1.1,mat('wlt',(.2,.03,.5),0,.3,coat=1),.12,e); box(.55,-.22,0,.5,.1,.34,mat('wl2',(.33,.08,.75),0,.25,coat=1),.05,e); cyl(.5,-.29,0,.08,.05,m['gold'],(math.pi/2,0,0),p=e); txt('₹0',-.25,-.23,.0,.52,m['white'],ex=.03,p=e); pile(m,5,5,-1.9,-.3); cam((0,-10.2,3.1),(0,0,1.45),56)
+    if n=='prscan':
+        r=empty(-.6,.35,0,(-.08,0,.2)); r.scale=(1.08,)*3; blank(m,r); random.seed(3)
+        for i in range(7):
+            for j in range(7):
+                if random.random()<.55 or (i in(0,6) and j in(0,6)): box(-.48+i*.16,-.13,2.3-j*.16,.145,.03,.145,m['white'],.01,r)
+        box(0,-.13,.72,1.15,.08,.42,m['green'],.08,r); txt('PAID',0,-.19,.72,.27,m['white'],ex=.01,p=r)
+        for i,(x,z,a) in enumerate([(1.0,1.0,.3),(1.45,1.9,-.25),(.95,2.75,.4)]): q=empty(x,-.35,z,(.25,a,.3)); bundle(0,0,0,m,q)
+        pile(m,5,10,-1.9,1.9); cam((0,-10.2,3.0),(0,0,1.6),55)
+    if n=='prloan': person(-1.15,.2,0,c['b'],1.3); person(1.2,.2,0,c['r'],1.3); bubble(.55,-.1,3.0,2.5,.8,m['green'],'KAL PAKKA!',m['white'],.36,None,-.04,1); bundle(0,-.75,0,m,None,.15); bundle(0,-.75,.335,m,None,-.1); pile(m,5,11); cam((0,-10.2,3.0),(0,0,1.6),54)
+def reel103o(n,m):
+    """Order book covers: order clipboards, cable drums and copper"""
+    c=pm(); CU=mat('cuw',(.75,.22,.06),1,.22,coat=.6); W=mat('wood',(.42,.2,.07),0,.45,coat=.4); K=mat('blk',(.02,.02,.025),0,.3,coat=1)
+    def board(x,y,z,s,big,sub,col,rot=0,rows=3):
+        e=empty(x,y,z,(-.1,0,rot),s); box(0,0,1.35,2.1,.12,2.7,col,.09,e); box(0,-.09,1.28,1.86,.06,2.36,m['white'],.04,e); box(0,-.13,2.62,.8,.16,.26,m['steel'],.06,e)
+        txt('ORDER BOOK',0,-.13,2.12,.235,m['dark'],ex=.01,p=e); txt(big,0,-.13,1.5,.44 if len(big)<8 else .36,m['red'],ex=.03,p=e); txt(sub,0,-.13,1.2,.2,m['dark'],ex=.01,p=e)
+        [box(-.2,-.13,.85-i*.27,1.2,.02,.09,m['steel'],.01,e) for i in range(rows)]; return e
+    def drum(x,y,z,s,wire,rot=0):
+        e=empty(x,y,z,(0,0,rot),s); [cyl(k*.52,0,.95,.95,.13,W,(0,math.pi/2,0),p=e) for k in(-1,1)]; [cyl(-.4+i*.135,0,.95,.66,.15,wire,(0,math.pi/2,0),.06,e) for i in range(7)]; [cyl(k*.6,0,.95,.2,.05,m['steel'],(0,math.pi/2,0),p=e) for k in(-1,1)]; return e
+    if n=='obmain': board(-.55,.3,0,1.16,'₹11,300 CR','ORDER, PROFIT NAHI',c['b'],.14); drum(1.25,-.55,0,.86,c['r'],-.5); pile(m,5,10,-1.9,.4); cam((0,-10.2,3.0),(0,0,1.55),55)
+    if n=='obtwo': board(-1.02,.35,0,.98,'₹11,300 CR','COMPANY 1',c['b'],.16); board(1.05,.05,0,.98,'₹3,500 CR','COMPANY 2',c['g'],-.16); txt('?',0,-1.25,.15,1.1,m['gold'],ex=.12); pile(m,5,9,-1.9,1.9); cam((0,-10.2,3.0),(0,0,1.45),55)
+    if n=='obcable':
+        e=empty(-.95,.4,1.75,(-.12,0,.2)); box(0,0,0,1.55,.26,1.55,m['dark'],.08,e); box(0,-.14,0,1.05,.1,1.05,c['b'],.06,e); txt('AI',0,-.22,-.2,.62,m['white'],ex=.04,p=e)
+        for i in range(5): [box(k*.92,0,-.56+i*.28,.34,.1,.1,m['gold'],.02,e) for k in(-1,1)]; [box(-.56+i*.28,0,k*.92,.1,.1,.34,m['gold'],.02,e) for k in(-1,1)]
+        drum(1.05,-.25,0,1.12,c['o'],-.45); cyl(-.35,-1.25,.2,.2,2.1,K,(0,math.pi/2,.12)); [cyl(.85+.02*j,-1.12+.11*math.cos(j*1.05),.2+.11*math.sin(j*1.05),.05,.7,CU,(0,math.pi/2,.12)) for j in range(6)]; pile(m,5,7,-1.9,1.9); cam((0,-10.2,3.0),(0,0,1.45),55)
+    if n=='obfour':
+        e=empty(-.35,.35,0,(-.1,0,.14),1.14); box(0,0,1.35,2.2,.12,2.75,c['r'],.09,e); box(0,-.09,1.28,1.96,.06,2.42,m['white'],.04,e); box(0,-.13,2.67,.8,.16,.26,m['steel'],.06,e); txt('4 SAWAAL',0,-.13,2.1,.33,m['red'],ex=.02,p=e)
+        for i,w in enumerate(['SALES?','PAKKA?','TIME?','PROFIT?']): cyl(-.7,-.15,1.78-i*.43,.16,.06,c['b'],(math.pi/2,0,0),p=e); txt(str(i+1),-.7,-.2,1.7-i*.43,.22,m['white'],ex=.01,p=e); txt(w,.18,-.13,1.69-i*.43,.27,m['dark'],ex=.012,p=e)
+        drum(1.4,-.75,0,.72,c['g'],-.5); pile(m,5,9,-1.9,.6); cam((0,-10.2,3.0),(0,0,1.55),55)
 def reel103(n,m):
     L,T=(0,-10.2,3.4),(0,0,1.45)
     if n=='sghouse': _house(m,empty(-.1,.15,0,(0,0,.28),1.12)); _sun(m,1.55,.6,3.45,.4); _batt(m,1.55,-1.0,0,.72); pile(m,5,10,-1.9,.9)
@@ -907,6 +945,8 @@ def scene(n,out,spl):
     if n[:2]=='cn': reel102(n,m)
     if n[:2]=='sg': reel103(n,m)
     if n[:2]=='rc': reel104(n,m)
+    if n[:2]=='pr': reel105(n,m)
+    if n[:2]=='ob': reel103o(n,m)
     if n[:2]=='rr': reel100a(n,m)
     if n in('emaline','emavs','emamag','emathree'): reel101a(n,m)
     if n in('cbdrone','cbmetal','cbphone','cbfive'): reel102a(n,m)

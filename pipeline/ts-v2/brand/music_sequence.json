@@ -1,6 +1,6 @@
 {
  "next": {
-  "educational": 2,
+  "educational": 3,
   "engaging": 2,
   "emotional": 1,
   "vlog": 1,
@@ -41,6 +41,7 @@
   "102": "educational-4",
   "carousel china-ai-hackers": "educational-5",
   "103": "educational-6",
-  "104": "educational-1"
+  "104": "educational-1",
+  "105": "educational-2"
  }
 }
