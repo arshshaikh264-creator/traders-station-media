@@ -1570,6 +1570,15 @@
         "timely": "Evergreen.",
         "note": "Education only. Three different videos: M and A (1913 casino night and buying only because it fell a lot), B (doubling the lot, the sums), C (coin question and 3 places in trading). Covers in covers/. Captions in captions/.",
         "trials_status": "ready: M and A-C, use video/arshad_casino_gamblers_fallacy_lot_double_<M,A-C>_kw.mp4"
+      },
+      {
+        "folder": "reels/2026-12-30-arshad-candlestick-homma-volume",
+        "account": "arshad_76__",
+        "page_version": "M",
+        "trial_versions": "A-C",
+        "timely": "Evergreen.",
+        "note": "Education only. Three different videos: M and A (Homma's idea and 3 red candles with falling volume), B (two charts, volume rising or falling), C (how to read one candle). Covers in covers/. Captions in captions/.",
+        "trials_status": "ready: M and A-C, use video/arshad_candlestick_homma_volume_<M,A-C>_kw.mp4"
       }
     ]
   },

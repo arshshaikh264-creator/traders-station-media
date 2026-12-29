@@ -25,8 +25,8 @@ const BM=[
 ["bM",0,all(ref(9.0,10.9),H("USKA NAAM THA","HOMMA",YL,{at2:"homma"})),[["click","homma",.4]],C],
 ["bM",1,all(ref(11.0,12.9),H("JAPAN KA EK","RICE TRADER",WH,{at2:"rice"})),[SW],C],
 ["bM",2,all(ref(13.0,14.9),H("PAIDA HUA THA","1724 MEIN",YL,{at2:"1724"})),[["click","1724",.45]],C],
-["bM",3,all(ref(15.0,17.2),H("OSAKA KA","CHAWAL BAAZAAR",BL,L({at2:"chawal"}))),[SW],C],
-["bM",4,all(ref(17.5,19.9),H("MAANA JAATA HAI","PEHLI FUTURES MARKET",BL,L({at2:"pehli"}))),[["cash_register","futures",.3]],C],
+["bM",3,all(ref(15.0,17.2),H("OSAKA KA","CHAWAL BAAZAAR",YL,{at2:"chawal"})),[SW],C],
+["bM",4,all(ref(17.5,19.9),H("MAANA JAATA HAI","PEHLI FUTURES MARKET",YL,{at2:"pehli"})),[["cash_register","futures",.3]],C],
 ["bM",5,all(ref(20.0,20.95),H("SIRF BHAAV","NAHI DEKHTA THA",RR,{at2:"nahi"})),[["wrong","nahi",.35]],C],
 ["bM",6,all(ref(21.0,22.9),H("WO DEKHTA THA","LOG KYA SOCH RAHE",YL,{at2:"log"})),[["click","log",.4]],C],
 ["bM",7,all(ref(23.0,23.95),H("USKI","SOCH YE THI",YL,{at2:"soch"})),[["riser",.05,.2]],C],
@@ -66,7 +66,7 @@ const BB=[
 ["bB",14,all(ref(60.5,61.6),H("3. HARI CANDLE PAR","VOLUME BADHE",GL,{at2:"volume"})),[["click","volume",.4]],C],
 ["bB",15,all(ref(53.0,54.0),H("PHIR BHI","HAR BAAR KAAM NAHI",RR,{at2:"har"})),[["vine_boom","nahi",.35]],C],
 ["bB",16,all(ref(67.5,68.9),H("ISLIYE ZAROORI HAI","STOP LOSS, CHHOTA RISK",YL,{at2:"stop"})),[["right","stop",.35]],C],
-["bB",17,all(ref(61.9,65.8),H("AAP DEKHTE HO","VOLUME YA CANDLE?",BL,L({at2:"volume"}))),[["riser",.05,.2]],C],
+["bB",17,all(ref(61.9,65.8),H("AAP DEKHTE HO","VOLUME YA CANDLE?",YL,{at2:"volume"})),[["riser",.05,.2]],C],
 fol("bB",19)];
 const g4=[.3,.75,.95,.08];
 const HC=[
@@ -83,8 +83,8 @@ const BC=[
 ["bC",5,all(dim(43.5),H("CLOSE OPEN SE NEECHE","CANDLE LAAL",RR,{at2:"laal"}),one(.75,.3,.95,.08,[["OPEN",.75,N,DR],["CLOSE",.3,N,DR]])),[["wrong","laal",.35]],C],
 ["bC",6,all(dim(43.5),H("BEECH KA MOTA HISSA","BODY",YL,{at2:"body"}),one(...g4,[["BODY",.52,"body",DG]])),[["click","body",.45]],C],
 ["bC",7,all(dim(43.5),H("UPAR NEECHE KI LAKEER","WICK",YL,{at:N,at2:"wick"}),one(...g4,[["BODY",.52,N,DG],["WICK",.86,"wick",BL],["WICK",.18,"wick",BL]])),[["click","wick",.45]]],
-["bC",8,all(dim(43.5),H("NEECHE LAMBI WICK","KHAREEDAR WAPAS LAAYE",GL,{at2:"khareedar"}),one(.72,.88,.95,.06,[["KHAREEDAR",.3,"khareedar",DG]])),[SW,["right","khareedar",.4]],C],
-["bC",10,all(dim(43.5),H("UPAR LAMBI WICK","BECHNE WAALON NE GIRAYA",RR,{at2:"bechne"}),one(.28,.12,.94,.05,[["BECHNE WAALE",.66,"bechne",DR]],360)),[SW,["wrong","bechne",.35]],C],
+["bC",8,all(dim(43.5),H("NEECHE LAMBI WICK","KHAREEDAR WAPAS LAAYE",GL,{at2:"khareedar"}),one(.72,.88,.95,.06,[["BUYERS",.3,"khareedar",DG]])),[SW,["right","khareedar",.4]],C],
+["bC",10,all(dim(43.5),H("UPAR LAMBI WICK","BECHNE WAALON NE GIRAYA",RR,{at2:"bechne"}),one(.28,.12,.94,.05,[["SELLERS",.66,"bechne",DR]],360)),[SW,["wrong","bechne",.35]],C],
 ["bC",12,all(dim(43.5),H("BADI BODY MATLAB","EK TARAF KA ZOR",YL,{at2:"ek"}),one(.08,.92,.97,.04,[["ZOR",.5,"zor",DG]])),[["vine_boom","zor",.35]],C],
 ["bC",13,all(dim(43.5),H("BAHUT CHHOTI BODY","DONO BARABAR",YL,{at2:"dono"}),one(.5,.53,.9,.12,[["BARABAR",.515,"barabar",BL]])),[["click","barabar",.4]],C],
 ["bC",14,all(ref(53.0,54.9),H("1 CANDLE DEKHKAR","TRADE MAT LO",RR,{at2:"trade"})),[["wrong","mat",.4]],{cut:1,shake:"mat"}],
