@@ -951,6 +951,12 @@ Folder `reels/2026-12-30-arshad-casino-gamblers-fallacy-lot-double` (M, A, B, C)
 - Music: M Reference Casino, A Final Step, B Arpent, C Dreams of Vain (a "Reference" track is the creator's own music with the voice removed).
 - Voice: the user's cloned voice at the default speed.
 
+## r109 · Homma aur candle ke neeche ka volume (@arshad_76__, 30 Dec 2026)
+Folder `reels/2026-12-30-arshad-candlestick-homma-volume` (M, A, B, C). From https://www.instagram.com/reel/DhidB9RPYsC/ (dollarswithprasad; its scenes used whole, never its creator, name or handle).
+- Munehisa Homma, born 1724, rice trader; Dojima rice exchange in Osaka is seen as the first futures market. That he used candles himself is doubted, so we say "kaha jaata hai" and "shayad". Falling volume on falling candles is a sign, not proof; stop loss is said in every version.
+- Music: M Action Strike, A Mothership, B Inventing Flight, C Goodnightmare (a "Reference" track is the creator's own music with the voice removed).
+- Voice: the user's cloned voice at the default speed.
+
 ## r108 · Bhagwan bharose trading (@arshad_76__, 30 Dec 2026)
 Folder `reels/2026-12-30-arshad-bhagwan-bharose-trading` (M, A, B, C). From https://www.instagram.com/reel/DhiM9NPugg1/ (praying trader and buy-sell drawing used whole; no creator, no podcast shots, no logos).
 - SEBI: about 91% of individual F&O traders made a net loss in FY25 (net ₹1,05,603 crore); FY26 about 87.7%, ₹91,685 crore. We say "10 mein se kareeb 9". B: 6 x ₹500 = ₹3,000 against 4 x ₹1,000 = ₹4,000; with the loss held at ₹500 the same 10 trades give +₹1,000 before charges and tax. All sums are our own examples.
