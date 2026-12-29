@@ -1190,3 +1190,4 @@ Folder `reels/2026-12-26-arshad-six-websites` (M, A, B, C). Idea DhX2spBoCPd, on
 - 29 Dec, 2:40 PM (user): the 174 older Traders Station videos without an M version (all on Instagram) deleted with their data; restore commit in uploaded_deleted.json.
 - 29 Dec, 2:35 PM check: new r104 Shriram Food IPO (closes 30 Dec) = M 29 Dec 7 PM, A 30 Dec 8 PM, B 31 Dec 9 PM, C 2 Jan 1 PM; r105 Paise ke 6 rules = M 6 Jan 7 PM, B/C/A 8 to 10 Jan. IPO report card M to 30 Dec 7 PM, 365-day M to 31 Dec 7 PM, SEBI SME M to 6 Jan 3 PM.
 - 29 Dec: Arshad r103 order book cable = M Fri 8 Jan 2 PM, Trials B 10 Jan, C 11 Jan, A 12 Jan.
+- 29 Dec, 5:20 PM check: new r106 FD todi, paisa kata = Trial B 5 Jan 10 PM, M main 7 Jan 9 AM, C 8 Jan 4 PM, A 10 Jan 5 PM (SBI rates checked). No new Arshad reel, no new carousel. Arshad carousel bank data 4 locks live 5:21 PM. Gold M (30 Dec) and Lok Adalat M (1 Jan) re-checked, both stay.
