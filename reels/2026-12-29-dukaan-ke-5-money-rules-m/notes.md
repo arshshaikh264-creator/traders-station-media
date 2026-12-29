@@ -1,14 +1,14 @@
 # Reel 108 · Dukaan ke 5 money rules
 
 Reference: https://www.instagram.com/reel/Dhh3crwB5vh/ (genzfinancer). M uses its hook, lifted to the level 5 formula.
-- Used from the reference: its shop, chai stall, letter, 1.5% x 12, galla, assets, promise and CIBIL scenes, shown whole on our green. Its title, handle, captions, day counter and mascot are left out.
+- Used from the reference: its shop, chai stall, letter, 1.5% x 12, galla, assets, promise and CIBIL scenes, drawn again big by us in the older plain theme. Its title, handle, captions, day counter and mascot are left out.
 - Changed: the reference names two communities. We say "dukaan chalane wale gharon ke bachche" and "aksar", so no community is labelled.
 - Added: B (the real cost of a No cost EMI) and C (CTC against in-hand pay).
 
 Timing: evergreen.
 Format: M, A, B, C over 3 DIFFERENT bodies (A = M's body with a new hook). Voice: the user's cloned voice at its default speed. Instagram AI label: ON for every version.
 Music: M uses the reference reel's own music with the voice removed; A, B and C use library track educational-5
-Sound effects from the house library. Covers: 3D scenes and neon titles, one per version.
+Sound effects from the house library. Covers: own cartoon drawings, one per version.
 
 Fact base (29 Dec 2026):
 - 1.5% x 12 = 18% a year and 3.5% x 12 = 42% a year (simple; with monthly compounding they are higher).
