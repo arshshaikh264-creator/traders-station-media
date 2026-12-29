@@ -945,6 +945,12 @@ User: "Generate a full 3D version with high quality and 60FPS … best for insta
 "For Arshad We have To create the Carusal Image Post and source will be our Reel only. In a Atleast one with same rule as Traders station": understood as one a day. SOURCE changed by the user on 28 Dec 2026 ("ok shift 2 to arshad for carousels"): the creator aismmarkets first, and our own Arshad reels when it has nothing new that fits. Own style, never the Traders Station theme or course slide. How: `pipeline/arshad-carousel/README.md`. Sets: `carousels/<date>-arshad-<topic>/`. READY: `carousels/2026-12-26-arshad-six-websites`, `carousels/2026-12-27-arshad-lok-adalat-challan` (timely: before 4 January, never after 7 January). The manager schedules.
 - 28 Dec 2026: carousels/2026-12-28-arshad-demat-5-cheezein (READY, evergreen), from our reel r89.
 
+## r110 · Casino wali galti chart par (@arshad_76__, 30 Dec 2026)
+Folder `reels/2026-12-30-arshad-casino-gamblers-fallacy-lot-double` (M, A, B, C). From https://www.instagram.com/reel/DhiWROJv2kW/ (dollarswithprasad; its scenes used whole, never its creator or title).
+- Monte Carlo casino, 18 August 1913: black 26 times in a row. B: 1+2+4+8+16 = ₹31,000, sixth stake ₹32,000. Chance of at least one run of 5 losses in 100 fair 50-50 trades = about 81% (computed), we say "kareeb 80%". Market is not a coin: said in C.
+- Music: M Reference Casino, A Final Step, B Arpent, C Dreams of Vain (a "Reference" track is the creator's own music with the voice removed).
+- Voice: the user's cloned voice at the default speed.
+
 ## r108 · Bhagwan bharose trading (@arshad_76__, 30 Dec 2026)
 Folder `reels/2026-12-30-arshad-bhagwan-bharose-trading` (M, A, B, C). From https://www.instagram.com/reel/DhiM9NPugg1/ (praying trader and buy-sell drawing used whole; no creator, no podcast shots, no logos).
 - SEBI: about 91% of individual F&O traders made a net loss in FY25 (net ₹1,05,603 crore); FY26 about 87.7%, ₹91,685 crore. We say "10 mein se kareeb 9". B: 6 x ₹500 = ₹3,000 against 4 x ₹1,000 = ₹4,000; with the loss held at ₹500 the same 10 trades give +₹1,000 before charges and tax. All sums are our own examples.
