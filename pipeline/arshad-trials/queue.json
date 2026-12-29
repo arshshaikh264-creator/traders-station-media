@@ -1541,6 +1541,15 @@
         "note": "Claim against proof, neutral, no side taken. Three different videos: M and A (is cobalt the reason?), B (cobalt in your phone, India), C (5 viral claims checked). Covers in covers/. Captions in captions/.",
         "trials_status": "ready: M and A-C, use video/arshad_cuba_cobalt_<M,A-C>_kw.mp4",
         "status": "DONE: M main Tue 29 Dec 2:00 PM, Trials B Wed 30 Dec 6:00 PM, C Thu 31 Dec 10:00 PM, A Sat 2 Jan 11:00 AM (29 Dec)"
+      },
+      {
+        "folder": "reels/2026-12-29-arshad-order-book-cable",
+        "account": "arshad_76__",
+        "page_version": "M",
+        "trial_versions": "A-C",
+        "timely": "EVERGREEN, but the numbers are as of 31 March 2026: best in the next 3 to 4 weeks, before the new results.",
+        "note": "Education only. Company names are examples, no recommendation. Three different videos: M and A (order book is not profit), B (cable demand and its other side), C (4 questions before an order headline). Covers in covers/. Captions in captions/.",
+        "trials_status": "ready: M and A-C, use video/arshad_order_book_cable_<M,A-C>_kw.mp4"
       }
     ]
   },

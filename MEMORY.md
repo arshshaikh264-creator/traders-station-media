@@ -944,6 +944,12 @@ User: "Generate a full 3D version with high quality and 60FPS … best for insta
 "For Arshad We have To create the Carusal Image Post and source will be our Reel only. In a Atleast one with same rule as Traders station": understood as one a day. SOURCE changed by the user on 28 Dec 2026 ("ok shift 2 to arshad for carousels"): the creator aismmarkets first, and our own Arshad reels when it has nothing new that fits. Own style, never the Traders Station theme or course slide. How: `pipeline/arshad-carousel/README.md`. Sets: `carousels/<date>-arshad-<topic>/`. READY: `carousels/2026-12-26-arshad-six-websites`, `carousels/2026-12-27-arshad-lok-adalat-challan` (timely: before 4 January, never after 7 January). The manager schedules.
 - 28 Dec 2026: carousels/2026-12-28-arshad-demat-5-cheezein (READY, evergreen), from our reel r89.
 
+## r103 · Order book ka asli matlab (@arshad_76__, 29 Dec 2026)
+Folder `reels/2026-12-29-arshad-order-book-cable` (M, A, B, C). From DhhVCFOujfu (finanshu69, top 6 cable companies). M keeps its order-book hook, lifted to level 5; its ranking of six shares was left out, because that would read as picks.
+- Facts, all at or for 31 March 2026 (from news reports, not the filings): Polycab orders about ₹11,300 cr, sales ₹28,884 cr; Diamond Power orders about ₹3,498 cr, sales ₹1,910 cr; STL orders ₹7,309 cr, profit about ₹56 cr; KEI sales +21%, Polycab +29%. Transmission plan ₹9.15 lakh crore by 2032. Order books changed later (STL ₹18,618 cr in June 2026).
+- Music: CC0 library, one track each (M Arpent, A Groovin, B Spec Ops, C Limit 70), about 9 dB under the voice; this creator's reels have next to no music.
+- Voice: the user's cloned voice at the default speed. Next Arshad reel: r104.
+
 ## r102 · Cuba aur cobalt (@arshad_76__, 29 Dec 2026)
 Folder `reels/2026-12-29-arshad-cuba-cobalt` (M, A, B, C). From DhgJWBkz3wM; geopolitics with a money link is now made for this page (user, 29 Dec 2026). M opens with its idea, lifted to level 5.
 - TIMELY: news of 28 Dec 2026, post early or check the news again.

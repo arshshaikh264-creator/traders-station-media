@@ -313,6 +313,25 @@ def reel105(n,m):
         for i,(x,z,a) in enumerate([(1.0,1.0,.3),(1.45,1.9,-.25),(.95,2.75,.4)]): q=empty(x,-.35,z,(.25,a,.3)); bundle(0,0,0,m,q)
         pile(m,5,10,-1.9,1.9); cam((0,-10.2,3.0),(0,0,1.6),55)
     if n=='prloan': person(-1.15,.2,0,c['b'],1.3); person(1.2,.2,0,c['r'],1.3); bubble(.55,-.1,3.0,2.5,.8,m['green'],'KAL PAKKA!',m['white'],.36,None,-.04,1); bundle(0,-.75,0,m,None,.15); bundle(0,-.75,.335,m,None,-.1); pile(m,5,11); cam((0,-10.2,3.0),(0,0,1.6),54)
+def reel106(n,m):
+    """FD ladder covers: torn FD, locked FD, short vs long rate, three ways"""
+    c=pm(); K=mat('fdc',(1,.78,.36),0,.3,coat=.8); K2=mat('fdi',(.55,.2,.02),0,.35)
+    if n=='fdtorn':
+        for k,a,b in((-1,'FIXED','₹3'),(1,'DEPOSIT','LAKH')):
+            e=empty(k*1.08,.2,1.75,(-.12,k*.2,k*-.06)); box(0,0,0,1.72,.16,2.0,K,.08,e); box(k*.02,-.085,0,1.5,.04,1.76,K2,.05,e); box(k*.02,-.11,0,1.44,.04,1.7,K,.05,e)
+            [box(-k*.9,-.01,-.8+i*.4,.3,.15,.3,K,.02,e,(0,math.pi/4,0)) for i in range(5)]
+            txt(a,k*.04,-.14,.42,.33 if k<0 else .3,K2,ex=.02,p=e); txt(b,k*.04,-.14,-.42,.82 if k<0 else .56,m['red'],ex=.05,p=e)
+        [coin(-.25+.27*(i%3),-.5-.1*i,2.7-i*.42,m,(1.2+i*.5,.3*i,.4*i)) for i in range(6)]; pile(m,5,13,-1.9,1.9); cam((0,-10.2,3.0),(0,0,1.55),55)
+    if n=='fdlock':
+        e=empty(-.3,.4,1.6,(-.1,0,.14)); box(0,0,0,2.9,.16,2.1,K,.08,e); box(0,-.085,0,2.66,.04,1.86,K2,.05,e); box(0,-.11,0,2.6,.04,1.8,K,.05,e); txt('FIXED DEPOSIT',0,-.14,.5,.31,K2,ex=.02,p=e); txt('₹3 LAKH',-.05,-.14,-.3,.6,c['g'],ex=.05,p=e)
+        lock(m,1.25,-.7,.0,1.25); bundle(-1.35,-1.05,0,m,None,.25); bundle(-1.35,-1.05,.335,m,None,.1); pile(m,5,8,-.6,.7); cam((0,-10.2,3.0),(0,0,1.4),56)
+    if n=='fdrate':
+        for x,h,q,a,b in((-1.0,2.3,c['g'],'6.65%','2 SAAL'),(1.0,1.35,c['r'],'6.05%','5 SAAL+')): box(x,.2,h/2,1.35,.95,h,q,.1); txt(a,x,-.32,h-.52,.46,m['white'],ex=.05); txt(b,x,-.32,h-1.02,.27,m['white'],ex=.03); bundle(x,.1,h,m,None,.2)
+        bundle(-1.0,.1,2.635,m,None,-.1); pile(m,5,10,-1.9,1.9); cam((0,-10.2,3.0),(0,0,1.45),55)
+    if n=='fdways':
+        cyl(.35,.35,1.6,.09,3.2,m['steel'])
+        for i,(w,q,k) in enumerate((('FD PAR LOAN',c['g'],1),('EK HISSA',c['b'],-1),('TAREEKH',c['o'],1))): e=empty(.35+k*.15,.12,2.85-i*.72,(-.05,0,k*-.1)); box(0,0,0,2.3,.2,.56,q,.08,e); box(k*1.15,0,0,.4,.19,.4,q,.04,e,(0,math.pi/4,0)); txt(w,0,-.12,-.11,.31,m['white'],ex=.03,p=e)
+        person(-1.35,-.55,0,c['y'],1.15); bundle(1.2,-.95,0,m,None,.2); bundle(1.2,-.95,.335,m,None,0); pile(m,5,8,-.6,1.9); cam((0,-10.2,3.0),(0,0,1.6),55)
 def reel103o(n,m):
     """Order book covers: order clipboards, cable drums and copper"""
     c=pm(); CU=mat('cuw',(.75,.22,.06),1,.22,coat=.6); W=mat('wood',(.42,.2,.07),0,.45,coat=.4); K=mat('blk',(.02,.02,.025),0,.3,coat=1)
@@ -947,6 +966,7 @@ def scene(n,out,spl):
     if n[:2]=='rc': reel104(n,m)
     if n[:2]=='pr': reel105(n,m)
     if n[:2]=='ob': reel103o(n,m)
+    if n[:2]=='fd': reel106(n,m)
     if n[:2]=='rr': reel100a(n,m)
     if n in('emaline','emavs','emamag','emathree'): reel101a(n,m)
     if n in('cbdrone','cbmetal','cbphone','cbfive'): reel102a(n,m)
