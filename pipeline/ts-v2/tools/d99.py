@@ -3,8 +3,8 @@ import d88
 TITLE='2026 IPO report card: 128 IPO, kitno ne paisa banaya'; LABEL='IPO REPORT CARD'; VS=('MA','B','C')
 A='/home/user/traders_station/'; d88.WT=json.load(open(A+'vo99/words.json')); Sp=d88.Sp
 mk=lambda k,w,L:Sp(k,A+w,[l.strip() for l in L.strip().split('\n')])
-a=mk('body','reel99/audio/body.wav','''इस साल IPO से >> Is saal *IPO* se
-करीब एक लाख सत्तानवे हज़ार करोड़ रुपये >> kareeb *₹1.97 LAKH CRORE*
+a=mk('body','reel99/audio/body.wav','''2026 में 21 December तक, >> *2026* mein, *21 DECEMBER* tak
+IPO से करीब एक लाख पचासी हज़ार करोड़ रुपये >> IPO se kareeb *₹1.85 LAKH CRORE*
 जुटाए गए >> *JUTAYE* gaye
 लगातार तीसरा record साल >> Lagataar teesra *RECORD* saal!
 सबसे बड़ा IPO >> *SABSE BADA* IPO?
@@ -18,7 +18,7 @@ issue price से ऊपर हैं >> issue price se *UPAR* hain
 और पैंतालीस नीचे >> Aur *45 NEECHE!*
 बीच वाला यानी median return >> Beech wala, yaani *MEDIAN* return
 करीब पंद्रह percent >> kareeb *15%*
-पिछले साल ये minus में था >> Pichhle saal ye *MINUS* mein tha!
+2025 में ये minus में था >> *2025* mein ye *MINUS* mein tha!
 ग्यारह IPO ने तो >> *11 IPO* ne toh
 पैसा double कर दिया >> paisa *DOUBLE* kar diya!
 सबसे ऊपर Indo-MIM >> Sabse upar *INDO-MIM*
@@ -41,7 +41,7 @@ valuation देखो >> *VALUATION* dekho
 b=mk('bodyB','reel992/audio/body.wav','''सोचो दो दोस्त हैं >> Socho, *2 DOST* hain
 पहले दोस्त को IPO में >> *PEHLE* dost ko, IPO mein
 allotment मिल गया >> *ALLOTMENT* mil gaya
-इस साल ऐसे investors का >> Is saal aise *INVESTORS* ka
+2026 में ऐसे investors का >> *2026* mein aise *INVESTORS* ka
 median return >> *MEDIAN* return
 करीब सोलह percent रहा >> kareeb *16%* raha!
 दूसरे दोस्त ने >> *DOOSRE* dost ne
@@ -106,10 +106,14 @@ listed companies का P/E देखो >> *LISTED* companies ka P/E dekho
 ये जानकारी company के >> Ye *JAANKARI* company ke
 RHP में मिलती है >> *RHP* mein milti hai
 ये सलाह नहीं सिर्फ सीख है >> Ye salaah nahi, sirf *SEEKH* hai
-तुमने इस साल >> Tumne *IS SAAL*
+तुमने 2026 में >> Tumne *2026* mein
 कितने IPO में apply किया >> *KITNE IPO* mein apply kiya?
 Comment में लिखो >> *COMMENT* mein likho
 और follow कर लो >> Aur *FOLLOW* kar lo''')
+def _fix(S,d,shifts,own):   # times of the first version moved along by the new lines (30 Dec 2026 number fix)
+    ns={}; exec(open(A+d+'/spec.v1.txt').read(),ns); o=[t for t,_ in ns['BODY0']]; assert len(o)==len(S.caps)
+    S.caps=[(own.get(i,round(t+sum(h for z,h in shifts if t>=z),2)),x) for i,(t,(_,x)) in enumerate(zip(o,S.caps))]; T=[t for t,_ in S.caps]; assert all(q>r+.3 for r,q in zip(T,T[1:])),T
+_fix(a,'reel99',[(4.4,1.79),(23.8,.72)],{1:2.77,2:5.4,15:24.3}); _fix(b,'reel992',[(7.5,1.09)],{3:4.0,4:6.19,5:7.09}); _fix(c,'reel993',[(47.6,.08)],{32:46.38})
 C=[a.caps,b.caps,c.caps]; g=.05
 v=lambda n,t0,t1,st=None: ['refp',t0,t1,'v_'+n,540,0,0,0,(t0 if st is None else st)]
 S3='₹1.97'
@@ -142,29 +146,29 @@ for L in E:
     for e in L:
         e[1]=round(max(0,e[1]),2); e[2]=None if e[2] is None else round(e[2],2); assert e[2] is None or e[2]>e[1]+.25,e
         if e[0]=='refp': e[8]=round(e[8],2)
-B=[[(0,'PAISA','IS SAAL IPO SE','₹1.97 LAKH CRORE','y'),(p[4]-g,'SABSE BADA','SABSE BADA IPO','JIO PLATFORMS','b'),(p[8]-g,'RETURN','ASLI SAWAAL','RETURN KITNA?','y'),(p[9]-g,'128 IPO','ABHI ISSUE PRICE SE','83 UPAR, 45 NEECHE','g'),(p[13]-g,'MEDIAN','BEECH WALA RETURN','KAREEB 15%','g'),(p[16]-g,'TOPPER','11 IPO NE KIYA','PAISA DOUBLE','g'),(p[20]-g,'TWIST','NEECHE KHULA, PHIR','150% UPAR','y'),(p[25]-g,'SABAK','LISTING KA DIN','SAB KUCH NAHI','r'),(p[28]-g,'CHECKLIST','APPLY SE PEHLE','3 CHEEZEIN DEKHO','y'),(p[32]-g,'BHEJO','HAR IPO WALE','DOST KO BHEJO','g')],
+B=[[(0,'PAISA','2026 MEIN, 21 DEC TAK','₹1.85 LAKH CRORE','y'),(p[4]-g,'SABSE BADA','SABSE BADA IPO','JIO PLATFORMS','b'),(p[8]-g,'RETURN','ASLI SAWAAL','RETURN KITNA?','y'),(p[9]-g,'128 IPO','128 MEIN SE, 21 DEC TAK','83 UPAR, 45 NEECHE','g'),(p[13]-g,'MEDIAN','BEECH WALA RETURN','KAREEB 15%','g'),(p[16]-g,'TOPPER','11 IPO NE KIYA','PAISA DOUBLE','g'),(p[20]-g,'TWIST','NEECHE KHULA, PHIR','150% UPAR','y'),(p[25]-g,'SABAK','LISTING KA DIN','SAB KUCH NAHI','r'),(p[28]-g,'CHECKLIST','APPLY SE PEHLE','3 CHEEZEIN DEKHO','y'),(p[32]-g,'BHEJO','HAR IPO WALE','DOST KO BHEJO','g')],
  [(0,'2 DOST','EK IPO, DO DOST','KISKA FAYDA?','y'),(q[1]-g,'DOST 1','PEHLA DOST','ALLOTMENT MILA','g'),(q[6]-g,'DOST 2','DOOSRA DOST','LISTING PAR KHAREEDA','r'),(q[11]-g,'63 SHARE','LISTING DAY KE DAAM SE','AADHE NEECHE','r'),(q[15]-g,'KYUN','LISTING KE DIN','JOSH ZYADA','y'),(q[20]-g,'KYA KAREIN','TOH KYA KAREIN?','3 BAATEIN','g'),(q[28]-g,'MEDIAN','MEDIAN MATLAB','BEECH WALA NUMBER','b'),(q[32]-g,'DHYAAN','SIRF SEEKHNE KE LIYE','SALAAH NAHI','r'),(q[34]-g,'SAVE','AGLI LISTING SE PEHLE','KAAM AAYEGA','g')],
- [(0,'RETAIL','AAM LOGON NE LAGAYE','₹45,800 CRORE','g'),(r[3]-g,'KISNE KITNA','IPO MEIN PAISA','KISNE KITNA LAGAYA','y'),(r[7]-g,'AAGE','2023 KE BAAD PEHLI BAAR','RETAIL SABSE AAGE','g'),(r[9]-g,'SACH','SABKO PAISA MILA?','NAHI!','r'),(r[13]-g,'DAAM','BHEED NAHI','DAAM DEKHO','y'),(r[17]-g,'P/E','MEHENGA YA SASTA?','P/E RATIO','y'),(r[23]-g,'COMPARE','USI BUSINESS KI','LISTED COMPANY SE','b'),(r[28]-g,'KAHAN','KAHAN MILEGA?','COMPANY KA RHP','g'),(r[31]-g,'SAWAAL','IS SAAL TUMNE','KITNE IPO BHARE?','y')]]
+ [(0,'RETAIL','AAM LOGON NE LAGAYE','₹45,800 CRORE','g'),(r[3]-g,'KISNE KITNA','IPO MEIN PAISA','KISNE KITNA LAGAYA','y'),(r[7]-g,'AAGE','2023 KE BAAD PEHLI BAAR','RETAIL SABSE AAGE','g'),(r[9]-g,'SACH','SABKO PAISA MILA?','NAHI!','r'),(r[13]-g,'DAAM','BHEED NAHI','DAAM DEKHO','y'),(r[17]-g,'P/E','MEHENGA YA SASTA?','P/E RATIO','y'),(r[23]-g,'COMPARE','USI BUSINESS KI','LISTED COMPANY SE','b'),(r[28]-g,'KAHAN','KAHAN MILEGA?','COMPANY KA RHP','g'),(r[31]-g,'SAWAAL','2026 MEIN TUMNE','KITNE IPO BHARE?','y')]]
 B=[[(round(x[0],2),)+x[1:] for x in l] for l in B]
 H=dict(M=mk('hookM','reel99/audio/hookM.wav','''दो हज़ार छब्बीस में >> *2026* mein
 एक सौ अट्ठाईस IPO आए >> *128 IPO* aaye!
 कितनों ने पैसा बनाया >> Kitno ne *PAISA BANAYA?*
 पूरा report card देखो >> Poora *REPORT CARD* dekho!'''),
- A=mk('hookA','reel99/audio/hookA.wav','''इस साल का हर तीसरा IPO >> Is saal ka *HAR TEESRA* IPO
-आज भी अपने issue price >> aaj bhi apne *ISSUE PRICE*
+ A=mk('hookA','reel99/audio/hookA.wav','''2026 का हर तीसरा IPO >> 2026 ka *HAR TEESRA* IPO
+अपने issue price >> apne *ISSUE PRICE*
 से नीचे है >> se *NEECHE* hai!
 कहीं तुम्हारे वाला भी तो नहीं >> Kahin *TUMHARE WALA* bhi toh nahi?'''),
  B=mk('hookB','reel992/audio/hookB.wav','''IPO में allotment नहीं मिला >> IPO mein *ALLOTMENT NAHI* mila
 तो listing वाले दिन ही >> toh *LISTING* wale din hi
 share खरीद लिया >> share *KHAREED* liya?
 ये number ज़रूर देखो >> Ye *NUMBER* zaroor dekho!'''),
- C=mk('hookC','reel993/audio/hookC.wav','''इस साल IPO में >> Is saal *IPO* mein
+ C=mk('hookC','reel993/audio/hookC.wav','''2026 में IPO में >> 2026 mein *IPO* mein
 सबसे ज़्यादा पैसा किसने लगाया >> sabse zyada paisa *KISNE* lagaya?
 विदेशी funds ने नहीं >> *VIDESHI FUNDS* ne nahi
 हमने >> *HUMNE!*'''))
 F=lambda S,i:S.caps[i][0]
 HOOKT={k:x.caps for k,x in H.items()}; HOOK={x:'' for x in 'MABC'}
-HOOKH={'M':('2026 MEIN 128 IPO','KISNE PAISA BANAYA?','y'),'A':('HAR TEESRA IPO','ISSUE PRICE SE NEECHE','r'),'B':('LISTING KE DIN KHAREEDA?','YE NUMBER DEKHO','r'),'C':('IPO MEIN SABSE ZYADA PAISA','KISNE LAGAYA?','y')}
+HOOKH={'M':('2026: 21 DEC TAK 128 IPO','KISNE PAISA BANAYA?','y'),'A':('HAR TEESRA IPO','ISSUE PRICE SE NEECHE','r'),'B':('LISTING KE DIN KHAREEDA?','YE NUMBER DEKHO','r'),'C':('IPO MEIN SABSE ZYADA PAISA','KISNE LAGAYA?','y')}
 m,n,o,z=[H[x] for x in 'MABC']
 HOOKE={'M':[v('yr',-.6,F(m,2)-g,-.6),v('q',F(m,2),F(m,3)-g,F(m,2)-.1),v('rc',F(m,3),None)],
  'A':[v('dots',-.6,F(n,3)-g,-1.6),['emo',F(n,3),None,'🤔',540,900,300]],
