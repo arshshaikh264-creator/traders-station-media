@@ -956,12 +956,14 @@ Folder `reels/2026-12-30-arshad-jio-allianz-insurance-claim` (M, A, B, C). From 
 - NEWS: M and A best within a week; recheck once a launch date or premium is out. B (No Claim Bonus) and C (4 things after an accident) any time. Facts and links: build/SOURCES.md.
 - C is the cinematic B-roll look; its film clips are in clips_used.json.
 - Music: creators' own songs, voice removed, a different one per version. Voice: the user's cloned voice at the default speed.
+- Re-cut on 30 Dec 2026 for watch time (user): title and main number on frame 1, pauses cut, payoff last. Same file names, captions and covers.
 
 ## r114 · Digital arrest: ghar ka code word (@arshad_76__, 30 Dec 2026)
 Folder `reels/2026-12-30-arshad-digital-arrest-code-word` (M, A, B, C). From https://www.instagram.com/reel/DhkOrMvyXlk/ (vivekonpoint; never its creator or title, never told as our own family's story).
 - Evergreen; B best from 1 January 2027 (the RBI fraud compensation rule starts then). Facts and links: build/SOURCES.md.
 - C is the cinematic B-roll look; its film clips are in clips_used.json.
 - Music: creators' own songs, voice removed, a different one per version. Voice: the user's cloned voice at the default speed.
+- Re-cut on 30 Dec 2026 for watch time (user): title and main number on frame 1, pauses cut, payoff last. Same file names, captions and covers.
 
 ## r113 · Pernod Ricard India IPO, profit ka sach (@arshad_76__, 30 Dec 2026)
 Folder `reels/2026-12-30-arshad-pernod-ricard-ipo-profit-sach` (M, A, B, C). From https://www.instagram.com/reel/Dhj4lMkSwGF/ (legitfinancials; never its creator or title).

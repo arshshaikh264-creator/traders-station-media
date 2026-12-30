@@ -9,16 +9,16 @@ const MK=(a,b)=>{const c=document.createElement("canvas");c.width=1300;c.height=
 const BGS={b:MK("40,90,220","20,170,200"),r:MK("210,40,50","120,30,140"),g:MK("20,160,90","20,110,190"),y:MK("210,150,30","170,60,40"),p:MK("120,60,220","40,90,220")};
 const DU=[];{let s=5;const r=()=>(s=(s*16807)%2147483647)/2147483647;for(let i=0;i<34;i++)DU.push([r()*1080,r()*1920,1.5+r()*3.5,.3+r()*.9]);}
 const bg=k=>FX((u,d)=>{const z=1.02+.05*u/d;x.drawImage(BGS[k],-110-10*u,-115-6*u,1300*z,2150*z);x.fillStyle="#fff";for(const[X,Y,r,v]of DU){x.globalAlpha=.12+.18*v*Math.abs(Math.sin(u*1.3+X));x.beginPath();x.arc(X+Math.sin(u+Y)*14,(Y-u*46*v+1920)%1920,r,0,7);x.fill();}x.globalAlpha=1;});
-const H=(s,b,c,{at=0,at2=.1,max=940}={})=>FX((u,d,A)=>{const p=P(u,A2(A,at),.18),q=P(u,A2(A,at2),.2);if(s&&p>0)T(s,540,345,Math.min(66,fit(s,max,"IN",900)),WH,{f:"IN",w:900,a:p,ls:-.03,sh:18});if(b&&q>0){const z=Math.min(160,fit(b,max));T(b,540,372+z*.78,z,c,{sc:mix(1.45,1,eo(q)),a:cl(q*3),sh:34});}});
+const H=(s,b,c,{at=0,at2=.1,max=940,hit=null}={})=>FX((u,d,A)=>{const p=P(u,A2(A,at),.18),q=P(u,A2(A,at2),.2);if(s&&p>0)T(s,540,345,Math.min(66,fit(s,max,"IN",900)),WH,{f:"IN",w:900,a:p,ls:-.03,sh:18});if(b&&q>0){const z=Math.min(160,fit(b,max));T(b,540,372+z*.78,z,c,{sc:mix(1.45,1,eo(q))*(1+(hit?.05*Math.sin(Math.PI*P(u,A2(A,hit),.3)):0)),a:cl(q*3),sh:34});}});
 const big=(s,y,c,at,{max=940,z=330}={})=>(u,d,A)=>{const q=P(u,A2(A,at),.2);if(q>0)T(s,540,y,Math.min(z,fit(s,max)),c,{sc:mix(1.5,1,eo(q)),a:cl(q*3),sh:34});};
 const line=(s,y,c,at,z=64)=>(u,d,A)=>{const q=P(u,A2(A,at),.2);if(q>0)T(s,540,y,Math.min(z,fit(s,940,"IN",900)),c,{f:"IN",w:900,a:q,ls:-.03,sh:18});};
 const O=(k,Y,w,at=0,X=540)=>(u,d,A)=>obj("c_"+k,X,Y,w,u,P(u,A2(A,at),.35));
 const chips=(L,y0,dy=200)=>(u,d,A)=>L.forEach((r,i)=>card(540,y0+i*dy,920,164,P(u,A2(A,r[1]),.24),{r:36,fill:r[2]||"#fff"},()=>{tick(-370,0,46,!!r[3]);T(r[0],-290,24,Math.min(66,fit(r[0],690,"IN",900)),r[2]?WH:INK,{f:"IN",w:900,al:"left",ls:-.03});}));
 const fol=(p,n)=>[p,n,(u,d)=>{bg("b")(u,d);card(540,820,900,470,bk(P(u,0,.3)),{r:50},()=>{x.save();x.beginPath();x.arc(-320,-95,82,0,7);x.clip();x.drawImage(I.av,-402,-177,164,164);x.restore();T("@arshad_76__",-205,-75,74,INK,{f:"IN",w:900,al:"left",ls:-.03});const on=u>.75;x.fillStyle=on?"#dfe7ff":BL;x.beginPath();x.roundRect(-390,50,780,130,34);x.fill();T(on?"Following ✓":"Follow",0,140,64,on?BL:WH,{f:"IN",w:900,ls:-.03});});},[["magic_reveal",.1,.3],["click",.75,.6]]];
-const count=(a,b,y,c,at,{dur=.9,z=280,f=v=>v}={})=>(u,d,A)=>{const w=A2(A,at),q=P(u,w-.12,.15);if(q>0){const s=f(mix(a,b,eo(P(u,w,dur)))),m=fit(f(b),940);T(s,540,y,Math.min(z,m),c,{a:q,sh:40});}};
+const count=(a,b,y,c,at,{dur=.9,z=280,f=v=>Math.round(v)}={})=>(u,d,A)=>{const w=A2(A,at),q=P(u,w-.12,.15);if(q>0){const s=f(mix(a,b,eo(P(u,w,dur)))),m=fit(f(b),940);T(s,540,y,Math.min(z,m),c,{a:q,sh:40});}};
 // verdict stamp for the claim check
 const VE=(k,s,c)=>all(bg(k),(u,d)=>{const q=P(u,.02,.22);x.save();x.translate(540,960);const e=mix(1.8,1,eo(q));x.scale(e,e);x.rotate(-.07);x.globalAlpha=cl(q*3);const z=Math.min(230,fit(s,800));x.strokeStyle=c;x.lineWidth=18;x.shadowColor=c;x.shadowBlur=40;x.beginPath();x.roundRect(-460,-190,920,380,50);x.stroke();T(s,0,z*.36,z,c,{sh:20});x.restore();});
-const box=(t,s,c)=>(u,d,A)=>card(540,960,900,440,P(u,.02,.25),{r:46},()=>{T(t[0],0,-50,Math.min(120,fit(t[0],800,"IN",900)),INK,{f:"IN",w:900,ls:-.04});t[1]&&T(t[1],0,70,Math.min(96,fit(t[1],800,"IN",900)),c||BL,{f:"IN",w:900,ls:-.04});s&&T(s,0,160,42,"#5b6478",{f:"IN",w:800,ls:-.02});});
+const box=(t,s,c,now)=>(u,d,A)=>card(540,960,900,440,P(u,now?-1:.02,.25),{r:46},()=>{T(t[0],0,-50,Math.min(120,fit(t[0],800,"IN",900)),INK,{f:"IN",w:900,ls:-.04});t[1]&&T(t[1],0,70,Math.min(96,fit(t[1],800,"IN",900)),c||BL,{f:"IN",w:900,ls:-.04});s&&T(s,0,160,42,"#5b6478",{f:"IN",w:800,ls:-.02});});
 const N=-1,SW=["swish_zoom",.05,.35];
 
 const PB={},PF={};const prep=k=>{if(PB[k])return;const i=I["p_"+k],b=document.createElement("canvas");b.width=1180;b.height=2020;const g=b.getContext("2d");g.filter="blur(46px) brightness(.6) saturate(1.2)";const s=Math.max(1180/i.width,2020/i.height)*1.15;g.drawImage(i,590-i.width*s/2,1010-i.height*s/2,i.width*s,i.height*s);PB[k]=b;
@@ -48,13 +48,12 @@ const stamp=(s,c,at,y=1190)=>FX((u,d,A)=>{const q=P(u,A2(A,at),.2);if(q<=0)retur
 // our own incoming-call phone
 const callp=(name,sub)=>(u,d)=>{const k=bk(P(u,.02,.3)),w=.02*Math.sin(u*34)*(Math.sin(u*3)>0?1:0);x.save();x.translate(540,955);x.scale(k*.84,k*.84);x.rotate(w);x.shadowColor="rgba(0,0,0,.6)";x.shadowBlur=60;x.fillStyle="#0c1120";x.beginPath();x.roundRect(-290,-430,580,860,70);x.fill();x.shadowBlur=0;x.strokeStyle="#d8dfee";x.lineWidth=12;x.stroke();x.fillStyle="#6b7690";x.beginPath();x.arc(0,-250,92,0,7);x.fill();x.fillStyle="#fff";x.beginPath();x.arc(0,-280,34,0,7);x.fill();x.beginPath();x.arc(0,-190,56,Math.PI,0);x.fill();T(name,0,-60,Math.min(64,fit(name,500,"IN",900)),WH,{f:"IN",w:900,ls:-.03});T(sub,0,10,42,"#aab4cc",{f:"IN",w:800});for(const[X,c,r]of[[-140,"#ff3b3b",2.36],[140,"#22c55e",0]]){const R=78+(X>0?8*Math.abs(Math.sin(u*5)):0);x.fillStyle=c;x.beginPath();x.arc(X,240,R,0,7);x.fill();x.save();x.translate(X,240);x.rotate(r);x.strokeStyle="#fff";x.lineWidth=20;x.lineCap="round";x.beginPath();x.arc(14,-14,40,1.4,3.4);x.stroke();x.restore();}x.restore();};
 const HM=[
-["hM",0,all(brd("cpl",940),H("YE KAL HO SAKTA HAI","MUMMY PAPA KE SAATH",RD,{at:N,at2:"mummy"})),[["deep_whoosh",0,.35],["vine_boom","mummy",.4]]],
-["hM",1,all(brd("ndps",940),H("PHONE AAYA, AAPKA BETA","DRUGS KE SAATH!",YL,{at:N,at2:"drugs"})),[["click","drugs",.45]]],
-["hM",2,all(bg("r"),H("ISI 1 CHAAL MEIN GAYE","₹4,000 CRORE+",RD,{at:N,at2:"₹4,000"}),count(0,4000,1080,WH,"₹4,000",{dur:.7,z:330,f:v=>"₹"+Math.round(v).toLocaleString("en-IN")}),line("CRORE SE ZYADA",1200,YL,"₹4,000",84),line("2022 se May 2026, sarkari aankde",1300,WH,"₹4,000",46)),[["cash_register","₹4,000",.45]]]];
+["hM",0,all(bg("r"),H("1 PHONE CALL, AUR","PAISA GAAYAB!",RD,{at:N,at2:N,hit:"gaayab"}),(u,d,A)=>{T("₹4,000",540,1010,Math.min(330,fit("₹4,000",900)),WH,{sc:1+.05*(1-eo(cl(u/.5)))+.06*Math.sin(Math.PI*P(u,A2(A,"₹4,000"),.35)),sh:40});T("CRORE SE ZYADA",540,1150,84,YL,{sh:20});T("2022 se May 2026, sarkari aankde",540,1240,46,WH,{f:"IN",w:800,ls:-.02,sh:14});}),[["deep_whoosh",0,.35],["cash_register","₹4,000",.4],["vine_boom","gaayab",.35]]],
+["hM",2,all(brd("cpl",940),H("YE KAL HO SAKTA HAI","MUMMY PAPA KE SAATH",YL,{at:N,at2:N,hit:"mummy"})),[["click","mummy",.45]]],
+["hM",3,all(bg("p"),H("BACHANE WALA 1 WORD","AAKHIR MEIN HAI",GN,{at:N,at2:N,hit:"aakhir"}),box(["1 WORD","★ ★ ★ ★ ★"],"Aakhir tak dekho",BL,1)),[["magic_reveal","word",.4]]]];
 const HA=[
-["hA",0,all(brd("cop",690,{y:905}),stamp("NAKLI","#d42222","arrest",1185),H("VIDEO CALL PAR BOLE","DIGITAL ARREST!",RD,{at:N,at2:"digital"})),[["deep_whoosh",0,.35],["vine_boom","digital",.4]]],
-["hA",1,VE("r","CHOR HAI!",RD),[["vine_boom","chor",.45]]],
-["hA",2,all(bg("g"),H("YE 1 BAAT AAJ","GHAR MEIN BATA DO",GN,{at:N,at2:"ghar"}),box(["Asli police","Video call par nahi"],"Giraftaar nahi karti",DR)),[["magic_reveal","sabko",.35]]]];
+["hA",0,all(bg("r"),(u,d,A)=>callp("Police?","Video call...")(u+.35,d,A),stamp("CHOR HAI!","#d42222","chor",1130),H("VIDEO CALL PAR","POLICE NAHI, CHOR!",RD,{at:N,at2:N,hit:"chor"})),[["deep_whoosh",0,.35],["vine_boom","chor",.45]]],
+["hA",2,all(bg("y"),H("POL KHOLNE WALA 1 SAWAAL","AAKHIR MEIN HAI",YL,{at:N,at2:N,hit:"aakhir"}),big("?",1130,WH,N,{z:430})),[["click","sawaal",.4]]]];
 const BM=[
 ["bM",0,all(bg("b"),H("PAPA AKELE HAIN, AUR AAYI","ANJAAN CALL",YL,{at:N,at2:"anjaan"}),callp("Anjaan Number","Incoming call...")),[SW,["click","anjaan",.45]]],
 ["bM",1,all(sw("phir",brd("cop",690,{y:905}),brd("jud",740,{y:905})),stamp("NAKLI","#d42222","judge",1185),H("PEHLE POLICE WALA","PHIR JUDGE!",YL,{at:N,at2:"judge"})),[["click","police",.4],["vine_boom","judge",.35]]],
@@ -74,20 +73,19 @@ const BM=[
 ["bM",15,all(bg("p"),H("","COMMENT KARO",GN,{at:N,at2:.02}),box(["Aisi call aayi hai?","Haan ya nahi"],"Neeche likho",BL)),[]],
 fol("bM",16)];
 const HB=[
-["hB",0,all(brd("n2",900,{y:945}),H("DIGITAL ARREST MEIN PAISA GAYA","BANK WAAPAS KAREGA?",YL,{at:N,at2:"bank"})),[["deep_whoosh",0,.35],["vine_boom","bank",.4]]],
-["hB",1,all(bg("b"),H("1 JANUARY 2027 SE","RBI KA NIYAM",GN,{at:N,at2:"rbi"}),box(["1 January 2027","RBI ka naya niyam"],"Fraud ke nuksaan par",BL)),[["click","rbi",.45]]],
-["hB",2,VE("y","1 SHART!",YL),[["vine_boom","shart",.45]]]];
+["hB",0,all(bg("g"),H("1 JAN SE, THAGI KI CHHOTI RAKAM","85% TAK WAAPAS",GN,{at:N,at2:N,hit:"waapas"}),(u,d,A)=>T("85%",540,1080,400,WH,{sc:1+.05*(1-eo(cl(u/.5))),sh:40}),(u,d,A)=>T("1 January 2027 se, RBI ka niyam",540,1210,50,WH,{f:"IN",w:800,ls:-.02,sh:14})),[["deep_whoosh",0,.35],["cash_register","85%",.45]]],
+["hB",3,all(bg("r"),H("PAR 1 SHART HAI, JO","AAKHIR MEIN HAI",RD,{at:N,at2:N,hit:"aakhir"}),big("?",1130,WH,N,{z:430})),[["vine_boom","shart",.4]]]];
 const BB=[
-["bB",0,all(bg("p"),H("THAGI HOTI HAI","2 TARAH SE",YL,{at:N,at2:"2"}),chips([["1. Jaankaari churakar","jaankaari",0,0],["2. Tumhein darakar","darakar",0,0]],860,230)),[SW,["click","jaankaari",.45],["click","darakar",.45]]],
+["bB",0,all(bg("p"),H("THAGI HOTI HAI","2 TARAH SE",YL,{at:N,at2:"2"}),chips([["1. Jaankaari churakar",.5,0,0],["2. Tumhein darakar","darakar",0,0]],860,230)),[SW,["click","jaankaari",.45],["click","darakar",.45]]],
 ["bB",3,all(bg("g"),H("RBI KE NAYE NIYAM MEIN","DONO FRAUD HAIN",GN,{at:N,at2:"dono"}),box(["Churakar ya darakar","Dono fraud hain"],"RBI ka 24 June 2026 ka aadesh",DG)),[["right","dono",.4]]],
-["bB",4,all(bg("g"),H("NUKSAAN ₹50,000 TAK, TOH","85% TAK WAAPAS",GN,{at:N,at2:"85%"}),ring(85,"WAAPAS","nuksaan ka hissa",GN,"85%")),[["click","₹50,000",.4],["cash_register","85%",.45]]],
-["bB",6,all(bg("y"),H("PAR ZYADA SE ZYADA","₹25,000",YL,{at:N,at2:"₹25,000"}),count(0,25000,1100,WH,"₹25,000",{dur:.6,z:300,f:v=>"₹"+Math.round(v).toLocaleString("en-IN")})),[["cash_register","₹25,000",.45]]],
+["bB",4,all(bg("g"),H("NUKSAAN ₹50,000 TAK, TOH","85% TAK WAAPAS",GN,{at:N,at2:.2}),ring(85,"WAAPAS","nuksaan ka hissa",GN,.3)),[["click","₹50,000",.4],["cash_register","85%",.45]]],
+["bB",6,all(bg("y"),H("PAR ZYADA SE ZYADA","₹25,000",YL,{at:N,at2:.15}),count(0,25000,1100,WH,.2,{dur:.6,z:300,f:v=>"₹"+Math.round(v).toLocaleString("en-IN")})),[["cash_register","₹25,000",.45]]],
 ["bB",7,VE("r","SIRF 1 BAAR",RD),[["vine_boom","1",.4]]],
-["bB",8,all(bg("b"),H("SHART: SHIKAYAT KARO","5 DIN KE ANDAR",YL,{at:N,at2:"5"}),chips([["Apne bank mein","bank",0,1],["1930 par bhi","1930",0,1]],860,230)),[["click","5",.4],["click","bank",.45],["click","1930",.45]]],
-["bB",10,all(brd("cpl",940),H("SHARM KE MAARE LOG","DER KAR DETE HAIN",RD,{at:N,at2:"der"})),[["wrong","der",.35]]],
-["bB",11,all(bg("r"),H("BADI RAKAM KE LIYE","YE NIYAM NAHI",RD,{at:N,at2:"niyam"}),box(["₹50,000 se upar?","Ye niyam nahi"],"Bade nuksaan par alag baat",DR)),[["click","niyam",.4]]],
-["bB",12,all(bg("p"),H("SUPREME COURT NE KAHA","BHARPAAI HO",GN,{at:N,at2:"bharpaai"}),box(["Bank ki laaparvahi?","Toh bharpaai ho"],"Supreme Court, 29 October 2026",DG)),[["vine_boom","supreme",.35],["right","bharpaai",.4]]],
-["bB",14,all(bg("b"),H("SAMBHAALKAR RAKHO","3 SABOOT",YL,{at:N,at2:.1}),chips([["Screenshot","screenshot",0,1],["Phone number","phone",0,1],["Transaction ki jaankaari","transaction",0,1]],790,205)),[["click","screenshot",.45],["click","phone",.45],["click","transaction",.45]]],
+["bB",8,all(bg("r"),H("BADI RAKAM KE LIYE","YE NIYAM NAHI",RD,{at:N,at2:"niyam"}),box(["₹50,000 se upar?","Ye niyam nahi"],"Bade nuksaan par alag baat",DR)),[["click","niyam",.4]]],
+["bB",9,all(bg("p"),H("SUPREME COURT NE KAHA","BHARPAAI HO",GN,{at:N,at2:.3}),box(["Bank ki laaparvahi?","Toh bharpaai ho"],"Supreme Court, 29 October 2026",DG)),[["vine_boom","supreme",.35],["right","bharpaai",.4]]],
+["bB",11,all(bg("b"),H("SAMBHAALKAR RAKHO","3 SABOOT",YL,{at:N,at2:.1}),chips([["Screenshot","screenshot",0,1],["Phone number","phone",0,1],["Transaction ki jaankaari","transaction",0,1]],790,205)),[["click","screenshot",.45],["click","phone",.45],["click","transaction",.45]]],
+["bB",12,all(bg("b"),H("SHART: SHIKAYAT KARO","5 DIN KE ANDAR",YL,{at:N,at2:.1}),big("5 DIN",780,WH,.15,{z:230}),chips([["Apne bank mein","bank",0,1],["1930 par bhi","1930",0,1]],930,196)),[["click","5",.4],["click","bank",.45],["click","1930",.45]]],
+["bB",14,all(brd("cpl",940),H("SHARM KE MAARE LOG","DER KAR DETE HAIN",RD,{at:N,at2:"der"})),[["wrong","der",.35]]],
 ["bB",15,all(brd("hin",940),H("YE REEL BHEJO APNE","FAMILY GROUP MEIN",GN,{at:N,at2:"family"})),[["magic_reveal","family",.35]]],
 fol("bB",16)];
 return{M:[...HM,...BM],A:[...HA,...BM],B:[...HB,...BB]}[V];}
