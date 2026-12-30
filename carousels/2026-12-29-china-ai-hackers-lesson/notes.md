@@ -13,4 +13,4 @@ Facts (checked 29 Dec 2026 through web search results, not the full articles):
 - Left out because it could not be confirmed: the software makers named in the reference, and its list of other countries.
 - 1930 is India's national cyber fraud helpline. The safety steps are general good practice.
 
-MUSIC (changed 30 Dec 2026, user: "Music needs to continued with each slide and not to get it restart"): post slide-1-music.mp4 to slide-7-music.mp4, all 7, in order, as video items. One song (educational-5) now runs on from slide to slide; it replaces what is said about music above.
+MUSIC (changed 30 Dec 2026, user: "Music needs to continued with each slide and not to get it restart"): post slide-1-music.mp4 to slide-7-music.mp4, all 7, in order, as video items. One song ("Abstract Anxiety", CC0 library, a different part on every slide) now runs on from slide to slide; it replaces what is said about music above.

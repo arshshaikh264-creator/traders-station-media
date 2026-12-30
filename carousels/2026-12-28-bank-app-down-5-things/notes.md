@@ -13,4 +13,4 @@ Facts (checked 28 Dec 2026 through web search results, not the full articles):
 - DICGC insurance: up to Rs 5 lakh per depositor per bank, principal and interest together. It pays when a bank fails, not for a fraud or an app outage.
 - 1930 is the national cyber fraud helpline.
 
-MUSIC (changed 30 Dec 2026, user: "Music needs to continued with each slide and not to get it restart"): post slide-1-music.mp4 to slide-8-music.mp4, all 8, in order, as video items. One song (educational-6) now runs on from slide to slide; it replaces what is said about music above.
+MUSIC (changed 30 Dec 2026, user: "Music needs to continued with each slide and not to get it restart"): post slide-1-music.mp4 to slide-8-music.mp4, all 8, in order, as video items. One song ("Arpent", CC0 library, a different part on every slide) now runs on from slide to slide; it replaces what is said about music above.
