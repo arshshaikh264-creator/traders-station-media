@@ -167,7 +167,7 @@
     "2026-12-22-parents-phone-5-sarkari-apps-f": "2027-01-04T16:00:00+05:30",
     "2026-12-23-sebi-sme-1-share-f": "2027-01-03T10:00:00+05:30",
     "2026-12-25-five-banks-cyber-attack-f": "2027-01-05T14:00:00+05:30",
-    "2026-12-23-index-fund-kya-hai-f": "2027-01-09T15:00:00+05:30",
+    "2026-12-23-index-fund-kya-hai-f": "2027-01-11T15:00:00+05:30",
     "2026-12-26-sona-1-lakh-ke-neeche-f": "2027-01-03T13:00:00+05:30",
     "2026-12-25-flight-cancel-refund-rights-f": "2027-01-04T20:00:00+05:30",
     "2026-12-26-ayushman-70-plus-free-cover-f": "2027-01-04T22:00:00+05:30",
@@ -262,7 +262,16 @@
     "2026-12-29-mutual-fund-pehla-sawaal-c": "2027-01-09T20:00:00+05:30",
     "2026-12-29-dukaan-ke-5-money-rules-c": "2027-01-09T23:00:00+05:30",
     "2026-12-29-mutual-fund-pehla-sawaal-a": "2027-01-11T14:00:00+05:30",
-    "2026-12-29-dukaan-ke-5-money-rules-a": "2027-01-11T17:00:00+05:30"
+    "2026-12-29-dukaan-ke-5-money-rules-a": "2027-01-11T17:00:00+05:30",
+    "2026-12-29-ipo-fail-paisa-kahan-b": "2027-01-05T14:30:00+05:30",
+    "2026-12-29-ipo-fail-paisa-kahan-c": "2027-01-06T21:00:00+05:30",
+    "2026-12-29-ipo-fail-paisa-kahan-a": "2027-01-08T11:00:00+05:30",
+    "2026-12-29-naukri-ke-saath-5-kaam-b": "2027-01-05T19:30:00+05:30",
+    "2026-12-29-naukri-ke-saath-5-kaam-c": "2027-01-06T23:00:00+05:30",
+    "2026-12-29-naukri-ke-saath-5-kaam-a": "2027-01-10T20:00:00+05:30",
+    "2026-12-30-sme-ipo-profit-buyer-kaun-b": "2027-01-05T21:30:00+05:30",
+    "2026-12-30-sme-ipo-profit-buyer-kaun-c": "2027-01-07T08:00:00+05:30",
+    "2026-12-30-sme-ipo-profit-buyer-kaun-a": "2027-01-10T10:00:00+05:30"
   },
   "main_slots": {
     "2026-12-22-31-december-15-kaam-m": "2026-12-25T12:00:00+05:30",
@@ -284,9 +293,9 @@
     "2026-12-22-parents-phone-5-sarkari-apps-m": "2026-12-26T21:00:00+05:30",
     "2026-12-22-budget-2027-5-demands-m": "2026-12-31T18:00:00+05:30",
     "2026-12-21-ghar-lene-se-pehle-5-words-m": "2027-01-04T10:30:00+05:30",
-    "2026-12-21-superstar-investors-portfolio-m": "2027-01-03T19:30:00+05:30",
+    "2026-12-21-superstar-investors-portfolio-m": "2027-01-08T15:00:00+05:30",
     "2026-12-24-poora-finance-ek-map-m": "2027-01-01T21:00:00+05:30",
-    "2026-12-23-index-fund-kya-hai-m": "2027-01-04T12:00:00+05:30",
+    "2026-12-23-index-fund-kya-hai-m": "2027-01-09T09:00:00+05:30",
     "2026-12-24-ema-ek-line-5-kaam-m": "2027-01-02T12:00:00+05:30",
     "2026-12-23-etf-vs-index-fund-m": "2027-01-03T18:00:00+05:30",
     "2026-12-21-whatsapp-cta-traders-station-m": "2027-01-03T21:00:00+05:30",
@@ -308,7 +317,13 @@
     "2026-12-29-paise-ke-6-rules-m": "2027-01-06T19:00:00+05:30",
     "2026-12-29-fd-todi-paisa-kata-m": "2027-01-07T09:00:00+05:30",
     "2026-12-29-mutual-fund-pehla-sawaal-m": "2027-01-07T15:00:00+05:30",
-    "2026-12-29-dukaan-ke-5-money-rules-m": "2027-01-07T19:00:00+05:30"
+    "2026-12-29-dukaan-ke-5-money-rules-m": "2027-01-07T19:00:00+05:30",
+    "2026-12-29-ipo-fail-paisa-kahan-m": "2027-01-04T12:00:00+05:30",
+    "2026-12-30-quote-1-m": "2027-01-03T19:30:00+05:30",
+    "2026-12-30-sme-ipo-profit-buyer-kaun-m": "2027-01-08T09:00:00+05:30",
+    "2026-12-29-naukri-ke-saath-5-kaam-m": "2027-01-08T19:00:00+05:30",
+    "2026-12-30-quote-2-m": "2027-01-10T09:00:00+05:30",
+    "2026-12-30-quote-3-m": "2027-01-12T09:00:00+05:30"
   },
   "_main_times_test": "User OK 30 Dec 2026: Traders Station mains at the chart times 30 Dec 2026 to 5 Jan 2027. Mon Tue 9, 10:30 AM, 12 PM; Wed 9 AM, 12, 4:30 PM; Thu Fri Sun 6, 7:30, 9 PM; Sat 12, 2:30 (2 PM is Arshad main), 7:30 PM. Carousel 3 PM on Mon Tue Wed Sat, 12 PM on Thu Fri Sun. From 6 Jan back to 9 AM, 3 PM, 7 PM unless the user decides otherwise."
 }
