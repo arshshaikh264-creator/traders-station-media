@@ -1,0 +1,23 @@
+// drawings of a06 (own cartoon pictures, drawn in code): node art06.cjs
+const T0='/tmp/claude-0/s/218940710459/scratchpad/toon/';const {g,p,r,c,t,tube,burst,coin,note,lock,K}=require(T0+'toon.cjs'),{X,OK,wh,arrow,man,phone,jar,cal,paper,ln,wallet,bag}=require(T0+'s2.cjs').k;
+const fs=require('fs'),{chromium}=require('playwright');const F=T0+'f/node_modules/@fontsource/baloo-2/files/',b=f=>fs.readFileSync(F+f).toString('base64');
+const Y='#FFC21A',YD='#E09A00',R='#FF3B30',G='#35F01A',GR='#5EE66B',B='#4FC3FF',V='#B79CFF',O='#FFB03A',W='#fff';
+const hd=(x,y,q,f)=>g(x,y,1,q,p('M-34,-40L40,0L-34,40Z',f));
+const pill=(x,y,s,q,f=R)=>g(x,y,s,q,r(-150,-62,300,124,62,W),p('M0,-62H88A62,62 0 0 1 88,62H0Z',f),p('M-96,-30H-30','none',10,'#DDE6F2'));
+const bottle=(x,y,s)=>g(x,y,s,0,r(-90,-110,180,260,34,'#FFB03A'),r(-104,-170,208,74,18,W),r(-90,-30,180,112,0,W,8),p('M0,-14V66M-40,26H40','none',26,GR));
+const pc=(x,y,s,q=0)=>g(x,y,s,q,r(-190,-130,380,250,20,'#C9D3DE'),r(-166,-106,332,202,10,'#17305a',7),t('IT',0,40,130,B),p('M-240,140H240L210,180H-210Z','#9AA6B4'));
+const soap=(x,y,s,q=0)=>g(x,y,s,q,r(-130,-150,260,300,20,V),r(-130,-60,260,110,0,W,8),t('FMCG',0,18,82,K),c(60,-105,18,W,6),c(20,-115,11,W,5));
+const psu=(x,y,s)=>g(x,y,s,0,p('M-170,-50L0,-150L170,-50Z',O),r(-156,-50,312,34,4,'#FFF6DF',8),...[-110,-37,37,110].map(a=>r(a-20,-16,40,120,4,'#FFF6DF',7)),r(-176,104,352,38,6,'#FFF6DF',8));
+const car=(x,y,s)=>g(x,y,s,0,p('M-110,-10L-70,-80H60L110,-10Z','#CFE3F5'),r(-180,-14,360,90,28,B),c(-100,80,44,'#2b303b'),c(100,80,44,'#2b303b'),c(-100,80,17,W,6),c(100,80,17,W,6));
+const metal=(x,y,s)=>g(x,y,s,0,...[[-80,50],[80,50],[0,-40]].map(([a,b])=>g(a,b,1,0,p('M-90,45L-62,-35H62L90,45Z','#C9D3DE'),p('M-62,-35L-46,-58H78L62,-35Z',W,7))));
+const cup=(x,y,s)=>g(x,y,s,0,p('M-90,-80C-170,-90 -160,20 -80,20M90,-80C170,-90 160,20 80,20','none',26),p('M-90,-80C-170,-90 -160,20 -80,20M90,-80C170,-90 160,20 80,20','none',11,Y),p('M-90,-110H90V-20C90,60 40,90 0,96C-40,90 -90,60 -90,-20Z',Y),r(-24,92,48,40,4,YD),r(-74,126,148,34,8,'#8A4B22'));
+const A={
+sr_cover:[950,()=>cup(540,150,.95)+bottle(540,450,1.0)+wh('+39%',540,760,150,G,-3)+pill(790,380,.75,28)+pill(300,360,.6,-24,B)+burst(540,110,-90,Y,5,90,50)+pc(190,640,.72,-8)+soap(890,650,.72,8)+wh('-16%',180,530,92,R,-4)+wh('-16%',895,530,92,R,4)+p('M430,680','none',1)],
+sr_pharma:[590,()=>bottle(230,320,1.15)+pill(420,470,.8,-20)+r(560,470,130,60,10,R)+wh('-2.9%',625,440,64,R)+t('2025',625,575,44,W)+r(800,150,150,380,12,GR)+wh('+39.2%',875,120,84,G)+t('2026',875,575,44,W)+p('M680,370L770,270','none',40)+p('M680,370L770,270','none',22,Y)+hd(784,254,-48,Y)],
+sr_mid:[590,()=>psu(200,250,.95)+metal(540,250,1.0)+car(880,240,.86)+wh('+6.9%',200,490,92,G)+wh('-1.0%',540,490,92,R)+wh('-1.6%',880,490,92,R)+t('PSU BANK',200,560,46,W)+t('METAL',540,560,46,W)+t('AUTO',880,560,46,W)],
+sr_low:[590,()=>pc(260,260,1.1,-6)+soap(800,270,1.05,7)+wh('-16.2%',260,530,120,R,-3)+wh('-15.8%',800,530,120,R,3)],
+sr_nifty:[590,()=>p('M80,180L240,120L380,250L520,190L690,360L820,300L960,440','none',46)+p('M80,180L240,120L380,250L520,190L690,360L820,300L960,440','none',26,R)+hd(985,462,42,R)+wh('26,130',190,70,80,W)+wh('25,079',790,540,96,R)+man(300,400,.7,'worried',V,'#8A6BE0','head')],
+sr_swap:[590,()=>r(110,330,300,240,14,'#C9D3DE')+t('2025',260,490,100,K)+metal(260,210,.95)+r(670,240,300,330,14,Y)+t('2026',820,440,100,K)+bottle(820,120,.62)+p('M450,300H610','none',44)+p('M450,300H610','none',26,G)+hd(630,300,0,G)],
+sr_do:[590,()=>man(210,330,.92,'smile',GR,'#38B544','none')+[['1','PEECHHE MAT DAUDO',B],['2','1 SECTOR MEIN SAB',Y],['3','BINA GOAL KE',GR]].map((q,i)=>g(700,155+i*120,1,0,r(-270,-48,600,96,26,q[2],9),c(-270,0,54,W,9),t(q[0],-270,24,70,K),t(q[1],52,16,q[1].length>15?48:54,K))).join('')],
+sr_end:[590,()=>cal(260,310,1.15,-5,'DEC 2027','?',240)+cup(780,250,1.35)+wh('KAUN?',780,540,110,Y,-3)]};
+(async()=>{const B2=await chromium.launch();for(const[n,[h,f]]of Object.entries(A)){const P=await B2.newPage({viewport:{width:1080,height:h},deviceScaleFactor:3});await P.setContent(`<meta charset=utf8><style>@font-face{font-family:Ba;font-weight:800;src:url(data:font/woff2;base64,${b('baloo-2-latin-ext-800-normal.woff2')});unicode-range:U+20A0-20C0}@font-face{font-family:Ba;font-weight:800;src:url(data:font/woff2;base64,${b('baloo-2-latin-800-normal.woff2')});unicode-range:U+0000-00FF}*{margin:0}body{background:radial-gradient(70% 70% at 50% 50%,#17305a,#070d1c)}</style><svg width="1080" height="${h}">${n=='sr_cover'?f():g(100,30,.81,0,f())}</svg>`);await P.evaluate(()=>document.fonts.ready);await P.screenshot({path:__dirname+'/img/'+n+'.png'});await P.close()}await B2.close()})();

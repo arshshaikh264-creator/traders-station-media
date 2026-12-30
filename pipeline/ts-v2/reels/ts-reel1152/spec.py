@@ -1,0 +1,11 @@
+TITLE='Aadhaar app biometric lock'
+BEATS=[['b1', 0, 11.69, 'GAON KI BAAT'], ['b2', 11.69, 16.9, 'COPY KAISE BANTI HAI'], ['b3', 16.9, 30.22, 'AB BACHAAV'], ['b4', 30.22, 36.6, 'PAISA KAT GAYA?'], ['b5', 36.6, 999, 'KISKO BHEJOGE?']]
+BODY0=[(0, 'Socho, gaon mein *DADAJI* hain'), (2.39, 'Dukaan par *ANGOOTHA* lagaya, aur bank se *PAISA* nikal aaya'), (5.71, 'Na *CARD,* na *PIN,* na *OTP!*'), (8.22, 'Par yahi baat, *THAG* ko bhi pata hai'), (11.74, 'Wo *PURAANE KAAGZON* se angoothe ka nishaan uthaata hai...'), (14.4, 'aur *SILICONE* ka nakli angootha bana leta hai!'), (16.95, 'Par bachna aasaan hai. Bas *3 KAAM!*'), (19.54, '*1.* Aadhaar App mein *BIOMETRIC LOCK* chaalu karo'), (22.66, '*2.* Har jagah *MASKED AADHAAR* do, jismein sirf aakhri *4 NUMBER* dikhte hain'), (27.32, '*3.* Mahine mein ek baar, *HISTORY* zaroor dekho'), (30.27, 'Aur kabhi *PAISA KAT* jaaye?'), (33.56, 'Toh usi waqt, *BANK* aur *1930* par call karo!'), (36.65, 'Ye reel, apne *GAON WALE* rishtedaaron ko zaroor bhejo'), (40.26, 'aur *FOLLOW* kar lo')]
+HOOK={'B': [(0, '*RUKO!* Tumhara *ANGOOTHA* hi... tumhara *ATM CARD* hai!'), (3.8, 'Aur darr ki baat? Uski *COPY* bhi ban sakti hai!'), (7.41, 'Kaise *BANTI* hai, aur use *ROKNA* kaise hai... dono bataata hoon')]}
+HOOKE={'B': [['sc', -0.6, 3.75, 'tb0', -0.6], ['sc', 3.8, 7.36, 'tb1', 3.8], ['sc', 7.41, None, 'tb2', 7.41]]}
+BODYE=[['sc', 0.05, 2.34, 'tb3', 0.05], ['sc', 2.39, 5.66, 'tb4', 2.39], ['sc', 5.71, 8.17, 'tb5', 5.71], ['sc', 8.22, 11.69, 'tb6', 8.22], ['sc', 11.74, 14.35, 'tb7', 11.74], ['sc', 14.4, 16.9, 'tb8', 14.4], ['sc', 16.95, 19.49, 'tb9', 16.95], ['sc', 19.54, 22.61, 'tb10', 19.54], ['sc', 22.66, 27.27, 'tb11', 22.66], ['sc', 27.32, 30.22, 'tb12', 27.32], ['sc', 30.27, 33.51, 'tb13', 30.27], ['sc', 33.56, 36.6, 'tb14', 33.56], ['sc', 36.65, 40.21, 'tb15', 36.65], ['follow', 40.26, None]]
+HEADS={}
+HOOKH={}
+TURN=16.95
+Q=30.27
+RISERS=[11.74, 19.54]
