@@ -1,0 +1,11 @@
+TITLE='Phone EMI lock rule'
+BEATS=[['b1', 0, 6.42, 'RAJU KI KAHANI'], ['b2', 6.42, 15.37, 'CHHOTI SI LINE'], ['b3', 15.37, 25.75, 'NAYA NIYAM'], ['b4', 25.75, 38.98, 'AB RAJU KARE'], ['b5', 38.98, 44.19, 'BANK NA SUNE?'], ['b6', 44.19, 48.49, 'YAAD RAKHO'], ['b7', 48.49, 999, 'KISKO BHEJOGE?']]
+BODY0=[(0, 'Socho, Raju ne *₹20,000* ka phone, *EMI* par liya'), (3.74, 'Dukaan wale ne kaha, bas yahan *SIGN* kar do'), (6.47, 'Raju ne padha hi nahi, ki usmein *LOCK WAALI SHART* bhi likhi thi!'), (11.32, 'Phir *NAUKRI* chhooti, aur *EMI* bhi chhoot gayi'), (15.42, 'Par *1 JANUARY* se, taala *SEEDHE NAHI* lagega'), (18.45, 'Pehle *NOTICE* aayega'), (19.71, '*30 DIN* ke baad thodi rok, aur *60 DIN* ke baad poori'), (22.87, 'Tab bhi *MAA KA CALL* aayega, aur *SOS* bhi chalega'), (25.8, 'Ab Raju, ye *3 KAAM* kare'), (28.58, '*1.* Loan ke *KAAGAZ KI PHOTO* rakhe'), (31.05, '*2.* Bakaaya bharte hi, *RECEIPT* aur *TIME* sambhale'), (34.8, '*3.* *1 GHANTE* mein phone na khule'), (37.25, 'toh bank ko *LIKHKAR* shikaayat kare'), (39.03, 'Bank *30 DIN* mein na sune?'), (41.16, 'Toh *RBI OMBUDSMAN* ke paas jao, *MUFT* mein!'), (44.24, 'Par yaad rakhna, *EMI MAAF NAHI* hoti'), (48.54, 'Ye reel use bhejo, jiska phone *KISTON PAR* hai'), (51.68, 'aur *FOLLOW* kar lo')]
+HOOK={'B': [(0, 'Tumhare phone mein, ek *CHHUPA HUA TAALA* ho sakta hai!'), (4.1, 'Aur wo taala, tumne *KHUD LAGWAYA* hai'), (6.73, 'EMI ke kaagaz par, *SIGN KARKE!*')]}
+HOOKE={'B': [['sc', -0.6, 4.05, 'pbChhupa', -0.6], ['sc', 4.1, 6.68, 'pbKhud', 4.1], ['sc', 6.73, None, 'pbSign', 6.73]]}
+BODYE=[['sc', 0.05, 3.69, 'pbRaju', 0.05], ['sc', 3.74, 6.42, 'pbDuk', 3.74], ['sc', 6.47, 11.27, 'pbShart', 6.47], ['sc', 11.32, 15.37, 'pbNauk', 11.32], ['sc', 15.42, 18.4, 'pbJan', 15.42], ['sc', 18.45, 19.66, 'pbNot', 18.45], ['sc', 19.71, 22.82, 'pbDo', 19.71], ['sc', 22.87, 25.75, 'pbMaa', 22.87], ['sc', 25.8, 28.53, 'pbTeen', 25.8], ['sc', 28.58, 31.0, 'pbKaag', 28.58], ['sc', 31.05, 34.75, 'pbRec', 31.05], ['sc', 34.8, 37.2, 'pbGhan', 34.8], ['sc', 37.25, 38.98, 'pbLikh', 37.25], ['sc', 39.03, 41.11, 'pbNaS', 39.03], ['sc', 41.16, 44.19, 'pbOmb', 41.16], ['sc', 44.24, 48.49, 'pbMaaf', 44.24], ['sc', 48.54, 51.63, 'pbBhej', 48.54], ['follow', 51.68, None]]
+HEADS={}
+HOOKH={}
+TURN=25.8
+Q=44.24
+RISERS=[15.42, 25.8]

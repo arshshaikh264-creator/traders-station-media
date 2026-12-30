@@ -1,0 +1,46 @@
+// TS 116 M: phone on EMI, lock rule. Cover cartoon style
+const Z=require('./kit.cjs'),{g,p,r,c,t,tube,burst,coin,note,lock,K,SK,cl,eo,sn,pop,man,dada,dadi,thief,wh,X,OK,phone,lk:lk0,rain,fly,S2,Y,R,G,GR,B,BL,O,W,CR,BG}=Z;
+const {say,num,bubbles}=require('./mkit.cjs');
+const lk=(x,y,s,op)=>op>0?lk0(x,y,s,op):lock(x,y,s,0); // closed lock is red
+const bank=(x,y,s,a='BANK')=>g(x,y,s,0,p('M-290,-90L0,-250L290,-90Z',O),r(-268,-90,536,50,6,CR),...[-200,-100,0,100,200].map(q=>r(q-30,-40,60,210,6,CR,7)),r(-300,160,600,56,8,CR),t(a,0,-112,78,K));
+const clock=(x,y,s,q)=>g(x,y,s,0,c(0,0,150,W,14),...Array.from({length:12},(_,i)=>g(0,0,1,i*30,p('M0,-132V-114','none',i%3?7:12))),g(0,0,1,q/12,p('M0,14V-70','none',20)),g(0,0,1,q,p('M0,18V-108','none',13,R)),c(0,0,14,R,6));
+const pill=(x,y,q,a,f,z=80)=>g(x,y,1,q,r(-a.length*z*.31-30,-z*.72,a.length*z*.62+60,z*1.42,24,f),t(a,0,z*.33,z,f==R||f==BL?W:K));
+const shield=(x,y,s,f=GR)=>g(x,y,s,0,p('M0,-150C50,-110 100,-100 140,-100C140,30 90,120 0,165C-90,120 -140,30 -140,-100C-100,-100 -50,-110 0,-150Z',f),p('M-56,4L-14,50L62,-42','none',28));
+const chain=(a,q)=>g(0,a,1,q,p('M-190,0H190','none',44),p('M-190,0H190','none',24,'#C9D3DE','stroke-dasharray="26 16"'));
+const card=(x,y,s,q)=>g(x,y,s,q,r(-190,-120,380,240,30,'#7C5CFF'),r(-190,-76,380,48,0,K,0),r(-160,-12,66,46,10,Y,6),t('CREDIT CARD',44,90,42,W));
+const loan=(x,y,s,q,a,b,f=BL)=>S2.paper(x,y,s,q,a,f,...[-110,-60,-10].map((k,i)=>S2.ln(k,i==2?200:300)),t(b,0,120,72,K));
+const tick=(x,y,s)=>g(x,y,s,0,r(-150,-66,300,132,30,'#E3F6E4',7));
+const tel=(x,y,s,f=W)=>g(x,y,s,0,p('M-34,-44C-40,10 4,54 56,44L48,10L20,12C0,4 -6,-6 -8,-22L4,-44L-14,-68Z',f,7));
+const app=(x,y,s,q,m,...k)=>man(0,0,0,m,B,'#2D93CC')&&g(x,y,s,q,...k);
+const me=(u,x,y,s,m,pose='none')=>man(u,x,y,s,m,B,'#2D93CC',pose);
+const agent=(u,x,y,s,m,pose='none')=>man(u,x,y,s,m,'#5C6980','#3E4859',pose,1.5)+p(`M${x-9*s},${y+176*s}L${x+9*s},${y+176*s}L${x+22*s},${y+330*s}L${x},${y+366*s}L${x-22*s},${y+330*s}Z`,R,6);
+const no=(x,y,s)=>g(x,y,s,0,c(0,0,190,'none',58),p('M-134,-134L134,134','none',58),c(0,0,190,'none',36,R),p('M-134,-134L134,134','none',36,R));
+const bar=(u,k,f,a)=>g(540,745,1,0,r(-420,-34,840,68,34,W),r(-420,-34,Math.max(68,840*k),68,34,f,7),...[0,30,60].map((d,i)=>wh(d?d+' DIN':'0',-400+i*400+(i?-40*(i-1):0),-52,50,W)));
+exports.S=[
+{h:['PHONE EMI PAR HAI?','₹250 HAR GHANTA!',G,BG.g],d:u=>burst(400,1000,-90,Y,15,340,40+10*sn(u*7))+phone(360,1010,1.12,-5+sn(u*32)*(u<.9?2:0),lk(0,-10,1.35,0),chain(-190,-14),chain(190,12))+me(u,810,1130,1.05,'worried','head')+pop(u,-.4,800,790,pill(0,0,5,'EMI',R,96))},
+{h:['1 KIST BHI','CHHOOT GAYI?',R,BG.r],d:u=>S2.cal(340,980,1.4,-5+sn(u*3)*2,'EMI','5 JAN',110)+pop(u,.7,340,1010,X(0,0,2.5,0))+me(u,810,1130,1.05,'worried','head')+burst(620,800,-60,R,3,20,60)},
+{h:['1 JANUARY SE','60 DIN KA NIYAM',Y,BG.b],d:u=>S2.cal(290,980,1.3,-5+sn(u*3)*2,'2027','1 JAN',118)+pop(u,1.0,770,980,g(0,0,1+.03*sn(u*7),0,c(0,0,220,Y,14),t('60',0,50,250,K),t('DIN',0,140,90,K)))+(u>1?burst(770,980,-90,Y,11,250,46):'')},
+{h:['OUTGOING CALL','BAND NAHI HOGI!',G,BG.g],d:u=>[0,1,2].map(i=>{const q=(u*1.1+i/3)%1;return `<circle cx="340" cy="980" r="${160+230*q}" fill="none" stroke="${G}" stroke-width="14" opacity="${1-q}"/>`}).join('')+phone(340,1010,1.12,sn(u*34)*(sn(u*6)>0?2.5:0),r(-150,-290,300,560,30,'#141b2e',7),c(0,-130,84,GR,7),tel(0,-116,.9),t('CALLING...',0,50,58,W),c(0,180,56,R,7))+bank(800,930,.72)+pop(u,1.2,800,1000,shield(0,0,1.15))+pop(u,1.7,785,1240,pill(0,0,-3,'60 DIN TAK',W,62))},
+{h:['AAKHIR MEIN','PAISA WALA NIYAM',Y,BG.y],d:u=>burst(540,1010,-90,Y,15,310+10*sn(u*6),56)+g(540,1040,1.2+.03*sn(u*7),sn(u*5)*2,r(-200,-90,400,290,20,BL),r(-226,-160,452,96,18,B),r(-34,-160,68,360,4,Y,7),p('M0,-160C-160,-290 -190,-130 0,-160C190,-130 160,-290 0,-160Z',Y),t('?',0,150,210,W))},
+{h:['BANK TUMHEIN DEGA','₹250 HAR GHANTA!',G,BG.g],d:u=>bank(290,960,.88)+me(u,820,1130,1.05,'happy')+fly(u,.2,330,960,800,1180,12,270)+clock(540,820,.72,u*260)+pop(u,1.4,430,1235,wh('+₹250',0,30,130,Y,-4))},
+{h:['ROK SIRF','USI PHONE PAR',Y,BG.b],d:u=>[[210,0],[540,1],[870,0]].map(([x,o],i)=>pop(u,i*.18,x,1000,g(0,o?-10*Math.abs(sn(u*4)):0,1,0,phone(0,0,o?1.02:.78,o?0:(i-1)*5,o?lk(0,-10,1.15,0):OK(0,0,1.7)))) ).join('')+burst(540,690,-90,Y,5,10,50)},
+{h:['JO USI LOAN SE','KHAREEDA HO',G,BG.g],d:u=>loan(290,1000,1.12,-5+sn(u*2)*1.5,'LOAN','PHONE KA')+pop(u,.5,550,990,wh('=',0,60,190,Y))+pop(u,.9,800,1000,phone(0,0,1.0,5,t('NAYA',0,20,84,K),t('PHONE',0,100,84,K)))+burst(910,700,-45,G,3,10,50)},
+{h:['PERSONAL LOAN YA','CREDIT CARD?',Y,BG.y],d:u=>loan(270,960,.95,-7+sn(u*2)*2,'PERSONAL','LOAN',R)+pop(u,.9,770,860,card(0,0,1.15,6+sn(u*3)*2))+me(u,560,1230,.72,'worried','head')+pop(u,1.5,850,1100,pill(0,0,-4,'BAKAAYA',R,74))},
+{h:['PHONE KO HAATH','BHI NAHI!',R,BG.r],d:u=>{const q=eo(u/.5);return phone(330,1010,1.1,-4+sn(u*2),shield(0,0,1.05))+agent(u,820,1130,1.02,u>1?'worried':'smile')+g(660-60*q+(u>.8?70*eo((u-.8)/.25):0),1010,1,0,tube('M120,40L20,0',76),tube('M20,-10L-46,-24',30),tube('M20,14L-50,10',30))+pop(u,.9,600,850,X(0,0,1.8,0))}},
+{h:['AB','DIN GINO!',Y,BG.b],d:u=>S2.cal(540,1010,1.7,sn(u*4)*2,'DIN',''+Math.min(60,1+Math.floor(eo(u/1.4)*59)),210)+burst(540,680,-90,Y,5,10,50)},
+{h:['PEHLE 30 DIN','KUCH BAND NAHI',G,BG.g],d:u=>bar(u,.5*eo(u/1.4),GR)+phone(330,1090,.8,-4,t('CALL',0,-150,70,K),OK(100,-172,0),t('APP',0,-20,70,K),t('NET',0,110,70,K),...[-172,-42,88].map((y,i)=>pop(u,.5+i*.3,120,y,OK(0,0,.62))))+me(u,780,1190,.95,'happy')},
+{h:['30 DIN KE BAAD','THODI-THODI ROK',Y,BG.y],d:u=>bar(u,.5+.2*eo(u/2),Y)+pop(u,.5,260,1060,g(0,0,.78,-6+sn(u*3)*2,S2.paper(0,0,1,0,'NOTICE',R,S2.ln(-100),S2.ln(-40,220),S2.ln(20),t('EMI bharo',0,150,72,K))))+phone(590,1080,.8,3,t('CALL',0,-150,70,K),t('APP',0,-20,70,K),t('NET',0,110,70,K),pop(u,1.6,110,-42,lock(0,0,.6,0,R,'#A8231C')))+me(u,900,1200,.72,'worried')},
+{h:['60 DIN KE BAAD','POORI ROK!',R,BG.r],d:u=>bar(u,.7+.3*eo(u/.8),R)+g(400+(u>.8&&u<1.1?sn(u*60)*8:0),1085,1,0,phone(0,0,.88,-3,lk(0,-10,1.3,u>.8?0:1),u>.8?chain(-190,-14)+chain(190,12):''))+me(u,810,1190,.92,'worried','head')},
+{h:['PAR YE TEENON','KABHI BAND NAHI',G,BG.g],d:u=>[['CALL AANA',.35,GR,()=>tel(0,14,1.5)],['SMS',1.15,B,()=>say(0,-10,.62,0,W,'Hi!',90)],['SOS',2.1,R,()=>t('!',0,70,200,W)]].map(([a,q,f,d],i)=>pop(u,q-.3,212+i*328,960+sn(u*3+i)*8,r(-150,-190,300,380,40,f),g(0,-40,1,0,d()),t(a,0,150,a.length>6?56:80,f==R?W:K))).join('')},
+{h:['TAB BHI','CHAALU RAHENGE',G,BG.b],d:u=>phone(340,1010,1.12,sn(u*36)*(sn(u*7)>-.2?4:0),r(-150,-290,300,560,30,'#141b2e',7),g(0,-110,.62,0,c(0,-10,150,'#FFD9E8',8),dadi(u,0,40,.72,'happy')),wh('MAA',0,85,92,W),c(-74,190,50,R,7),c(74,190,50,GR,7))+me(u,800,1130,1.05,'happy')+pop(u,.6,800,790,OK(0,0,1.3))},
+{h:['TUMHARI PHOTO,','CONTACT, MESSAGE?',Y,BG.y],d:u=>phone(330,1010,1.12,-3,...[['PHOTO',.15],['CONTACT',.8],['MESSAGE',1.5]].map(([a,q],i)=>pop(u,q,0,-150+i*150,r(-146,-58,292,116,24,['#CFE3F5','#E3F6E4','#FFE9B8'][i],7),t(a,0,20,56,K))))+agent(u,820,1130,1.02,'smile')+g(590+20*sn(u*3),900+30*Math.cos(u*2.4),.9,0,p('M60,60L150,155','none',56),p('M60,60L150,155','none',34,'#8A4B22'),c(0,0,92,'#CFEFFF55',26,K),c(0,0,92,'none',12,'#D8DDE3'))},
+{h:['WO DEKHNA','BILKUL MANA HAI!',R,BG.r],d:u=>agent(u,540,1100,1.15,'worried','head')+pop(u,.5,540,990,g(0,0,1.25,0,no(0,0,1)))},
+{h:['BAKAAYA','BHAR DIYA?',G,BG.g],d:u=>me(u,270,1130,1.02,'happy')+bank(780,980,.86)+fly(u,.05,330,1100,780,980,6,240)+pop(u,.9,780,1210,pill(0,0,-4,'PAID',GR,96))},
+{h:['1 GHANTE MEIN','PHONE KHULEGA!',G,BG.b],d:u=>{const on=u>1.7;return clock(290,970,1.35,360*eo(u/1.7))+phone(780,1010,1.08,on?sn(u*8)*2:0,r(-150,-290,300,560,30,on?'#1E9E46':'#3b1f28',7),lk(0,-20,1.2,on?1:0),t(on?'KHUL GAYA':'LOCKED',0,210,on?56:66,W))+(on?burst(780,680,-90,G,5,10,56):'')+wh('1 GHANTA',290,1255,88,Y)}},
+{h:['NAHI KHULA, YA','GALAT LOCK KIYA?',R,BG.r],d:u=>phone(330,1010,1.12,-4+sn(u*34)*(u<.8?2:0),r(-150,-290,300,560,30,'#3b1f28',7),lk(0,-20,1.25,0),t('LOCKED',0,210,66,W))+pop(u,1.1,470,780,X(0,0,1.7,0))+me(u,810,1130,1.05,'worried','head')},
+{h:['HAR GHANTE KE','₹250 TUMHEIN!',G,BG.g],d:u=>{const n=Math.min(8,1+Math.floor(u/.32));return rain(u,8,680,1500)+clock(280,940,1.15,u*360/.32/3)+g(740,960,1,0,r(-270,-150,540,300,40,CR),t(n+(n>1?' GHANTE':' GHANTA'),0,-50,84,K),t('₹'+(250*n).toLocaleString('en-IN'),0,100,170,'#12803A'))+me(u,540,1290,.7,'happy')}},
+{h:['ZYADA SE ZYADA','LOAN KI RAKAM TAK',Y,BG.y],d:u=>{const h=380*eo((u-.1)/1.4);return r(170,1230-h,250,h+4,16,GR)+p('M110,850H480','none',30)+p('M110,850H480','none',14,R)+wh('LIMIT',295,820,80,R)+t('₹',295,1230-h/2+40,130,K)+loan(770,1000,1.1,5+sn(u*2)*1.5,'LOAN','₹20,000')+t('misaal',755,1215,40,'#7a6b48')}},
+{h:['TUMHARA PHONE','EMI YA CASH?',Y,BG.b],d:u=>[[290,'EMI',R,0],[790,'CASH',GR,1.1]].map(([x,a,f,q],i)=>pop(u,q-.05,x,1000,g(0,sn(u*4+i*2)*10,1,0,phone(0,0,1.05,i?5:-5,i?note(0,-60,1.1,-8)+note(0,20,1.1,6):S2.cal(0,-40,.72,0,'EMI','?',190),r(-150,130,300,120,24,f),t(a,0,222,96,f==R?W:K))))).join('')+wh('?',540,1060,240,Y,sn(u*4)*6)},
+{h:['NEECHE LIKHO','COMMENT KARO!',G,BG.b],d:u=>bubbles(u,'EMI!','CASH!')},
+{h:['ROZ KAAM KI BAAT','FOLLOW KARO!',G,BG.g],d:u=>rain(u,6,700,1500,.2)+dada(u,210,1080,.9,'happy',1)+dadi(u,870,1080,.9,'happy',2)+me(u,540,1050,1,'happy')+g(540,1270+sn(u*5)*8,1+.04*sn(u*8),0,r(-290,-76,580,152,76,G),t('+ FOLLOW',0,36,110,K))}
+];

@@ -36,3 +36,14 @@ SCFX.update({'tb0':[(0,'magic_reveal',.5),(1.6,'cash_register',.6),(1.72,'right'
 'tb6':[(0,'vine_boom',.7),(.3,'sneak',.65),(.7,'pop',.7)],'tb7':[(0,'notes',.5),(.4,'sneak',.6),(1.6,'sneak',.45)],'tb8':[(0,'deep_whoosh',.5),(.7,'riser',.35),(1.5,'clunk',.8)],
 'tb9':[(.2,'pop',.8),(.55,'pop',.8),(.9,'pop',.8),(1.3,'right',.4)],'tb10':[(0,'swish_zoom',.5),(1.2,'clunk',1),(1.4,'right',.6)],'tb11':[(0,'swish_zoom',.5),(1.1,'keyboard_typing',.45),(2.6,'right',.5)],
 'tb12':[(0,'swish_zoom',.5),(.3,'pop',.6),(.75,'pop',.6),(1.2,'wrong',.5)],'tb13':[(0,'heart',.7),(.5,'notes',.6),(1.6,'vine_boom',.6)],'tb14':[(0,'ring',.5),(1.7,'ring',.4)],'tb15':[(0,'quick_whoosh',.6),(1.4,'quick_whoosh',.5),(1.9,'pop',.4)]})
+
+# reel 116
+SCFX.update({'paUsi':[(0,'pop',.5),(.14,'pop',.5),(.3,'clunk',.8)],'paLoan':[(0,'quick_whoosh',.5),(.55,'pop',.6),(.95,'right',.5)],'paPl':[(0,'swish_zoom',.5),(.95,'pop',.6),(1.5,'wrong',.45)],'paNo':[(0,'quick_whoosh',.5),(.5,'vine_boom',.65)],
+'paGin':[(0,'tick',.8)],'paT0':[(0,'pop',.6),(1.0,'right',.5)],'paT1':[(0,'pop',.6),(.7,'keyboard_typing',.4)],'paT2':[(0,'clunk',1),(.05,'vine_boom',.5)],'paTeen':[(.05,'pop',.7),(.8,'pop',.7),(1.75,'pop',.7),(2.2,'right',.5)],'paMaa':[(0,'ring',.55)],
+'paPhoto':[(.1,'click',.6),(.5,'click',.6),(1.2,'click',.6),(1.5,'sneak',.5)],'paMana':[(.25,'clunk',.9),(.3,'wrong',.5)],'paBhar':[(0,'notes',.7),(.8,'cash_register',.6)],'paGhan':[(0,'tick',.7),(1.68,'clunk',.8),(1.8,'right',.6)],'paGalat':[(0,'buzz',.6),(.9,'wrong',.5)],
+'pa250':[(0,'cash_register',.6),(.64,'click',.5),(1.28,'click',.5),(1.9,'cash_register',.5)],'paCap':[(0,'swish_zoom',.5),(.9,'pop',.5)],'paSaw':[(0,'pop',.6),(1.2,'pop',.6)],'paCom':[],
+'paLock':[(0,'clunk',1),(.1,'buzz',.5),(1.2,'heart',.6)],'paRuko':[(0,'vine_boom',.7),(.9,'pop',.6)],'paDega':[(0,'notes',.7),(.5,'cash_register',.65),(1.3,'right',.4)],
+'pbChhupa':[(0,'sneak',.6),(.75,'clunk',.9),(1.5,'heart',.5)],'pbKhud':[(0,'quick_whoosh',.5),(.35,'pop',.6),(.6,'vine_boom',.5)],'pbSign':[(.2,'keyboard_typing',.35),(1.3,'right',.4)],'pbRaju':[(0,'magic_reveal',.4),(.3,'pop',.6),(1.2,'cash_register',.5)],'pbDuk':[(0,'swish_zoom',.5),(.5,'pop',.6)],
+'pbShart':[(0,'quick_whoosh',.5),(.9,'riser',.35),(1.2,'vine_boom',.65)],'pbNauk':[(0,'sad',.6),(.6,'wrong',.4),(1.6,'wrong',.45)],'pbJan':[(0,'swish_zoom',.5),(.5,'clunk',.7),(1.2,'right',.5)],'pbNot':[(0,'ring',.45),(.2,'pop',.5)],'pbDo':[(0,'pop',.6),(1.4,'clunk',.8)],
+'pbMaa':[(0,'ring',.5),(.6,'right',.4),(1.3,'pop',.6)],'pbTeen':[(.1,'pop',.8),(.4,'pop',.8),(.7,'pop',.8)],'pbKaag':[(0,'quick_whoosh',.5),(1.5,'click',.9)],'pbRec':[(.3,'keyboard_typing',.4),(1.2,'click',.6)],'pbGhan':[(0,'tick',.8),(1.2,'wrong',.5)],
+'pbLikh':[(.2,'keyboard_typing',.5),(1.6,'click',.7)],'pbNaS':[(0,'tick',.6),(.9,'sad',.5)],'pbOmb':[(0,'magic_reveal',.6),(1.3,'right',.6)],'pbMaaf':[(0,'quick_whoosh',.5),(1.1,'clunk',.9)],'pbBhej':[(0,'quick_whoosh',.6),(1.4,'quick_whoosh',.5)]})
