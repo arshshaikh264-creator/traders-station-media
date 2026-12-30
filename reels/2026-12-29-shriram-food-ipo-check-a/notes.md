@@ -3,9 +3,10 @@
 Reference: https://www.instagram.com/reel/DhhRIYjOiUt/ (amx_trader). M uses its hook, lifted to the level 5 formula.
 - Used from the reference: its harvester, rice, lot sack, red shutter, mill, port, price band, lot boxes, globe, sales board, profit silos, date slip and apply/avoid doors, shown whole and full screen; only its titles, captions and handle are painted out.
 
-Timing: DATED. The IPO closes on 30 December 2026, so M and A must go out on or before 30 December. B (risk factors) and C (2 questions) stay useful as lessons, best before listing on 4 January 2027.
+Update 30 December 2026: version A is re-made for posting AFTER the IPO closed. New hook, new voice, "IPO 30 December ko band ho chuka hai", drawn in the clean Traders Station theme, no reference pictures. The old M must not go out after 30 December.
+Timing: DATED. The IPO closes on 30 December 2026, so the old M had to go out on or before 30 December. The re-made A says that the IPO has closed, best before listing on 4 January 2027. B (risk factors) and C (2 questions) stay useful as lessons, best before listing on 4 January 2027.
 Format: M, A, B, C over 3 DIFFERENT bodies (A = M's body with a new hook). Voice: the user's cloned voice at its default speed. Instagram AI label: ON for every version.
-Music: educational-1 (Not Like Us) in A, B and C. M uses the background beat of another reel of the same creator (voice removed), because this reference's own music is too thin.
+Music: educational-1 (Not Like Us) in B and C; the re-made A uses the background beat of another creator reel (voice removed). M uses the background beat of another reel of the same creator (voice removed), because this reference's own music is too thin.
 Sound effects from the house library. Covers: 3D scenes and neon titles, one per version.
 
 Fact base (29 Dec 2026, finance sites quoting the RHP dated 19 December 2026; we did not read the full RHP ourselves):
@@ -48,7 +49,7 @@ Shriram Food Industry, FY25 se FY26:
 📉 Profit: ₹43 crore se ₹32 crore
 💸 ₹100 ki bikri par bacha sirf ₹2.40
 
-IPO 30 December tak khula hai. Zyada customers ka matlab zyada profit nahi hota.
+Ye IPO 30 December 2026 ko band ho chuka hai. Sabak: sirf customers mat gino, ye dekho ki har ₹100 par bachta kitna hai.
 
 Tum pehle kya dekhte ho: profit ya listing gain? 👇
 
