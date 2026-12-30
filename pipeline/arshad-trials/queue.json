@@ -1591,6 +1591,42 @@
         "timely": "evergreen",
         "status": "Quote 1 booked Sun 3 Jan 10:00 AM (vidIQ); 2 on Sun 10 Jan 10:00 AM; 3 waits",
         "note": "3 quote reels. Main feed, as reels, music already inside. One at a time. See notes.md."
+      },
+      {
+        "folder": "reels/2026-12-29-arshad-ltcg-stt-collection",
+        "account": "arshad_76__",
+        "page_version": "M",
+        "trial_versions": "A-C",
+        "timely": "M and A: NEWS, best before 1 January 2027, and before the Union Budget on 1 February 2027 at the latest. B and C: evergreen until the Budget; check the tax rules after it.",
+        "note": "Education only, no tax advice. Three different videos: M and A (what the government collected and whether it may fall), B (12 months changes the tax), C (set off a loss). Covers in covers/. Captions in captions/.",
+        "trials_status": "ready: M and A-C, use video/arshad_ltcg_stt_collection_<M,A-C>_kw.mp4"
+      },
+      {
+        "folder": "reels/2026-12-29-arshad-ek-strategy-50-trade",
+        "account": "arshad_76__",
+        "page_version": "M",
+        "trial_versions": "A-C",
+        "timely": "Evergreen.",
+        "note": "Education only. Three different videos: M and A (one strategy, 50 paper trades), B (win rate against reward), C (revenge trading, 3 rules). Covers in covers/. Captions in captions/.",
+        "trials_status": "ready: M and A-C, use video/arshad_ek_strategy_50_trade_<M,A-C>_kw.mp4"
+      },
+      {
+        "folder": "reels/2026-12-29-arshad-fibonacci-part-2-gold",
+        "account": "arshad_76__",
+        "page_version": "M",
+        "trial_versions": "A-C",
+        "timely": "Evergreen: a past example.",
+        "note": "Education only. Three different videos: M and A (gold in the first quarter of 2026 and the 0.7 to 0.786 zone), B (4 mistakes), C (retracement, two ways). Covers in covers/. Captions in captions/.",
+        "trials_status": "ready: M and A-C, use video/arshad_fibonacci_part_2_gold_<M,A-C>_kw.mp4"
+      },
+      {
+        "folder": "reels/2026-12-29-arshad-share-kya-hota-hai",
+        "account": "arshad_76__",
+        "page_version": "M",
+        "trial_versions": "A-C",
+        "timely": "Evergreen.",
+        "note": "Education only. Three different videos: M and A (what a share is), B (price against value: market cap and PE), C (where shares are kept). Covers in covers/. Captions in captions/.",
+        "trials_status": "ready: M and A-C, use video/arshad_share_kya_hota_hai_<M,A-C>_kw.mp4"
       }
     ]
   },
