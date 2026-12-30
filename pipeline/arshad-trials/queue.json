@@ -1602,7 +1602,7 @@
         "trial_versions": "A-C",
         "timely": "M and A: NEWS, best before 1 January 2027, and before the Union Budget on 1 February 2027 at the latest. B and C: evergreen until the Budget; check the tax rules after it.",
         "note": "Education only, no tax advice. Three different videos: M and A (what the government collected and whether it may fall), B (12 months changes the tax), C (set off a loss). Covers in covers/. Captions in captions/.",
-        "trials_status": "ready: M and A-C, use video/arshad_ltcg_stt_collection_<M,A-C>_kw.mp4"
+        "trials_status": "SCHEDULED 30 Dec 2026 in vidIQ, see _moves_2026_12_26_e"
       },
       {
         "folder": "reels/2026-12-29-arshad-ek-strategy-50-trade",
@@ -1611,7 +1611,7 @@
         "trial_versions": "A-C",
         "timely": "Evergreen.",
         "note": "Education only. Three different videos: M and A (one strategy, 50 paper trades), B (win rate against reward), C (revenge trading, 3 rules). Covers in covers/. Captions in captions/.",
-        "trials_status": "ready: M and A-C, use video/arshad_ek_strategy_50_trade_<M,A-C>_kw.mp4"
+        "trials_status": "SCHEDULED 30 Dec 2026 in vidIQ, see _moves_2026_12_26_e"
       },
       {
         "folder": "reels/2026-12-29-arshad-fibonacci-part-2-gold",
@@ -1620,7 +1620,7 @@
         "trial_versions": "A-C",
         "timely": "Evergreen: a past example.",
         "note": "Education only. Three different videos: M and A (gold in the first quarter of 2026 and the 0.7 to 0.786 zone), B (4 mistakes), C (retracement, two ways). Covers in covers/. Captions in captions/.",
-        "trials_status": "ready: M and A-C, use video/arshad_fibonacci_part_2_gold_<M,A-C>_kw.mp4"
+        "trials_status": "SCHEDULED 30 Dec 2026 in vidIQ, see _moves_2026_12_26_e"
       },
       {
         "folder": "reels/2026-12-29-arshad-share-kya-hota-hai",
@@ -1629,7 +1629,7 @@
         "trial_versions": "A-C",
         "timely": "Evergreen.",
         "note": "Education only. Three different videos: M and A (what a share is), B (price against value: market cap and PE), C (where shares are kept). Covers in covers/. Captions in captions/.",
-        "trials_status": "ready: M and A-C, use video/arshad_share_kya_hota_hai_<M,A-C>_kw.mp4"
+        "trials_status": "SCHEDULED 30 Dec 2026 in vidIQ, see _moves_2026_12_26_e"
       },
       {
         "folder": "reels/2026-12-30-arshad-un-cuba-veto-paise-ka-sabak",
@@ -1638,7 +1638,7 @@
         "trial_versions": "A-C",
         "timely": "News: best within the next few days. Recheck before posting after 5 January (a vote at the UN or a new strike would change it).",
         "note": "Neutral, no side taken. Three different videos: M and A (veto power = emergency fund), B (how sanctions reach your pocket: oil, dollar, tariff), C (cinematic film clips: 130 countries said remove it, lesson on more than one income). Covers in covers/. Captions in captions/.",
-        "trials_status": "ready: M and A-C, use video/arshad_un_cuba_veto_paise_ka_sabak_<M,A-C>_kw.mp4"
+        "trials_status": "SCHEDULED 30 Dec 2026 in vidIQ, see _moves_2026_12_26_e"
       }
     ]
   },
@@ -1871,7 +1871,7 @@
         "1bfb2afa-ff27-4cc0-ae0f-74b369f0646b"
       ],
       "lic-M": [
-        "Fri 1 Jan 2:00 PM",
+        "Sun 10 Jan 8:00 PM",
         "6fcce8e4-af63-433f-a9da-16db84867719"
       ],
       "swp-M": [
@@ -1891,7 +1891,7 @@
         "1d8ce640-9eac-42ba-a549-122e210c3eee"
       ],
       "2026-12-27-stop-loss-bheed-M": [
-        "Thu 31 Dec 2:00 PM",
+        "Sun 10 Jan 2:00 PM",
         "d37abb2f-b211-4751-91db-74065b08bd41"
       ],
       "2026-12-27-sebi-algo-47-crore-M": [
@@ -1989,6 +1989,26 @@
       "2026-12-30-quote-2-M": [
         "Sun 10 Jan 10:00 AM",
         "448e439d-8a48-4e0f-a2ee-a6dfea9e09cd"
+      ],
+      "2026-12-30-un-cuba-veto-paise-ka-sabak-M": [
+        "Thu 31 Dec 2:00 PM",
+        "dae964f6-5fbb-4c25-a2c8-3ed81293f53f"
+      ],
+      "2026-12-29-ltcg-stt-collection-M": [
+        "Fri 1 Jan 2:00 PM",
+        "bf779b5c-cdd7-4e4d-8197-c5d5eb27d905"
+      ],
+      "2026-12-29-ek-strategy-50-trade-M": [
+        "Mon 11 Jan 10:00 AM",
+        "8276062e-8e50-439d-a8b1-74940d3ce0b0"
+      ],
+      "2026-12-29-share-kya-hota-hai-M": [
+        "Mon 11 Jan 2:00 PM",
+        "ec31956e-48cb-4707-a4a6-b830a8bea6cb"
+      ],
+      "2026-12-29-fibonacci-part-2-gold-M": [
+        "Mon 11 Jan 8:00 PM",
+        "142c66b1-35c3-455d-a6cb-2c0badf456ad"
       ]
     },
     "trials": {
@@ -2791,6 +2811,66 @@
       "2026-12-30-candlestick-homma-A": [
         "Mon 11 Jan 7:00 PM",
         "deed2272-9ec7-432a-9424-ef2dd535551e"
+      ],
+      "2026-12-30-un-cuba-veto-paise-ka-sabak-B": [
+        "Fri 1 Jan 10:00 PM",
+        "1a264df4-f882-4a8e-ae41-687447c01961"
+      ],
+      "2026-12-30-un-cuba-veto-paise-ka-sabak-C": [
+        "Sun 3 Jan 8:00 AM",
+        "510e6e5e-4134-4a8c-becb-8ebee09dcf9d"
+      ],
+      "2026-12-30-un-cuba-veto-paise-ka-sabak-A": [
+        "Mon 4 Jan 11:00 PM",
+        "c82d3f01-8818-466a-8a5d-f28a8a440e41"
+      ],
+      "2026-12-29-ltcg-stt-collection-B": [
+        "Sun 3 Jan 10:00 PM",
+        "9518025a-7360-43c4-8b5b-0a6fdfda0b5a"
+      ],
+      "2026-12-29-ltcg-stt-collection-C": [
+        "Tue 5 Jan 12:30 PM",
+        "01e56b53-5435-4abd-8668-064a5e9ba9b6"
+      ],
+      "2026-12-29-ltcg-stt-collection-A": [
+        "Thu 7 Jan 12:00 PM",
+        "bbbd5053-1aca-4ada-bbb7-4193fd040e5b"
+      ],
+      "2026-12-29-ek-strategy-50-trade-B": [
+        "Wed 6 Jan 9:00 AM",
+        "37bd4880-2390-4d77-a264-79d066245093"
+      ],
+      "2026-12-29-ek-strategy-50-trade-C": [
+        "Thu 7 Jan 4:00 PM",
+        "00be3810-5cd3-40e1-bb40-0471a414a2c8"
+      ],
+      "2026-12-29-ek-strategy-50-trade-A": [
+        "Wed 13 Jan 11:00 AM",
+        "8c95968b-c7ec-452e-bd24-400fa02b005d"
+      ],
+      "2026-12-29-share-kya-hota-hai-B": [
+        "Wed 6 Jan 1:00 PM",
+        "846e3ccd-4200-46f7-811d-c71d6c78a2e6"
+      ],
+      "2026-12-29-share-kya-hota-hai-C": [
+        "Thu 7 Jan 6:00 PM",
+        "a25312d4-7b71-46b1-86e3-d5ca2639d57e"
+      ],
+      "2026-12-29-share-kya-hota-hai-A": [
+        "Wed 13 Jan 4:00 PM",
+        "93f48e62-8f9f-4b3e-accd-8e30ec775860"
+      ],
+      "2026-12-29-fibonacci-part-2-gold-B": [
+        "Fri 8 Jan 10:00 PM",
+        "3afd854f-1b36-43b5-be82-b5745caeda5a"
+      ],
+      "2026-12-29-fibonacci-part-2-gold-C": [
+        "Wed 13 Jan 9:00 PM",
+        "97e64a90-bedf-4877-81c3-19920629c87a"
+      ],
+      "2026-12-29-fibonacci-part-2-gold-A": [
+        "Fri 15 Jan 7:00 PM",
+        "cb2637e0-81a3-407d-a45e-7ed8dc7fc56c"
       ]
     }
   },
