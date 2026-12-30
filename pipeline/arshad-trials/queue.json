@@ -1685,7 +1685,8 @@
         "trial_versions": "A-C",
         "timely": "M and A: news of 29 December, best within a week; recheck once a launch date or premium is announced. B and C are evergreen.",
         "note": "Three different videos: M and A (Jio Allianz gets the go-ahead, will premium fall), B (No Claim Bonus: one mistake makes it zero), C (cinematic film clips: 4 things to do after an accident). No share advice. Covers in covers/. Captions in captions/.",
-        "trials_status": "ready: M and A-C, use video/arshad_jio_allianz_insurance_claim_<M,A-C>_kw.mp4"
+        "trials_status": "ready: M and A-C, use video/arshad_jio_allianz_insurance_claim_<M,A-C>_kw.mp4",
+        "status": "DONE, booked in vidIQ 30 Dec 2026 (IST): M main Sat 2 Jan 10 AM; Trials B Sun 3 Jan 12:30 PM, A Wed 6 Jan 9 PM, C Thu 7 Jan 10 PM. Do not schedule again. Recheck A before 6 Jan if a launch date or premium is announced."
       }
     ]
   },
@@ -1934,7 +1935,7 @@
         "e0b90a72-94b3-4ed3-9ba7-8844c37abd47"
       ],
       "nifty-wednesday-M": [
-        "Sat 2 Jan 10:00 AM",
+        "Tue 12 Jan 8:00 PM",
         "1d8ce640-9eac-42ba-a549-122e210c3eee"
       ],
       "2026-12-27-stop-loss-bheed-M": [
@@ -2064,6 +2065,10 @@
       "2026-12-30-pernod-ricard-ipo-profit-sach-M": [
         "Mon 4 Jan 10:00 AM",
         "1b26dd5b-46f0-40a9-aef6-24dc2100968f"
+      ],
+      "2026-12-30-jio-allianz-insurance-M": [
+        "Sat 2 Jan 10:00 AM",
+        "b6c4a176-5bc0-4f20-a2f9-6fa494ad64ce"
       ]
     },
     "trials": {
@@ -2950,6 +2955,18 @@
       "2026-12-30-pernod-ricard-ipo-profit-sach-A": [
         "Sat 9 Jan 9:00 AM",
         "f6bdd2f7-fd06-46a2-bd46-ebf74fcc5f2e"
+      ],
+      "2026-12-30-jio-allianz-insurance-B": [
+        "Sun 3 Jan 12:30 PM",
+        "b2d906e5-e6dc-4dc3-b75c-6782c49f7fac"
+      ],
+      "2026-12-30-jio-allianz-insurance-A": [
+        "Wed 6 Jan 9:00 PM",
+        "5a507735-7b44-4a1e-9b9f-e4f2212fdc53"
+      ],
+      "2026-12-30-jio-allianz-insurance-C": [
+        "Thu 7 Jan 10:00 PM",
+        "2f4a8c37-1cb0-4637-8c05-42e00cd0ce8f"
       ]
     }
   },
