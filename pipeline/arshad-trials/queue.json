@@ -1678,7 +1678,7 @@
         "trial_versions": "A-C",
         "timely": "Evergreen. B is best from 1 January 2027, when the RBI rule starts; check the RBI rule once before posting B after June 2027.",
         "note": "Three different videos: M and A (the call, and the family code word), B (will the bank return the money: RBI rule from 1 January 2027), C (cinematic film clips: fear, loneliness, hurry). Safety topic, no stock advice. Covers in covers/. Captions in captions/.",
-        "trials_status": "ready: M and A-C, use video/arshad_digital_arrest_code_word_<M,A-C>_kw.mp4"
+        "trials_status": "booked 30 Dec 2026: B 1 Jan 12:30 PM, C 6 Jan 10 PM, A 8 Jan 4 PM, M main 13 Jan 10 AM (final files, commit ff426f2)"
       },
       {
         "folder": "reels/2026-12-30-arshad-jio-allianz-insurance-claim",
@@ -2071,6 +2071,10 @@
       "2026-12-30-jio-allianz-insurance-M": [
         "Sat 2 Jan 10:00 AM",
         "b6c4a176-5bc0-4f20-a2f9-6fa494ad64ce"
+      ],
+      "2026-12-30-digital-arrest-code-word-M": [
+        "Wed 13 Jan 10:00 AM",
+        "8b805ec6-ea18-427c-9593-788396977e7f"
       ]
     },
     "trials": {
@@ -2965,6 +2969,18 @@
       "2026-12-30-jio-allianz-insurance-C": [
         "Thu 7 Jan 10:00 PM",
         "2f4a8c37-1cb0-4637-8c05-42e00cd0ce8f"
+      ],
+      "2026-12-30-digital-arrest-code-word-B": [
+        "Fri 1 Jan 12:30 PM",
+        "5c009e72-e728-4e57-978b-5975bde0b255"
+      ],
+      "2026-12-30-digital-arrest-code-word-C": [
+        "Wed 6 Jan 10:00 PM",
+        "3cea0a3b-9802-4cf3-9eae-c0cd4313b24a"
+      ],
+      "2026-12-30-digital-arrest-code-word-A": [
+        "Fri 8 Jan 4:00 PM",
+        "67ea4a29-4f24-49b5-990e-ad0d2b449746"
       ]
     }
   },
