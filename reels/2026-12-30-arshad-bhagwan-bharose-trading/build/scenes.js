@@ -1,13 +1,14 @@
-export const top=.45,acc="#FFD60A",foot="Misaal ke numbers. Education only, salaah nahi.",imgs=["av.png",...["strule","stratio","stangry","stcoin"].map(k=>"c_"+k+".png")],blur=[];
+export const top=.45,ho=1,acc="#FFD60A",foot="Misaal ke numbers. Education only, salaah nahi.",imgs=["av.png",...["strule","stratio","stangry","stcoin"].map(k=>"c_"+k+".png")],blur=[];
 export function scenes(V,K){const{x,I,T,P,eo,bk,mix,cl,card,fit,tick,obj}=K,RD="#FF3B3B",INK="#1b2030",WH="#fff",YL="#FFD60A",GN="#2BE86A",DG="#12833a",DR="#d42222",BL="#2557E8",C={cut:1};
-const A2=(A,v)=>typeof v=="string"?A(v):Array.isArray(v)?(typeof v[0]=="number"?v[0]:A(...v)):v,all=(...f)=>(u,d,A)=>f.forEach(g=>g(u,d,A));
+const FX=f=>(f.fix=1,f),ZN=.87;// fix: draws where it is told; everything else in a scene is fitted between title and caption
+const A2=(A,v)=>typeof v=="string"?A(v):Array.isArray(v)?(typeof v[0]=="number"?v[0]:A(...v)):v,all=(...f)=>(u,d,A)=>f.forEach(g=>{if(g.fix)return g(u,d,A);x.save();x.translate(540,562-500*ZN);x.scale(ZN,ZN);x.translate(-540,0);g(u,d,A);x.restore();});
 // smoky studio backdrop, one per mood; two layers drift slowly
 const MK=(a,b)=>{const c=document.createElement("canvas");c.width=1300;c.height=2150;const g=c.getContext("2d");g.fillStyle="#070b16";g.fillRect(0,0,1300,2150);let s=77;const r=()=>(s=(s*16807)%2147483647)/2147483647;for(let i=0;i<46;i++){const X=r()*1300,Y=250+r()*1500,R=180+r()*420,q=g.createRadialGradient(X,Y,0,X,Y,R),k=i%3?a:b;q.addColorStop(0,`rgba(${k},${.05+r()*.09})`);q.addColorStop(1,`rgba(${k},0)`);g.fillStyle=q;g.fillRect(0,0,1300,2150);}
  const q=g.createRadialGradient(650,980,80,650,980,820);q.addColorStop(0,`rgba(${a},.42)`);q.addColorStop(1,`rgba(${a},0)`);g.fillStyle=q;g.fillRect(0,0,1300,2150);g.strokeStyle="rgba(255,255,255,.035)";g.lineWidth=2;for(let i=0;i<14;i++){g.beginPath();g.moveTo(i*100,0);g.lineTo(i*100,2150);g.stroke();}for(let i=0;i<22;i++){g.beginPath();g.moveTo(0,i*100);g.lineTo(1300,i*100);g.stroke();}return c;};
 const BGS={b:MK("40,90,220","20,170,200"),r:MK("210,40,50","120,30,140"),g:MK("20,160,90","20,110,190"),y:MK("210,150,30","170,60,40"),p:MK("120,60,220","40,90,220")};
 const DU=[];{let s=5;const r=()=>(s=(s*16807)%2147483647)/2147483647;for(let i=0;i<34;i++)DU.push([r()*1080,r()*1920,1.5+r()*3.5,.3+r()*.9]);}
-const bg=k=>(u,d)=>{const z=1.02+.05*u/d;x.drawImage(BGS[k],-110-10*u,-115-6*u,1300*z,2150*z);x.fillStyle="#fff";for(const[X,Y,r,v]of DU){x.globalAlpha=.12+.18*v*Math.abs(Math.sin(u*1.3+X));x.beginPath();x.arc(X+Math.sin(u+Y)*14,(Y-u*46*v+1920)%1920,r,0,7);x.fill();}x.globalAlpha=1;};
-const H=(s,b,c,{at=0,at2=.1,max=940}={})=>(u,d,A)=>{const p=P(u,A2(A,at),.18),q=P(u,A2(A,at2),.2);if(s&&p>0)T(s,540,278,Math.min(66,fit(s,max,"IN",900)),WH,{f:"IN",w:900,a:p,ls:-.03,sh:18});if(b&&q>0){const z=Math.min(200,fit(b,max));T(b,540,312+z*.78,z,c,{sc:mix(1.45,1,eo(q)),a:cl(q*3),sh:34});}};
+const bg=k=>FX((u,d)=>{const z=1.02+.05*u/d;x.drawImage(BGS[k],-110-10*u,-115-6*u,1300*z,2150*z);x.fillStyle="#fff";for(const[X,Y,r,v]of DU){x.globalAlpha=.12+.18*v*Math.abs(Math.sin(u*1.3+X));x.beginPath();x.arc(X+Math.sin(u+Y)*14,(Y-u*46*v+1920)%1920,r,0,7);x.fill();}x.globalAlpha=1;});
+const H=(s,b,c,{at=0,at2=.1,max=940}={})=>FX((u,d,A)=>{const p=P(u,A2(A,at),.18),q=P(u,A2(A,at2),.2);if(s&&p>0)T(s,540,345,Math.min(66,fit(s,max,"IN",900)),WH,{f:"IN",w:900,a:p,ls:-.03,sh:18});if(b&&q>0){const z=Math.min(160,fit(b,max));T(b,540,372+z*.78,z,c,{sc:mix(1.45,1,eo(q)),a:cl(q*3),sh:34});}});
 const big=(s,y,c,at,{max=940,z=330}={})=>(u,d,A)=>{const q=P(u,A2(A,at),.2);if(q>0)T(s,540,y,Math.min(z,fit(s,max)),c,{sc:mix(1.5,1,eo(q)),a:cl(q*3),sh:34});};
 const line=(s,y,c,at,z=64)=>(u,d,A)=>{const q=P(u,A2(A,at),.2);if(q>0)T(s,540,y,Math.min(z,fit(s,940,"IN",900)),c,{f:"IN",w:900,a:q,ls:-.03,sh:18});};
 const O=(k,Y,w,at=0,X=540)=>(u,d,A)=>obj("c_"+k,X,Y,w,u,P(u,A2(A,at),.35));
@@ -30,9 +31,9 @@ const five=(u,d,A)=>{for(let i=0;i<5;i++){const q=P(u,A("5")+i*.28,.24),X=156+i*
 const BB1="#2B8CFF",OR="#FF8A1F";
 
 // the reference's two shots: praying trader (0-39) and the buy-sell drawing (200-233)
-const clp=(a,n,cx,cy,z0)=>(u,d)=>{const m=n*2-2;let i=Math.floor(u*20)%m;if(i>=n)i=m-i;const f=K.fr(a+i),z=z0+.05*u/d;if(f)x.drawImage(f,cx-cx*z,cy-cy*z,1080*z,1920*z);else{x.fillStyle="#0b0f18";x.fillRect(0,0,1080,1920);}};
+const clp=(a,n,cx,cy,z0)=>FX((u,d)=>{const m=n*2-2;let i=Math.floor(u*20)%m;if(i>=n)i=m-i;const f=K.fr(a+i),z=z0+.05*u/d;if(f)x.drawImage(f,cx-cx*z,cy-cy*z,1080*z,1920*z);else{x.fillStyle="#0b0f18";x.fillRect(0,0,1080,1920);}});
 const G_=(cx=540,cy=930,z=1)=>clp(0,40,cx,cy,z),S_=(cx=540,cy=930,z=1)=>clp(200,34,cx,cy,z);
-const HI=(s,b,c,o={})=>(u,d,A)=>{const w=v=>A2(A,v),p=P(u,w(o.at??0),.18),q=P(u,w(o.at2??.1),.2);if(s&&p>0)T(s,540,278,Math.min(66,fit(s,900,"IN",900)),INK,{f:"IN",w:900,a:p,ls:-.03});if(q>0){const z=Math.min(170,fit(b,940));T(b,540,312+z*.78,z,c,{sc:mix(1.45,1,eo(q)),a:cl(q*3)});}};
+const HI=(s,b,c,o={})=>FX((u,d,A)=>{const w=v=>A2(A,v),p=P(u,w(o.at??0),.18),q=P(u,w(o.at2??.1),.2);if(s&&p>0)T(s,540,345,Math.min(66,fit(s,900,"IN",900)),INK,{f:"IN",w:900,a:p,ls:-.03});if(q>0){const z=Math.min(150,fit(b,940));T(b,540,372+z*.78,z,c,{sc:mix(1.45,1,eo(q)),a:cl(q*3)});}});
 // trade dots: r right, w wrong
 const dots=(n,at)=>(u,d,A)=>{for(let i=0;i<10;i++){const q=P(u,A2(A,at)+i*.07,.2),ok=i<n;if(q<=0)continue;const X=180+(i%5)*180,Y=640+(i>4?170:0),k=bk(q);x.save();x.translate(X,Y);x.scale(k,k);x.fillStyle=ok?"#12a84a":RD;x.shadowColor=x.fillStyle;x.shadowBlur=26;x.beginPath();x.arc(0,0,66,0,7);x.fill();x.shadowBlur=0;x.strokeStyle="#fff";x.lineWidth=13;x.lineCap="round";x.beginPath();if(ok){x.moveTo(-26,2);x.lineTo(-7,22);x.lineTo(28,-20);}else{x.moveTo(-22,-22);x.lineTo(22,22);x.moveTo(22,-22);x.lineTo(-22,22);}x.stroke();x.restore();}};
 
