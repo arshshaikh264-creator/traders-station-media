@@ -1,0 +1,9 @@
+# r115 sources (30 Dec 2026)
+Idea: https://www.instagram.com/reel/Dhkl99BzY2e/ (factsbyadvait). Its creator, title and captions are not used; its own cards are shown whole. No share advice.
+- IRDAI certificate of registration to Jio Allianz General Insurance Ltd, 29 December 2026; 50:50 Jio Financial Services and Allianz; 30 general insurers now; no start date or premium announced: https://www.aninews.in/news/business/jio-allianz-gets-irdai-approval-to-start-general-insurance-business-in-india20261229192300/ ; https://www.angelone.in/news/market-updates/jio-allianz-general-insurance-gets-irdai-approval-to-commence-operations-in-india ; https://sahyadristartups.com/news/jio-allianz-general-insurance-irdai-licence/
+- No Claim Bonus 20% to 50% of the own damage premium, lost if not renewed within 90 days or after a claim, moves with the policyholder: https://policyholder.gov.in/motor-insurance ; https://www.bankbazaar.com/insurance/motor-insurance-guide/irda-guidelines-for-motor-insurance.html
+- Wrong NCB declaration can cost the claim: https://www.acko.com/car-insurance/blogs/appeal-denied-car-insurance-claim-wrong-ncb/ ; https://www.caclubindia.com/judiciary/national-commission-upheld-decision-of-insurer-since-insured-wrongly-claimed-no-claim-bonus-5246.asp
+- After an accident: inform the insurer at once, photos, police where there is injury, theft or damage to others: https://telanganatoday.com/how-to-file-a-car-insurance-claim-in-india-after-an-accident ; https://upstox.com/learning-center/motor-insurance/how-to-claim-motor-insurance-after-an-accident-in-india-documents-process-and-tips/article-1886/ . 112 is the national emergency number.
+- Rs 2,000 repair and Rs 4,000 discount are our own example.
+C: film clips from Pexels (free licence), ids in pipeline/arshad-trials/story/clips_used.json. Clips are not pushed.
+Music: creators' own songs, voice removed, a different one per version.
