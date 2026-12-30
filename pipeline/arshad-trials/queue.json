@@ -810,7 +810,9 @@
     "live-76be91df-2026-12-29-cuba-cobalt-B": "LIVE Wed 30 Dec 6 PM IST: https://www.instagram.com/reel/Dhkp-E3C8H1/ | vidIQ postId 76be91df",
     "live-cf536de4-2026-12-27-upi-fail-100-roz-M": "LIVE Wed 30 Dec 8 PM IST: https://www.instagram.com/reel/Dhk3zSaSRO8/ | vidIQ postId cf536de4"
   },
-  "hold": {},
+  "hold": {
+    "2026-12-27-yes-bank-open-ya-deal-A": "vidIQ be4680c2-b0dc-4a91-bb78-27d5f4f78d94 put back to draft 30 Dec 2026, 9:36 PM IST: it says no deal yet, but the YES Bank board approved the SMBC deal (open offer Rs 22.10, up to 26%) on 30 Dec. Never post it. C took its slot with an updated caption."
+  },
   "_notes": [
     "2026-12-22 18:45 IST r48: A/B/C live; D reconciliationRequired (don't republish); E/F submitted, recheck 19:30 IST",
     "2026-12-22 19:30 IST r48: D failed->rescheduled Thu 24 Dec 16:00 IST (pub 52cd9263-9fdf-4c4f-b20e-ed4f42db4d4d); E reconciliationRequired; F submitted",
@@ -2620,12 +2622,8 @@
         "Tue 29 Dec 9:30 PM",
         "2e30f9bd-a11d-4e36-9b0c-83f7abc5a434"
       ],
-      "2026-12-27-yes-bank-open-ya-deal-A": [
-        "Wed 30 Dec 10:30 PM",
-        "be4680c2-b0dc-4a91-bb78-27d5f4f78d94"
-      ],
       "2026-12-27-yes-bank-open-ya-deal-C": [
-        "Fri 1 Jan 12:30 PM",
+        "Wed 30 Dec 10:30 PM",
         "ae4b321d-3495-4ee1-bfc1-95552a36e0fd"
       ],
       "nifty-laal-saal-B": [
