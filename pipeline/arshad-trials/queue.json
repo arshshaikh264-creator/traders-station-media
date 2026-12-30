@@ -1579,6 +1579,15 @@
         "timely": "Evergreen.",
         "note": "Education only. Three different videos: M and A (Homma's idea and 3 red candles with falling volume), B (two charts, volume rising or falling), C (how to read one candle). Covers in covers/. Captions in captions/.",
         "trials_status": "ready: M and A-C, use video/arshad_candlestick_homma_volume_<M,A-C>_kw.mp4"
+      },
+      {
+        "folder": "reels/2026-12-30-arshad-quote-reels",
+        "account": "arshad_76__",
+        "page_version": "M",
+        "trial_versions": "none",
+        "timely": "evergreen",
+        "status": "READY",
+        "note": "3 quote reels. Main feed, as reels, music already inside. One at a time. See notes.md."
       }
     ]
   },

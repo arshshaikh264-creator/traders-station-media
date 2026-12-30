@@ -1060,5 +1060,41 @@
   "version": "carousel",
   "type": "educational",
   "track": "Funky Energy Loop"
+ },
+ {
+  "reel": "quote arshad_1",
+  "version": "M",
+  "type": "emotional",
+  "track": "Nostalgic Piano"
+ },
+ {
+  "reel": "quote arshad_2",
+  "version": "M",
+  "type": "emotional",
+  "track": "Piano Magic Motive"
+ },
+ {
+  "reel": "quote arshad_3",
+  "version": "M",
+  "type": "emotional",
+  "track": "Motions"
+ },
+ {
+  "reel": "quote traders_1",
+  "version": "M",
+  "type": "emotional",
+  "track": "Hidden Truth"
+ },
+ {
+  "reel": "quote traders_2",
+  "version": "M",
+  "type": "emotional",
+  "track": "After the End"
+ },
+ {
+  "reel": "quote traders_3",
+  "version": "M",
+  "type": "emotional",
+  "track": "Isolation Waltz"
  }
 ]
