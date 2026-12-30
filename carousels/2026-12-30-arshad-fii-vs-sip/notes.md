@@ -10,3 +10,5 @@ Facts (checked 30 Dec 2026 through web search results):
 - "HAR MAHINE ₹30,000 CR+" on slide 4: the bars only show about the same level, not exact months.
 - https://www.business-standard.com/markets/news/fpis-pull-out-1-trillion-from-indian-equities-inflows-may-return-in-2027-126122700199_1.html
 - https://tuinews.in/news/mutual-fund-sip-inflows-decline-marginally-to-rs-31965-crore-in-november-2026-what-the-amfi-data-reveals-1141
+
+MUSIC (changed 30 Dec 2026, user: "Music needs to continued with each slide and not to get it restart"): post slide-1-music.mp4 to slide-8-music.mp4, all 8, in order, as video items. One song (Funky Energy Loop) now runs on from slide to slide; it replaces what is said about music above.

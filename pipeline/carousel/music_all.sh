@@ -1,4 +1,5 @@
 #!/bin/bash
+# OLD, do not use: the song restarted on every slide (user, 30 Dec 2026). Use music_flow.py, where the song continues.
 # Music on EVERY slide (user, 27 Dec 2026: "In carousel music is only on first slide ? Make this correct").
 # Instagram's API cannot add a song to a photo carousel, so every slide becomes a 15 s video with the SAME track.
 # usage: music_all.sh <music: slide-1-music.mp4 or .m4a/.wav> <out dir> <slide 1 jpg> <slide 2 jpg> ...   (slides in order)

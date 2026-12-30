@@ -12,3 +12,5 @@ Facts (checked 28 Dec 2026 through web search results, not the full articles):
 - December 2026 cases, by the date given in the media: Kotak Mahindra Bank 14 Dec; Bank of Maharashtra disclosed on 19 Dec (Rs 92.54 crore, 1,113 transactions); Jio Payments Bank 19 Dec (Rs 3.63 crore); Punjab & Sind Bank 22 Dec (an attempt, no loss reported); Bank of India and CSB Bank 24 Dec; Saraswat Bank 27 Dec. Lists differ from one report to the next. No proof that the cases are linked (Outlook Money, NewsBytes).
 - DICGC insurance: up to Rs 5 lakh per depositor per bank, principal and interest together. It pays when a bank fails, not for a fraud or an app outage.
 - 1930 is the national cyber fraud helpline.
+
+MUSIC (changed 30 Dec 2026, user: "Music needs to continued with each slide and not to get it restart"): post slide-1-music.mp4 to slide-8-music.mp4, all 8, in order, as video items. One song (educational-6) now runs on from slide to slide; it replaces what is said about music above.

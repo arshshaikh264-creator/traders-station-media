@@ -16,3 +16,5 @@ Facts (checked 30 Dec 2026 through web search results, not the full articles):
 - https://www.freepressjournal.in/business/railways-amendment-bill-2026-3000-fine-for-stone-pelting-and-2000-for-blanket-theft-proposed
 - https://www.oneindia.com/india/railways-amendment-bill-2026-passed-from-rs-3-000-fine-to-3-years-in-jail-heres-what-the-bill-sta-8303667.html
 - https://english.gujaratsamachar.com/news/national/railway-amendment-bill-2026-stone-pelting-passenger-robbery-could-attract-up-to-3-years-in-jail-86467721084
+
+MUSIC (changed 30 Dec 2026, user: "Music needs to continued with each slide and not to get it restart"): post slide-1-music.mp4 to slide-7-music.mp4, all 7, in order, as video items. One song (educational-3) now runs on from slide to slide; it replaces what is said about music above.
