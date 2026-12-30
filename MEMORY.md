@@ -954,6 +954,12 @@ User: "Generate a full 3D version with high quality and 60FPS … best for insta
 "For Arshad We have To create the Carusal Image Post and source will be our Reel only. In a Atleast one with same rule as Traders station": understood as one a day. SOURCE changed by the user on 28 Dec 2026 ("ok shift 2 to arshad for carousels"): the creator aismmarkets first, and our own Arshad reels when it has nothing new that fits. Own style, never the Traders Station theme or course slide. How: `pipeline/arshad-carousel/README.md`. Sets: `carousels/<date>-arshad-<topic>/`. READY: `carousels/2026-12-26-arshad-six-websites`, `carousels/2026-12-27-arshad-lok-adalat-challan` (timely: before 4 January, never after 7 January). The manager schedules.
 - 28 Dec 2026: carousels/2026-12-28-arshad-demat-5-cheezein (READY, evergreen), from our reel r89.
 
+## r116 · Gold loan, 3 RBI rules (@arshad_76__, 31 Dec 2026)
+Folder `reels/2026-12-31-arshad-gold-loan-rbi-niyam` (M, A, B, C). From https://www.instagram.com/reel/DhlDPVxsGDt/ (finfactswithmanoj; never its creator or title).
+- Evergreen. The Bengaluru case is only alleged: never name the bank or the people. Facts and links: build/SOURCES.md.
+- M is in the animated cartoon look of our covers and B in the older look (user, 31 Dec 2026). C is the cinematic B-roll look; its clips are in clips_used.json.
+- Music: creators' own songs, voice removed, a different one per version. Voice: AI Awaaz "New Voice" with emotion.
+
 ## r115 · Jio Allianz insurance (@arshad_76__, 30 Dec 2026)
 Folder `reels/2026-12-30-arshad-jio-allianz-insurance-claim` (M, A, B, C). From https://www.instagram.com/reel/Dhkl99BzY2e/ (factsbyadvait; never its creator or title).
 - NEWS: M and A best within a week; recheck once a launch date or premium is out. B (No Claim Bonus) and C (4 things after an accident) any time. Facts and links: build/SOURCES.md.

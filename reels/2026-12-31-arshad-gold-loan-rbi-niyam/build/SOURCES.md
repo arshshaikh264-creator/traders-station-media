@@ -1,0 +1,8 @@
+# r116 sources (31 Dec 2026)
+Idea: https://www.instagram.com/reel/DhlDPVxsGDt/ (finfactswithmanoj). Its creator, title and captions are not used; its own scene pictures without text are used in B. No loan advice, no bank or person named.
+- RBI gold and silver loan directions: gold checked in front of the borrower, a certificate with purity, weight and photo; loss or shortage made good by the lender; returned within 7 working days of full repayment, Rs 5,000 a day if the lender causes the delay; new loans from 1 April 2026: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12859 ; https://www.business-standard.com/finance/personal-finance/rbi-tightens-gold-loan-rules-what-changes-in-repayment-valuation-auction-125100200506_1.html
+- Loan against value for consumption loans 85 / 80 / 75 percent (up to Rs 2.5 lakh / up to Rs 5 lakh / above); auction reserve price at least 90 percent, surplus paid back: same RBI directions ; https://www.taxmann.com/post/blog/rbi-gold-loan-rules-ltv
+- Bengaluru: about 5 kg of pledged gold missing from one bank, a police case with allegations: https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Fbengaluru%2Fpolice-to-charge-banker-techie-husband-with-stealing-customers-pledged-gold-in-bengaluru-3853714
+- Rs 1,20,000 and Rs 85,000 in B are our own example.
+Voice: AI Awaaz "New Voice" (the user's clone), v2, emotion tags, default speed. M: animated cartoon look (toonm.sh). A, B: this page's usual look. C: film clips from Pexels (free licence), ids in pipeline/arshad-trials/story/clips_used.json; clips are not pushed.
+Music: creators' own songs, voice removed, a different one per version.
