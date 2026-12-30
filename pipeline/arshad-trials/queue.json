@@ -2981,8 +2981,10 @@
         "time": "Wed 30 Dec 11:00 AM",
         "postId": "50b1a6a3-1db6-4f25-b196-0397e14b5a92",
         "publicationId": "05c2841a-51d9-457e-909b-d5ea8c3b4f41",
-        "reason": "reconnectRequired"
+        "reason": "reconnectRequired",
+        "DONE": "Posted as Trial through Windsor at 11:15 AM IST, 30 Dec 2026 (confirmed in Windsor history). Do NOT retry it in vidIQ."
       }
-    }
+    },
+    "fallback": "Until vidIQ is reconnected: a due Arshad post may go out through Windsor (account 17841445971713416), only after vidIQ shows that booking as failed. Record each one here under \"failed\". Never retry it in vidIQ afterwards."
   }
 }
