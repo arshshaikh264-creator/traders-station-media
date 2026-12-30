@@ -1653,7 +1653,7 @@
         "trial_versions": "A-C",
         "timely": "M and A: post before 5 January 2027 (the reported date for this month's shortlisting). B and C are evergreen.",
         "note": "Three different videos: M and A (the posts, contract not permanent), B (money plan for a contract job), C (cinematic film clips: 4 checks against job scams). Covers in covers/. Captions in captions/.",
-        "trials_status": "ready: M and A-C, use video/arshad_niti_aayog_contract_naukri_<M,A-C>_kw.mp4"
+        "trials_status": "SCHEDULED 30 Dec 2026 in vidIQ, see _moves_2026_12_26_e"
       },
       {
         "folder": "reels/2026-12-30-arshad-pernod-ricard-ipo-profit-sach",
@@ -1662,7 +1662,7 @@
         "trial_versions": "A-C",
         "timely": "M and A: news, best within a week; recheck before posting once a price, date or public draft is out. B and C are evergreen.",
         "note": "Three different videos: M and A (profit up 2.5 times, but most of it is a one-time gain), B (exceptional item explained with a bike), C (cinematic film clips: fresh issue against offer for sale). No advice to apply. Covers in covers/. Captions in captions/.",
-        "trials_status": "ready: M and A-C, use video/arshad_pernod_ricard_ipo_profit_sach_<M,A-C>_kw.mp4"
+        "trials_status": "SCHEDULED 30 Dec 2026 in vidIQ, see _moves_2026_12_26_e"
       }
     ]
   },
@@ -1903,7 +1903,7 @@
         "887dbdee-f907-4a5b-8d20-7ca8ec0c1efe"
       ],
       "six-websites-M": [
-        "Sat 2 Jan 2:00 PM",
+        "Tue 12 Jan 2:00 PM",
         "fc230072-7a91-4b42-a80a-89c37fb2c335"
       ],
       "whatsapp-cta-M": [
@@ -1943,7 +1943,7 @@
         "aa1363f3-84a1-4546-ba3a-08e7952dfb3a"
       ],
       "2026-12-28-321-overtrading-M": [
-        "Mon 4 Jan 10:00 AM",
+        "Tue 12 Jan 10:00 AM",
         "287a81d4-2874-4cb6-8f4e-0a2052cc58a8"
       ],
       "2026-12-28-fear-greed-M": [
@@ -2033,6 +2033,14 @@
       "2026-12-29-fibonacci-part-2-gold-M": [
         "Mon 11 Jan 8:00 PM",
         "142c66b1-35c3-455d-a6cb-2c0badf456ad"
+      ],
+      "2026-12-30-niti-aayog-contract-naukri-M": [
+        "Sat 2 Jan 2:00 PM",
+        "b73b9abe-856e-4289-8b94-83831523dc4c"
+      ],
+      "2026-12-30-pernod-ricard-ipo-profit-sach-M": [
+        "Mon 4 Jan 10:00 AM",
+        "1b26dd5b-46f0-40a9-aef6-24dc2100968f"
       ]
     },
     "trials": {
@@ -2895,6 +2903,30 @@
       "2026-12-29-fibonacci-part-2-gold-A": [
         "Fri 15 Jan 7:00 PM",
         "cb2637e0-81a3-407d-a45e-7ed8dc7fc56c"
+      ],
+      "2026-12-30-niti-aayog-contract-naukri-A": [
+        "Mon 4 Jan 12:30 PM",
+        "20f63f06-ea2c-45ec-bb7b-af03291560b0"
+      ],
+      "2026-12-30-niti-aayog-contract-naukri-B": [
+        "Wed 6 Jan 7:00 PM",
+        "69986d30-4ad2-4d68-83c7-f620c313a4c5"
+      ],
+      "2026-12-30-niti-aayog-contract-naukri-C": [
+        "Fri 8 Jan 9:00 AM",
+        "da95c205-ed72-4cca-99bb-3277028637ae"
+      ],
+      "2026-12-30-pernod-ricard-ipo-profit-sach-B": [
+        "Tue 5 Jan 4:30 PM",
+        "b75b7d0a-eab2-4359-a6b2-05c23a46185f"
+      ],
+      "2026-12-30-pernod-ricard-ipo-profit-sach-C": [
+        "Thu 7 Jan 9:00 AM",
+        "41889669-3262-4601-a86c-1e2d7dd556a6"
+      ],
+      "2026-12-30-pernod-ricard-ipo-profit-sach-A": [
+        "Sat 9 Jan 9:00 AM",
+        "f6bdd2f7-fd06-46a2-bd46-ebf74fcc5f2e"
       ]
     }
   },

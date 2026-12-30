@@ -274,7 +274,13 @@
     "2026-12-30-sme-ipo-profit-buyer-kaun-a": "2027-01-10T10:00:00+05:30",
     "2026-12-30-budget-2027-watchlist-19-share-b": "2027-01-04T19:30:00+05:30",
     "2026-12-30-budget-2027-watchlist-19-share-c": "2027-01-06T22:00:00+05:30",
-    "2026-12-30-budget-2027-watchlist-19-share-a": "2027-01-09T11:00:00+05:30"
+    "2026-12-30-budget-2027-watchlist-19-share-a": "2027-01-09T11:00:00+05:30",
+    "2026-12-30-annual-report-5-page-b": "2027-01-06T08:00:00+05:30",
+    "2026-12-30-annual-report-5-page-c": "2027-01-07T16:00:00+05:30",
+    "2026-12-30-annual-report-5-page-a": "2027-01-12T11:00:00+05:30",
+    "2026-12-30-candle-se-aage-delta-footprint-b": "2027-01-06T07:00:00+05:30",
+    "2026-12-30-candle-se-aage-delta-footprint-c": "2027-01-07T14:00:00+05:30",
+    "2026-12-30-candle-se-aage-delta-footprint-a": "2027-01-12T17:00:00+05:30"
   },
   "main_slots": {
     "2026-12-22-31-december-15-kaam-m": "2026-12-25T12:00:00+05:30",
@@ -327,7 +333,9 @@
     "2026-12-29-naukri-ke-saath-5-kaam-m": "2027-01-08T19:00:00+05:30",
     "2026-12-30-quote-2-m": "2027-01-10T09:00:00+05:30",
     "2026-12-30-quote-3-m": "2027-01-12T09:00:00+05:30",
-    "2026-12-30-budget-2027-watchlist-19-share-m": "2027-01-02T12:00:00+05:30"
+    "2026-12-30-budget-2027-watchlist-19-share-m": "2027-01-02T12:00:00+05:30",
+    "2026-12-30-annual-report-5-page-m": "2027-01-09T19:00:00+05:30",
+    "2026-12-30-candle-se-aage-delta-footprint-m": "2027-01-10T15:00:00+05:30"
   },
   "_main_times_test": "User OK 30 Dec 2026: Traders Station mains at the chart times 30 Dec 2026 to 5 Jan 2027. Mon Tue 9, 10:30 AM, 12 PM; Wed 9 AM, 12, 4:30 PM; Thu Fri Sun 6, 7:30, 9 PM; Sat 12, 2:30 (2 PM is Arshad main), 7:30 PM. Carousel 3 PM on Mon Tue Wed Sat, 12 PM on Thu Fri Sun. From 6 Jan back to 9 AM, 3 PM, 7 PM unless the user decides otherwise."
 }
