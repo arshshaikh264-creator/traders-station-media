@@ -967,6 +967,35 @@ Folder `reels/2026-12-30-arshad-bhagwan-bharose-trading` (M, A, B, C). From http
 - Music: M Reference Bharose, A Screen Saver, B From Page to Practice, C Fresh Focus (a "Reference" track is the creator's own music with the voice removed).
 - Voice: the user's cloned voice at the default speed.
 
+## r107 · Share kya hota hai (@arshad_76__, 29 Dec 2026)
+Folder `reels/2026-12-29-arshad-share-kya-hota-hai` (M, A, B, C). From Dhh6R5BvCvC (dollarswithprasad); its scenes are used whole, never its creator, name or photo.
+- Example sums: ₹10 lakh / 10,000 = ₹100; 100 shares = 1%. B: ₹10 × 100 crore = ₹1,000 crore, ₹10,000 × 1 lakh = ₹100 crore; PE 100 and 20. C: NSDL and CDSL, statement by email, nominee.
+- Music: M uses the reference reel's own music, voice removed; A Beat One, B Adding the Sun, C Meditating Beat (library).
+- Voice: the user's cloned voice at the default speed.
+- Re-rendered 30 Dec 2026 before the first push: everything readable is inside the safe zone. These are the final files.
+
+## r106 · Fibonacci part 2, gold (@arshad_76__, 29 Dec 2026)
+Folder `reels/2026-12-29-arshad-fibonacci-part-2-gold` (M, A, B, C). From DhhkJM2v464 (dollarswithprasad); its scenes are used whole, never its creator, name or photo. Its Bitcoin panel and its sell levels are left out.
+- Gold: top about $5,595 on 29 Jan 2026, low about $4,400 on 2 Feb, above $5,300 on 2 March, about $4,100 in the week of 23 March. We say a past example, not a rule.
+- Music: M uses the music of an older reel of the same creator, voice removed, because this reel's own is too thin; A Funky Energy Loop, B Driving Concern, C City Sunshine (library).
+- Voice: the user's cloned voice at the default speed.
+- Re-rendered 30 Dec 2026 before the first push: everything readable is inside the safe zone. These are the final files.
+
+## r105 · Ek strategy, 50 trade (@arshad_76__, 29 Dec 2026)
+Folder `reels/2026-12-29-arshad-ek-strategy-50-trade` (M, A, B, C). From DhiA2udhU1A (dollarswithprasad). The reference is a podcast with faces in almost every shot, so only its dark trading-desk shot is used; the rest is our own 3D objects and cards.
+- M: three trades prove nothing (three tails in a row happens 1 time in 8). B: 4 right × ₹1,000 − 6 wrong × ₹500 = +₹1,000; 7 right × ₹300 − 3 wrong × ₹1,000 = −₹900.
+- Music: M uses the reference reel's own music, voice removed; A Finally See The Light, B Downtown Boogie, C Slice of Life (library).
+- Voice: the user's cloned voice at the default speed.
+- Re-rendered 30 Dec 2026 before the first push: everything readable is inside the safe zone. These are the final files.
+
+## r104 · LTCG aur STT collection (@arshad_76__, 29 Dec 2026)
+Folder `reels/2026-12-29-arshad-ltcg-stt-collection` (M, A, B, C). From Dhh4g6PKIdP (via univest.in). Its bar charts, note and Parliament scenes are used whole; its presenter is left out.
+- Facts (Lok Sabha reply, 28 Dec 2026): LTCG ₹1,81,020 cr in 2025-26, ₹1,75,896 cr the year before, ₹21,624 cr in 2017-18; STCG ₹23,541 cr, down from ₹34,519 cr; STT ₹55,207 cr. No decision on a cut. The reel's STT figure for this year so far could not be checked, so it is left out. Reports do not say whether the LTCG total is equity only, so we say long term profit.
+- B and C use the 2026-27 rules for listed shares: 20% within 12 months, 12.5% above ₹1.25 lakh after that; losses go forward 8 years if the return is on time.
+- Music: M uses the reference reel's own music, voice removed; A The Drama, B Guerilla Tactics, C Beginning of Conflict (library).
+- Voice: the user's cloned voice at the default speed.
+- Re-rendered 30 Dec 2026 before the first push: everything readable is inside the safe zone. These are the final files.
+
 ## r103 · Order book ka asli matlab (@arshad_76__, 29 Dec 2026)
 Folder `reels/2026-12-29-arshad-order-book-cable` (M, A, B, C). From DhhVCFOujfu (finanshu69, top 6 cable companies). M keeps its order-book hook, lifted to level 5; its ranking of six shares was left out, because that would read as picks.
 - Facts, all at or for 31 March 2026 (from news reports, not the filings): Polycab orders about ₹11,300 cr, sales ₹28,884 cr; Diamond Power orders about ₹3,498 cr, sales ₹1,910 cr; STL orders ₹7,309 cr, profit about ₹56 cr; KEI sales +21%, Polycab +29%. Transmission plan ₹9.15 lakh crore by 2032. Order books changed later (STL ₹18,618 cr in June 2026).
