@@ -1698,6 +1698,15 @@
         "timely": "Evergreen. Recheck if RBI changes the gold loan rules.",
         "note": "Three different videos: M and A (3 RBI rules for your pledged gold, and the certificate to ask for), B (how much loan on Rs 1 lakh of gold, and what happens if an instalment is missed), C (cinematic film clips: 4 things before pledging family gold). No loan advice. Covers in covers/. Captions in captions/.",
         "trials_status": "ready: M and A-C, use video/arshad_gold_loan_rbi_niyam_<M,A-C>_kw.mp4"
+      },
+      {
+        "folder": "reels/2026-12-31-arshad-gst-3-rahat",
+        "account": "arshad_76__",
+        "page_version": "M",
+        "trial_versions": "A-C",
+        "timely": "M and A: news of 28 December, best within a week. Recheck for the President's assent before posting: they say it is still pending and that the changes start on 1 April 2027. B and C are evergreen.",
+        "note": "Three different videos: M and A (GST bills: no arrest power, criminal limit Rs 5 crore, no notice below Rs 10,000), B (GST notice: real or fake), C (cinematic film clips: 4 shop habits). Not legal advice. Covers in covers/. Captions in captions/.",
+        "trials_status": "ready: M and A-C, use video/arshad_gst_3_rahat_<M,A-C>_kw.mp4"
       }
     ]
   },

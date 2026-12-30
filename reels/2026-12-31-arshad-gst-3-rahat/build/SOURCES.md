@@ -1,0 +1,7 @@
+# r117 sources (31 Dec 2026)
+Idea: https://www.instagram.com/reel/Dhk82HZKWFy/ (financebyankita). It shows only its creator talking, so all pictures are our own. Not legal advice.
+- CORRECTED: the reference says "from 1 January". The CGST and UTGST changes start on 1 April 2027 (the IGST bill on 1 January); Lok Sabha 24 December, Rajya Sabha 28 December 2026; the President's assent was not reported yet on 31 December.
+- Arrest power of GST officers (section 69) removed; prosecution threshold Rs 1 crore to Rs 5 crore; no notice where the tax is below Rs 10,000; general penalty at most Rs 25,000 to Rs 10,000: https://www.deccanherald.com/india/parliament-approves-3-gst-amendment-bills-prosecution-threshold-raised-to-rs-5-crore-arrest-powers-removed-4270149 ; https://visionias.in/current-affairs/news-today/2026-12-30/economy/parliament-gst-amendment-bills-officer-powers-compliance ; https://taxguru.in/goods-and-service-tax/gst-amendment-bills-2026-arrest-powers-itc-refunds-penalty-reforms.html
+- Real or fake notice (DIN on the CBIC site, RFN on the GST portal): https://pib.gov.in/PressReleasePage.aspx?PRID=2004867 ; https://cbic-gst.gov.in/pdf/Circular-No-249-2025.pdf
+Voice: AI Awaaz "New Voice" (the user's clone), v2, emotion tags, default speed. M: animated cartoon look (toonm.sh). A, B: this page's usual look. C: film clips from Pexels (free licence), ids in pipeline/arshad-trials/story/clips_used.json; clips are not pushed.
+Music: creators' own songs, voice removed, a different one per version.
