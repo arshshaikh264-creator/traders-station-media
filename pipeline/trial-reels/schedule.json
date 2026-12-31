@@ -295,7 +295,13 @@
     "2026-12-31-business-5-sarkari-websites-b": "2027-01-07T19:30:00+05:30",
     "2026-12-31-business-5-sarkari-websites-c": "2027-01-08T22:30:00+05:30",
     "2026-12-31-business-5-sarkari-websites-a": "2027-01-13T19:30:00+05:30",
-    "2026-12-25-flight-cancel-refund-rights-d": "2027-01-09T08:00:00+05:30"
+    "2026-12-25-flight-cancel-refund-rights-d": "2027-01-09T08:00:00+05:30",
+    "2026-12-31-2026-ke-6-scam-b": "2027-01-09T14:00:00+05:30",
+    "2026-12-31-itr-miss-last-date-b": "2027-01-09T19:00:00+05:30",
+    "2026-12-31-2026-ke-6-scam-c": "2027-01-10T16:00:00+05:30",
+    "2026-12-31-itr-miss-last-date-c": "2027-01-10T20:00:00+05:30",
+    "2026-12-31-2026-ke-6-scam-a": "2027-01-11T19:00:00+05:30",
+    "2026-12-31-itr-miss-last-date-a": "2027-01-11T22:00:00+05:30"
   },
   "main_slots": {
     "2026-12-22-31-december-15-kaam-m": "2026-12-25T12:00:00+05:30",
@@ -312,7 +318,7 @@
     "2026-12-26-365-day-saving-challenge-m": "2027-01-01T09:00:00+05:30",
     "2026-12-26-mercury-to-gold-claim-m": "2026-12-27T09:00:00+05:30",
     "2026-12-26-ayushman-70-plus-free-cover-m": "2027-01-10T09:00:00+05:30",
-    "2026-12-21-chhote-traders-group-comment-in-m": "2027-01-02T18:00:00+05:30",
+    "2026-12-21-chhote-traders-group-comment-in-m": "2027-01-12T09:00:00+05:30",
     "2026-12-25-flight-cancel-refund-rights-m": "2027-01-06T09:00:00+05:30",
     "2026-12-22-parents-phone-5-sarkari-apps-m": "2026-12-26T21:00:00+05:30",
     "2026-12-22-budget-2027-5-demands-m": "2027-01-10T21:00:00+05:30",
@@ -321,7 +327,7 @@
     "2026-12-24-poora-finance-ek-map-m": "2027-01-11T18:00:00+05:30",
     "2026-12-23-index-fund-kya-hai-m": "2027-01-09T09:00:00+05:30",
     "2026-12-24-ema-ek-line-5-kaam-m": "2027-01-09T18:00:00+05:30",
-    "2026-12-23-etf-vs-index-fund-m": "2027-01-03T18:00:00+05:30",
+    "2026-12-23-etf-vs-index-fund-m": "2027-01-12T18:00:00+05:30",
     "2026-12-21-whatsapp-cta-traders-station-m": "2027-01-03T21:00:00+05:30",
     "2026-12-26-sona-1-lakh-ke-neeche-m": "2026-12-30T09:00:00+05:30",
     "2026-12-26-hallmark-asli-ya-nakli-m": "2027-01-05T18:00:00+05:30",
@@ -362,7 +368,9 @@
     "2026-12-31-quote-8-m": "2027-01-07T07:00:00+05:30",
     "2026-12-31-quote-9-m": "2027-01-08T07:00:00+05:30",
     "2026-12-31-quote-10-m": "2027-01-09T07:00:00+05:30",
-    "2026-12-31-business-5-sarkari-websites-m": "2027-01-11T21:00:00+05:30"
+    "2026-12-31-business-5-sarkari-websites-m": "2027-01-11T21:00:00+05:30",
+    "2026-12-31-itr-miss-last-date-m": "2027-01-02T18:00:00+05:30",
+    "2026-12-31-2026-ke-6-scam-m": "2027-01-03T18:00:00+05:30"
   },
   "_times": "User 31 Dec 2026: \"i want a decent gap on each post\" and \"for both page 18 Trail is must\" (in a day). Quote 7 AM, mains 9 AM, 6 PM, 9 PM, carousel 12 PM, 3 PM kept free for the performance post; 18 Trials a day at 8, 10, 10:30, 11, 13, 13:30, 14, 14:30, 15:30, 16, 16:30, 17, 19, 19:30, 20, 22, 22:30, 23."
 }
