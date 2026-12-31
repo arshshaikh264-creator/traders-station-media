@@ -1,5 +1,5 @@
 # Arshad carousel 6: 2026 ka sector result
-For @arshad_76__ only, not Traders Station. 8 slides in order. Post slide-1-music.mp4 to slide-8-music.mp4 as video items, so every slide has music. One song ("Groovin", library) runs on from slide to slide. slide-N.jpg are the same slides as pictures. Caption in caption.txt.
+For @arshad_76__ only, not Traders Station. 8 slides in order. Post slide-1-music.mp4 to slide-8-music.mp4 as video items, so every slide has music. One song ("Screen Saver", library; "Groovin" was dropped on 31 Dec because it repeats) runs on from slide to slide. slide-N.jpg are the same slides as pictures. Caption in caption.txt.
 Status: READY. The Social Media Manager decides the day and time (at most one a day).
 TIMELY: best 31 December 2026 to 7 January 2027. The numbers are dated "30 December 2026 ke close tak" on the slides, so the last trading day does not make them wrong.
 Instagram AI label: ON.
