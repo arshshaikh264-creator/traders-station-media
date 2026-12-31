@@ -1,5 +1,6 @@
 """tl2.py <reelDir>: script.py (PARTS key->roman phrases, VERS ver->[parts]) + words.json (heard words, times) -> audio/v_<V>.wav, web/tl_<V>.json
 '_' = heard word that is not shown; a~b = one heard word shown as two."""
+import re as _re
 import sys,json,wave,subprocess,numpy as np
 R=sys.argv[1].rstrip('/')+'/'; sys.path.insert(0,R); from script import PARTS,VERS
 W=json.load(open(R+'words.json')); SR=48000; bad=0
@@ -10,6 +11,7 @@ for V,ps in VERS.items():
     for k in ps:
         a=load(k); e=np.abs(a.astype(float)); on=np.where(e>500)[0]; i0=max(0,on[0]-int(.04*SR)); i1=min(len(a),on[-1]+int(.16*SR)); a=a[i0:i1]; sh=off-i0/SR; w=W[k]; n=0
         for p in PARTS[k].split('|'):
+            p=_re.sub(r'(\S+)((?: _)+)([!.,?]+)',r'\1\3\2',p)  # "100 _!" -> "100! _"
             t=p.split(); h=w[n:n+len(t)]; n+=len(t)
             if len(h)<len(t): print('SHORT',k,p,h); bad=1; break
             ph.append(dict(t=round(max(0,h[0][1]+sh),2),s=p.strip().replace('~',' '),k=k)); g=[[round(max(0,b[1]+sh),2),x.replace('~',' ')] for x,b in zip(t,h) if x!='_']
