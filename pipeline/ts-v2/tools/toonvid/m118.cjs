@@ -1,0 +1,41 @@
+// arshad r118 M: billionaires' bunkers, claim vs proof. Cover cartoon style + emotions
+const Z=require('./kit.cjs'),{g,p,r,c,t,burst,coin,note,K,SK,cl,eo,sn,pop,man,dada,dadi,wh,X,OK,phone,rain,tree,S2,Y,R,G,GR,B,BL,O,W,CR,BG}=Z;
+const {say,num,cert,scale,bubbles}=require('./mkit.cjs'),{emo}=require('./emo.cjs');
+const pill=(x,y,q,a,f,z=80)=>g(x,y,1,q,r(-a.length*z*.31-30,-z*.72,a.length*z*.62+60,z*1.42,24,f),t(a,0,z*.33,z,f==R||f==BL?W:K));
+const earth=(x,y,s,q,crack)=>g(x,y,s,q,c(0,0,200,'#3FA9F5',14),p('M-150,-90C-90,-170 -20,-150 -30,-90C-40,-40 -110,-50 -120,10C-130,60 -186,20 -178,-30Z','#4CC95A',9),p('M20,-20C90,-60 160,-20 150,40C140,110 90,150 50,130C10,100 40,50 20,-20Z','#4CC95A',9),p('M-70,90C-30,70 10,110 -20,160C-50,170 -90,130 -70,90Z','#4CC95A',9),crack?p('M10,-196L-30,-110L30,-50L-20,30L36,90L0,196','none',26)+p('M10,-196L-30,-110L30,-50L-20,30L36,90L0,196','none',12,R):'');
+const flame=(x,y,s,u,k)=>g(x,y,s*(1+.08*sn(u*9+k)),6*sn(u*5+k),p('M0,60C-60,50 -56,-10 -20,-50C-16,-20 0,-16 4,-90C50,-40 66,30 0,60Z','#FF7A1A',9),p('M2,46C-26,40 -22,6 0,-16C22,6 28,38 2,46Z','#FFD21F',0));
+const house=(x,y,s,f='#E8A050')=>g(x,y,s,0,r(-150,-60,300,200,10,f),p('M-200,-50L0,-210L200,-50Z',R),r(-40,30,80,110,8,'#8A4B22',8),r(-120,-20,60,60,8,'#CFE3F5',7),r(60,-20,60,60,8,'#CFE3F5',7));
+// a cut through the ground: a house on top, rooms below
+const under=(u,y,...k)=>r(60,y,960,520,40,'#7A4A24')+r(60,y,960,60,20,'#4CC95A')+[[150,110],[900,140],[960,380],[110,420]].map(([a,b])=>`<ellipse cx="${a}" cy="${y+b}" rx="26" ry="16" fill="#5C3517"/>`).join('')+r(500,y+30,80,120,4,'#C9CED8')+[0,1,2].map(i=>p(`M506,${y+52+i*32}H574`,'none',8)).join('')+r(190,y+120,700,300,30,'#FFF1CF')+k.join('');
+const palm=(x,y,s,u)=>g(x,y,s,3*sn(u*1.5),p('M-16,200C-6,90 10,0 0,-60L30,-60C34,20 18,110 22,200Z','#A9682F'),...[-70,-25,25,70,110,-110].map(a=>g(8,-64,1,a,p('M0,0C-30,-50 -24,-120 0,-170C24,-120 30,-50 0,0Z','#38B544',9))));
+const sun=(x,y,s,u)=>g(x,y,s,u*14,...Array.from({length:10},(_,i)=>g(0,0,1,i*36,r(-9,-128,18,42,9,Y,7))),c(0,0,76,Y));
+const panel=(x,y,s,q)=>g(x,y,s,q,p('M-190,110L-130,-110H190L130,110Z','#1F4FB8'),p('M-110,110L-50,-110M-30,110L30,-110M50,110L110,-110M-170,36H150M-150,-38H170','none',7,'#BFD8FF'),r(-10,110,20,60,4,'#8892A6',8));
+const virus=(x,y,s,u)=>g(x,y,s,u*24,...Array.from({length:8},(_,i)=>g(0,0,1,i*45,r(-9,-118,18,50,6,'#38B544',8),c(0,-124,20,'#5EE66B',8))),c(0,0,78,'#5EE66B'),c(-24,-14,14,'#1E7F34',0),c(26,16,18,'#1E7F34',0),c(16,-34,9,'#1E7F34',0));
+const bot=(x,y,s,u)=>g(x,y,s,3*sn(u*3),p('M0,-120V-160','none',12),c(0,-168,16,R,8),r(-110,-120,220,180,40,'#C9D6EA'),c(-46,-40,26,'#FF3B30',8),c(46,-40,26,'#FF3B30',8),r(-54,8,108,26,10,K,0),...[-30,0,30].map(a=>r(a-8,12,16,18,3,W,0)),r(-80,68,160,80,20,'#9FB2D0'));
+const boom=(x,y,s,u)=>g(x,y,s*(1+.03*sn(u*6)),0,p('M-40,150C-20,60 -24,20 -34,-10H34C24,20 20,60 40,150Z','#FFB03A'),p('M-130,0C-180,-20 -160,-100 -100,-96C-90,-160 90,-160 100,-96C160,-100 180,-20 130,0C90,30 -90,30 -130,0Z','#FF7A1A'),p('M-60,-40C-40,-80 40,-80 60,-40','none',12,'#FFD21F'),r(-120,146,240,26,12,'#FFB03A',9));
+const paper=(x,y,s,q,h,f,...k)=>S2.paper(x,y,s,q,h,f,...k);
+const tick=(y,a,ok,u,at)=>t(a,-50,y+18,50,K)+pop(u,at,150,y,ok?OK(0,0,.5):X(0,0,.5));
+exports.S=[
+{h:['KYA DUNIYA','KHATAM HOGI?',R,BG.r],d:u=>flame(120,820,1.2,u,0)+flame(300,770,1.5,u,1)+flame(470,830,1.2,u,2)+earth(290,1000,1.02,4*sn(u*4),1)+emo(u+.5,790,1180,.78,'darr')},
+{h:['ARABPATIYON KE THIKAANE','ZAMEEN KE NEECHE',Y,BG.b],d:u=>house(540,780,.62)+tree(190,790,.46,u)+tree(890,790,.46,u+1)+under(u,880,g(330,1190,.5,0,S2.bag(0,0,1,4*sn(u*4),'₹')),g(750,1170,1,0,r(-100,-70,200,140,14,'#8892A6'),c(0,0,40,'#C9D6EA'),p('M0,-40V40M-40,0H40','none',10)))+man(u,540,1180,.56,'happy','#7A5BD0','#5A3FA8','none',1)},
+{h:['KITNA SACH?','KITNI AFWAAH?',Y,BG.y],d:u=>scale(540,960,1.3,11*sn(u*2.4),'SACH','AFWAAH')+pop(u,.1,215,1215,pill(0,0,0,'SACH',GR,66))+pop(u,.3,865,1215,pill(0,0,0,'AFWAAH',R,66))},
+{h:['CHATGPT WALE','SAM ALTMAN',Y,BG.b],d:u=>man(u,350,1170,1,'smile','#5F7A4C','#48603A','none',1)+pop(u,-.1,770,960,phone(0,0,.95,5,r(-140,-210,220,80,24,'#DDE6F5',7),t('Hi!',-30,-154,52,K),r(-80,-100,230,90,24,'#1E9E46',7),r(-140,20,250,80,24,'#DDE6F5',7),t('CHATGPT',0,210,58,K)))},
+{h:['CALIFORNIA MEIN','APNI ZAMEEN',G,BG.g],d:u=>sun(860,800,.9,u)+p('M40,1330C240,1040 420,1080 560,1200C700,1060 900,1040 1040,1330Z','#4CC95A',13)+house(420,1090,.9)+tree(760,1090,.8,u)+tree(170,1170,.6,u+1)+g(880,1250,1,0,r(-8,-40,16,130,4,'#8A4B22',8),r(-120,-110,240,96,14,CR),t('PRIVATE',0,-44,56,K))},
+{h:['14 LAKH DOLLAR KA','SOLAR!',Y,BG.b],d:u=>sun(200,810,.95,u)+panel(350,1090,1,-2)+panel(760,1000,1,-2)+pop(u,.3,740,790,pill(0,0,4,'$14 LAKH',GR,78))+emo(u,790,1290,.42,'lalach')},
+{h:['LOG BOLE, YE TOH','BUNKER HAI!',R,BG.r],d:u=>emo(u,540,1190,.84,'shock')+pop(u,.1,230,800,say(0,0,.8,-5,W,'BUNKER!',72,-1))+pop(u,.45,860,790,say(0,0,.8,5,Y,'BUNKER?!',68,1))},
+{h:['PERMIT MEIN BUNKER','LIKHA HI NAHI',G,BG.g],d:u=>paper(420,990,1.2,-3,'PERMIT',BL,tick(-90,'Solar',1,u,.1),tick(0,'Generator',1,u,.4),tick(90,'Bunker',0,u,.9))+man(u,850,1240,.72,'smile',O,'#D98A17','none',1)},
+{h:['AB DOOSRA NAAM','MARK ZUCKERBERG',Y,BG.b],d:u=>`<ellipse cx="760" cy="1260" rx="290" ry="70" fill="#FFD98A" stroke="${K}" stroke-width="12"/>`+palm(820,1060,1.05,u)+man(u,330,1170,1,'smile','#33415E','#222C42','none',1)+[0,1].map(i=>p(`M${520+i*40},${1330+i*34}q40,-26 80,0t80,0t80,0t80,0`,'none',12,B)).join('')},
+{h:['HAWAII, ZAMEEN KE NEECHE','5,000 SQ FT',Y,BG.g],d:u=>palm(220,770,.52,u)+palm(860,770,.52,u+1)+house(540,790,.55)+under(u,880,g(320,1230,1,0,r(-70,-30,140,80,12,'#3E6FB0'),r(-70,-60,40,50,10,W,8)),g(770,1190,1,0,r(-80,-90,160,190,8,'#C98445'),p('M-80,-30H80M-80,36H80','none',8),c(-40,-52,18,R,6),c(10,-52,18,GR,6),c(-30,12,18,Y,6),c(34,12,18,B,6)))+pop(u,.4,545,1130,pill(0,0,0,'SHELTER',Y,60))},
+{h:['YE KAAGAZON MEIN','SACH MEIN HAI!',R,BG.r],d:u=>paper(760,980,1.02,4,'PLAN',BL,...[-90,-40].map((y,i)=>r(-150,y,i?200:300,22,10,'#B9C4D8',0)),pop(u,.4,0,80,g(0,0,1,-10,r(-160,-60,320,120,20,'none',14,'#1E9E46'),t('SACH',0,34,96,'#1E9E46'))))+emo(u,310,1180,.8,'shock')},
+{h:['PAR WO KHUD BOLE','BASEMENT JAISA',Y,BG.b],d:u=>man(u,320,1180,1,'smile','#33415E','#222C42','none',1)+pop(u,.1,400,790,say(0,0,.85,-3,W,'BAS BASEMENT!',66,1))+g(800,1090,1,0,r(-190,-160,380,330,24,'#FFF1CF'),...[0,1,2,3].map(i=>r(-170+i*70,-100+i*62,330-i*70,62,4,'#C98445',9)))},
+{h:['TOH INHEIN DARR','KIS BAAT KA?',R,BG.r],d:u=>emo(u,540,1165,1,'darr')},
+{h:['ALTMAN KE','3 DARR',R,BG.y],d:u=>pop(u,.2,230,900,virus(0,0,1.15,u))+pop(u,.2,230,1100,pill(0,0,0,'VIRUS',GR,64))+pop(u,.9,850,900,bot(0,0,1.05,u))+pop(u,.9,850,1120,pill(0,0,0,'AI',B,64))+pop(u,1.5,540,990,boom(0,0,1.05,u))+pop(u,1.5,540,1240,pill(0,0,0,'JANG',R,58))},
+{h:['DUNIYA KHATAM HONE KA','SABOOT NAHI',G,BG.g],d:u=>earth(400,1010,1.25,4*sn(u*2))+pop(u,.4,630,1190,OK(0,0,1.3))+emo(u,850,1260,.5,'khush')},
+{h:['HUMARI SEEKH','TAYYARI PEHLE SE',Y,BG.b],d:u=>emo(u,540,1180,.95,'idea')},
+{h:['HUMARA BUNKER','3 CHEEZON SE',G,BG.g],d:u=>house(540,1060,1.35)+pop(u,.1,190,860,num(0,6*sn(u*4),1,1,Y))+pop(u,.35,890,860,num(0,6*sn(u*4+1),1,2,GR))+pop(u,.6,900,1160,num(0,6*sn(u*4+2),1,3,O))},
+{h:['1. KHARCH JITNA PAISA','6 MAHINE KA',Y,BG.b],d:u=>[0,1,2,3,4,5].map(i=>pop(u,-.1+i*.13,200+(i%3)*190,860+(i>2?230:0),S2.cal(0,0,.46,0,'MAHINA',i+1,200))).join('')+S2.bag(840,1140,1,4*sn(u*4),'₹')+coin(700,1330,1.1,10*sn(u*3))},
+{h:['2. HEALTH INSURANCE','3. THODA CASH',G,BG.g],d:u=>paper(310,980,.98,-4,'INSURANCE',BL,r(-34,-90,68,200,12,R),r(-100,-24,200,68,12,R))+pop(u,.7,770,860,note(0,0,1.5,6)+note(20,90,1.5,-5))+emo(u,770,1260,.62,'khush')},
+{h:['TUMHARE PAAS','KYA NAHI HAI?',Y,BG.y],d:u=>[['FUND',Y,190,860],['BIMA',B,890,860],['CASH',GR,540,790]].map(([a,f,x,y],i)=>pop(u,.1+i*.2,x,y+6*sn(u*4+i),pill(0,0,0,a,f,76))).join('')+emo(u,540,1200,.8,'confuse')},
+{h:['NEECHE LIKHO','COMMENT KARO!',G,BG.b],d:u=>bubbles(u,'BIMA!','FUND!')},
+{h:['AISI SEEKH KE LIYE','FOLLOW KARO!',G,BG.g],d:u=>rain(u,6,700,1500,.2)+dada(u,200,1080,.86,'happy',1)+dadi(u,880,1080,.86,'happy',2)+emo(u,540,1100,.9,'khush')+g(540,1290+sn(u*5)*8,1+.04*sn(u*8),0,r(-290,-76,580,152,76,G),t('+ FOLLOW',0,36,110,K))}
+];

@@ -1,0 +1,42 @@
+// emotions for the cartoon person (M version, both pages; user 31 Dec 2026): not only bigger eyes, every feeling gets its own effect.
+// emo(u,x,y,s,kind,shirt,shade,pose)  kind: darr khush lalach gussa dukh shock confuse idea
+const Z=require('./kit.cjs'),{g,p,r,c,t,tube,burst,coin,note,K,SK,SD,cl,eo,back,sn,S2}=Z;const {wh}=S2;
+const FP='M-100,-50C-104,60 -72,132 0,142C72,132 104,60 100,-50C96,-140 -96,-140 -100,-50Z';
+const op=(o,k)=>`<g opacity="${cl(o).toFixed(3)}">${k}</g>`,fr=q=>q-Math.floor(q);
+const drop=(x,y,s,q=0)=>g(x,y,s,q,p('M0,-34C-30,2 -26,30 0,30S30,2 0,-34Z','#6FD3FF',7),p('M-9,8Q-8,18 0,19','none',5,'#fff'));
+const heart=(x,y,s,q=0,f='#FF4F7B')=>g(x,y,s,q,p('M0,34C-62,-6 -40,-50 -10,-34Q-2,-30 0,-20Q2,-30 10,-34C40,-50 62,-6 0,34Z',f,8),p('M-24,-18Q-28,-10 -24,-2','none',6,'#fff'));
+const spark=(x,y,s,q=0,f='#FFD21F')=>g(x,y,s,q,p('M0,-44Q6,-6 44,0Q6,6 0,44Q-6,6 -44,0Q-6,-6 0,-44Z',f,7));
+const puff=(x,y,s)=>g(x,y,s,0,p('M-40,24C-76,20 -66,-28 -34,-22C-26,-58 28,-54 30,-20C66,-24 70,24 36,24Z','#EEF3F8',7));
+const eye=(rx,ry,px,py,pr,f='#fff')=>[-46,46].map(x=>`<ellipse cx="${x}" cy="8" rx="${rx}" ry="${ry}" fill="${f}" stroke="${K}" stroke-width="7"/>`+c(x+px,8+py,pr,K,0)+c(x+px+pr*.35,8+py-pr*.4,pr*.35,'#fff',0)).join('');
+const brow=(a,b)=>p(a+b,'none',12);
+// face parts per feeling: tint, brows, eyes, mouth, over
+const F={
+darr:u=>({tint:['#8FB8FF',.38],b:brow('M-74,-18Q-52,-50 -24,-44','M24,-44Q52,-50 74,-18'),e:eye(27,34,3*sn(u*31),4,8),m:p(`M-44,92L-30,${78+3*sn(u*40)}L-15,92L0,${78+3*sn(u*40)}L15,92L30,${78+3*sn(u*40)}L44,92V104L30,92L15,106L0,92L-15,106L-30,92L-44,104Z`,'#fff',7),o:[[-86,-26,0],[84,-14,.5]].map(([x,y,o])=>{const q=fr(u*.7+o);return op(q<.8?1:(1-q)*5,drop(x*(1+.12*q),y+110*q,.6))}).join('')}),
+khush:u=>({tint:['#fff',0],b:brow('M-72,-40Q-48,-62 -24,-44','M24,-44Q48,-62 72,-40'),e:p('M-70,12Q-46,-24 -22,12M22,12Q46,-24 70,12','none',13),m:p('M-52,58Q0,72 52,58Q48,124 0,124T-52,58Z','#7A1420',8)+p('M-44,63Q0,76 44,63L40,78Q0,88 -40,78Z','#fff',0)+p('M-26,112Q0,90 26,112Q0,124 -26,112Z','#FF7B8A',0),o:c(-76,46,17,'#FF8FA0',0)+c(76,46,17,'#FF8FA0',0)}),
+lalach:u=>({tint:['#fff',0],b:brow('M-76,-38Q-50,-66 -22,-44','M22,-44Q50,-66 76,-38'),e:[-46,46].map(x=>g(x,8,1+.12*sn(u*9),0,c(0,0,36,'#35D04A',7),t('₹',0,20,58,'#fff',`stroke="${K}" stroke-width="7" paint-order="stroke"`))).join(''),m:p('M-50,66Q0,84 50,66Q46,118 0,118T-50,66Z','#7A1420',8)+p('M-6,96Q26,84 30,104V128Q14,148 0,128Z','#FF7B8A',7),o:drop(42,122+26*fr(u*1.1),.42)}),
+gussa:u=>({tint:['#FF2A1C',.34+.12*sn(u*8)],b:brow('M-80,-48L-20,-16','M80,-48L20,-16'),e:eye(25,20,sn(u*20)*2,2,9),m:r(-44,72,88,36,12,'#fff',8)+p('M-22,74V106M0,74V106M22,74V106M-42,90H42','none',5),o:g(196,-150,1.5+.14*sn(u*10),0,p('M-22,-8Q-6,-6 -8,-22M8,-22Q6,-6 22,-8M22,8Q6,6 8,22M-8,22Q-6,6 -22,8','none',20),p('M-22,-8Q-6,-6 -8,-22M8,-22Q6,-6 22,-8M22,8Q6,6 8,22M-8,22Q-6,6 -22,8','none',9,'#FF3B30'))}),
+dukh:u=>({tint:['#7FA6E8',.22],b:brow('M-76,-14Q-54,-30 -26,-48','M26,-48Q54,-30 76,-14'),e:eye(26,28,0,8,13)+p('M-74,-4Q-46,-22 -20,-14M20,-14Q46,-22 74,-4','none',8),m:p(`M-38,104Q0,${62+4*sn(u*9)} 38,104`,'none',12),o:[-52,52].map((x,j)=>p(`M${x-13},34Q${x-17},90 ${x*1.02-11},${126}H${x*1.02+13}Q${x+15},90 ${x+13},34Z`,'#6FD3FF',5)+p(`M${x},${46+fr(u*2+j*.4)*40}v20`,'none',6,'#fff')).join('')}),
+shock:u=>({tint:['#fff',.35],b:brow('M-76,-56Q-50,-86 -24,-62','M24,-62Q50,-86 76,-56'),e:eye(34,42,0,0,6),m:`<ellipse cx="0" cy="104" rx="30" ry="${34+4*sn(u*18)}" fill="#7A1420" stroke="${K}" stroke-width="8"/>`+p('M-18,124Q0,106 18,124Q0,140 -18,124Z','#FF7B8A',0)}),
+confuse:u=>({tint:['#fff',0],b:brow('M-74,-24Q-50,-34 -24,-28','M24,-54Q50,-78 74,-52'),e:eye(26,28,13*sn(u*2.6),-7,12),m:p('M-34,90Q-18,74 -2,90T34,86','none',12)}),
+idea:u=>({tint:['#fff',0],b:brow('M-72,-46Q-48,-70 -24,-50','M24,-50Q48,-70 72,-46'),e:eye(28,32,2,-6,15)+[-46,46].map(x=>spark(x+9,-2,.24,0,'#fff')).join(''),m:p('M-46,66Q0,82 46,66Q40,116 0,116T-46,66Z','#7A1420',8)+p('M-38,71Q0,84 38,71L34,84Q0,94 -34,84Z','#fff',0)})};
+// things round the person; u = seconds since the feeling started
+const fx={
+darr:u=>[[-150,-70,0],[152,-96,.33],[-150,40,.6],[150,26,.8]].map(([x,y,o])=>{const q=fr(u*.95+o);return op(q<.8?1:(1-q)*5,drop(x*(1+.18*q),y+130*q*q,1+.3*q,x<0?14:-14))}).join('')+[-1,1].map(d=>p(`M${d*196},-150q${d*24},24 0,48t0,48`,'none',12,'#BFD7FF')).join(''),
+khush:u=>[[-190,0,0],[190,-20,.35],[-150,-60,.62],[165,-90,.85]].map(([x,y,o],i)=>{const q=fr(u*.6+o);return op(sn(q*Math.PI)*1.6,heart(x+14*sn(u*4+i),y-190*q,.75+.2*sn(q*3),12*sn(u*3+i)))}).join('')+[[-215,-170,0],[222,-190,1],[-120,-265,2],[130,-275,3]].map(([x,y,i])=>spark(x,y,.5+.32*Math.abs(sn(u*3.4+i)),u*40+i*30)).join(''),
+lalach:u=>[0,1,2,3,4,5,6].map(i=>{const q=fr(u*.5+i*.143),x=[-290,250,-200,330,-330,190,290][i];return op(cl(q*8)*cl((1-q)*6),i%2?note(x,-370+440*q,.62,sn(u*3+i)*26):coin(x,-370+440*q,.8,sn(u*4+i)*30))}).join(''),
+gussa:u=>[-1,1].flatMap(d=>[0,.33,.66].map(o=>{const q=fr(u*1.3+o);return op(1.3-q*1.3,puff(d*(140+130*q),20-60*q,.38+.6*q))})).join('')+g(0,-205,1,0,...[-60,0,60].map((x,i)=>g(x,0,1,x*.3,p(`M-28,10C-46,-40 ${-10+8*sn(u*14+i)},-60 ${6*sn(u*12+i)},${-112-14*sn(u*11+i*2)}C16,-60 46,-40 28,10Z`,'#FF7A1F',8),p('M-13,8C-20,-22 0,-34 2,-58C10,-34 22,-20 13,8Z','#FFD21F',0)))),
+dukh:u=>g(0,-300+6*sn(u*2),1,0,...[0,1,2,3,4,5].map(i=>{const q=fr(u*1.5+i*.37);return op(1-q*.6,p(`M${-120+i*48},${50+110*q}l-8,30`,'none',10,'#6FD3FF'))}),p('M-140,50C-210,44 -196,-40 -128,-34C-116,-104 -14,-112 8,-62C52,-106 136,-78 130,-26C196,-34 204,46 140,50Z','#7D8BA1')),
+shock:u=>g(0,-20,1,0,...Array.from({length:14},(_,i)=>{const a=(-200+i*220/13)*Math.PI/180,q=1+.07*sn(u*22+i),R0=215*q,R1=(i%2?290:325)*q;return p(`M${R0*Math.cos(a)},${R0*Math.sin(a)}L${R1*Math.cos(a)},${R1*Math.sin(a)}`,'none',i%2?12:18,i%2?'#fff':'#FFD21F')})),
+confuse:u=>[[-205,-120,.8,-16],[0,-285,1.1,0],[205,-120,.8,16]].map(([x,y,s,q],i)=>g(x,y+12*sn(u*4+i*2),s*back((u-.12*i)/.3),q+8*sn(u*3+i),wh('?',0,50,170,['#4FC3FF','#FFD21F','#FF8FD0'][i]))).join(''),
+idea:u=>{const q=back((u-.1)/.35),on=u>.4&&!(u>.55&&u<.65);return g(0,-292,.86*Math.max(.01,q),5*sn(u*3),on?Array.from({length:9},(_,i)=>{const a=(-190+i*200/8)*Math.PI/180,k=1+.08*sn(u*9+i);return p(`M${104*k*Math.cos(a)},${-14+104*k*Math.sin(a)}L${150*k*Math.cos(a)},${-14+150*k*Math.sin(a)}`,'none',14,'#FFD21F')}).join(''):'',p('M-34,50C-34,16 -72,6 -72,-34A72,72 0 0 1 72,-34C72,6 34,16 34,50Z',on?'#FFE04A':'#C9D3DE'),p('M-18,46V4L0,20L18,4V46','none',7),r(-34,50,68,34,8,'#9AA6B4',8))}};
+const hairUp=u=>p('M-116,-6C-140,-70 -136,-130 -150,-196L-104,-160L-92,-236L-52,-180L-20,-262L14,-184L62,-244L76,-172L142,-206C126,-140 140,-80 114,-6C110,-32 102,-52 90,-66C58,-58 32,-74 16,-100C-8,-68 -52,-56 -84,-66C-100,-48 -110,-30 -116,-6Z','#2A1B18');
+const hair=p('M-116,-6C-150,-90 -128,-178 -48,-178C-34,-214 34,-216 54,-186C122,-186 144,-88 114,-6C110,-32 102,-52 90,-66C58,-58 32,-74 16,-100C-8,-68 -52,-56 -84,-66C-100,-48 -110,-30 -116,-6Z','#2A1B18')+p('M-86,-128Q-62,-156 -30,-152M20,-168Q52,-166 72,-146','none',8,'#5A3D33');
+const POSE={lalach:'none',shock:'head',idea:'point'};
+function emo(u,x,y,s,k,shirt='#4FC3FF',shade='#2D93CC',pose){
+ pose=pose??POSE[k]??'none';const f=F[k](u),z=back((u+.12)/.3);let blink=(u+.6)%2.9<.11&&!['khush','lalach'].includes(k);
+ const face=[p('M-104,8C-140,-8 -140,58 -98,52',SK),p('M104,8C140,-8 140,58 98,52',SK),p(FP,SK),`<path d="M60,-60C80,40 50,110 -20,136C-10,141 0,142 0,142C72,132 104,60 100,-50Z" fill="${SD}" opacity=".45"/>`,f.tint[1]?p(FP,f.tint[0],0,K,`opacity="${f.tint[1].toFixed(3)}"`):'',f.b,blink?p('M-70,12Q-46,24 -22,12M22,12Q46,24 70,12','none',10):f.e,p('M2,28Q16,50 -4,52','none',7,'#9B5A2E'),f.m,f.o||'',k=='shock'?hairUp(u):hair].join('');
+ // body language: fear shakes, joy jumps, anger trembles, sadness sinks, shock leaps back
+ const dx=k=='darr'?5*sn(u*38):k=='gussa'?4*sn(u*46):0,dy=k=='khush'?-46*Math.abs(sn(u*5.2)):k=='dukh'?16+5*sn(u*1.8):k=='shock'?-40*(1-eo(u/.4)):k=='lalach'?-10*Math.abs(sn(u*6)):6*sn(u*2.6),q=k=='dukh'?-4+1.5*sn(u*1.8):k=='confuse'?7*sn(u*1.9):k=='khush'?4*sn(u*5.2):1.4*sn(u*1.7);
+ const old=Z.face2('smile'),b=S2.man(0,0,1,'smile',shirt,shade,pose);if(!b.includes(old))throw Error('face not found');
+ return g(x,y,s,0,g(dx,dy,.88+.12*z,q,b.replace(old,face)),op(u/.15,fx[k](u)))}
+module.exports={emo,drop,heart,spark,puff,KINDS:Object.keys(F)};

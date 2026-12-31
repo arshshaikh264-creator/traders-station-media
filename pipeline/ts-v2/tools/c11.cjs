@@ -1,0 +1,13 @@
+// covers: @traders_station____ 118 (5 government websites for business)
+const {g,p,r,c,t,tube,burst,coin,note,lock,K,SK,SD}=require('./toon.cjs');
+const {X,OK,wh,man,phone,cal,paper,ln,row,awn,L1,L2}=require('./s2.cjs').k;
+const Y='#FFC21A',R='#FF3B30',G='#35F01A',GR='#5EE66B',B='#4FC3FF',O='#FFB03A',CR='#FFF6DF',W='#fff';
+const web=(x,y,w,h,col,q,name,s)=>g(x,y,1,q,r(-w/2,-h/2,w,h,28,CR,13)+p(`M${-w/2},${-h/2+76}V${-h/2+28}Q${-w/2},${-h/2} ${-w/2+28},${-h/2}H${w/2-28}Q${w/2},${-h/2} ${w/2},${-h/2+28}V${-h/2+76}Z`,col,11)+c(-w/2+38,-h/2+38,10,W,0)+c(-w/2+70,-h/2+38,10,W,0)+t(name,0,s*.36+36,s,K));
+const drop=(x,y,s=1)=>p(`M${x},${y}C${x-34*s},${y+50*s} ${x-30*s},${y+84*s} ${x},${y+84*s}C${x+30*s},${y+84*s} ${x+34*s},${y+50*s} ${x},${y}Z`,'#7FD6FF',8);
+const gov=(x,y,s)=>g(x,y,s,0,p('M-230,-90L0,-240L230,-90Z',O,13)+r(-210,-90,420,46,8,CR,12)+[-160,-55,55,160].map(a=>r(a-26,-44,52,190,6,W,11)).join('')+r(-240,146,480,54,10,CR,13)+p('M0,-240V-370','none',12)+r(6,-372,130,30,0,'#FF9933',7)+r(6,-342,130,30,0,W,7)+r(6,-312,130,30,0,'#2FA84F',7));
+const A={'118_M':()=>web(290,880,400,250,'#2F7BFF',-5,'UDYAM',88)+web(790,880,400,250,R,5,'ODR',120)+web(200,1190,330,220,'#22A24A',4,'TReDS',78)+web(880,1190,330,220,O,-4,'GeM',100)+man(500,1540,1.12,'happy',B,'#2D93CC','none')+web(870,1500,330,220,R,5,'CBIC',92)+burst(100,760,-140,Y,2)+burst(980,760,-35,Y,2),
+'118_A':()=>phone(290,1220,1.02,-6,t('CLIENT',0,-150,76,K),t('50 CALL',0,-50,66,'#D42222'),t('0 JAWAB',0,40,66,'#D42222'))+man(780,1500,1.25,'worried',O,'#D98A17','head')+drop(565,1140,1.1)+drop(1000,1130,1)+X(310,1405,1)+wh('PAISA?',800,960,130,Y,5),
+'118_B':()=>cal(270,1190,1.25,-7,'DIN','90',190)+X(170,1085,1)+cal(740,1140,1.55,5,'DIN','45',210)+man(330,1610,.95,'happy',GR,'#38B544','none')+OK(930,1410,1.3)+coin(660,1580,1.2)+coin(820,1660,1)+burst(980,760,-35,Y,2),
+'118_C':()=>gov(320,1230,1.05)+man(800,1520,1.15,'happy',B,'#2D93CC','none')+g(560,1010,1,-8,r(-75,-65,150,130,12,'#D98A47',12)+p('M0,-65V65','none',10))+g(730,930,1,10,r(-65,-55,130,110,12,'#E8A55E',12)+p('M0,-55V55','none',10))+coin(480,1540,1.2)+coin(600,1640,1)+burst(980,800,-35,Y,2)};
+const T={'118_M':['HAR BUSINESS WALE KO','5 SARKARI WEBSITE',Y,'5vi wali nakli notice pakadti hai'],'118_A':['CLIENT NE PAISA','ROK LIYA?','#FF4438','Sarkaar ki ye website kholo'],'118_B':['COMPANY BOLE 90 DIN','KANOON BOLE 45!',G,'Der hui toh byaaj bhi milega'],'118_C':['SARKAAR TUMHARI','GRAAHAK BANEGI?',Y,'GeM par maal kaise bechein']};
+module.exports=Object.keys(A).map(n=>({n,bg:T[n][2]=='#FF4438'?'#2a1420':'#10231a',l1:[T[n][0],L1(T[n][0])],l2:[T[n][1],L2(T[n][1]),T[n][2]],sub:T[n][3],art:A[n]}));

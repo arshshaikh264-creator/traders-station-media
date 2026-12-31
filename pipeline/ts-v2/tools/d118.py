@@ -1,0 +1,9 @@
+import json
+B='/home/user/tsm/'; p=B+'MEMORY.md'; s=open(p).read()
+assert s.count('- Done up to reel 117 (M')==1 and s.count('Next reel number: 118.')==1
+s=s.replace('- Done up to reel 117 (M','- Done up to reel 118 (M'); s=s.replace('Next reel number: 118.','Next reel number: 119. 118 business-5-sarkari-websites (finance.bros.in DhmX6yChy15, 31 Dec 2026, folders 2026-12-31-…): READY, evergreen. M (cartoon with emotion effects) and A: Udyam, MSME ODR, TReDS, GeM, CBIC notice check. B the 45-day payment rule. C selling to the government on GeM.')
+r='- M VIDEO EMOTIONS (user, 31 Dec 2026, both pages, from reel 118 on): the cartoon character shows feelings with added effects, not only bigger eyes: sweat for fear, hearts and sparkles for happy, and so on. Tool: pipeline/ts-v2/tools/toonvid/emo.cjs, 8 kinds (darr, khush, lalach, gussa, dukh, shock, confuse, idea); use in 4 to 6 places a reel, timed to the voice.\n'
+if 'M VIDEO EMOTIONS' not in s: s=s.replace('- Done up to reel 118 (M',r+'- Done up to reel 118 (M',1)
+open(p,'w').write(s)
+p=B+'pipeline/trial-reels/keywords.json'; d=json.load(open(p)); d['business-5-sarkari-websites']='Udyam registration free, MSME ODR portal, client payment nahi de raha, TReDS bill discounting, GeM portal seller registration, MSME 45 days payment rule, GST notice DIN verify, small business government websites, dukaandaar business tips Hindi'; d['arshad-bunker-6-mahine']='emergency fund kya hota hai, emergency fund kitna hona chahiye, billionaire bunker, Sam Altman bunker, Mark Zuckerberg Hawaii bunker, 6 mahine ka kharch, emergency kit list, health insurance, savings account FD'; json.dump(d,open(p,'w'),ensure_ascii=False,indent=2); open(p,'a').write('\n')
+p=B+'pipeline/ts-v2/brand/music_sequence.json'; s=open(p).read(); a='"117": "creator songs (M, A, B, C)"'; assert s.count(a)==1; open(p,'w').write(s.replace(a,a+',\n    "118": "creator songs (M, A, B, C)"')); json.load(open(p))
