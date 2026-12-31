@@ -1,0 +1,11 @@
+TITLE='Nifty gap and January'
+BEATS=[['b1', 0, 9.28, 'RAJU KI DUKAAN'], ['b2', 9.28, 15.71, 'GAP KYA HOTA HAI?'], ['b3', 15.71, 18.42, 'NIFTY KA GAP'], ['b4', 18.42, 26.76, 'KYA HAR GAP BHARTA HAI?'], ['b5', 26.76, 33.75, 'PAR KITNI JALDI?'], ['b6', 33.75, 45.66, 'GAP DEKHKAR'], ['b7', 45.66, 999, 'KISKO BHEJOGE?']]
+BODY0=[(0, 'Socho, Raju ki *SABZI KI DUKAAN* hai'), (2.57, 'Raat ko tamatar, *₹40* kilo par band hua'), (5.53, 'Subah mandi se *KHABAR* aayi, aur bhaav seedhe *₹60* par khula!'), (9.33, '*40* aur *60* ke beech, *EK BHI* tamatar nahi bika'), (13.01, 'Bas, isi khaali jagah ko *GAP* kehte hain'), (15.76, '*NIFTY* mein bhi, *5 NOVEMBER* ko yahi hua'), (18.47, 'Log kehte hain, *HAR GAP* bharta hai'), (21.47, 'Toh humne, *2 SAAL* ke saare gap *GINE*'), (24.34, '*38* mein se, *35 BHAR GAYE!*'), (26.81, 'Par *5 DIN* ke andar, sirf *18* bhare'), (30.39, 'Aur *4 GAP* ko, lagbhag *10 MAHINE* ya zyada lag gaye!'), (33.8, 'Isliye gap dekhkar, ye *3 GALTIYAAN* mat karna'), (37.93, '*1.* Ye maan lena, ki gap *KAL HI* bharega'), (41.0, '*2.* *UDHAAR KE PAISE* laga dena'), (43.3, '*3.* *BINA STOP LOSS* ke baithe rehna'), (45.71, 'Ye reel *US DOST* ko bhejo, jo har gap par *DAANV* lagata hai'), (49.21, 'aur *FOLLOW* kar lo')]
+HOOK={'B': [(0, 'Nifty ke chart mein, ek *KHAALI JAGAH* hai!'), (2.89, 'Us din, Nifty wahan *1 SECOND* bhi nahi ruka'), (6.89, 'Aur ab, *SABKI NAZAR* usi par hai!')]}
+HOOKE={'B': [['sc', -0.6, 2.84, 'pbKhali', -0.6], ['sc', 2.89, 6.84, 'pbSecon', 2.89], ['sc', 6.89, None, 'pbNazar', 6.89]]}
+BODYE=[['sc', 0.05, 2.52, 'pbSabzi', 0.05], ['sc', 2.57, 5.48, 'pbT40', 2.57], ['sc', 5.53, 9.28, 'pbT60', 5.53], ['sc', 9.33, 12.96, 'pbBik', 9.33], ['sc', 13.01, 15.71, 'pbGapK', 13.01], ['sc', 15.76, 18.42, 'pbNif5', 15.76], ['sc', 18.47, 21.42, 'pbHar', 18.47], ['sc', 21.47, 24.29, 'pbGin', 21.47], ['sc', 24.34, 26.76, 'pb35', 24.34], ['sc', 26.81, 30.34, 'pb18', 26.81], ['sc', 30.39, 33.75, 'pb4G', 30.39], ['sc', 33.8, 37.88, 'pb3Gal', 33.8], ['sc', 37.93, 40.95, 'pbKal', 37.93], ['sc', 41.0, 43.25, 'pbUdh', 41.0], ['sc', 43.3, 45.66, 'pbStop', 43.3], ['sc', 45.71, 49.16, 'pbDost', 45.71], ['follow', 49.21, None]]
+HEADS={}
+HOOKH={}
+TURN=24.34
+Q=43.3
+RISERS=[15.76, 24.34]
