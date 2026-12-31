@@ -1731,6 +1731,15 @@
         "timely": "M and A: news as of 31 Dec 2026; best in January. Check again if any of the seven IPOs gets a date or price. B is evergreen. C: check first if Zepto brings its IPO back.",
         "note": "Three different videos: M and A (7 big IPOs of 2027: whose pocket the money goes to), B (Ramesh's shop: offer for sale and fresh issue), C (cinematic film clips: why Zepto's IPO is paused). Covers in covers/. Captions in captions/.",
         "trials_status": "ready: M and A-C, use video/arshad_ipo_2027_paisa_kiska_<M,A-C>_kw.mp4"
+      },
+      {
+        "folder": "reels/2026-12-31-arshad-market-ya-limit",
+        "account": "arshad_76__",
+        "page_version": "M",
+        "trial_versions": "A-C",
+        "timely": "Evergreen, any day.",
+        "note": "Three different videos: M and A (2 friends, market order and limit order, slippage), B (night order, morning gap), C (cinematic film clips: every share has 2 prices, the spread). Covers in covers/. Captions in captions/.",
+        "trials_status": "ready: M and A-C, use video/arshad_market_ya_limit_<M,A-C>_kw.mp4"
       }
     ]
   },

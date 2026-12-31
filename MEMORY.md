@@ -959,6 +959,14 @@ User: "Generate a full 3D version with high quality and 60FPS … best for insta
 "For Arshad We have To create the Carusal Image Post and source will be our Reel only. In a Atleast one with same rule as Traders station": understood as one a day. SOURCE changed by the user on 28 Dec 2026 ("ok shift 2 to arshad for carousels"): the creator aismmarkets first, and our own Arshad reels when it has nothing new that fits. Own style, never the Traders Station theme or course slide. How: `pipeline/arshad-carousel/README.md`. Sets: `carousels/<date>-arshad-<topic>/`. READY: `carousels/2026-12-26-arshad-six-websites`, `carousels/2026-12-27-arshad-lok-adalat-challan` (timely: before 4 January, never after 7 January). The manager schedules.
 - 28 Dec 2026: carousels/2026-12-28-arshad-demat-5-cheezein (READY, evergreen), from our reel r89.
 
+## r120 · Market order or limit order (@arshad_76__, 31 Dec 2026)
+Folder `reels/2026-12-31-arshad-market-ya-limit` (M, A, B, C). From https://www.instagram.com/reel/DhmnfTFPe8F/ (dollarswithprasad; never its creator or title; its drawings are used whole in A and B).
+- Evergreen, any day.
+- All prices are examples. Evergreen.
+- M is in the animated cartoon look with emotion effects. A and B this page's usual look. C is the cinematic B-roll look; its clips are in clips_used.json.
+- Music: creators' own songs, voice removed: M DhmnfT (the reference's own), A Strategy, B Dhjz, C Dhhp.
+- Sources: build/SOURCES.md.
+
 ## r119 · 7 IPOs of 2027, whose pocket the money goes to (@arshad_76__, 31 Dec 2026)
 Folder `reels/2026-12-31-arshad-ipo-2027-paisa-kiska` (M, A, B, C). From https://www.instagram.com/reel/DhnHlKysuS3/ (legitfinancials; never its creator or title; its other pictures are used whole in A and B).
 - M and A: news as of 31 Dec 2026; best in January. Check again if any of the seven IPOs gets a date or price. B is evergreen. C: check first if Zepto brings its IPO back.
