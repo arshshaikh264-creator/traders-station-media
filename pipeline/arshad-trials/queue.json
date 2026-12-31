@@ -1608,7 +1608,7 @@
         "page_version": "M",
         "trial_versions": "none",
         "timely": "evergreen",
-        "status": "Booked in vidIQ at 12:15 PM: quote 1 Thu 31 Dec, 2 Fri 1 Jan, 3 Sat 2 Jan",
+        "status": "Booked in vidIQ: quote 1 Thu 31 Dec 10:30 PM, 2 Fri 1 Jan and 3 Sat 2 Jan 7:30 AM",
         "note": "3 quote reels. Main feed, as reels, music already inside. One at a time. See notes.md."
       },
       {
@@ -2042,7 +2042,7 @@
         "cd76f523-91d9-4af0-8cc3-be157a84af11"
       ],
       "2026-12-30-quote-1-M": [
-        "Thu 31 Dec 12:15 PM",
+        "Thu 31 Dec 10:30 PM",
         "db1d59fe-620e-4143-9ea2-b0fe3661487a"
       ],
       "2026-12-30-bhagwan-bharose-M": [
@@ -2058,7 +2058,7 @@
         "69cfc3b7-c3ff-483b-af98-1377b4f6a15f"
       ],
       "2026-12-30-quote-2-M": [
-        "Fri 1 Jan 12:15 PM",
+        "Fri 1 Jan 7:30 AM",
         "448e439d-8a48-4e0f-a2ee-a6dfea9e09cd"
       ],
       "2026-12-30-un-cuba-veto-paise-ka-sabak-M": [
@@ -2106,35 +2106,35 @@
         "f50a30e3-9ee5-44a2-b6bc-1646c34c5fe4"
       ],
       "2026-12-30-quote-3-M": [
-        "Sat 2 Jan 12:15 PM",
+        "Sat 2 Jan 7:30 AM",
         "64124bc2-6315-43ed-9db5-f1427d7cb052"
       ],
       "2026-12-31-quote-4-M": [
-        "Sun 3 Jan 12:15 PM",
+        "Sun 3 Jan 7:30 AM",
         "d49c89d5-26f9-4577-8768-e0199125edad"
       ],
       "2026-12-31-quote-5-M": [
-        "Mon 4 Jan 12:15 PM",
+        "Mon 4 Jan 7:30 AM",
         "1ac6d039-4414-48cd-8f0b-75ec79bc9015"
       ],
       "2026-12-31-quote-6-M": [
-        "Tue 5 Jan 12:15 PM",
+        "Tue 5 Jan 7:30 AM",
         "61a3e0eb-fa2f-402e-b11b-8eda0323e50a"
       ],
       "2026-12-31-quote-7-M": [
-        "Wed 6 Jan 12:15 PM",
+        "Wed 6 Jan 7:30 AM",
         "acde5261-0dbe-4389-9efe-5fb45e599225"
       ],
       "2026-12-31-quote-8-M": [
-        "Thu 7 Jan 12:15 PM",
+        "Thu 7 Jan 7:30 AM",
         "7830a173-e7d7-4d2e-89ed-6c4dba9c1cf8"
       ],
       "2026-12-31-quote-9-M": [
-        "Fri 8 Jan 12:15 PM",
+        "Fri 8 Jan 7:30 AM",
         "0e4a0600-2b5e-4f06-b785-c2f02522fa12"
       ],
       "2026-12-31-quote-10-M": [
-        "Sat 9 Jan 12:15 PM",
+        "Sat 9 Jan 7:30 AM",
         "bbba6cef-2daa-467a-b9d8-3c3b552d2a98"
       ]
     },
@@ -2728,7 +2728,7 @@
         "dff70275-4c25-41b6-9feb-488dbca47c7e"
       ],
       "2026-12-28-321-overtrading-B": [
-        "Sat 2 Jan 7:30 AM",
+        "Fri 1 Jan 9:30 PM",
         "f46a85c3-f804-4405-90fc-f2db58cc9b92"
       ],
       "2026-12-28-321-overtrading-C": [
@@ -2900,7 +2900,7 @@
         "4819e9a8-8a7b-4a25-98b4-9c536fcab85d"
       ],
       "2026-12-30-bhagwan-bharose-B": [
-        "Mon 4 Jan 5:30 PM",
+        "Mon 4 Jan 4:30 PM",
         "f34461cb-47dc-446c-96f5-685f597468d8"
       ],
       "2026-12-30-bhagwan-bharose-C": [
@@ -3056,7 +3056,7 @@
         "2bffd917-aa30-44e7-9fa6-882a75480f14"
       ],
       "2026-12-31-gold-loan-rbi-niyam-C": [
-        "Wed 6 Jan 5:30 PM",
+        "Wed 6 Jan 4:30 PM",
         "0795be86-4609-4678-a84c-d75553bd8c6c"
       ],
       "2026-12-31-gold-loan-rbi-niyam-B": [

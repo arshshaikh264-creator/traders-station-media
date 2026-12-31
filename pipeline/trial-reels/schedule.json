@@ -360,5 +360,5 @@
     "2026-12-31-quote-9-m": "2027-01-08T07:00:00+05:30",
     "2026-12-31-quote-10-m": "2027-01-09T07:00:00+05:30"
   },
-  "_main_times_test": "User OK 30 Dec 2026: Traders Station mains at the chart times 30 Dec 2026 to 5 Jan 2027. Mon Tue 9, 10:30 AM, 12 PM; Wed 9 AM, 12, 4:30 PM; Thu Fri Sun 6, 7:30, 9 PM; Sat 12, 2:30 (2 PM is Arshad main), 7:30 PM. Carousel 3 PM on Mon Tue Wed Sat, 12 PM on Thu Fri Sun. From 6 Jan back to 9 AM, 3 PM, 7 PM unless the user decides otherwise."
+  "_times": "Since 31 Dec 2026 (user: \"i want a decent gap on each post\"): quote 7 AM, mains 9 AM, 6 PM, 9 PM, carousel 12 PM, 3 PM kept free for the performance post; Trials only at 8, 10, 10:30, 11, 13, 14, 14:30, 16, 16:30, 17, 19, 19:30, 20, 22, 23."
 }
