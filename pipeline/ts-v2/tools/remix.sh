@@ -1,0 +1,2 @@
+# remix.sh <reelDir> V track MGdB dest : new mix joined to the finished picture (no second encode)
+cd $1; D=$1; export MG=$4; mv out/final_$2.mp4 out/pic_$2.mp4; bash ../lib/story/mix.sh $D $2 "$3" 0; ffmpeg -nostdin -v error -y -i out/pic_$2.mp4 -i audio/mix_$2.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 256k -shortest -movflags +faststart out/final_$2.mp4 && unlink out/pic_$2.mp4; [ -n "$5" ] && cp out/final_$2.mp4 $5
