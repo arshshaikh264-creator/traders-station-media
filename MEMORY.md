@@ -963,6 +963,7 @@ Folder `reels/2026-12-31-arshad-bunker-6-mahine` (M, A, B, C). From https://www.
 - M is in the animated cartoon look with emotion effects (user, 31 Dec 2026). A and B this page's usual look. C is the cinematic B-roll look; its clips are in clips_used.json.
 - Music: creators' own songs, voice removed: M Dhme (the reference's own), A DhkY, B Dhid, C Dhh4w.
 - Sources: build/SOURCES.md.
+- Lined up 31 Dec (manager chat): M main Wed 6 Jan 8 PM; Trials B Fri 8 Jan 1 PM, C Sat 9 Jan 10 PM, A Mon 11 Jan 9 PM. Mutual fund M moved to Wed 13 Jan 8 PM. Traders Station's 5 business websites: B 7 Jan, C 8 Jan, M main 11 Jan 9 PM, A 13 Jan; its captions now say that the 45-day rule and ODR cases are for makers and service providers, not plain traders.
 
 ## r117 · GST bills, 3 reliefs (@arshad_76__, 31 Dec 2026)
 Folder `reels/2026-12-31-arshad-gst-3-rahat` (M, A, B, C). From https://www.instagram.com/reel/Dhk82HZKWFy/ (financebyankita; never its creator or title; it shows only its creator, so all pictures are our own).

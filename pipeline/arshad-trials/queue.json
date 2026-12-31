@@ -1718,7 +1718,7 @@
         "trial_versions": "A-C",
         "timely": "M and A: talked about this week (senator's post of 27 December), best within two weeks. B and C are evergreen.",
         "note": "Three different videos: M and A (billionaires' bunkers: what the papers prove, and our own 'bunker' of 6 months' expenses, health insurance and cash), B (3-day home emergency list), C (cinematic film clips: emergency fund example from Rs 5,000 a month). Covers in covers/. Captions in captions/.",
-        "trials_status": "ready: M and A-C, use video/arshad_bunker_6_mahine_<M,A-C>_kw.mp4"
+        "trials_status": "SCHEDULED 31 Dec 2026 in vidIQ, see _moves_2026_12_26_e"
       }
     ]
   },
@@ -2027,7 +2027,7 @@
         "a18bb01e-d26d-4f4f-95fa-d444f64be52b"
       ],
       "2026-12-28-mutual-fund-rapid-fire-M": [
-        "Wed 6 Jan 8:00 PM",
+        "Wed 13 Jan 8:00 PM",
         "ac8ca5f4-07d2-418b-a056-a519a49a18df"
       ],
       "2026-12-28-support-resistance-kya-hai-M": [
@@ -2145,6 +2145,10 @@
       "2026-12-31-quote-10-M": [
         "Sat 9 Jan 7:30 AM",
         "bbba6cef-2daa-467a-b9d8-3c3b552d2a98"
+      ],
+      "2026-12-31-bunker-6-mahine-M": [
+        "Wed 6 Jan 8:00 PM",
+        "ec2414b9-3655-46a3-8beb-653381bc15f0"
       ]
     },
     "trials": {
@@ -3075,6 +3079,18 @@
       "2026-12-31-gold-loan-rbi-niyam-A": [
         "Sat 9 Jan 12:00 PM",
         "9187d220-2e66-4aa0-bf57-411f2c6636db"
+      ],
+      "2026-12-31-bunker-6-mahine-B": [
+        "Fri 8 Jan 1:00 PM",
+        "e6803cc2-b044-484f-a797-7f9d9cbccac7"
+      ],
+      "2026-12-31-bunker-6-mahine-C": [
+        "Sat 9 Jan 10:00 PM",
+        "73314c25-8265-49f6-8b6b-7fc834158526"
+      ],
+      "2026-12-31-bunker-6-mahine-A": [
+        "Mon 11 Jan 9:00 PM",
+        "eb370138-3c17-477c-a3e4-e6bb2d90b2b3"
       ]
     }
   },
