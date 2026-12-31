@@ -1697,7 +1697,7 @@
         "trial_versions": "A-C",
         "timely": "Evergreen. Recheck if RBI changes the gold loan rules.",
         "note": "Three different videos: M and A (3 RBI rules for your pledged gold, and the certificate to ask for), B (how much loan on Rs 1 lakh of gold, and what happens if an instalment is missed), C (cinematic film clips: 4 things before pledging family gold). No loan advice. Covers in covers/. Captions in captions/.",
-        "trials_status": "ready: M and A-C, use video/arshad_gold_loan_rbi_niyam_<M,A-C>_kw.mp4"
+        "trials_status": "SCHEDULED 31 Dec 2026 in vidIQ, see _moves_2026_12_26_e"
       },
       {
         "folder": "reels/2026-12-31-arshad-gst-3-rahat",
@@ -1706,7 +1706,7 @@
         "trial_versions": "A-C",
         "timely": "M and A: news of 28 December, best within a week. Recheck for the President's assent before posting: they say it is still pending and that the changes start on 1 April 2027. B and C are evergreen.",
         "note": "Three different videos: M and A (GST bills: no arrest power, criminal limit Rs 5 crore, no notice below Rs 10,000), B (GST notice: real or fake), C (cinematic film clips: 4 shop habits). Not legal advice. Covers in covers/. Captions in captions/.",
-        "trials_status": "ready: M and A-C, use video/arshad_gst_3_rahat_<M,A-C>_kw.mp4"
+        "trials_status": "SCHEDULED 31 Dec 2026 in vidIQ, see _moves_2026_12_26_e"
       }
     ]
   },
@@ -2063,7 +2063,7 @@
         "dae964f6-5fbb-4c25-a2c8-3ed81293f53f"
       ],
       "2026-12-29-ltcg-stt-collection-M": [
-        "Fri 1 Jan 2:00 PM",
+        "Wed 13 Jan 2:00 PM",
         "bf779b5c-cdd7-4e4d-8197-c5d5eb27d905"
       ],
       "2026-12-29-ek-strategy-50-trade-M": [
@@ -2093,6 +2093,14 @@
       "2026-12-30-digital-arrest-code-word-M": [
         "Wed 13 Jan 10:00 AM",
         "8b805ec6-ea18-427c-9593-788396977e7f"
+      ],
+      "2026-12-31-gst-3-rahat-M": [
+        "Fri 1 Jan 2:00 PM",
+        "7d9101ad-cf35-439f-b1b7-88d7d8bba9fd"
+      ],
+      "2026-12-31-gold-loan-rbi-niyam-M": [
+        "Wed 13 Jan 8:00 PM",
+        "f50a30e3-9ee5-44a2-b6bc-1646c34c5fe4"
       ]
     },
     "trials": {
@@ -2999,6 +3007,30 @@
       "2026-12-30-digital-arrest-code-word-A": [
         "Fri 8 Jan 4:00 PM",
         "67ea4a29-4f24-49b5-990e-ad0d2b449746"
+      ],
+      "2026-12-31-gst-3-rahat-A": [
+        "Wed 6 Jan 12:30 PM",
+        "efbb2365-2d7b-4639-af35-c2d01a4664fe"
+      ],
+      "2026-12-31-gst-3-rahat-B": [
+        "Fri 8 Jan 11:00 AM",
+        "ed474296-8b75-43ae-8a9d-3a58c9928512"
+      ],
+      "2026-12-31-gst-3-rahat-C": [
+        "Sun 10 Jan 11:00 AM",
+        "2bffd917-aa30-44e7-9fa6-882a75480f14"
+      ],
+      "2026-12-31-gold-loan-rbi-niyam-C": [
+        "Wed 6 Jan 5:30 PM",
+        "0795be86-4609-4678-a84c-d75553bd8c6c"
+      ],
+      "2026-12-31-gold-loan-rbi-niyam-B": [
+        "Thu 7 Jan 7:00 PM",
+        "c616532e-1e74-44fa-ba66-a913846b514d"
+      ],
+      "2026-12-31-gold-loan-rbi-niyam-A": [
+        "Sat 9 Jan 12:00 PM",
+        "9187d220-2e66-4aa0-bf57-411f2c6636db"
       ]
     }
   },
