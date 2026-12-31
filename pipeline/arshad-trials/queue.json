@@ -1730,7 +1730,8 @@
         "trial_versions": "A-C",
         "timely": "M and A: news as of 31 Dec 2026; best in January. Check again if any of the seven IPOs gets a date or price. B is evergreen. C: check first if Zepto brings its IPO back.",
         "note": "Three different videos: M and A (7 big IPOs of 2027: whose pocket the money goes to), B (Ramesh's shop: offer for sale and fresh issue), C (cinematic film clips: why Zepto's IPO is paused). Covers in covers/. Captions in captions/.",
-        "trials_status": "ready: M and A-C, use video/arshad_ipo_2027_paisa_kiska_<M,A-C>_kw.mp4"
+        "trials_status": "ready: M and A-C, use video/arshad_ipo_2027_paisa_kiska_<M,A-C>_kw.mp4",
+        "status": "DONE: scheduled 31 Dec 2026: M Sat 2 Jan 8 PM, B 7 Jan 9 PM, C 8 Jan 11 PM, A 10 Jan 12 PM IST. Do not schedule again."
       },
       {
         "folder": "reels/2026-12-31-arshad-market-ya-limit",
@@ -1739,7 +1740,8 @@
         "trial_versions": "A-C",
         "timely": "Evergreen, any day.",
         "note": "Three different videos: M and A (2 friends, market order and limit order, slippage), B (night order, morning gap), C (cinematic film clips: every share has 2 prices, the spread). Covers in covers/. Captions in captions/.",
-        "trials_status": "ready: M and A-C, use video/arshad_market_ya_limit_<M,A-C>_kw.mp4"
+        "trials_status": "ready: M and A-C, use video/arshad_market_ya_limit_<M,A-C>_kw.mp4",
+        "status": "DONE: scheduled 31 Dec 2026: M Thu 14 Jan 10 AM, B 15 Jan 11 AM, C 16 Jan 12 PM, A 17 Jan 1 PM IST. Do not schedule again."
       },
       {
         "folder": "reels/2026-12-31-arshad-plane-aur-stop-loss",
@@ -1748,7 +1750,8 @@
         "trial_versions": "A-C",
         "timely": "Evergreen, any day (the SEBI number is for 2025-26; check after the next SEBI study).",
         "note": "Three different videos: M and A (the plane that came back, profit screenshots and stop loss), B (success stories are half the truth), C (cinematic film clips: a pilot decides when to turn back; 50% loss needs 100%). Covers in covers/. Captions in captions/.",
-        "trials_status": "ready: M and A-C, use video/arshad_plane_aur_stop_loss_<M,A-C>_kw.mp4"
+        "trials_status": "ready: M and A-C, use video/arshad_plane_aur_stop_loss_<M,A-C>_kw.mp4",
+        "status": "DONE: scheduled 31 Dec 2026: M Thu 14 Jan 2 PM, B 15 Jan 4 PM, C 16 Jan 6 PM, A 17 Jan 7 PM IST. Do not schedule again."
       }
     ]
   },
@@ -1985,7 +1988,7 @@
         "6fcce8e4-af63-433f-a9da-16db84867719"
       ],
       "swp-M": [
-        "Sat 2 Jan 8:00 PM",
+        "Wed 13 Jan 10:00 AM",
         "887dbdee-f907-4a5b-8d20-7ca8ec0c1efe"
       ],
       "six-websites-M": [
@@ -2179,6 +2182,18 @@
       "2026-12-31-bunker-6-mahine-M": [
         "Wed 6 Jan 8:00 PM",
         "ec2414b9-3655-46a3-8beb-653381bc15f0"
+      ],
+      "2026-12-31-ipo-2027-paisa-kiska-M": [
+        "Sat 2 Jan 8:00 PM",
+        "77130dd0-f71b-42ba-9218-e200db592461"
+      ],
+      "2026-12-31-market-ya-limit-M": [
+        "Thu 14 Jan 10:00 AM",
+        "0114e870-a36b-4745-8852-9743ce364129"
+      ],
+      "2026-12-31-plane-aur-stop-loss-M": [
+        "Thu 14 Jan 2:00 PM",
+        "8fc256d8-5a5f-4f4d-80d2-fc226856b70c"
       ]
     },
     "trials": {
@@ -3121,6 +3136,42 @@
       "2026-12-31-bunker-6-mahine-A": [
         "Mon 11 Jan 9:00 PM",
         "eb370138-3c17-477c-a3e4-e6bb2d90b2b3"
+      ],
+      "2026-12-31-ipo-2027-paisa-kiska-B": [
+        "Thu 7 Jan 9:00 PM",
+        "7ff31343-d4d0-4893-b7cb-99738d224acf"
+      ],
+      "2026-12-31-ipo-2027-paisa-kiska-C": [
+        "Fri 8 Jan 11:00 PM",
+        "94f64fa5-7a7b-4fa2-ad2f-87e238227b02"
+      ],
+      "2026-12-31-ipo-2027-paisa-kiska-A": [
+        "Sun 10 Jan 12:00 PM",
+        "b6c0db46-6ac9-434b-ad1d-3954b68c69f8"
+      ],
+      "2026-12-31-market-ya-limit-B": [
+        "Fri 15 Jan 11:00 AM",
+        "590240a3-a39d-4d1f-a9d4-d7f5e2d754d4"
+      ],
+      "2026-12-31-market-ya-limit-C": [
+        "Sat 16 Jan 12:00 PM",
+        "50424fee-f4fb-4ad2-8b69-4c9ad0b6878e"
+      ],
+      "2026-12-31-market-ya-limit-A": [
+        "Sun 17 Jan 1:00 PM",
+        "83fa0660-aa1e-4ee4-ab1a-f75b1c04de2b"
+      ],
+      "2026-12-31-plane-aur-stop-loss-B": [
+        "Fri 15 Jan 4:00 PM",
+        "ebf03eff-3fde-43e5-9ac7-92b27f5efa99"
+      ],
+      "2026-12-31-plane-aur-stop-loss-C": [
+        "Sat 16 Jan 6:00 PM",
+        "d85ba5fd-d393-4794-b034-cef5242833ab"
+      ],
+      "2026-12-31-plane-aur-stop-loss-A": [
+        "Sun 17 Jan 7:00 PM",
+        "3e3dab11-31c9-48f5-97d2-81098d18de14"
       ]
     }
   },
