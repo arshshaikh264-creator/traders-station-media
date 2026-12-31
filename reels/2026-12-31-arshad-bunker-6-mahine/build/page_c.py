@@ -1,0 +1,21 @@
+src=open('/tmp/claude-0/s/218940710459/scratchpad/mkc115.py').read(); exec(src[:src.index("mk('r115c'")])
+mk('r118c','r117c','Misaal samjhane ke liye. Education only.',[
+('hC',0,'villa','8435623',2,.5,'ARABPATI KA BUNKER','CRORES KA','YL','crores',[["deep_whoosh",0,.35],c('crores',.4)],''),
+('hC',1,'jar','13107027',1,.5,'TUMHARA BUNKER','₹5,000 SE SHURU','GL','₹5,000',[c('₹5,000',.4,'cash_register')],''),
+('bC',0,'tunnel','856134',2,.5,'1 HAI ZAMEEN KE NEECHE','CHHUPNE KE LIYE','RR','chhupne',[W,c('chhupne',.4)],''),
+('bC',1,'candle','7675225',1,.78,'DOOSRA, BURE WAQT MEIN','KHADE REHNE KE LIYE','YL','khade',[c('khade',.4,'magic_reveal')],''),
+('bC',2,'piggy','7829075',1,.55,'USKA NAAM HAI','EMERGENCY FUND','GL','emergency',[c('emergency',.45,'magic_reveal')],''),
+('bC',3,'ghar','9346274',1,.5,'RAVI KA GHAR CHALTA HAI','₹25,000 MEIN','YL','₹25,000',[c('₹25,000',.4)],''),
+('bC',4,'rupee','4112664',1,.8,'6 MAHINE KA KHARCH','₹1.5 LAKH','GL','₹1.5',[c('₹1.5',.45,'cash_register')],''),
+('bC',5,'soch','13801294',1,.5,'RAKAM LAGTI HAI','BADI, NA?','RR','badi',[["riser",.05,.2]],''),
+('bC',6,'gin','19498134',1,.5,'HAR MAHINE ALAG','₹5,000','YL','₹5,000',[c('₹5,000',.4)],''),
+('bC',7,'plan','856299',7,.85,'BUNKER TAIYAAR','DHAI SAAL MEIN','GL','dhai',[c('taiyaar!',.45,'magic_reveal')],''),
+('bC',8,'galti','7534964',1,.5,'PAR MAT KARNA','YE 1 GALTI','RR','1',[["vine_boom",'galti',.4]],''),
+('bC',9,'phone','7698901',0,.5,'YE PAISA SHARE MEIN','MAT DAALNA','RR','share',[c('mat',.4,'wrong')],''),
+('bC',10,'girta','3945008',6,.5,'BURE DIN AUR GIRTA BAZAAR','SAATH AA SAKTE HAIN','RR','saath',[["vine_boom",'saath',.35]],''),
+('bC',11,'card','7055350',3,.8,'ISE RAKHO','SAVINGS YA FD MEIN','GL','savings',[c('savings',.4),c('fd',.4)],''),
+('bC',12,'chaabi','7646797',0,.5,'JAHAN SE NIKAL SAKE','JALDI','YL','jaldi',[c('jaldi',.4)],''),
+('bC',13,'toofan','1575720',2,.5,'DUNIYA KAB KHATAM HOGI?','KISI KO NAHI PATA','YL','nahi',[["riser",.05,.2]],''),
+('bC',14,'report','6129924',1,.4,'NAUKRI YA BEEMARI KA','JHATKA KABHI BHI','RR','jhatka',[["vine_boom",'jhatka',.4]],''),
+('bC',15,'jaar2','7710770',0,.5,'USSE PEHLE ALAG RAKHO','PEHLA PAISA','GL','pehla',[c('alag',.4,'cash_register')],''),
+],'last',('7184176',1,.5,16))

@@ -956,6 +956,14 @@ User: "Generate a full 3D version with high quality and 60FPS … best for insta
 "For Arshad We have To create the Carusal Image Post and source will be our Reel only. In a Atleast one with same rule as Traders station": understood as one a day. SOURCE changed by the user on 28 Dec 2026 ("ok shift 2 to arshad for carousels"): the creator aismmarkets first, and our own Arshad reels when it has nothing new that fits. Own style, never the Traders Station theme or course slide. How: `pipeline/arshad-carousel/README.md`. Sets: `carousels/<date>-arshad-<topic>/`. READY: `carousels/2026-12-26-arshad-six-websites`, `carousels/2026-12-27-arshad-lok-adalat-challan` (timely: before 4 January, never after 7 January). The manager schedules.
 - 28 Dec 2026: carousels/2026-12-28-arshad-demat-5-cheezein (READY, evergreen), from our reel r89.
 
+## r118 · Billionaires' bunkers, claim vs proof (@arshad_76__, 31 Dec 2026)
+Folder `reels/2026-12-31-arshad-bunker-6-mahine` (M, A, B, C). From https://www.instagram.com/reel/DhmeNmkSAai/ (unfiltered_pranavv; never its creator or title; its other pictures are used whole in A and B).
+- M and A best within two weeks; B and C evergreen.
+- CORRECTED against the reference: Altman's solar permits are about $1.4 million, not $3.5 million, and no permit describes a bunker; Zuckerberg's land is about 1,400 acres, not 4,000. The 5,000 sq ft shelter is in planning papers. No proof that the world is ending: say so.
+- M is in the animated cartoon look with emotion effects (user, 31 Dec 2026). A and B this page's usual look. C is the cinematic B-roll look; its clips are in clips_used.json.
+- Music: creators' own songs, voice removed: M Dhme (the reference's own), A DhkY, B Dhid, C Dhh4w.
+- Sources: build/SOURCES.md.
+
 ## r117 · GST bills, 3 reliefs (@arshad_76__, 31 Dec 2026)
 Folder `reels/2026-12-31-arshad-gst-3-rahat` (M, A, B, C). From https://www.instagram.com/reel/Dhk82HZKWFy/ (financebyankita; never its creator or title; it shows only its creator, so all pictures are our own).
 - NEWS: M and A best within a week, and only while the President's assent is pending; the start date is 1 April 2027, not 1 January as the reference says. B and C any time. Facts and links: build/SOURCES.md.

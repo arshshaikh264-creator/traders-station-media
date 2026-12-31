@@ -1,0 +1,8 @@
+Idea: https://www.instagram.com/reel/DhmeNmkSAai/ (unfiltered_pranavv; never its creator, title or captions). Made as "claim vs proof" with a money lesson. A and B use the reference's other pictures, cleaned up, whole.
+- CORRECTED: the reference gives $3.5 million for Altman's solar; the permits say about $1.42 million (solar), $385,000 (propane building), $350,000 (generators), and no permit describes a bunker: https://qz.com/sam-altman-napa-ranch-bunker-speculation-122326 ; https://www.arageek.com/en/sam-altmans-napa-valley-compound-draws-bunker-talk-as-openai-dismisses-doomsday-link
+- Altman's three fears (engineered virus, AI, nuclear war) are from a 2016 New Yorker profile.
+- Zuckerberg, Kauai: an underground shelter of about 5,000 sq ft is in planning papers; land about 1,400 acres (the reference says 4,000); he compares it to a basement: https://www.yahoo.com/news/world/articles/1-400-acres-270-million-190223456.html ; https://fortune.com/2024/12/27/mark-zuckerberg-hawaii-underground-doomsday-bunker
+- Britain "Be Ready" (3 days, 3 litres a person a day) and the Pentagon's 90 days: https://fortune.com/2026/10/26/pentagon-fortress-bases-90-days-off-grid-uk-be-ready-stockpile/
+- C: an example, not a promise: 25,000 x 6 = 1,50,000; 5,000 a month = 30 months = 2.5 years (interest left out).
+Voice: AI Awaaz "New Voice" (the user's clone), v2, emotion tags, default speed. M: animated cartoon look with emotion effects (toonvid/emo.cjs). A, B: this page's usual look. C: film clips from Pexels (free licence), ids in pipeline/arshad-trials/story/clips_used.json; clips are not pushed.
+Music: creators' own songs, voice removed, a different one per version.
