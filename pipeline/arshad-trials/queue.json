@@ -1740,6 +1740,15 @@
         "timely": "Evergreen, any day.",
         "note": "Three different videos: M and A (2 friends, market order and limit order, slippage), B (night order, morning gap), C (cinematic film clips: every share has 2 prices, the spread). Covers in covers/. Captions in captions/.",
         "trials_status": "ready: M and A-C, use video/arshad_market_ya_limit_<M,A-C>_kw.mp4"
+      },
+      {
+        "folder": "reels/2026-12-31-arshad-plane-aur-stop-loss",
+        "account": "arshad_76__",
+        "page_version": "M",
+        "trial_versions": "A-C",
+        "timely": "Evergreen, any day (the SEBI number is for 2025-26; check after the next SEBI study).",
+        "note": "Three different videos: M and A (the plane that came back, profit screenshots and stop loss), B (success stories are half the truth), C (cinematic film clips: a pilot decides when to turn back; 50% loss needs 100%). Covers in covers/. Captions in captions/.",
+        "trials_status": "ready: M and A-C, use video/arshad_plane_aur_stop_loss_<M,A-C>_kw.mp4"
       }
     ]
   },
