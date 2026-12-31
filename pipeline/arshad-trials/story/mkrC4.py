@@ -1,0 +1,53 @@
+src=open('/home/user/arshad/mkrC3.py').read(); exec(src[:src.index("go('r119c'")])
+for i in '5607552 5446310 6794227 2034291 5905282 4438485 5558102 10933817 6773868 5562657 8476160 5598435 6085563 19280144 9557810 11760744 8460292 5121754 8964930 4468754 9813696 10810476 5453579 5999649 2612649 2943126 6981614 7055181 12908966 7704860 5353261 855121 7646764 7348052 7882747 8263308 3147227 11489658 12633588 4584760 7735814 7829075 4393591 5631418 7647255 8769414 8524227 19285043 855646'.split(): P[i]=['x',1,.5,1]
+P.update({'5607552':['x',1,.6,1],'8476160':['x',1,.3,1],'6794227':['x',1,.8,1],'2612649':['x',1,.85,1],'5121754':['x',1,.6,1],'8460292':['x',1,.5,1],'7646764':['x',1,.6,1],'5353261':['x',1,.8,1],'6773868':['x',1,.5,1],'4438485':['x',1,.3,1],'7704860':['x',1,.6,1],'855121':['x',1,.5,1],'8769414':['x',1,.5,1],'5558102':['x',1,.65,1]})
+go('r122c','Seekhne ke liye. Trading mein loss ho sakta hai. Education only.',[
+('hC','5607552','SHER SHIKAAR DEKHTE HI','DAUDTA NAHI','YL','nahi',(D,0,.35),k('nahi')),
+('hC','5446310','WO KARTA HAI','INTEZAAR','GL','intezaar',k('intezaar')),
+('hC','6794227','TRADER BREAKOUT DEKHTE HI','KYUN DAUDTA HAI?','RR','kyun',(V,'kyun',.4)),
+('bC','2034291','BAZAAR KHULTE HI','SABSE ZYADA SHOR','YL','shor',k('shor')),
+('bC','5905282','RAAT KI KHABREIN','EK SAATH','YL','ek',k('khabrein,')),
+('bC','4438485','PRICE BHAAGTA HAI','OOPAR BHI, NEECHE BHI','RR','neeche',k('neeche')),
+('bC','5558102','JALDI WALE PHANSTE HAIN','DONO TARAF','RR','dono',(X,'phanste',.4)),
+('bC','10933817','SIRF DEKHO, PEHLA','EK GHANTA','GL','ghanta,',k('ghanta,',.4,'right')),
+('bC','6773868','OOPAR AUR NEECHE KA BHAAV','LIKH LO','YL','kaagaz',k('likho.')),
+('bC','5562657','CANDLE KO BAAHAR','BAND HONE DO','GL','band',(M,'band',.4)),
+('bC','8476160','TAB TAK HAATH RAKHO','ORDER SE DOOR','YL','door',k('door')),
+('bC','5598435','CHHOOT GAYA TOH?','MAUKA','RR','mauka',(X,'gaya',.35)),
+('bC','6085563','BAZAAR KAL PHIR','KHULEGA!','GL','khulega!',(M,'khulega!',.4)),
+('bC','19280144','WAPAS NAHI AATA','DOOBA HUA PAISA','RR','dooba',(V,'dooba',.4)),
+('bC','9557810','KAL SUBAH KE LIYE','SAVE KAR LO','YL','save',k('save')),
+],'11760744')
+go('r123c','Khabar 31 Dec 2026 tak. Education only.',[
+('hC','8460292','BAZAAR MEIN EK DOCTOR HAI','BINA DEGREE KE','YL','doctor',(D,0,.35),k('degree')),
+('hC','5121754','USKA NAAM HAI','DOCTOR COPPER!','RR','doctor',(V,'copper!',.4)),
+('bC','8964930','GHAR BANE TOH','COPPER','YL','copper',k('copper')),
+('bC','4468754','GAADI BANE TOH','COPPER','YL','copper.',k('copper.')),
+('bC','9813696','BIJLI KI HAR TAAR MEIN','COPPER','YL','copper.',k('copper.')),
+('bC','10810476','BHAAV BADHE, TOH LOG MAANTE HAIN','KAAM BADH RAHA HAI','GL','kaam',k('kaam',.4,'right')),
+('bC','5453579','PAR IS BAAR DOCTOR KI','REPORT ALAG HAI','RR','report,',(X,'alag',.35)),
+('bC','5999649','MAANG SE NAHI, UCHHLA','EK AILAAN SE!','RR','ailaan',(V,'ailaan',.4)),
+('bC','2612649','AMERICA NE REFINED COPPER PAR','TARIFF LAGA DIYA','RR','tariff',k('tariff')),
+('bC','2943126','DAR YE HAI KI MAAL','UDHAR BHAAGEGA','YL','udhar',k('udhar')),
+('bC','6981614','SIRF BHAAV DEKHKAR','FAISLA MAT KARO','RR','faisla',k('faisla')),
+('bC','7055181','PEHLE POOCHHO, BHAAV','KYUN BADHA?','YL','kyun',(M,'kyun',.4)),
+('bC','12908966','ZYADA CHAHIYE, YA LOG','DARE HUE HAIN?','YL','dare',k('dare')),
+('bC','7704860','DONO MEIN HAI','BAHUT FARK','GL','bahut',(V,'fark',.35)),
+('bC','5353261','AGLI BADI KHABAR KE LIYE','SAVE KAR LO','YL','save',k('save')),
+],'855121')
+go('r124c','Misaal: 20 saal ka loan, 8% par. Education only.',[
+('hC','7646764','NAYE GHAR KI CHAABI MILI','SAB HANS RAHE THE','YL','hans',(D,0,.35),k('chaabi')),
+('hC','7348052','KISI NE NAHI POOCHHA','EK SAWAAL','RR','sawaal,',(V,'sawaal,',.4)),
+('bC','7882747','LOAN KA RATE BADHA, TOH','KYA KARENGE?','YL','kya',k('kya')),
+('bC','8263308','2026 KI SHURUAAT MEIN REPO','5.25%','GL','5.25%',k('5.25%')),
+('bC','3147227','SAAL KE AAKHIR TAK','6% HO GAYA','RR','6%',(X,'6%',.35)),
+('bC','11489658','RATE HAI','MAUSAM KI TARAH','YL','mausam',k('mausam')),
+('bC','19285043','TUM ROK NAHI SAKTE','BAARISH','RR','baarish,',k('baarish,')),
+('bC','4584760','PAR RAKH SAKTE HO','CHHAATA!','GL','chhaata,',(M,'chhaata,',.4)),
+('bC','7735814','1. ALAG RAKHO','6 MAHINE KI EMI','YL','chhah',k('chhah')),
+('bC','4393591','2. HAR SAAL ZYADA BHARO','EK EMI','YL','ek',k('ek')),
+('bC','5631418','20 SAAL KA LOAN KHATAM','3 SAAL PEHLE!','GL','teen',(CR,'teen',.45)),
+('bC','7647255','3. DOOSRE BANK SE','RATE KI TULNA','YL','tulna',k('tulna')),
+('bC','8769414','GHAR TUMHARA HAI, LOAN KO','MAALIK MAT BANAO!','RR','maalik',(V,'maalik',.4)),
+('bC','8524227','YE REEL DIKHAO','GHAR WAALON KO','YL','ghar',k('ghar')),
+],'855646')

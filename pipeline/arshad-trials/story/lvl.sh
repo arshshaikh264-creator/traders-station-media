@@ -1,0 +1,2 @@
+# lvl.sh dir V track lo.. : try music levels until the pause gap is 8.5-10.5 dB
+cd /home/user/arshad; D=$1;V=$2;T="$3";m=${4:-20}; for i in 1 2 3 4; do bash remix.sh $PWD/$D $V "$T" $m >/dev/null; g=$(python3 ../traders_station/vo117/lv.py $D/audio/mix_$V.wav $D/audio/v_$V.wav | sed 's/.*gap \([0-9.]*\).*/\1/'); echo "$D $V MG $m gap $g"; ok=$(echo "$g>=8.5&&$g<=10.4"|bc); [ $ok = 1 ] && break; m=$(echo "$m-($g-9.4)*1.1"|bc|cut -c1-5); done

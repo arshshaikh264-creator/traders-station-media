@@ -1752,6 +1752,33 @@
         "note": "Three different videos: M and A (the plane that came back, profit screenshots and stop loss), B (success stories are half the truth), C (cinematic film clips: a pilot decides when to turn back; 50% loss needs 100%). Covers in covers/. Captions in captions/.",
         "trials_status": "ready: M and A-C, use video/arshad_plane_aur_stop_loss_<M,A-C>_kw.mp4",
         "status": "DONE: scheduled 31 Dec 2026: M Thu 14 Jan 2 PM, B 15 Jan 4 PM, C 16 Jan 6 PM, A 17 Jan 7 PM IST. Do not schedule again."
+      },
+      {
+        "folder": "reels/2027-01-01-arshad-price-ka-kamra",
+        "account": "arshad_76__",
+        "page_version": "M",
+        "trial_versions": "A-C",
+        "timely": "Evergreen, any day.",
+        "note": "Three different videos: M and A (opening range as a room with two doors, wait for the candle), B (676% on paper, near zero after costs), C (cinematic film clips: the lion that waits). Covers in covers/. Captions in captions/.",
+        "trials_status": "ready: M and A-C, use video/arshad_price_ka_kamra_<M,A-C>_kw.mp4"
+      },
+      {
+        "folder": "reels/2027-01-01-arshad-copper-15-tariff",
+        "account": "arshad_76__",
+        "page_version": "M",
+        "trial_versions": "A-C",
+        "timely": "M and A within a week (news of 31 Dec 2026). B and C later too, while the tariff stands.",
+        "note": "Three different videos: M and A (15% US tariff on refined copper and the MCX jump), B (who really pays a tariff), C (cinematic film clips: Doctor Copper). Covers in covers/. Captions in captions/.",
+        "trials_status": "ready: M and A-C, use video/arshad_copper_15_tariff_<M,A-C>_kw.mp4"
+      },
+      {
+        "folder": "reels/2027-01-01-arshad-emi-fed-rbi",
+        "account": "arshad_76__",
+        "page_version": "M",
+        "trial_versions": "A-C",
+        "timely": "M and A before the RBI decision of 5 February 2027. B and C any day (C says the repo rate was 5.25% at the start of 2026 and 6% at the end).",
+        "note": "Three different videos: M and A (Fed record, repo rate and the EMI on Rs 50 lakh), B (EMI same but the loan gets longer), C (cinematic film clips: three umbrellas for a rate rise). Covers in covers/. Captions in captions/.",
+        "trials_status": "ready: M and A-C, use video/arshad_emi_fed_rbi_<M,A-C>_kw.mp4"
       }
     ]
   },

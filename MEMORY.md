@@ -961,6 +961,31 @@ User: "Generate a full 3D version with high quality and 60FPS … best for insta
 "For Arshad We have To create the Carusal Image Post and source will be our Reel only. In a Atleast one with same rule as Traders station": understood as one a day. SOURCE changed by the user on 28 Dec 2026 ("ok shift 2 to arshad for carousels"): the creator aismmarkets first, and our own Arshad reels when it has nothing new that fits. Own style, never the Traders Station theme or course slide. How: `pipeline/arshad-carousel/README.md`. Sets: `carousels/<date>-arshad-<topic>/`. READY: `carousels/2026-12-26-arshad-six-websites`, `carousels/2026-12-27-arshad-lok-adalat-challan` (timely: before 4 January, never after 7 January). The manager schedules.
 - 28 Dec 2026: carousels/2026-12-28-arshad-demat-5-cheezein (READY, evergreen), from our reel r89.
 
+## r124 · Fed record, repo rate and your EMI (@arshad_76__, 1 Jan 2027)
+Folder `reels/2027-01-01-arshad-emi-fed-rbi` (M, A, B, C). From https://www.instagram.com/reel/DhnhPBXBr5H/ (finfactswithmanoj; never its creator or title).
+- M and A before the RBI decision of 5 February 2027. B and C any day (C says the repo rate was 5.25% at the start of 2026 and 6% at the end).
+- The rate rise is a possibility, not certain: keep "abhi pakka nahi hai".
+- M's music is another creator's song: the reference reel has almost none.
+- M is in the animated cartoon look with emotion effects. A and B this page's usual look. C is the cinematic B-roll look; its clips are in clips_used.json.
+- Music: creators' own songs, voice removed: M LTCG, A DhiM9, B DhlDP, C DhhkJ.
+- Sources: build/SOURCES.md.
+
+## r123 · US copper tariff and your AC (@arshad_76__, 1 Jan 2027)
+Folder `reels/2027-01-01-arshad-copper-15-tariff` (M, A, B, C). From https://www.instagram.com/reel/DhnPsH4gcBk/ (univest.in; never its creator or title; its pictures had text on them, so stock photos are used).
+- M and A within a week (news of 31 Dec 2026). B and C later too, while the tariff stands.
+- Prices are of the one day the news came. Not a call to buy copper or any share.
+- M is in the animated cartoon look with emotion effects. A and B this page's usual look. C is the cinematic B-roll look; its clips are in clips_used.json.
+- Music: creators' own songs, voice removed: M DhnPs (the reference's own), A DhiA2, B DhAJJ, C DhiWR.
+- Sources: build/SOURCES.md.
+
+## r122 · Opening range: the price room with two doors (@arshad_76__, 1 Jan 2027)
+Folder `reels/2027-01-01-arshad-price-ka-kamra` (M, A, B, C). From https://www.instagram.com/reel/DhnP-TxPv4q/ (dollarswithprasad; never its creator or title; its drawings are used whole in A and B).
+- Evergreen, any day.
+- Always keep the words "ye har baar kaam nahi karta" and the stop loss line.
+- M is in the animated cartoon look with emotion effects. A and B this page's usual look. C is the cinematic B-roll look; its clips are in clips_used.json.
+- Music: creators' own songs, voice removed: M DhnPT (the reference's own), A Dhh4g, B Dhkk7, C Dg7h5.
+- Sources: build/SOURCES.md.
+
 ## r121 · The plane that came back, and stop loss (@arshad_76__, 31 Dec 2026)
 Folder `reels/2026-12-31-arshad-plane-aur-stop-loss` (M, A, B, C). From https://www.instagram.com/reel/DhnGidLv91a/ (dollarswithprasad; never its creator or title; its own 3D scenes are used whole in A and B).
 - Evergreen, any day (the SEBI number is for 2025-26; check after the next SEBI study).

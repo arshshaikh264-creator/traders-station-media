@@ -1,0 +1,4 @@
+Idea: https://www.instagram.com/reel/DhnP-TxPv4q/ (dollarswithprasad; never its creator, title or captions; its own drawings are used whole in A and B). Teaches the opening range; says it does not work every time and that a stop loss is needed. No profit claim.
+- B: the paper's claim of 676%, 24% winning trades, and a replication on five indices with costs near zero: https://www.quantinsti.com/articles/opening-range-breakout-strategy/ ; https://www.mql5.com/en/blogs/post/776235
+Voice: AI Awaaz "New Voice" (the user's clone), v2, emotion tags, default speed. M: animated cartoon look with emotion effects (toonvid/emo.cjs). A, B: this page's usual look. C: film clips from Pexels (free licence), ids in pipeline/arshad-trials/story/clips_used.json; clips are not pushed.
+Music: creators' own songs, voice removed, a different one per version: M DhnPT, A Dhh4g, B Dhkk7, C Dg7h5.
