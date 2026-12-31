@@ -1605,7 +1605,7 @@
         "page_version": "M",
         "trial_versions": "none",
         "timely": "evergreen",
-        "status": "Quote 1 booked Sun 3 Jan 10:00 AM (vidIQ); 2 on Sun 10 Jan 10:00 AM; 3 waits",
+        "status": "Quote 1 booked Thu 31 Dec 8:00 PM (vidIQ); 2 on Mon 4 Jan 8:00 PM; 3 on Wed 6 Jan 2:00 PM",
         "note": "3 quote reels. Main feed, as reels, music already inside. One at a time. See notes.md."
       },
       {
@@ -1927,7 +1927,7 @@
         "0259476e-a817-40ae-9057-00b9e4b5dbab"
       ],
       "predictions-M": [
-        "Thu 31 Dec 8:00 PM",
+        "Sun 3 Jan 10:00 AM",
         "6f09bae2-8627-46c0-9c23-9e6699fad937"
       ],
       "cash-ghar-M": [
@@ -1991,7 +1991,7 @@
         "287a81d4-2874-4cb6-8f4e-0a2052cc58a8"
       ],
       "2026-12-28-fear-greed-M": [
-        "Mon 4 Jan 8:00 PM",
+        "Sun 10 Jan 10:00 AM",
         "364da830-7d4b-4064-90d5-8d9530d72772"
       ],
       "2026-12-28-top-50-share-list-M": [
@@ -2011,7 +2011,7 @@
         "967b3780-f864-4ebe-a697-f99b041df246"
       ],
       "2026-12-29-ema-kya-hai-M": [
-        "Wed 6 Jan 2:00 PM",
+        "Thu 14 Jan 10:00 AM",
         "a18bb01e-d26d-4f4f-95fa-d444f64be52b"
       ],
       "2026-12-28-mutual-fund-rapid-fire-M": [
@@ -2039,7 +2039,7 @@
         "cd76f523-91d9-4af0-8cc3-be157a84af11"
       ],
       "2026-12-30-quote-1-M": [
-        "Sun 3 Jan 10:00 AM",
+        "Thu 31 Dec 8:00 PM",
         "db1d59fe-620e-4143-9ea2-b0fe3661487a"
       ],
       "2026-12-30-bhagwan-bharose-M": [
@@ -2055,7 +2055,7 @@
         "69cfc3b7-c3ff-483b-af98-1377b4f6a15f"
       ],
       "2026-12-30-quote-2-M": [
-        "Sun 10 Jan 10:00 AM",
+        "Mon 4 Jan 8:00 PM",
         "448e439d-8a48-4e0f-a2ee-a6dfea9e09cd"
       ],
       "2026-12-30-un-cuba-veto-paise-ka-sabak-M": [
@@ -2101,6 +2101,10 @@
       "2026-12-31-gold-loan-rbi-niyam-M": [
         "Wed 13 Jan 8:00 PM",
         "f50a30e3-9ee5-44a2-b6bc-1646c34c5fe4"
+      ],
+      "2026-12-30-quote-3-M": [
+        "Wed 6 Jan 2:00 PM",
+        "64124bc2-6315-43ed-9db5-f1427d7cb052"
       ]
     },
     "trials": {
