@@ -1788,6 +1788,24 @@
         "timely": "M and A before the RBI decision of 5 February 2027. B and C any day (C says the repo rate was 5.25% at the start of 2026 and 6% at the end).",
         "note": "Three different videos: M and A (Fed record, repo rate and the EMI on Rs 50 lakh), B (EMI same but the loan gets longer), C (cinematic film clips: three umbrellas for a rate rise). Covers in covers/. Captions in captions/.",
         "trials_status": "SCHEDULED 1 Jan 2027 in vidIQ, see _moves_2026_12_26_e"
+      },
+      {
+        "folder": "reels/2027-01-01-arshad-gold-10-saal-zero-return",
+        "account": "arshad_76__",
+        "page_version": "M",
+        "trial_versions": "A-C",
+        "timely": "M, A and B within about two weeks: prices are dated 31 December 2026 on screen; look at the gold price again after 15 January. C any day in January.",
+        "note": "Three different videos: M and A (gold fell 3 times in 50 years), B (36% down needs 55% up), C (cinematic film clips: daadi ke kangan). Covers in covers/. Captions in captions/.",
+        "trials_status": "ready: M and A-C, use video/arshad_gold_10_saal_zero_return_<M,A-C>_kw.mp4"
+      },
+      {
+        "folder": "reels/2027-01-01-arshad-fibonacci-extension-test",
+        "account": "arshad_76__",
+        "page_version": "M",
+        "trial_versions": "A-C",
+        "timely": "Evergreen, any day.",
+        "note": "Three different videos: M and A (two tests on gold, one worked, one broke), B (three tests on Nifty after Covid), C (cinematic film clips: a level is only a road board). Covers in covers/. Captions in captions/.",
+        "trials_status": "ready: M and A-C, use video/arshad_fibonacci_extension_test_<M,A-C>_kw.mp4"
       }
     ]
   },
