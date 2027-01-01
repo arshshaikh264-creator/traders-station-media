@@ -509,10 +509,6 @@
     "2026-12-25-transline-ipo-company-zero-e",
     "2026-12-25-transline-ipo-company-zero-f"
   ],
-  "hold": [
-    "2026-12-24-defence-4-charts-budget-d"
-  ],
-  "hold_reasons": {
-    "2026-12-24-defence-4-charts-budget-d": "Instagram error twice on 31 Dec 2026 (4:05 and 4:34 PM IST): \"An unexpected error has occurred. Please retry your request later.\" Not live, file is fine. Try once more on another day."
-  }
+  "hold": [],
+  "hold_reasons": {}
 }
