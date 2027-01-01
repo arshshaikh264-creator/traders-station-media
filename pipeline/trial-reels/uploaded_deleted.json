@@ -1342,6 +1342,50 @@
    "note": "C and D failed on 22 Dec 2026 and never went up; user said yes to deleting the whole folder, 1 Jan 2027",
    "files": 33,
    "restore_commit": "74f6cad84a505400073aa0011db71ca54eedbb08"
+  },
+  "2026-12-30-new-year-card-apk-scam-c": {
+   "live": "Windsor history 2026-12-30T15:01:55Z | M on YouTube: https://www.youtube.com/shorts/frkrummfUMg",
+   "files": 6,
+   "restore_commit": "5a78f9ea775c5595a63017c66a8e62118e72297c"
+  },
+  "2026-12-30-new-year-card-apk-scam-m": {
+   "live": "Windsor history 2026-12-31T15:35:03Z | M on YouTube: https://www.youtube.com/shorts/frkrummfUMg",
+   "files": 7,
+   "restore_commit": "5a78f9ea775c5595a63017c66a8e62118e72297c"
+  },
+  "2026-12-31-nifty-gap-january-record-m": {
+   "live": "Windsor history 2027-01-01T15:35:08Z | M on YouTube: https://www.youtube.com/shorts/CmBxbbUPVRQ",
+   "files": 7,
+   "restore_commit": "5a78f9ea775c5595a63017c66a8e62118e72297c"
+  },
+  "2026-12-31-phone-emi-lock-rbi-niyam-m": {
+   "live": "Windsor history 2027-01-01T12:32:28Z | M on YouTube: https://www.youtube.com/shorts/kyIMplYvK2c",
+   "files": 7,
+   "restore_commit": "5a78f9ea775c5595a63017c66a8e62118e72297c"
+  },
+  "2026-12-26-365-day-saving-challenge-a": {
+   "live": "Windsor history 2026-12-27T08:42:46Z | M on YouTube: https://www.youtube.com/shorts/nvbB35OCxZU",
+   "files": 6,
+   "restore_commit": "5a78f9ea775c5595a63017c66a8e62118e72297c"
+  },
+  "2026-12-26-365-day-saving-challenge-c": {
+   "live": "Windsor history 2026-12-28T11:41:05Z | M on YouTube: https://www.youtube.com/shorts/nvbB35OCxZU",
+   "files": 6,
+   "restore_commit": "5a78f9ea775c5595a63017c66a8e62118e72297c"
+  },
+  "2026-12-26-365-day-saving-challenge-m": {
+   "live": "Windsor history 2027-01-01T03:36:10Z | M on YouTube: https://www.youtube.com/shorts/nvbB35OCxZU",
+   "files": 7,
+   "restore_commit": "5a78f9ea775c5595a63017c66a8e62118e72297c"
+  },
+  "2026-12-26-arshad-lok-adalat-challan": {
+   "live": {
+    "A": "https://www.instagram.com/reel/Dhb3A6Wtr40/",
+    "C": "https://www.instagram.com/reel/Dhinmr-Kz3q/",
+    "M": "https://www.instagram.com/reel/DhqBUhOvyLP/"
+   },
+   "files": 19,
+   "restore_commit": "5a78f9ea775c5595a63017c66a8e62118e72297c"
   }
  }
 }
