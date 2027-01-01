@@ -2084,7 +2084,7 @@
         "31fe4dc9-8e1f-4621-96c0-ebb2f711fd8f"
       ],
       "demat-account-M": [
-        "Fri 8 Jan 8:00 PM",
+        "Fri 15 Jan 8:00 PM",
         "aa1363f3-84a1-4546-ba3a-08e7952dfb3a"
       ],
       "2026-12-28-321-overtrading-M": [
@@ -2262,6 +2262,14 @@
       "2027-01-01-emi-fed-rbi-M": [
         "Fri 15 Jan 10:00 AM",
         "83ce2e11-4015-4e19-9c33-4948d0992990"
+      ],
+      "2027-01-01-gold-10-saal-M": [
+        "Fri 8 Jan 8:00 PM",
+        "e9f1ed07-eafe-411d-be15-410c414afa29"
+      ],
+      "2027-01-01-fibonacci-extension-M": [
+        "Sat 16 Jan 8:00 PM",
+        "c4832797-76c7-471f-9b40-87d6793a2515"
       ]
     },
     "trials": {
@@ -3276,6 +3284,30 @@
       "2027-01-01-price-ka-kamra-A": [
         "Mon 18 Jan 4:00 PM",
         "86265677-a9b8-411d-b7ae-94c73d5dba11"
+      ],
+      "2027-01-01-gold-10-saal-B": [
+        "Sun 10 Jan 4:00 PM",
+        "6539dce2-e4ef-4747-8c83-2dac5d10ed58"
+      ],
+      "2027-01-01-gold-10-saal-C": [
+        "Tue 12 Jan 12:00 PM",
+        "9a47d7bd-cde5-432c-be19-70e7fe1e0458"
+      ],
+      "2027-01-01-gold-10-saal-A": [
+        "Thu 14 Jan 3:00 PM",
+        "e17b710d-a965-4335-89ac-3759c1d891ba"
+      ],
+      "2027-01-01-fibonacci-extension-B": [
+        "Mon 18 Jan 12:00 PM",
+        "ccfe236f-9867-4520-ac45-a739f51f9d1b"
+      ],
+      "2027-01-01-fibonacci-extension-C": [
+        "Tue 19 Jan 3:00 PM",
+        "8c6f55ce-ad03-4277-a260-2a0aba2b49f4"
+      ],
+      "2027-01-01-fibonacci-extension-A": [
+        "Thu 21 Jan 12:00 PM",
+        "ab841795-1a47-4605-8fde-fa6cb39f92bc"
       ]
     }
   },
