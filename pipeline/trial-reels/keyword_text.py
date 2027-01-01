@@ -15,7 +15,8 @@ def probe(f):
     d = json.loads(subprocess.check_output(['ffprobe','-v','error','-select_streams','v:0','-show_entries','stream=width,height:format=duration','-of','json',f]))
     return d['streams'][0]['width'], d['streams'][0]['height'], float(d['format']['duration'])
 W, H, dur = probe(src)
-px = subprocess.check_output(['ffmpeg','-v','error','-ss','3','-i',src,'-frames:v','1','-vf','crop=2:2:2:2,scale=1:1','-f','rawvideo','-pix_fmt','rgb24','-'])[:3]
+# sampled below the top edge: some reels have a coloured progress bar there
+px = subprocess.check_output(['ffmpeg','-v','error','-ss','3','-i',src,'-frames:v','1','-vf','crop=2:2:2:100,scale=1:1','-f','rawvideo','-pix_fmt','rgb24','-'])[:3]
 bg = '0x%02X%02X%02X' % tuple(px)
 ink = 'black' if sum(px) > 382 else 'white'
 vf = []
