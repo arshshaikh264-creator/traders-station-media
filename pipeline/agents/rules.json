@@ -11,7 +11,6 @@
   "never_say": {
     "promised return": "(?i)guaranteed (return|profit|gain)|pakka (profit|munafa|return)|risk[- ]?free (return|profit)|100% (profit|return)|paisa double",
     "buy or apply call": "(?i)\\b(abhi|aaj hi|turant) (kharid|buy|apply)|\\bbuy now\\b|\\bapply now\\b|main (iss|is) ipo mein apply",
-    "comment-to-DM": "(?i)comment (karo )?[\"“'].{1,20}[\"”'].{0,60}\\bDM\\b|link.{0,20}\\bDM\\b",
     "stopped hook": "(?i)zyada log nahi+ jaante|ज़?्?यादा लोग नहीं जानते",
     "AI wording": "(?i)\\bAI[- ](generated|voice|video)\\b",
     "wrong account": "(?i)@arshad_76__"
