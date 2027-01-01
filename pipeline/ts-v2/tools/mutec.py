@@ -1,11 +1,11 @@
 """mutec.py reelDir V tl : no sound effect on the word 'comment' (user chose sample 4, 28 Dec 2026)"""
-import sys,json,wave,numpy as np
+import re,sys,json,wave,numpy as np
 R,V=sys.argv[1:3]; T=json.load(open(f'{R}/web/tl_{V}.json')); f=f'{R}/audio/sfx_{V}.wav'
 def find(o):
     if isinstance(o,dict): o=list(o.values())
     if isinstance(o,list):
         for i,e in enumerate(o):
-            if isinstance(e,str) and 'NEECHE COMMENT' in e: return o
+            if isinstance(e,str) and ('NEECHE COMMENT' in e or re.match(r'Neeche .*comment karo',e)): return o
             r=find(e)
             if r: return r
 c=find(T); assert c,'no comment line'; t=min(x for x in c if isinstance(x,(int,float)))
