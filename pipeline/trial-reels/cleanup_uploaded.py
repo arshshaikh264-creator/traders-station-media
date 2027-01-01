@@ -2,7 +2,10 @@
  Arshad: once a topic's Trials and main are up on Instagram. Traders Station: once the version is up on Instagram and
  the topic's M version is up on Instagram's main feed AND on YouTube.
 Usage (repo root, after git pull): python3 -I pipeline/trial-reels/cleanup_uploaded.py plan.json live_ts.json live_arshad.json [--apply]
- plan.json = {"traders": {"<topic without -a/-m>": "<YouTube link of its M>"}, "arshad": ["<folder>"]}
+ plan.json = {"traders": {"<topic without -a/-m>": "<YouTube link of its M>"}, "arshad": ["<folder>"],
+              "shorts": {"<folder dated 2027-01-02 or later>": "<public YouTube link of that same version>"}}
+ User, 2 Jan 2027: every version (M, A, B) of a Traders Station reel also goes on YouTube Shorts. So a folder dated
+ 2027-01-02 or later stays until that same version is public on YouTube itself; older folders keep the old rule.
  live_*.json = Windsor get_data (instagram, media_caption, media_permalink) of that page, fresh, last_29dT.
 Refuses: a version whose caption is not live; Traders Station versions waiting, on hold, or sharing a video with one that waits;
 an Arshad folder with any version not live. --apply stages the deletions and logs them; commit and push afterwards."""
@@ -22,16 +25,16 @@ def link(page, path):
     k = norm(git('show', 'HEAD:' + path))[:60]
     return next((u for c, u in caps[page] if len(k) > 20 and c.startswith(k)), None)
 waiting = {d for d in list(S['slots']) + list(S['main_slots']) + list(hold) if d not in done}
-out = {}
+out = {}; YT = lambda u: re.search(r'(shorts/|watch\?v=|youtu\.be/)[\w-]{11}', u or '')
 for topic, yt in plan.get('traders', {}).items():
     if 'arshad' in topic: sys.exit('wrong page: ' + topic)
-    M = topic + '-m'
-    if M not in done or not re.search(r'(shorts/|watch\?v=|youtu\.be/)[\w-]{11}', yt): print('KEEP  ', topic, 'M not on both'); continue
+    M = topic + '-m'; own = plan.get('shorts', {})
+    if M not in done or not YT(yt): print('KEEP  ', topic, 'M not on both'); continue
     for d in sorted(files):
         if not re.fullmatch(re.escape(topic) + '-[a-z]', d): continue
         u = link(0, f'reels/{d}/caption.txt') if f'reels/{d}/caption.txt' in files[d] else None
         twin = [x for x in waiting if d in blob and blob.get(x) == blob[d]]
-        why = 'waiting' if d in waiting or d not in done else 'not live' if not u else f'same video as {twin}' if twin else ''
+        why = 'waiting' if d in waiting or d not in done else 'not live' if not u else f'same video as {twin}' if twin else 'this version not on YouTube yet' if d >= '2027-01-02' and not YT(own.get(d)) else ''
         print('KEEP  ' if why else 'DELETE', d, why or u)
         if not why: out[d] = u + ' | M on YouTube: ' + yt
 for d in plan.get('arshad', []):
