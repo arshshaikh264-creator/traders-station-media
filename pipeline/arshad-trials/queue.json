@@ -1808,6 +1808,24 @@
         "timely": "Evergreen, any day.",
         "note": "Three different videos: M and A (two tests on gold, one worked, one broke), B (three tests on Nifty after Covid), C (cinematic film clips: a level is only a road board). Covers in covers/. Captions in captions/.",
         "trials_status": "ready: M and A-C, use video/arshad_fibonacci_extension_test_<M,A-C>_kw.mp4"
+      },
+      {
+        "folder": "reels/2027-01-02-arshad-ek-daana-compounding",
+        "account": "arshad_76__",
+        "page_version": "M",
+        "trial_versions": "A,B",
+        "timely": "Evergreen, any day.",
+        "note": "Two different bodies: M and A (the king, Tenali Rama and one grain of rice), B (cinematic film clips: 1 rupee doubled for 30 days). Covers in covers/. Captions in captions/.",
+        "trials_status": "ready: M, A and B, use video/arshad_ek_daana_compounding_<M,A,B>_kw.mp4"
+      },
+      {
+        "folder": "reels/2027-01-02-arshad-6-naye-niyam-2027",
+        "account": "arshad_76__",
+        "page_version": "M",
+        "trial_versions": "A,B",
+        "timely": "Best in January 2027, all three versions.",
+        "note": "Two different bodies: M and A (all 6 rules), B (cinematic film clips: loan calls, insurance, sale, network). Covers in covers/. Captions in captions/.",
+        "trials_status": "ready: M, A and B, use video/arshad_6_naye_niyam_2027_<M,A,B>_kw.mp4"
       }
     ]
   },

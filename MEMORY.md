@@ -966,6 +966,22 @@ User: "Generate a full 3D version with high quality and 60FPS … best for insta
 "For Arshad We have To create the Carusal Image Post and source will be our Reel only. In a Atleast one with same rule as Traders station": understood as one a day. SOURCE changed by the user on 28 Dec 2026 ("ok shift 2 to arshad for carousels"): the creator aismmarkets first, and our own Arshad reels when it has nothing new that fits. Own style, never the Traders Station theme or course slide. How: `pipeline/arshad-carousel/README.md`. Sets: `carousels/<date>-arshad-<topic>/`. READY: `carousels/2026-12-26-arshad-six-websites`, `carousels/2026-12-27-arshad-lok-adalat-challan` (timely: before 4 January, never after 7 January). The manager schedules.
 - 28 Dec 2026: carousels/2026-12-28-arshad-demat-5-cheezein (READY, evergreen), from our reel r89.
 
+## r128 · 6 rules that changed on 1 January 2027 (@arshad_76__, 2 Jan 2027)
+Folder `reels/2027-01-02-arshad-6-naye-niyam-2027` (M, A, B). From https://www.instagram.com/reel/DhqA_h2hSVt/ (never its creator, title or news cards).
+- Best in January 2027, all three versions.
+- Recovery calls end at 7 PM; the reference said 10 PM, which is wrong.
+- M is in the animated cartoon look with emotion effects. A this page's usual look. B (the former C) is the cinematic B-roll look; its clips are in clips_used.json.
+- Music: creators' own songs, voice removed: M DhqA_h (the reference's own), A DhnhPB, B DhkY.
+- Sources: build/SOURCES.md.
+
+## r127 · One grain of rice and compounding (@arshad_76__, 2 Jan 2027)
+Folder `reels/2027-01-02-arshad-ek-daana-compounding` (M, A, B). From https://www.instagram.com/reel/Dhp58BHutxY/ (never its creator, title or TV clips).
+- Evergreen, any day.
+- 12% is only an example: always keep "guarantee nahi".
+- M is in the animated cartoon look with emotion effects. A this page's usual look. B (the former C) is the cinematic B-roll look; its clips are in clips_used.json.
+- Music: creators' own songs, voice removed: M Dhp58B (the reference's own), A DhlHab, B Dhh4w.
+- Sources: build/SOURCES.md.
+
 ## r126 · Fibonacci extension tested on gold and Nifty (@arshad_76__, 1 Jan 2027)
 Folder `reels/2027-01-01-arshad-fibonacci-extension-test` (M, A, B, C). From https://www.instagram.com/reel/DhpsyUzh0Nx/ (never its creator or title).
 - Evergreen, any day.
