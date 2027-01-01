@@ -754,7 +754,7 @@
     "2026-12-25-covid-is-back-C": "MOVED 26 Dec: scheduled Trial Thu 31 Dec 1:00 PM IST | scheduled Trial (MANUAL) Thu 31 Dec 8:00 AM IST, AI label on, vidIQ postId 009ecab9-6030-4863-a832-4986ed347e7e, publicationId 2af9ca07-c30f-42e1-9964-565c74aa9955, uploadId bd09ddd1-9747-440d-833d-3e77cd0948d1 (corrected v2 file, commit 2cdccf9)",
     "2026-12-25-covid-is-back-F": "scheduled Trial (MANUAL) Thu 31 Dec 6:00 PM IST, AI label on, vidIQ postId 46035e9d-2bc2-42ff-89d4-1531a809cc1d, publicationId 9725fe55-6840-4078-961f-86d344c3c434, uploadId 1fda9af8-bb37-4055-90af-f5ad1bba6788 (corrected v2 file, commit 2cdccf9)",
     "2026-12-25-medtech-sector-M": "MOVED 26 Dec: scheduled PAGE reel Tue 29 Dec 9:00 AM IST | scheduled PAGE reel (not Trial) Mon 28 Dec 12:00 PM IST, AI label on, vidIQ postId db1d6bea-00ab-45b6-a76f-2ee0427e0eee, publicationId 5a0f6285-d27f-4deb-9055-ebc310057cfc, uploadId 9c278124-942f-44a8-bb44-6a8a090a7e71 (keyword text copy; caption adds that part of Poly Medicure growth came from acquisitions, organic about 16%)",
-    "2026-12-25-medtech-sector-D": "MOVED 26 Dec: scheduled Trial Sun 3 Jan 1:00 PM IST | scheduled TRIAL (MANUAL) Fri 1 Jan 2027 8 AM IST, AI label on, vidIQ postId 4d448f4b-47ea-4e0b-8257-84767823fd67",
+    "2026-12-25-medtech-sector-D": "LIVE Fri 1 Jan 6:12 AM IST (Trial test the user asked for, moved from 7 AM): https://www.instagram.com/reel/Dhoie0hTV_2/ | MOVED 26 Dec: scheduled Trial Sun 3 Jan 1:00 PM IST | scheduled TRIAL (MANUAL) Fri 1 Jan 2027 8 AM IST, AI label on, vidIQ postId 4d448f4b-47ea-4e0b-8257-84767823fd67",
     "2026-12-25-medtech-sector-B": "scheduled TRIAL (MANUAL) Fri 1 Jan 2027 10 AM IST, AI label on, vidIQ postId fd9fe059-a847-4a47-8bd1-3a160840e41c",
     "2026-12-25-medtech-sector-A": "LIVE Sun 27 Dec 9 AM IST: https://www.instagram.com/reel/Dhb90HfSGN8/ | scheduled TRIAL (MANUAL) Fri 1 Jan 2027 12 PM IST, AI label on, vidIQ postId 958e6616-6ecb-4f10-a442-bc772454f88b",
     "2026-12-25-medtech-sector-F": "scheduled TRIAL (MANUAL) Fri 1 Jan 2027 2 PM IST, AI label on, vidIQ postId 37818de3-9f07-4d0f-823a-615b51e66191",
@@ -2521,7 +2521,7 @@
         "21106c15-a3b3-4630-99e0-908262430760"
       ],
       "medtech-sector-D": [
-        "Fri 1 Jan 7:00 AM",
+        "Fri 1 Jan 6:12 AM",
         "4d448f4b-47ea-4e0b-8257-84767823fd67"
       ],
       "rba-gold-sale-D": [
