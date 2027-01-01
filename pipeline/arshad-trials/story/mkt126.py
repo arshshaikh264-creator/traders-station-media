@@ -1,0 +1,32 @@
+src=open('/home/user/arshad/mkt123.py').read(); exec(src[:src.index("mk('t123c'")])
+mk('t126c','t125c','Ye bas samjhane ka udaharan hai. Education only.',[
+('hC',0,'mandi','14614813',0,.62,'RAAT KO SABZI','AADHE DAAM MEIN?','YL','aadhe',[["deep_whoosh",0,.35],c('aadhe',.45,'pop')],''),
+('hC',1,'veg','14614809',0,.15,'SUBAH YAHI','₹40 KI THI!','GL','₹40',[c('₹40',.45,'cash_register')],''),
+('bC',0,'crowd','992603',1,.72,'SUBAH LOG ZYADA','MAAL KAM','YL','maal',[c('maal',.4,'pop')],''),
+('bC',1,'khaali','2980638',0,.3,'RAAT KO MAAL BACHA','LOG CHALE GAYE','RR','khareedne',[c('chale',.4,'sad')],''),
+('bC',2,'port','6618031',1,.45,'BAS ITNA SA KHEL','DEMAND AUR SUPPLY','GL','demand',[c('demand',.4),c('supply.',.4,'pop')],''),
+('bC',3,'chart','5716235',0,.5,'SHARE KA BHAAV','AISE HI BANTA HAI','YL','aise',[c('bhaav',.4,'deep_whoosh')],''),
+('bC',4,'up','5963649',0,.62,'KHAREEDNE WALE ZYADA','BHAAV OOPAR!','GL','bhaav',[c('oopar!',.45,'magic_reveal')],''),
+('bC',5,'red','12570193',0,.52,'BECHNE WALE ZYADA','BHAAV NEECHE!','RR','bhaav',[c('neeche!',.45,'vine_boom')],''),
+('bC',6,'soch','5438932',1,.5,'SUNNE MEIN AASAAN','MUSHKIL DIL MEIN HAI','YL','mushkil,',[c('dil',.4,'sad')],''),
+('bC',7,'bhed','8419437',0,.45,'BHEED BHAAGI','DIL BHI BHAAGA!','RR','dil',[c('bheed',.4,'swish_zoom')],''),
+('bC',8,'likh','7196309',0,.5,'ORDER SE PEHLE','2 BAATEIN LIKHO','GL','2',[c('likh',.4,'pop')],''),
+('bC',9,'raasta','5467901',1,.48,'1. KAHAN BECHOGE','2. KAHAN NIKLOGE','YL','galat',[c('bechoge,',.4),c('galat',.4,'riser')],''),
+('bC',10,'jhola','4818232',1,.25,'AAJ RAAT MANDI MEIN','BHAAV DEKHNA!','YL','bhaav',[c('bhaav',.4,'cash_register')],''),
+('bC',11,'save','6608792',0,.5,'KAL KE ORDER SE PEHLE','SAVE KAR LO','GL','save',[c('save',.4,'pop')],''),
+],'last',('5799104',1,.5,12))
+mk('t127c','t125c','Form sirf official website par bharo. Education only.',[
+('hC',0,'inter','5923579',1,.5,'PEHLI JOB MEIN BHI','EXPERIENCE?','RR','experience',[["deep_whoosh",0,.35],c('experience',.45,'vine_boom')],''),
+('hC',1,'kitab','8199335',1,.45,'PEHLA EXPERIENCE','MILEGA KAHAN SE?','YL','milega',[c('kahan',.45,'riser')],''),
+('bC',0,'team','5438883',1,.5,'EK HI JAWAAB','INTERNSHIP','GL','internship.',[c('internship.',.4,'magic_reveal')],''),
+('bC',1,'sarkar','7065827',0,.5,'FINANCE MEIN','SARKARI JAGAH BHI!','YL','sarkari',[c('sarkari',.4,'pop')],''),
+('bC',2,'naam','13687405',1,.5,'RBI, SEBI, CCI','AUR NITI AAYOG','GL','niti',[c('sebi',.35),c('niti',.4,'pop')],''),
+('bC',3,'cert','8284319',0,.62,'KAHIN PAISA','KAHIN CERTIFICATE','YL','sirf',[c('paisa',.4,'cash_register'),c('certificate.',.35)],''),
+('bC',4,'cv','7841608',0,.45,'CV MEIN','PEHLA NAAM!','GL','pehla',[c('naam',.45,'pop')],''),
+('bC',5,'dost','8199399',1,.5,'AAJ HI','3 KAAM KAR LO','YL','3',[c('3',.45,'pop')],''),
+('bC',6,'type','7989703',1,.4,'1. CV BANAO','SIRF 1 PAGE KA','GL','page',[c('page',.4,'keyboard_typing')],''),
+('bC',7,'noc','7579664',0,.5,'2. COLLEGE SE','NOC MAANGO','YL','noc,',[c('noc,',.4,'pop')],''),
+('bC',8,'phone','6611949',1,.5,'3. FORM KI TAAREEKH','PHONE MEIN LIKHO','GL','phone',[c('likh',.4)],''),
+('bC',9,'rail','11989531',0,.5,'MAUKA CHHOOT-TA HAI','TAAREEKH SE!','RR','taareekh',[c('taareekh',.45,'swish_zoom')],''),
+('bC',10,'save','4671883',0,.5,'FORM BHARNE SE PEHLE','SAVE KAR LO','GL','save',[c('save',.4,'pop')],''),
+],'last',('7945128',1,.5,11))

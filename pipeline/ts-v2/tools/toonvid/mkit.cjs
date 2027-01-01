@@ -8,5 +8,5 @@ const cert=(x,y,s,q,h,...k)=>g(x,y,s,q,r(-250,-290,500,580,20,CR),r(-226,-266,45
 const seal=(x,y,s)=>g(x,y,s,0,p('M-30,30L-50,120L-10,96L6,130L30,40Z',R,7),p('M30,30L50,120L10,96L-6,130L-30,40Z',R,7),c(0,0,58,'#FFC52E'),c(0,0,38,'#FFE98A',5,'#C98500'),p('M-18,2L-4,16L22,-14','none',11));
 // two-pan scale: q = tilt
 const scale=(x,y,s,q,a='',b='')=>{const L=Math.sin(q*Math.PI/180)*230;return g(x,y,s,0,r(-22,-190,44,400,12,'#8A4B22'),r(-130,200,260,44,16,'#8A4B22'),g(0,-190,1,q,r(-250,-16,500,32,14,Y)),c(0,-190,34,O),...[[-230,-L,a],[230,L,b]].map(([X,D,k])=>g(X,-190+D,1,0,p('M0,0L-100,190M0,0L100,190','none',8),k,p('M-120,190H120Q100,250 0,250T-120,190Z',Y))))};
-const bubbles=(u,a,b)=>man(u,540,1150,1.05,'happy',O,'#D98A17','none')+pop(u,.05,270,800,g(0,sn(u*4)*8,1,0,say(0,0,1.05,-4,W,a,80,-1)))+pop(u,.4,800,880,g(0,sn(u*4+2)*8,1,0,say(0,0,b.length>6?.88:1.05,4,GR,b,80,1)));
+const bubbles=(u,a,b)=>man(u,540,1150,1.05,'happy',O,'#D98A17','none')+pop(u,.05,270,800,g(0,sn(u*4)*8,1,0,say(0,0,a.length>8?.88:1.05,-4,W,a,80,-1)))+pop(u,.4,800,880,g(0,sn(u*4+2)*8,1,0,say(0,0,b.length>6?.88:1.05,4,GR,b,80,1)));
 module.exports={cuffs,say,num,cert,seal,scale,bubbles};
