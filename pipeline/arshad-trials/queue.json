@@ -2501,10 +2501,6 @@
         "Wed 30 Dec 9:00 PM",
         "2de0b999-09b1-41c4-b66e-36e017f98101"
       ],
-      "medtech-sector-B": [
-        "Tue 5 Jan 4:00 PM",
-        "fd9fe059-a847-4a47-8bd1-3a160840e41c"
-      ],
       "rba-gold-sale-C": [
         "Wed 30 Dec 11:00 PM",
         "d6e92050-53ab-4989-b3c5-a6f14c317ff6"
@@ -2769,16 +2765,12 @@
         "Sun 27 Dec 9:30 PM",
         "b0edee39-21e5-48a8-884c-23b95bf0eb1d"
       ],
-      "r82-traders-community-B": [
-        "Mon 4 Jan 10:00 PM",
-        "15224e51-eb23-4297-a5be-cf17d9dac869"
-      ],
       "r82-traders-community-C": [
         "Tue 5 Jan 11:00 PM",
         "ff1f3add-2d0d-408c-aea4-959b8c7f4c9a"
       ],
       "r82-traders-community-A": [
-        "Thu 7 Jan 11:00 AM",
+        "Sun 3 Jan 10:00 PM",
         "18848c59-f4ea-493a-814b-d327262ead6b"
       ],
       "r83-stop-loss-B": [
@@ -2849,10 +2841,6 @@
         "Tue 5 Jan 1:00 PM",
         "f8a6dcd2-dc80-4ff8-b3d8-e6e0c2b772b1"
       ],
-      "demat-account-B": [
-        "Mon 4 Jan 12:00 PM",
-        "eac9dada-9069-4aaf-a6e4-affb2f3ce3fe"
-      ],
       "demat-account-C": [
         "Tue 5 Jan 3:00 PM",
         "f8068565-1b88-475b-be1f-b407624ce4ba"
@@ -2860,10 +2848,6 @@
       "demat-account-A": [
         "Wed 6 Jan 5:00 PM",
         "dff70275-4c25-41b6-9feb-488dbca47c7e"
-      ],
-      "2026-12-28-321-overtrading-B": [
-        "Fri 1 Jan 9:30 PM",
-        "f46a85c3-f804-4405-90fc-f2db58cc9b92"
       ],
       "2026-12-28-321-overtrading-C": [
         "Sun 3 Jan 8:30 AM",
@@ -2877,10 +2861,6 @@
         "Sat 2 Jan 4:30 PM",
         "f529077c-a0b7-48bb-8c3d-965e30f4a91c"
       ],
-      "r90-community-photo-B": [
-        "Wed 6 Jan 3:30 PM",
-        "7e0ec31d-d00e-4867-9e9c-cd2d2c749ef4"
-      ],
       "r90-community-photo-C": [
         "Tue 12 Jan 5:00 PM",
         "097943c1-4070-4111-a29f-b3531a2dbb47"
@@ -2889,40 +2869,28 @@
         "Thu 14 Jan 1:00 PM",
         "e0376adb-d317-407a-ba90-6dc3ccbc76a2"
       ],
-      "2026-12-28-fear-greed-B": [
-        "Sun 3 Jan 9:30 AM",
-        "8c556f9d-f04c-41ff-8b81-516c9098a490"
-      ],
       "2026-12-28-fear-greed-C": [
         "Tue 5 Jan 9:00 PM",
         "a6778c84-7c8e-4876-a749-52bccdadd20d"
       ],
       "2026-12-28-fear-greed-A": [
-        "Thu 7 Jan 1:00 PM",
+        "Sun 3 Jan 9:30 AM",
         "51f42a29-4233-44ec-b26c-c384d0b38415"
       ],
-      "2026-12-28-top-50-share-list-B": [
-        "Wed 6 Jan 12:00 PM",
-        "1102a98e-a68f-4c60-9057-a6f041627acf"
-      ],
       "2026-12-28-top-50-share-list-C": [
-        "Thu 7 Jan 3:00 PM",
+        "Sun 3 Jan 10:30 AM",
         "69f5dd16-b037-4384-b4dc-a2f21e3a9b27"
       ],
       "2026-12-28-top-50-share-list-A": [
         "Sat 9 Jan 11:00 AM",
         "b209dcf9-69d1-42c9-ab48-3d2939929338"
       ],
-      "2026-12-28-trading-journal-B": [
-        "Mon 4 Jan 1:00 PM",
-        "cbe013e9-ac75-4985-9313-b5ccfc452190"
-      ],
       "2026-12-28-trading-journal-C": [
         "Wed 6 Jan 4:00 PM",
         "d76623e4-3a4c-4e8f-9a93-80382854b8a6"
       ],
       "2026-12-28-trading-journal-A": [
-        "Fri 8 Jan 12:00 PM",
+        "Mon 4 Jan 9:00 AM",
         "b49baa29-8916-43a9-b538-82b9882e3ee2"
       ],
       "2026-12-29-cuba-cobalt-B": [
@@ -2937,10 +2905,6 @@
         "Sat 2 Jan 11:00 AM",
         "14262389-0bef-475d-87eb-cea30687a6ca"
       ],
-      "2026-12-28-nakli-website-cybersquatting-B": [
-        "Mon 4 Jan 7:00 AM",
-        "16ce62f5-03c4-4f45-8171-7eb98e3d0f47"
-      ],
       "2026-12-28-nakli-website-cybersquatting-C": [
         "Tue 5 Jan 8:00 AM",
         "b653dda6-3da0-4a18-bc2e-9b553580bb11"
@@ -2948,10 +2912,6 @@
       "2026-12-28-nakli-website-cybersquatting-A": [
         "Fri 8 Jan 3:00 PM",
         "811d7d21-ca55-481e-8f55-a70f6e0fadee"
-      ],
-      "2026-12-29-ema-kya-hai-B": [
-        "Mon 4 Jan 8:00 AM",
-        "090ba822-0473-4279-9aad-7bae71e19e9e"
       ],
       "2026-12-29-ema-kya-hai-C": [
         "Tue 5 Jan 9:00 AM",
@@ -2961,57 +2921,37 @@
         "Fri 8 Jan 6:00 PM",
         "ff0d1f9d-bebe-4367-b23d-f6820cb037a8"
       ],
-      "2026-12-28-mutual-fund-rapid-fire-B": [
-        "Mon 4 Jan 9:00 AM",
-        "bdd58f8c-c82c-4be2-927a-c3cdb41cbd6b"
-      ],
       "2026-12-28-mutual-fund-rapid-fire-C": [
         "Tue 5 Jan 11:00 AM",
         "0299639d-b92a-48ad-bfd7-b01e915ba2d3"
       ],
       "2026-12-28-mutual-fund-rapid-fire-A": [
-        "Sat 9 Jan 1:00 PM",
+        "Mon 4 Jan 8:30 AM",
         "9ba6113b-09ef-4d75-897f-23a7c8dd7cd3"
-      ],
-      "2026-12-28-support-resistance-kya-hai-B": [
-        "Mon 4 Jan 11:00 AM",
-        "57ca7812-d636-41e7-b97f-3926f82bac67"
       ],
       "2026-12-28-support-resistance-kya-hai-C": [
         "Tue 5 Jan 6:00 PM",
         "8d5d1da6-8da3-483d-9005-03bf263ddb5a"
       ],
       "2026-12-28-support-resistance-kya-hai-A": [
-        "Sat 9 Jan 3:00 PM",
+        "Mon 4 Jan 1:00 PM",
         "c21c199a-017d-4726-8268-44d97dc361c7"
-      ],
-      "2026-12-28-lot-size-50-pips-B": [
-        "Mon 4 Jan 3:00 PM",
-        "3e3837dd-cc35-4cf0-8c11-a9c977c6bb00"
       ],
       "2026-12-28-lot-size-50-pips-C": [
         "Tue 5 Jan 7:00 PM",
         "db0a6307-3e6b-4835-9cb8-5bec89a871a3"
       ],
       "2026-12-28-lot-size-50-pips-A": [
-        "Sat 9 Jan 6:00 PM",
-        "1d49f08c-354c-4501-9e02-8c817652ab4c"
-      ],
-      "2026-12-28-fibonacci-kya-hai-B": [
         "Mon 4 Jan 4:00 PM",
-        "0d559797-9125-4689-b28a-c04695b28035"
+        "1d49f08c-354c-4501-9e02-8c817652ab4c"
       ],
       "2026-12-28-fibonacci-kya-hai-C": [
         "Wed 6 Jan 7:00 AM",
         "8732be6d-6047-47b1-840d-68589c5330eb"
       ],
       "2026-12-28-fibonacci-kya-hai-A": [
-        "Sun 10 Jan 3:00 PM",
+        "Mon 4 Jan 9:30 AM",
         "b906baf3-b27e-4bd1-8072-45b3a9930b07"
-      ],
-      "2026-12-29-risk-reward-tool-B": [
-        "Mon 4 Jan 7:00 PM",
-        "1f07bc2c-1915-4786-9138-56d99299c70c"
       ],
       "2026-12-29-risk-reward-tool-C": [
         "Wed 6 Jan 6:00 PM",
@@ -3021,10 +2961,6 @@
         "Sun 10 Jan 6:00 PM",
         "c08fbf2d-9792-4e93-884d-ba93c827dba5"
       ],
-      "2026-12-29-order-book-cable-B": [
-        "Wed 6 Jan 10:30 PM",
-        "923cdbba-3039-48f2-9e26-c1ea1d5d8cf6"
-      ],
       "2026-12-29-order-book-cable-C": [
         "Mon 11 Jan 3:00 PM",
         "0939a8ba-8148-4ba7-80b0-5b3b073182ac"
@@ -3032,10 +2968,6 @@
       "2026-12-29-order-book-cable-A": [
         "Tue 12 Jan 6:00 PM",
         "4819e9a8-8a7b-4a25-98b4-9c536fcab85d"
-      ],
-      "2026-12-30-bhagwan-bharose-B": [
-        "Mon 4 Jan 4:30 PM",
-        "f34461cb-47dc-446c-96f5-685f597468d8"
       ],
       "2026-12-30-bhagwan-bharose-C": [
         "Tue 5 Jan 6:30 PM",
@@ -3045,10 +2977,6 @@
         "Mon 11 Jan 5:00 PM",
         "a12b8962-ce91-41d7-809c-608e90f12699"
       ],
-      "2026-12-30-casino-B": [
-        "Mon 4 Jan 9:30 PM",
-        "2d763715-7d23-4ffd-b2b5-d1a3fe5e5fea"
-      ],
       "2026-12-30-casino-C": [
         "Tue 5 Jan 10:30 PM",
         "e04c797c-91a7-4305-b76e-9ec6d1eb411f"
@@ -3056,10 +2984,6 @@
       "2026-12-30-casino-A": [
         "Mon 11 Jan 6:00 PM",
         "a11fd194-1bd9-4eda-804d-a4bd0fc1a19b"
-      ],
-      "2026-12-30-candlestick-homma-B": [
-        "Tue 5 Jan 7:00 AM",
-        "118b8cb7-5f73-4d00-bec6-0c029d9bcc76"
       ],
       "2026-12-30-candlestick-homma-C": [
         "Wed 6 Jan 8:00 AM",
@@ -3069,10 +2993,6 @@
         "Mon 11 Jan 7:00 PM",
         "deed2272-9ec7-432a-9424-ef2dd535551e"
       ],
-      "2026-12-30-un-cuba-veto-paise-ka-sabak-B": [
-        "Fri 1 Jan 10:00 PM",
-        "1a264df4-f882-4a8e-ae41-687447c01961"
-      ],
       "2026-12-30-un-cuba-veto-paise-ka-sabak-C": [
         "Sun 3 Jan 8:00 AM",
         "510e6e5e-4134-4a8c-becb-8ebee09dcf9d"
@@ -3081,33 +3001,21 @@
         "Mon 4 Jan 11:00 PM",
         "c82d3f01-8818-466a-8a5d-f28a8a440e41"
       ],
-      "2026-12-29-ltcg-stt-collection-B": [
-        "Sun 3 Jan 10:00 PM",
-        "9518025a-7360-43c4-8b5b-0a6fdfda0b5a"
-      ],
       "2026-12-29-ltcg-stt-collection-C": [
         "Tue 5 Jan 12:30 PM",
         "01e56b53-5435-4abd-8668-064a5e9ba9b6"
       ],
       "2026-12-29-ltcg-stt-collection-A": [
-        "Thu 7 Jan 12:00 PM",
+        "Sat 2 Jan 8:30 AM",
         "bbbd5053-1aca-4ada-bbb7-4193fd040e5b"
       ],
-      "2026-12-29-ek-strategy-50-trade-B": [
-        "Wed 6 Jan 9:00 AM",
-        "37bd4880-2390-4d77-a264-79d066245093"
-      ],
       "2026-12-29-ek-strategy-50-trade-C": [
-        "Thu 7 Jan 4:00 PM",
+        "Mon 4 Jan 7:00 AM",
         "00be3810-5cd3-40e1-bb40-0471a414a2c8"
       ],
       "2026-12-29-ek-strategy-50-trade-A": [
         "Wed 13 Jan 11:00 AM",
         "8c95968b-c7ec-452e-bd24-400fa02b005d"
-      ],
-      "2026-12-29-share-kya-hota-hai-B": [
-        "Wed 6 Jan 1:00 PM",
-        "846e3ccd-4200-46f7-811d-c71d6c78a2e6"
       ],
       "2026-12-29-share-kya-hota-hai-C": [
         "Thu 7 Jan 6:00 PM",
@@ -3116,10 +3024,6 @@
       "2026-12-29-share-kya-hota-hai-A": [
         "Wed 13 Jan 4:00 PM",
         "93f48e62-8f9f-4b3e-accd-8e30ec775860"
-      ],
-      "2026-12-29-fibonacci-part-2-gold-B": [
-        "Fri 8 Jan 10:00 PM",
-        "3afd854f-1b36-43b5-be82-b5745caeda5a"
       ],
       "2026-12-29-fibonacci-part-2-gold-C": [
         "Wed 13 Jan 9:00 PM",
@@ -3133,101 +3037,65 @@
         "Mon 4 Jan 12:30 PM",
         "20f63f06-ea2c-45ec-bb7b-af03291560b0"
       ],
-      "2026-12-30-niti-aayog-contract-naukri-B": [
-        "Wed 6 Jan 7:00 PM",
-        "69986d30-4ad2-4d68-83c7-f620c313a4c5"
-      ],
       "2026-12-30-niti-aayog-contract-naukri-C": [
         "Fri 8 Jan 9:00 AM",
         "da95c205-ed72-4cca-99bb-3277028637ae"
       ],
-      "2026-12-30-pernod-ricard-ipo-profit-sach-B": [
-        "Tue 5 Jan 4:30 PM",
-        "b75b7d0a-eab2-4359-a6b2-05c23a46185f"
-      ],
       "2026-12-30-pernod-ricard-ipo-profit-sach-C": [
-        "Thu 7 Jan 9:00 AM",
+        "Fri 1 Jan 10:00 PM",
         "41889669-3262-4601-a86c-1e2d7dd556a6"
       ],
       "2026-12-30-pernod-ricard-ipo-profit-sach-A": [
         "Sat 9 Jan 9:00 AM",
         "f6bdd2f7-fd06-46a2-bd46-ebf74fcc5f2e"
       ],
-      "2026-12-30-jio-allianz-insurance-B": [
-        "Sun 3 Jan 12:30 PM",
-        "b2d906e5-e6dc-4dc3-b75c-6782c49f7fac"
-      ],
       "2026-12-30-jio-allianz-insurance-A": [
         "Wed 6 Jan 9:00 PM",
         "5a507735-7b44-4a1e-9b9f-e4f2212fdc53"
       ],
       "2026-12-30-jio-allianz-insurance-C": [
-        "Thu 7 Jan 10:00 PM",
+        "Mon 4 Jan 8:00 AM",
         "2f4a8c37-1cb0-4637-8c05-42e00cd0ce8f"
-      ],
-      "2026-12-30-digital-arrest-code-word-B": [
-        "Sat 2 Jan 12:30 PM",
-        "5c009e72-e728-4e57-978b-5975bde0b255"
       ],
       "2026-12-30-digital-arrest-code-word-C": [
         "Wed 6 Jan 10:00 PM",
         "3cea0a3b-9802-4cf3-9eae-c0cd4313b24a"
       ],
       "2026-12-30-digital-arrest-code-word-A": [
-        "Fri 8 Jan 4:00 PM",
+        "Mon 4 Jan 11:00 AM",
         "67ea4a29-4f24-49b5-990e-ad0d2b449746"
       ],
       "2026-12-31-gst-3-rahat-A": [
         "Wed 6 Jan 12:30 PM",
         "efbb2365-2d7b-4639-af35-c2d01a4664fe"
       ],
-      "2026-12-31-gst-3-rahat-B": [
-        "Fri 8 Jan 11:00 AM",
-        "ed474296-8b75-43ae-8a9d-3a58c9928512"
-      ],
       "2026-12-31-gst-3-rahat-C": [
-        "Sun 10 Jan 11:00 AM",
+        "Mon 4 Jan 10:00 PM",
         "2bffd917-aa30-44e7-9fa6-882a75480f14"
       ],
       "2026-12-31-gold-loan-rbi-niyam-C": [
         "Wed 6 Jan 4:30 PM",
         "0795be86-4609-4678-a84c-d75553bd8c6c"
       ],
-      "2026-12-31-gold-loan-rbi-niyam-B": [
-        "Thu 7 Jan 7:00 PM",
-        "c616532e-1e74-44fa-ba66-a913846b514d"
-      ],
       "2026-12-31-gold-loan-rbi-niyam-A": [
-        "Sat 9 Jan 12:00 PM",
+        "Mon 4 Jan 3:00 PM",
         "9187d220-2e66-4aa0-bf57-411f2c6636db"
       ],
-      "2026-12-31-bunker-6-mahine-B": [
-        "Fri 8 Jan 1:00 PM",
-        "e6803cc2-b044-484f-a797-7f9d9cbccac7"
-      ],
       "2026-12-31-bunker-6-mahine-C": [
-        "Sat 9 Jan 10:00 PM",
+        "Mon 4 Jan 7:00 PM",
         "73314c25-8265-49f6-8b6b-7fc834158526"
       ],
       "2026-12-31-bunker-6-mahine-A": [
         "Mon 11 Jan 9:00 PM",
         "eb370138-3c17-477c-a3e4-e6bb2d90b2b3"
       ],
-      "2026-12-31-ipo-2027-paisa-kiska-B": [
-        "Thu 7 Jan 9:00 PM",
-        "7ff31343-d4d0-4893-b7cb-99738d224acf"
-      ],
       "2026-12-31-ipo-2027-paisa-kiska-C": [
-        "Fri 8 Jan 11:00 PM",
+        "Mon 4 Jan 12:00 PM",
         "94f64fa5-7a7b-4fa2-ad2f-87e238227b02"
       ],
       "2026-12-31-ipo-2027-paisa-kiska-A": [
         "Sun 10 Jan 12:00 PM",
         "b6c0db46-6ac9-434b-ad1d-3954b68c69f8"
-      ],
-      "2026-12-31-market-ya-limit-B": [
-        "Fri 15 Jan 11:00 AM",
-        "590240a3-a39d-4d1f-a9d4-d7f5e2d754d4"
       ],
       "2026-12-31-market-ya-limit-C": [
         "Sat 16 Jan 12:00 PM",
@@ -3236,10 +3104,6 @@
       "2026-12-31-market-ya-limit-A": [
         "Sun 17 Jan 1:00 PM",
         "83fa0660-aa1e-4ee4-ab1a-f75b1c04de2b"
-      ],
-      "2026-12-31-plane-aur-stop-loss-B": [
-        "Fri 15 Jan 4:00 PM",
-        "ebf03eff-3fde-43e5-9ac7-92b27f5efa99"
       ],
       "2026-12-31-plane-aur-stop-loss-C": [
         "Sat 16 Jan 6:00 PM",
@@ -3250,20 +3114,12 @@
         "3e3dab11-31c9-48f5-97d2-81098d18de14"
       ],
       "2027-01-01-copper-15-tariff-A": [
-        "Thu 7 Jan 8:00 AM",
+        "Fri 1 Jan 9:30 PM",
         "824e6c5f-c2a3-4fe4-9dcd-53046efd7b4f"
-      ],
-      "2027-01-01-copper-15-tariff-B": [
-        "Sat 9 Jan 4:00 PM",
-        "1ba37073-d5fd-40ea-a506-35895167d4cb"
       ],
       "2027-01-01-copper-15-tariff-C": [
         "Sun 10 Jan 7:00 PM",
         "eb616eb5-2581-4965-b3ec-39999e95a197"
-      ],
-      "2027-01-01-emi-fed-rbi-B": [
-        "Sat 9 Jan 7:00 PM",
-        "e30b9b79-00fa-43a1-8d9b-29bd540aae1e"
       ],
       "2027-01-01-emi-fed-rbi-C": [
         "Mon 11 Jan 9:00 AM",
@@ -3273,10 +3129,6 @@
         "Wed 20 Jan 9:00 AM",
         "994cb800-fc17-4121-a0bc-ecb9fb0032c2"
       ],
-      "2027-01-01-price-ka-kamra-B": [
-        "Thu 7 Jan 11:00 PM",
-        "1f10154e-73d1-4f61-9706-3a0db7cbbb38"
-      ],
       "2027-01-01-price-ka-kamra-C": [
         "Sun 10 Jan 9:00 PM",
         "3e21b452-4bf1-4c9f-8f5f-087811b926c5"
@@ -3284,10 +3136,6 @@
       "2027-01-01-price-ka-kamra-A": [
         "Mon 18 Jan 4:00 PM",
         "86265677-a9b8-411d-b7ae-94c73d5dba11"
-      ],
-      "2027-01-01-gold-10-saal-B": [
-        "Sun 10 Jan 4:00 PM",
-        "6539dce2-e4ef-4747-8c83-2dac5d10ed58"
       ],
       "2027-01-01-gold-10-saal-C": [
         "Tue 12 Jan 12:00 PM",
@@ -3297,10 +3145,6 @@
         "Thu 14 Jan 3:00 PM",
         "e17b710d-a965-4335-89ac-3759c1d891ba"
       ],
-      "2027-01-01-fibonacci-extension-B": [
-        "Mon 18 Jan 12:00 PM",
-        "ccfe236f-9867-4520-ac45-a739f51f9d1b"
-      ],
       "2027-01-01-fibonacci-extension-C": [
         "Tue 19 Jan 3:00 PM",
         "8c6f55ce-ad03-4277-a260-2a0aba2b49f4"
@@ -3308,6 +3152,164 @@
       "2027-01-01-fibonacci-extension-A": [
         "Thu 21 Jan 12:00 PM",
         "ab841795-1a47-4605-8fde-fa6cb39f92bc"
+      ]
+    },
+    "old_b_cancelled": {
+      "medtech-sector-B": [
+        "Tue 5 Jan 4:00 PM",
+        "fd9fe059-a847-4a47-8bd1-3a160840e41c"
+      ],
+      "r82-traders-community-B": [
+        "Mon 4 Jan 10:00 PM",
+        "15224e51-eb23-4297-a5be-cf17d9dac869"
+      ],
+      "demat-account-B": [
+        "Mon 4 Jan 12:00 PM",
+        "eac9dada-9069-4aaf-a6e4-affb2f3ce3fe"
+      ],
+      "2026-12-28-321-overtrading-B": [
+        "Fri 1 Jan 9:30 PM",
+        "f46a85c3-f804-4405-90fc-f2db58cc9b92"
+      ],
+      "r90-community-photo-B": [
+        "Wed 6 Jan 3:30 PM",
+        "7e0ec31d-d00e-4867-9e9c-cd2d2c749ef4"
+      ],
+      "2026-12-28-fear-greed-B": [
+        "Sun 3 Jan 9:30 AM",
+        "8c556f9d-f04c-41ff-8b81-516c9098a490"
+      ],
+      "2026-12-28-top-50-share-list-B": [
+        "Wed 6 Jan 12:00 PM",
+        "1102a98e-a68f-4c60-9057-a6f041627acf"
+      ],
+      "2026-12-28-trading-journal-B": [
+        "Mon 4 Jan 1:00 PM",
+        "cbe013e9-ac75-4985-9313-b5ccfc452190"
+      ],
+      "2026-12-28-nakli-website-cybersquatting-B": [
+        "Mon 4 Jan 7:00 AM",
+        "16ce62f5-03c4-4f45-8171-7eb98e3d0f47"
+      ],
+      "2026-12-29-ema-kya-hai-B": [
+        "Mon 4 Jan 8:00 AM",
+        "090ba822-0473-4279-9aad-7bae71e19e9e"
+      ],
+      "2026-12-28-mutual-fund-rapid-fire-B": [
+        "Mon 4 Jan 9:00 AM",
+        "bdd58f8c-c82c-4be2-927a-c3cdb41cbd6b"
+      ],
+      "2026-12-28-support-resistance-kya-hai-B": [
+        "Mon 4 Jan 11:00 AM",
+        "57ca7812-d636-41e7-b97f-3926f82bac67"
+      ],
+      "2026-12-28-lot-size-50-pips-B": [
+        "Mon 4 Jan 3:00 PM",
+        "3e3837dd-cc35-4cf0-8c11-a9c977c6bb00"
+      ],
+      "2026-12-28-fibonacci-kya-hai-B": [
+        "Mon 4 Jan 4:00 PM",
+        "0d559797-9125-4689-b28a-c04695b28035"
+      ],
+      "2026-12-29-risk-reward-tool-B": [
+        "Mon 4 Jan 7:00 PM",
+        "1f07bc2c-1915-4786-9138-56d99299c70c"
+      ],
+      "2026-12-29-order-book-cable-B": [
+        "Wed 6 Jan 10:30 PM",
+        "923cdbba-3039-48f2-9e26-c1ea1d5d8cf6"
+      ],
+      "2026-12-30-bhagwan-bharose-B": [
+        "Mon 4 Jan 4:30 PM",
+        "f34461cb-47dc-446c-96f5-685f597468d8"
+      ],
+      "2026-12-30-casino-B": [
+        "Mon 4 Jan 9:30 PM",
+        "2d763715-7d23-4ffd-b2b5-d1a3fe5e5fea"
+      ],
+      "2026-12-30-candlestick-homma-B": [
+        "Tue 5 Jan 7:00 AM",
+        "118b8cb7-5f73-4d00-bec6-0c029d9bcc76"
+      ],
+      "2026-12-30-un-cuba-veto-paise-ka-sabak-B": [
+        "Fri 1 Jan 10:00 PM",
+        "1a264df4-f882-4a8e-ae41-687447c01961"
+      ],
+      "2026-12-29-ltcg-stt-collection-B": [
+        "Sun 3 Jan 10:00 PM",
+        "9518025a-7360-43c4-8b5b-0a6fdfda0b5a"
+      ],
+      "2026-12-29-ek-strategy-50-trade-B": [
+        "Wed 6 Jan 9:00 AM",
+        "37bd4880-2390-4d77-a264-79d066245093"
+      ],
+      "2026-12-29-share-kya-hota-hai-B": [
+        "Wed 6 Jan 1:00 PM",
+        "846e3ccd-4200-46f7-811d-c71d6c78a2e6"
+      ],
+      "2026-12-29-fibonacci-part-2-gold-B": [
+        "Fri 8 Jan 10:00 PM",
+        "3afd854f-1b36-43b5-be82-b5745caeda5a"
+      ],
+      "2026-12-30-niti-aayog-contract-naukri-B": [
+        "Wed 6 Jan 7:00 PM",
+        "69986d30-4ad2-4d68-83c7-f620c313a4c5"
+      ],
+      "2026-12-30-pernod-ricard-ipo-profit-sach-B": [
+        "Tue 5 Jan 4:30 PM",
+        "b75b7d0a-eab2-4359-a6b2-05c23a46185f"
+      ],
+      "2026-12-30-jio-allianz-insurance-B": [
+        "Sun 3 Jan 12:30 PM",
+        "b2d906e5-e6dc-4dc3-b75c-6782c49f7fac"
+      ],
+      "2026-12-30-digital-arrest-code-word-B": [
+        "Sat 2 Jan 12:30 PM",
+        "5c009e72-e728-4e57-978b-5975bde0b255"
+      ],
+      "2026-12-31-gst-3-rahat-B": [
+        "Fri 8 Jan 11:00 AM",
+        "ed474296-8b75-43ae-8a9d-3a58c9928512"
+      ],
+      "2026-12-31-gold-loan-rbi-niyam-B": [
+        "Thu 7 Jan 7:00 PM",
+        "c616532e-1e74-44fa-ba66-a913846b514d"
+      ],
+      "2026-12-31-bunker-6-mahine-B": [
+        "Fri 8 Jan 1:00 PM",
+        "e6803cc2-b044-484f-a797-7f9d9cbccac7"
+      ],
+      "2026-12-31-ipo-2027-paisa-kiska-B": [
+        "Thu 7 Jan 9:00 PM",
+        "7ff31343-d4d0-4893-b7cb-99738d224acf"
+      ],
+      "2026-12-31-market-ya-limit-B": [
+        "Fri 15 Jan 11:00 AM",
+        "590240a3-a39d-4d1f-a9d4-d7f5e2d754d4"
+      ],
+      "2026-12-31-plane-aur-stop-loss-B": [
+        "Fri 15 Jan 4:00 PM",
+        "ebf03eff-3fde-43e5-9ac7-92b27f5efa99"
+      ],
+      "2027-01-01-copper-15-tariff-B": [
+        "Sat 9 Jan 4:00 PM",
+        "1ba37073-d5fd-40ea-a506-35895167d4cb"
+      ],
+      "2027-01-01-emi-fed-rbi-B": [
+        "Sat 9 Jan 7:00 PM",
+        "e30b9b79-00fa-43a1-8d9b-29bd540aae1e"
+      ],
+      "2027-01-01-price-ka-kamra-B": [
+        "Thu 7 Jan 11:00 PM",
+        "1f10154e-73d1-4f61-9706-3a0db7cbbb38"
+      ],
+      "2027-01-01-gold-10-saal-B": [
+        "Sun 10 Jan 4:00 PM",
+        "6539dce2-e4ef-4747-8c83-2dac5d10ed58"
+      ],
+      "2027-01-01-fibonacci-extension-B": [
+        "Mon 18 Jan 12:00 PM",
+        "ccfe236f-9867-4520-ac45-a739f51f9d1b"
       ]
     }
   },
