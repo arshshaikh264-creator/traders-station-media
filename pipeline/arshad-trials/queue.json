@@ -1760,7 +1760,7 @@
         "trial_versions": "A-C",
         "timely": "Evergreen, any day.",
         "note": "Three different videos: M and A (opening range as a room with two doors, wait for the candle), B (676% on paper, near zero after costs), C (cinematic film clips: the lion that waits). Covers in covers/. Captions in captions/.",
-        "trials_status": "ready: M and A-C, use video/arshad_price_ka_kamra_<M,A-C>_kw.mp4"
+        "trials_status": "SCHEDULED 1 Jan 2027 in vidIQ, see _moves_2026_12_26_e"
       },
       {
         "folder": "reels/2027-01-01-arshad-copper-15-tariff",
@@ -1769,7 +1769,7 @@
         "trial_versions": "A-C",
         "timely": "M and A within a week (news of 31 Dec 2026). B and C later too, while the tariff stands.",
         "note": "Three different videos: M and A (15% US tariff on refined copper and the MCX jump), B (who really pays a tariff), C (cinematic film clips: Doctor Copper). Covers in covers/. Captions in captions/.",
-        "trials_status": "ready: M and A-C, use video/arshad_copper_15_tariff_<M,A-C>_kw.mp4"
+        "trials_status": "SCHEDULED 1 Jan 2027 in vidIQ, see _moves_2026_12_26_e"
       },
       {
         "folder": "reels/2027-01-01-arshad-emi-fed-rbi",
@@ -1778,7 +1778,7 @@
         "trial_versions": "A-C",
         "timely": "M and A before the RBI decision of 5 February 2027. B and C any day (C says the repo rate was 5.25% at the start of 2026 and 6% at the end).",
         "note": "Three different videos: M and A (Fed record, repo rate and the EMI on Rs 50 lakh), B (EMI same but the loan gets longer), C (cinematic film clips: three umbrellas for a rate rise). Covers in covers/. Captions in captions/.",
-        "trials_status": "ready: M and A-C, use video/arshad_emi_fed_rbi_<M,A-C>_kw.mp4"
+        "trials_status": "SCHEDULED 1 Jan 2027 in vidIQ, see _moves_2026_12_26_e; M NOT: video cut off at 3.7 seconds, new render asked, slot kept Fri 15 Jan 10 AM"
       }
     ]
   },
@@ -1991,7 +1991,7 @@
         "3dc914bd-ae8e-4862-88c5-caedd612664e"
       ],
       "commodity-evening-M": [
-        "Sun 3 Jan 2:00 PM",
+        "Thu 14 Jan 8:00 PM",
         "3e6286df-09ad-4ae7-8c13-f2fe5f38c45b"
       ],
       "bank-cash-crunch-M": [
@@ -2221,6 +2221,14 @@
       "2026-12-31-plane-aur-stop-loss-M": [
         "Thu 14 Jan 2:00 PM",
         "8fc256d8-5a5f-4f4d-80d2-fc226856b70c"
+      ],
+      "2027-01-01-copper-15-tariff-M": [
+        "Sun 3 Jan 2:00 PM",
+        "c494d126-e44d-407d-b480-6681b8822bcb"
+      ],
+      "2027-01-01-price-ka-kamra-M": [
+        "Fri 15 Jan 2:00 PM",
+        "234861ce-c730-4f6f-b74f-31818b31f126"
       ]
     },
     "trials": {
@@ -3199,6 +3207,42 @@
       "2026-12-31-plane-aur-stop-loss-A": [
         "Sun 17 Jan 7:00 PM",
         "3e3dab11-31c9-48f5-97d2-81098d18de14"
+      ],
+      "2027-01-01-copper-15-tariff-A": [
+        "Thu 7 Jan 8:00 AM",
+        "824e6c5f-c2a3-4fe4-9dcd-53046efd7b4f"
+      ],
+      "2027-01-01-copper-15-tariff-B": [
+        "Sat 9 Jan 4:00 PM",
+        "1ba37073-d5fd-40ea-a506-35895167d4cb"
+      ],
+      "2027-01-01-copper-15-tariff-C": [
+        "Sun 10 Jan 7:00 PM",
+        "eb616eb5-2581-4965-b3ec-39999e95a197"
+      ],
+      "2027-01-01-emi-fed-rbi-B": [
+        "Sat 9 Jan 7:00 PM",
+        "e30b9b79-00fa-43a1-8d9b-29bd540aae1e"
+      ],
+      "2027-01-01-emi-fed-rbi-C": [
+        "Mon 11 Jan 9:00 AM",
+        "d3710665-7402-40ed-ba9b-f8fb4c037c51"
+      ],
+      "2027-01-01-emi-fed-rbi-A": [
+        "Wed 20 Jan 9:00 AM",
+        "994cb800-fc17-4121-a0bc-ecb9fb0032c2"
+      ],
+      "2027-01-01-price-ka-kamra-B": [
+        "Thu 7 Jan 11:00 PM",
+        "1f10154e-73d1-4f61-9706-3a0db7cbbb38"
+      ],
+      "2027-01-01-price-ka-kamra-C": [
+        "Sun 10 Jan 9:00 PM",
+        "3e21b452-4bf1-4c9f-8f5f-087811b926c5"
+      ],
+      "2027-01-01-price-ka-kamra-A": [
+        "Mon 18 Jan 4:00 PM",
+        "86265677-a9b8-411d-b7ae-94c73d5dba11"
       ]
     }
   },
