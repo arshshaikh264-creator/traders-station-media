@@ -1,0 +1,47 @@
+src=open('/tmp/claude-0/s/218940710459/scratchpad/mkc115.py').read(); exec(src[:src.index("mk('r115c'")])
+F='Education only. Not financial advice.'
+mk('t123c','t122c','Apna 10 saal ka test, sirf jaankari. Education only.',[
+('hC',0,'box','2825517',.5,.5,'NAYA PHONE KHAREEDA','HAR HAATH MEIN WAHI!','YL','haath',[["deep_whoosh",0,.35],c('wahi',.45,'pop')],''),
+('hC',1,'app','7947488',.3,.5,'CHART PAR BHI','DIMAAG KA KHEL!','RR','dimaag',[c('khel',.45,'vine_boom')],''),
+('bC',0,'pen','9057574',1,.45,'KISI NE KAHA','5 JANUARY KHAAS HAI','YL','5',[c('khaas',.4,'pop')],''),
+('bC',1,'wow','10373984',1,.62,'MARKET HILA?','WAAH, SACH NIKLA!','GL','waah,',[c('waah,',.4,'magic_reveal')],''),
+('bC',2,'down','8558453',0,.5,'AUR AGAR','NAHI HILA?','RR','nahi',[c('nahi',.4,'wrong')],''),
+('bC',3,'birds','19400743',1,.5,'TOH HUM','BHOOL JAATE HAIN','YL','bhool',[c('bhool',.35,'swish_zoom')],''),
+('bC',4,'train','7251019',1,.5,'SAHI YAAD RAKHTA HAI','GALAT MITA DETA HAI','RR','galat',[c('yaad',.4),c('mita',.4,'swish_zoom')],''),
+('bC',5,'magic','6254925',.5,.5,'ISLIYE HAR JAADUI DATE','SACH LAGTI HAI!','YL','sach',[c('sach',.4,'magic_reveal')],''),
+('bC',6,'diary','5321401',1,.5,'ILAAJ AASAAN HAI','EK DIARY','GL','ek',[c('diary.',.4,'pop')],''),
+('bC',7,'write','6037432',1,.5,'KYA SOCHA THA','AUR KYA HUA','YL','hua,',[c('likho.',.4)],''),
+('bC',8,'plan','9057693',2,.35,'10 BAAR LIKHO','SACH KHUD DIKHEGA','GL','sach',[c('sach',.4,'pop')],''),
+('bC',9,'work','8939331',0,.5,'CHART PAR DATE NAHI','APNA RECORD MARK KARO!','YL','apna',[c('record',.4,'vine_boom')],''),
+('bC',10,'close','9947057',1,.5,'AGLI JAADUI DATE SE PEHLE','SAVE KAR LO','GL','save',[c('save',.4,'pop')],''),
+],'last',('15789531',0,.5,11))
+mk('t124c','t122c','Khabron ke mutabik. Jaanch jaari hai. Education only.',[
+('hC',0,'notes','19498134',.5,.5,'SIRF ₹4,000 KE LIYE','DIYA BANK ACCOUNT!','YL','account',[["deep_whoosh",0,.35],c('account',.45,'pop')],''),
+('hC',1,'trail','5184101',1,.5,'USSE GHOOM GAYE','PAUNE 3 CRORE!','RR','crore',[c('crore',.45,'vine_boom')],''),
+('bC',0,'city','5438278',0,.3,'MUMBAI MEIN 2 LOG','PAANI BECHTE THE','YL','paani',[c('paani',.4)],''),
+('bC',1,'purse','15534764',2,.5,'PAISON KI','TANGI THI','RR','tangi',[c('tangi',.35,'sad')],''),
+('bC',2,'talk','8058098',1,.72,'BAS ACCOUNT DE DO','COMMISSION MILEGA','YL','commission',[c('commission',.4,'cash_register')],''),
+('bC',3,'shake','8426053',1,.6,'UNHONE','HAAN KAR DI','RR','haan',[c('haan',.4,'clunk')],''),
+('bC',4,'cop','6581005',1,.35,'AB POLICE','JAANCH KAR RAHI HAI','RR','jaanch',[c('police',.4,'deep_whoosh')],''),
+('bC',5,'head','8555702',0,.5,'HAATH MEIN ₹4,000','SIR PAR CRORON KA SAWAAL!','YL','croron',[c('croron',.45,'vine_boom')],''),
+('bC',6,'hood','6330772',0,.84,'THAG KO TUMHARA','PAISA NAHI CHAHIYE','RR','paisa',[c('nahi',.35,'wrong')],''),
+('bC',7,'sign','7841874',1,.5,'USE CHAHIYE','TUMHARA NAAM!','YL','tumhara',[c('naam',.45,'riser')],''),
+('bC',8,'pass','4115124',1,.5,'ACCOUNT TUMHARI','PEHCHAAN HAI','GL','pehchaan',[c('mat',.35,'wrong')],''),
+('bC',9,'sit','5155131',1,.55,'KOI MAJBOORI MEIN HO?','AAJ HI BATAO','GL','aaj',[c('aaj',.4,'pop')],''),
+('bC',10,'show','4625295',1,.5,'YE REEL','US TAK PAHUNCHA DO','YL','us',[c('pahuncha',.4,'pop')],''),
+],'last',('5034916',1,.5,11))
+mk('t125c','t122c','Charge har broker ka alag. Apni charge list dekho. Education only.',[
+('hC',0,'run','5319429',1,.5,'GYM KA PEHLA MAHINA','FREE THA!','GL','free',[["deep_whoosh",0,.35],c('free',.45,'pop')],''),
+('hC',1,'bill','7918627',0,.5,'PHIR AAYA','ASLI BILL!','RR','bill,',[c('bill,',.45,'vine_boom')],''),
+('bC',0,'rack','6389061',0,.5,'DEMAT ACCOUNT BHI','KUCH AISA HI HAI','YL','kuch',[c('kuch',.4)],''),
+('bC',1,'lock','8053942',.5,.5,'YE EK LOCKER HAI','ANDAR TUMHARE SHARE','GL','tumhare',[c('locker',.4,'clunk')],''),
+('bC',2,'keys','7986204',1,.5,'KHULWANA AKSAR','FREE HOTA HAI','GL','free',[c('free',.4,'pop')],''),
+('bC',3,'cal','9057559',.5,.6,'PAR USKA KIRAYA','HAR SAAL!','RR','har',[c('saal',.4,'cash_register')],''),
+('bC',4,'out','5100042',1,.5,'SAAMAAN NIKAALO','EK CHARGE AUR','RR','ek',[c('charge',.4,'cash_register')],''),
+('bC',5,'left','7205601',1,.5,'JO LOCKER BHOOL GAYE','WO BHI PAISA KAATE','RR','paisa',[c('paisa',.4,'sad')],''),
+('bC',6,'door','8292929',0,.6,'TUMHARE KITNE DEMAT','KHULE PADE HAIN?','YL','khule',[c('kitne',.4,'riser')],''),
+('bC',7,'shut','7646797',0,.5,'JO KAAM KA NAHI','USE BAND KARWA DO','GL','use',[c('band',.4,'clunk')],''),
+('bC',8,'read','6614806',1,.5,'EK HI RAKHO','CHARGE LIST PADHO','YL','charge',[c('list',.4)],''),
+('bC',9,'pig','7829075',1,.5,'FREE KA MATLAB','ZERO NAHI HOTA!','RR','zero',[c('zero',.45,'vine_boom')],''),
+('bC',10,'lift','8027231',0,.5,'AGLE CHARGE SE PEHLE','SAVE KAR LO','GL','save',[c('save',.4,'pop')],''),
+],'last',('6893317',1,.6,11))
