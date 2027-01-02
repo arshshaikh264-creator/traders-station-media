@@ -283,7 +283,11 @@
     "2027-01-01-5-sarkari-finance-internship-a": "2027-01-06T08:00:00+05:30",
     "2027-01-01-trading-5-rupaye-ki-patang-c": "2027-01-11T19:30:00+05:30",
     "2027-01-01-trading-5-rupaye-ki-patang-a": "2027-01-13T23:00:00+05:30",
-    "2027-01-01-5-sarkari-finance-internship-c": "2027-01-13T13:00:00+05:30"
+    "2027-01-01-5-sarkari-finance-internship-c": "2027-01-13T13:00:00+05:30",
+    "2027-01-02-trading-ek-joote-se-a": "2027-01-07T19:00:00+05:30",
+    "2027-01-02-trading-ek-joote-se-b": "2027-01-05T15:30:00+05:30",
+    "2027-01-02-5-candle-rang-ka-dhokha-a": "2027-01-07T13:00:00+05:30",
+    "2027-01-02-5-candle-rang-ka-dhokha-b": "2027-01-05T20:00:00+05:30"
   },
   "main_slots": {
     "2026-12-22-31-december-15-kaam-m": "2026-12-25T12:00:00+05:30",
@@ -359,7 +363,9 @@
     "2027-01-01-5-sarkari-finance-internship-m": "2027-01-04T18:00:00+05:30",
     "2027-01-01-trading-5-rupaye-ki-patang-m": "2027-01-10T18:00:00+05:30",
     "2026-12-21-ghar-lene-se-pehle-5-words-m": "2027-01-14T18:00:00+05:30",
-    "2026-12-30-candle-se-aage-delta-footprint-m": "2027-01-14T21:00:00+05:30"
+    "2026-12-30-candle-se-aage-delta-footprint-m": "2027-01-14T21:00:00+05:30",
+    "2027-01-02-trading-ek-joote-se-m": "2027-01-15T18:00:00+05:30",
+    "2027-01-02-5-candle-rang-ka-dhokha-m": "2027-01-15T21:00:00+05:30"
   },
   "_times": "User 31 Dec 2026: \"i want a decent gap on each post\" and \"for both page 18 Trail is must\" (in a day). Quote 7 AM, mains 9 AM, 6 PM, 9 PM, carousel 12 PM, 3 PM kept free for the performance post; 18 Trials a day at 8, 10, 10:30, 11, 13, 13:30, 14, 14:30, 15:30, 16, 16:30, 17, 19, 19:30, 20, 22, 22:30, 23."
 }

@@ -1816,7 +1816,7 @@
         "trial_versions": "A,B",
         "timely": "Evergreen, any day.",
         "note": "Two different bodies: M and A (the king, Tenali Rama and one grain of rice), B (cinematic film clips: 1 rupee doubled for 30 days). Covers in covers/. Captions in captions/.",
-        "trials_status": "ready: M, A and B, use video/arshad_ek_daana_compounding_<M,A,B>_kw.mp4"
+        "trials_status": "SCHEDULED 2 Jan 2027 in vidIQ, see _moves_2026_12_26_e"
       },
       {
         "folder": "reels/2027-01-02-arshad-6-naye-niyam-2027",
@@ -1825,7 +1825,7 @@
         "trial_versions": "A,B",
         "timely": "Best in January 2027, all three versions.",
         "note": "Two different bodies: M and A (all 6 rules), B (cinematic film clips: loan calls, insurance, sale, network). Covers in covers/. Captions in captions/.",
-        "trials_status": "ready: M, A and B, use video/arshad_6_naye_niyam_2027_<M,A,B>_kw.mp4"
+        "trials_status": "SCHEDULED 2 Jan 2027 in vidIQ, see _moves_2026_12_26_e"
       },
       {
         "folder": "reels/2027-01-02-arshad-iran-dhamake-tel",
@@ -1834,7 +1834,7 @@
         "trial_versions": "A,B",
         "timely": "M and A: news, post within 3 to 4 days (2 to 5 January). B any time in January.",
         "note": "Two different bodies: M and A (the blasts, the tanker, oil and the bill for India), B (cinematic film clips: how a narrow sea route reaches your pocket). Covers in covers/. Captions in captions/.",
-        "trials_status": "ready: M, A and B, use video/arshad_iran_dhamake_tel_<M,A,B>_kw.mp4"
+        "trials_status": "SCHEDULED 2 Jan 2027 in vidIQ, see _moves_2026_12_26_e"
       },
       {
         "folder": "reels/2027-01-02-arshad-paara-se-sona",
@@ -1843,7 +1843,7 @@
         "trial_versions": "A,B",
         "timely": "Any day in January; search for a new lab result first.",
         "note": "Two different bodies: M and A (the claim against the proof), B (cinematic film clips: gold has been made, but not to sell). Covers in covers/. Captions in captions/.",
-        "trials_status": "ready: M, A and B, use video/arshad_paara_se_sona_<M,A,B>_kw.mp4"
+        "trials_status": "SCHEDULED 2 Jan 2027 in vidIQ, see _moves_2026_12_26_e"
       }
     ]
   },
@@ -2044,11 +2044,11 @@
         "9e39c610-1deb-4626-a00e-3f48429e50a0"
       ],
       "medtech-sector-M": [
-        "Mon 4 Jan 2:00 PM",
+        "Sat 16 Jan 2:00 PM",
         "db1d6bea-00ab-45b6-a76f-2ee0427e0eee"
       ],
       "rba-gold-sale-M": [
-        "Tue 5 Jan 8:00 PM",
+        "Sat 16 Jan 10:00 AM",
         "3835819f-1e18-4b61-9e12-4623ab68b9ce"
       ],
       "us-job-M": [
@@ -2136,7 +2136,7 @@
         "e5dad783-e577-466c-a6dc-3dc977923315"
       ],
       "2026-12-28-trading-journal-M": [
-        "Tue 5 Jan 2:00 PM",
+        "Sun 17 Jan 10:00 AM",
         "fcdbda6a-e2ac-43fc-9fae-de125428bf9e"
       ],
       "2026-12-29-cuba-cobalt-M": [
@@ -2276,7 +2276,7 @@
         "ec2414b9-3655-46a3-8beb-653381bc15f0"
       ],
       "2026-12-31-ipo-2027-paisa-kiska-M": [
-        "Sat 2 Jan 8:00 PM",
+        "Tue 5 Jan 8:00 PM",
         "77130dd0-f71b-42ba-9218-e200db592461"
       ],
       "2026-12-31-market-ya-limit-M": [
@@ -2306,6 +2306,22 @@
       "2027-01-01-fibonacci-extension-M": [
         "Sat 16 Jan 8:00 PM",
         "c4832797-76c7-471f-9b40-87d6793a2515"
+      ],
+      "2027-01-02-iran-dhamake-tel-M": [
+        "Sat 2 Jan 8:00 PM",
+        "793372a7-e5e1-4b31-a951-5b1a41ba6f38"
+      ],
+      "2027-01-02-6-naye-niyam-2027-M": [
+        "Mon 4 Jan 2:00 PM",
+        "cf61a88c-64f1-45af-930d-6bbe478af9f0"
+      ],
+      "2027-01-02-ek-daana-compounding-M": [
+        "Sun 17 Jan 2:00 PM",
+        "1d91cdbc-b7f5-43e3-889c-d6fd97bef920"
+      ],
+      "2027-01-02-paara-se-sona-M": [
+        "Tue 5 Jan 2:00 PM",
+        "f4163663-e2b1-4fa8-9f3e-ac67ef187def"
       ]
     },
     "trials": {
@@ -2654,7 +2670,7 @@
         "ae0d1c71-a8cc-46d0-81ec-1a32621d6055"
       ],
       "six-websites-C": [
-        "Sun 3 Jan 9:00 PM",
+        "Tue 5 Jan 7:00 AM",
         "47c88baf-f6d5-431c-9ea0-ffb2095034b2"
       ],
       "echallan-scam-E": [
@@ -3188,6 +3204,38 @@
       "2027-01-01-fibonacci-extension-A": [
         "Thu 21 Jan 12:00 PM",
         "ab841795-1a47-4605-8fde-fa6cb39f92bc"
+      ],
+      "2027-01-02-iran-dhamake-tel-A": [
+        "Sun 3 Jan 9:00 PM",
+        "7fba64ac-b681-4abf-9a10-a32c575784c9"
+      ],
+      "2027-01-02-iran-dhamake-tel-B": [
+        "Wed 6 Jan 9:00 AM",
+        "aa5cba43-eb00-4972-b5af-d5b87f4e81fd"
+      ],
+      "2027-01-02-6-naye-niyam-2027-A": [
+        "Thu 7 Jan 7:00 PM",
+        "c5e1d739-bd75-4d81-8377-0ce32da7e73c"
+      ],
+      "2027-01-02-6-naye-niyam-2027-B": [
+        "Wed 6 Jan 12:00 PM",
+        "bac34a26-c40e-4e49-9016-0c999a2299b6"
+      ],
+      "2027-01-02-ek-daana-compounding-A": [
+        "Wed 6 Jan 7:00 PM",
+        "1fe29f5a-d5b1-42b6-9527-d0edcfa701d1"
+      ],
+      "2027-01-02-ek-daana-compounding-B": [
+        "Tue 5 Jan 4:00 PM",
+        "d904b648-1837-4d57-b215-65df5954dff8"
+      ],
+      "2027-01-02-paara-se-sona-A": [
+        "Fri 8 Jan 11:00 AM",
+        "8b101e3a-862d-48f0-8eae-04901c6513df"
+      ],
+      "2027-01-02-paara-se-sona-B": [
+        "Thu 7 Jan 9:00 AM",
+        "41340c54-75e8-48f4-82b7-7574bcc87bb2"
       ]
     },
     "old_b_cancelled": {
