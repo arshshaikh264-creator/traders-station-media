@@ -972,6 +972,15 @@ User: "Generate a full 3D version with high quality and 60FPS … best for insta
 "For Arshad We have To create the Carusal Image Post and source will be our Reel only. In a Atleast one with same rule as Traders station": understood as one a day. SOURCE changed by the user on 28 Dec 2026 ("ok shift 2 to arshad for carousels"): the creator aismmarkets first, and our own Arshad reels when it has nothing new that fits. Own style, never the Traders Station theme or course slide. How: `pipeline/arshad-carousel/README.md`. Sets: `carousels/<date>-arshad-<topic>/`. READY: `carousels/2026-12-26-arshad-six-websites`, `carousels/2026-12-27-arshad-lok-adalat-challan` (timely: before 4 January, never after 7 January). The manager schedules.
 - 28 Dec 2026: carousels/2026-12-28-arshad-demat-5-cheezein (READY, evergreen), from our reel r89.
 
+## r138 · The Economist's 3 risks for 2027 (@arshad_76__, 3 Jan 2027)
+Folder `reels/2027-01-03-arshad-2027-ke-3-khatre` (M, A, B). From https://www.instagram.com/reel/DhsyFd_NGdm/ (never its creator, title or captions).
+- Best in January 2027. Recheck that the US 10-year yield is still above 5 percent before each post.
+- No forecast and no loan advice. If the US 10-year yield is below 5 percent, hold it and tell the reel chat.
+- M and B are ready. A is the premium 3D version and comes into the same folder when its render is finished: until then use M and B only.
+- Keep M and A some days apart. M is the animated cartoon look, B the cinematic B-roll look.
+- Music: creators' own songs, voice removed: M Neoclassical, A Succession, B LTCG.
+- Sources: build/SOURCES.md.
+
 ## r137 · Qatar shut two gas ports: what about your gas? (@arshad_76__, 3 Jan 2027)
 Folder `reels/2027-01-03-arshad-qatar-gas-port-band` (M, A, B). From https://www.instagram.com/reel/DhsabeUMzBe/ (never its creator, title or captions).
 - DATED: best 3 to 7 January. Recheck before every post whether the ports have reopened or a shortage has been announced; if so, hold it and tell the reel chat.
