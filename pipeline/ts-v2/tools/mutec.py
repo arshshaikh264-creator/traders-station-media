@@ -5,7 +5,7 @@ def find(o):
     if isinstance(o,dict): o=list(o.values())
     if isinstance(o,list):
         for i,e in enumerate(o):
-            if isinstance(e,str) and ('NEECHE COMMENT' in e or re.match(r'Neeche .*comment karo',e)): return o
+            if isinstance(e,str) and (e:=e.replace('*','')) and ('NEECHE COMMENT' in e.upper() or re.match(r'NEECHE .*COMMENT KARO',e.upper())): return o
             r=find(e)
             if r: return r
 c=find(T); assert c,'no comment line'; t=min(x for x in c if isinstance(x,(int,float)))

@@ -1,0 +1,7 @@
+Idea: https://www.instagram.com/reel/DhrTsp5tpQ4/ and https://www.instagram.com/reel/Dhrjz-St2wR/ (never their creator, title or captions; used from them: the picture of the stock exchange building). Other pictures: Pexels (old bank building). Their "7 of 7 brokerages" could not be checked, we say "kai bade broker". Their PDF of bank names is not used.
+- Nifty 50 2026: minus 3.14 percent, close 25,309.90; Bank Nifty up about 5.5 percent, close 62,959.55 (Yahoo Finance).
+- 2026 targets missed, JPMorgan 30,000, Goldman Sachs 29,000: https://www.businesstoday.in/markets/stocks/story/brokerages-miss-year-end-targets-factors-that-derailed-the-2026-market-rally-574050-2026-12-17 ; https://www.multibagg.ai/market-pulse/articles/nifty-misses-2026-brokerage-targets
+- Brokers positive on banks for 2027: https://www.ibtimes.com.au/india-stock-picks-brokerage-outlook-2027-1881006 ; https://www.businesstoday.in/markets/stocks/story/hdfc-bank-icici-kotak-axis-sbi-indusind-shares-bernsteins-2027-outlook-pecking-order-573599-2026-12-16
+- No bank or share is named as a pick, no return is promised.
+Voice: AI Awaaz "New Voice" (the user's clone), v2, emotion tags, default speed. M: animated cartoon look with emotion effects (toonvid/emo.cjs). A: this page's usual look. B (the former C): film clips from Pexels (free licence), ids in pipeline/arshad-trials/story/clips_used.json; clips are not pushed.
+Music: creators' own songs, voice removed, a different one per version: M LTCG, A DhnEU5, B Strategy.

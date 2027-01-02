@@ -101,6 +101,15 @@ const kiQ=(X,Y,s,r,a,b,tx,k=1)=>grp(X,Y,s*k,r,()=>{pt("M0,170C-50,230 60,270 0,3
 const frQ=(X,Y,s,h,a,c,k)=>grp(X,Y,s*k,0,()=>{rr(-210,-230,420,460,28,Q.w);rr(-210,-230,420,104,28,c);rr(-210,-160,420,34,0,c);A_(h,0,-156,62,ink(c),380);[-80,-30,20].forEach((y,i)=>rr(-165,y,330-i*60,18,9,"#C4CBD6"));A_(a,0,150,92,Q.k,380);});
 const inQ=(u,n,a,b,tg,c=Q.b,d=Q.g)=>{ci(170,690,62,Q.y);N_(n,170,722,90,Q.k);tile(590,690,700,124,c,1,a,null,80);N_(b,540,1000,230,d,920);if(tg)tag(tg,540,1160,58,Q.w,qb(u,.9));};
 const listQ5=(u,L,X=770)=>L.forEach((a,i)=>grp(X,690+i*108,qb(u,i*.15-.1),0,()=>{const c=[Q.b,Q.o,Q.p,Q.gd,Q.b][i];rr(-210,-48,420,96,26,c);A_(a+(i==4?" SUMMER":""),0,26,68,ink(c),380);}));
+// reels 130-132: food stall, 20 parts, newspaper, paper with rows
+const stC=(X,Y,s,a,k=1,c=Q.b)=>grp(X,Y,s*k,0,()=>{rr(-205,-215,14,190,4,Q.w);rr(191,-215,14,190,4,Q.w);for(let i=0;i<5;i++)ci(-110+i*55,-62,30,"#E2A24A");for(let i=0;i<4;i++)ci(-82+i*55,-104,30,"#F0B860");rr(-250,-36,500,44,12,"#8a5427");rr(-225,4,450,170,18,c);for(let i=0;i<6;i++){const q=-258+i*86;pt(`M${q},-300H${q+86}V-225Q${q+43},-180 ${q},-225Z`,i%2?Q.w:Q.r);}for(const q of[-140,140]){ci(q,190,50,Q.k);ci(q,190,40,Q.m);ci(q,190,14,Q.k);}A_(a,0,116,80,ink(c),400);});
+const hsG=(u,f,d=.03)=>{for(let i=0;i<20;i++){const[c,t]=f(i);grp(180+(i%5)*180,706+Math.floor(i/5)*116,qb(u,i*d-.1),0,()=>{rr(-80,-48,160,96,18,c);if(t)A_(t,0,22,58,ink(c),140);});}};
+const npC=(X,Y,s,k,L)=>grp(X,Y,s*k,-.04,()=>{rr(-220,-260,440,520,14,"#F4F1E6");A_("AKHBAAR",0,-180,76,Q.k,380);rr(-190,-158,380,8,0,Q.k);rr(-190,-130,180,140,8,"#B9B6AA");[0,1,2,3].forEach(i=>rr(16,-126+i*36,174,16,6,"#B9B6AA"));rr(-190,36,380,150,12,Q.y);A_(L||"NOTICE",0,138,88,Q.k,340);rr(-190,206,380,14,6,"#B9B6AA");});
+const ppC=(X,Y,s,k,h,c,L,r=0)=>grp(X,Y,s*k,r,()=>{rr(-220,-260,440,520,22,Q.w);rr(-220,-260,440,112,22,c);rr(-220,-180,440,32,0,c);A_(h,0,-182,66,ink(c),400);L.forEach((a,i)=>{const o=typeof a=="string"?[a]:a;rr(-190,-120+i*92,380,76,14,o[1]||"#E9E6DB");A_(o[0],0,-66+i*92,48,o[1]?ink(o[1]):Q.k,350);});});
+const rdC=(X,Y,w,h,r=0)=>grp(X,Y,1,r,()=>{rr(-w/2,-h/2,w,h,0,"#4a4a45");for(let i=0;i<w/90;i++)rr(-w/2+20+i*90,-5,50,10,2,Q.y);});
+const plG=(u,hit)=>{for(let i=0;i<12;i++){const X=210+(i%4)*220,Y=720+Math.floor(i/4)*150;rr(X-98,Y-62,196,124,14,i===hit?Q.r:"#1E7B34");}};
+const govBk=(X,Y,s,k)=>grp(X,Y,s*k,0,()=>{pt("M-260,-110L0,-240L260,-110Z",Q.w);rr(-250,-110,500,50,4,Q.b);for(const a of[-190,-65,65,190])rr(a-26,-52,52,190,4,Q.w);rr(-270,142,540,44,6,Q.m);A_("BANK",0,-140,62,Q.k);});
+const wlC=(X,Y,s,k,f)=>grp(X,Y,s*k,0,()=>{for(let i=0;i<3;i++)if(f>i*.3)nte(-110+i*110,-150-40*Math.min(1,f),1,(i-1)*.1);rr(-270,-130,540,310,44,"#8a5427");rr(-270,-130,540,70,30,"#6B3F1E");rr(120,-20,180,100,30,"#6B3F1E");ci(170,30,20,Q.y);A_(f>0?"JEB":"KHAALI",-70,70,104,"#fff",340);});
 const SC = {
   // reel 115 v2: acted scenes
   axSuno: u => { const sh = u < 1.3 ? 9 * Math.sin(u * 46) * (Math.sin(u * 9) > -.2) : 0; if (u < 1.6) wav(540, 900, u, Q.y); man(236, 985 + bob(u), .98, 1, GP); man(844, 985 + bob(u, 8, 2.4, 1.6), .98, 1, GD); grp(540 + sh, 900, 1, sh * .004, () => { const d = eo(qi(u, 1.9, 1.5)); phn(0, 0, .84, 1, () => { rr(-198, -298, 396, 110, [40, 40, 0, 0], Q.b); rr(-62, -282, 124, 28, 14, Q.k); A_("AADHAAR APP", 0, -212, 46, "#fff", 340); lok(0, -10, 1.1, 1 + .05 * Math.sin(u * 5), Q.gd); rr(-160, 170, 320, 84, 30, "#D9D6CA"); if (d > .1) rr(-160, 170, 320 * d, 84, 30, Q.gd); A_(d >= 1 ? "HO GAYA" : "INSTALL", 0, 229, 48, d > .5 ? "#fff" : Q.k); }); }); tag("SARKARI APP", 540, 1205, 62, Q.y, qb(u, 1.6)); },
@@ -677,6 +686,55 @@ const SC = {
   jbAgl:u=>{cnB(250,890,1.05,-200,90,160,166,"#2BD94A",1,140);if(Math.floor(u*2.2)%2)rr(400,800,140,210,16,Q.d2);N_("?",470,960,160,Q.w,140);A_("AGLI CANDLE",800,850,110,Q.y,400);A_("KA INTEZAAR",800,980,110,Q.w,400);tag("JALDI MAT KARO",540,1190,62,Q.g,qb(u,.5));},
   jbNay:u=>{C5B.forEach((q,i)=>{cnB(140+i*200,830,.72,...q.slice(0,4),q[4],1,110);ci(140+i*200,1030,46,Q.y);N_(i+1,140+i*200,1056,74,Q.k);});tag("KAUN SI NAYI THI?",540,1190,62,Q.w,qb(u,.2));},
   jbCom:u=>comCz(u,"1, 2, 3, 4 YA 5?"),
+  jcHiH:u=>{man(290,990+bob(u,5),1.05,1,{s:Q.y,m:"h"});N_("₹200",780,900,230,Q.g,480);tag("MEIN DUKAAN KA HISSA",540,1182,60,Q.y,1);},
+  jcKhH:u=>{stC(540,900,1.15,"PANI PURI");tag("TUM SIRF KHA RAHE HO?",540,1186,58,Q.r,qb(u,.3));},
+  jcShH:u=>{stC(290,900,.95,"PANI PURI");A_("SHARE",790,830,150,Q.g,440);A_("MARKET",790,970,150,Q.w,440);tag("SAMAJH AA GAYA!",540,1186,60,Q.y,1);},
+  jcBaH:u=>bigCz(u+.5,"HISSE KI KEEMAT","₹200",Q.g,"BAS ITNA SA",Q.y,340),
+  jcOpn:u=>{stC(285,880,.88,"RAJU BHAIYA");stC(795,880,.88,"NAYA ?",qb(u,.7),"#4a4a45");A_("DOOSRA STALL KHOLNA HAI",540,1170,80,Q.w,900);},
+  jcBnk:u=>{govBk(540,900,1.05,qb(u,-.1));grp(540,930,qb(u,.6),-.1,()=>{rr(-300,-80,600,160,26,Q.r);A_("KAL AANA!",0,42,120,"#fff",540);});},
+  jcBis:u=>{hsG(u,i=>[Q.y,""+(i+1)],.05);tag("20 BARABAR HISSE",540,1186,62,Q.g,qb(u,1));},
+  jcSol:u=>{hsG(u+1,i=>i<10?[Q.gd,"RAJU"]:[Q.y,"₹100"]);tag("10 RAKHE, 10 BECHE",540,1186,62,Q.w,qb(u,.4));},
+  jcChi:u=>{man(290,990+bob(u,6),1.05,1,{s:Q.y,m:"h"});[0,1].forEach(i=>grp(680+i*230,830,qb(u,.2+i*.25),i?.06:-.06,()=>{rr(-100,-100,200,200,26,Q.y);A_("HISSA",0,-20,60,Q.k,180);N_("₹100",0,60,76,Q.k,180);}));tag("AB MAALIK!",770,1030,48,Q.g,qb(u,1.3));tag("CHINTU KE 2 HISSE",540,1182,60,Q.b,1);},
+  jcSha:u=>{A_("DUKAAN KA 1 HISSA",540,730,96,Q.w,900);A_("=",540,840,110,Q.w);N_("SHARE",540,1060,290,Q.y,920);},
+  jcPla:u=>{man(250,1010+bob(u,5),.95,1,{s:Q.y,m:"h"});man(830,1010+bob(u,5,5,2),.95,1,{s:Q.w,m:"h"});tag("EK POORI FREE!",320,690,42,Q.y,qb(u,-.1));tag("PEHLE PLATE DHOO!",700,800,40,Q.g,qb(u,2.1));},
+  jcChl:u=>{[285,795].forEach((X,i)=>stC(X,870,.85,i?"STALL 2":"STALL 1",i?qb(u,0):1,i?Q.gd:Q.b));N_("₹100",300,1180,130,Q.m,360);arrow(460,1135,90,eo(qi(u,1.4,.4)),Q.w);N_("₹200",770,1180,160,Q.g,420);},
+  jc400:u=>{const v=Math.round(200+200*eo(qi(u,.3,1)));A_("CHINTU KE 2 HISSE",540,720,90,Q.w,880);N_("₹"+v,540,1020,330,Q.g,920);tag("DOGUNE!",540,1186,64,Q.y,qb(u,1.1));},
+  jcPet:u=>{const f=lnCz(u,[8,8.4,8.1,7,4.6,2.4,1],110,690,540,400,Q.r,1.6);N_("₹50",840,930,200,Q.r,330);tag("LINE GAAYAB!",540,1186,62,Q.w,qb(u,.9));},
+  jcAsl:u=>{stC(290,900,.95,"DUKAAN");A_("SHARE KE",790,820,110,Q.w,440);A_("PEECHE",790,930,110,Q.w,440);A_("DUKAAN",790,1060,130,Q.g,440);tag("LOTTERY NAHI HAI",540,1186,60,Q.r,qb(u,.2));},
+  jcGal:u=>{["CHAI","KIRANA","SALOON","MEDICAL"].forEach((a,i)=>grp(300+(i%2)*480,770+Math.floor(i/2)*230,qb(u,i*.12-.1),0,()=>{const c=[Q.o,Q.gd,Q.p,Q.b][i];rr(-220,-95,440,190,36,c);A_(a,0,40,104,ink(c),400);}));tag("KISKA HISSA LOGE?",540,1186,60,Q.y,qb(u,.5));},
+  jcCom:u=>comCz(u,"DUKAAN KA NAAM?"),
+  jd4H:u=>{N_("4",290,1080,520,Q.y,360);A_("AADATEIN",760,860,130,Q.w,520);A_("MAT CHHODNA",760,1000,110,Q.r,520);tag("2027 KE LIYE",540,1186,62,Q.g,1);},
+  jdWaH:u=>{wlC(540,890,1.15,1,0);tag("AGLE SAAL BHI KHAALI?",540,1186,60,Q.r,1);},
+  jd36H:u=>{A_("ROZ ₹100",540,730,120,Q.w,880);N_("₹36,000",540,1010,270,Q.r,940);tag("SAAL BHAR MEIN",540,1180,62,Q.y,1);},
+  jdJeb:u=>{wlC(540,880,1.1,1,1-.7*eo(qi(u,.2,2)));tag("NO. 4 CHUPCHAAP KAATTI HAI",540,1186,56,Q.r,1);},
+  jdBac:u=>twoCz(u,["PEHLE","BACHAT"],Q.g,["PHIR","KHARCH"],Q.y,1.2),
+  jd20:u=>{bkCz(300,860,.85,1,-.05,"SALARY ₹20,000");arrow(520,880,90,eo(qi(u,.8,.4)),Q.w);grp(800,870,qb(u,1),0,()=>{rr(-190,-140,380,280,36,Q.gd);A_("BACHAT",0,-40,74,"#fff",340);N_("₹2,000",0,80,120,"#fff",340);});tag("PEHLE DIN HI ALAG",540,1180,62,Q.y,qb(u,1.3));},
+  jd6:u=>{for(let i=0;i<6;i++)grp(240+(i%3)*300,750+Math.floor(i/3)*210,qb(u,i*.16-.1),0,()=>{rr(-130,-90,260,180,24,Q.w);rr(-130,-90,260,54,24,Q.b);rr(-130,-60,260,24,0,Q.b);A_("MAHINA",0,-44,40,"#fff",220);N_(""+(i+1),0,66,110,Q.k);});tag("KA KHARCH ALAG RAKHO",540,1182,58,Q.g,qb(u,1));},
+  jdHos:u=>{ppC(300,890,.95,1,"HOSPITAL",Q.r,["BILL",["₹ ₹ ₹",Q.y],"AAJ HI DO"],-.04);arrow(540,890,80,eo(qi(u,1,.4)),Q.w);grp(820,890,qb(u,1.2),.05,()=>{rr(-170,-130,340,260,34,Q.r);A_("LOAN!",0,42,130,"#fff",300);});},
+  jdSee:u=>bigCz(u,"PAISA LAGANE SE PEHLE","SEEKHO",Q.g,"AADAT NO. 3",Q.y,270),
+  jdRup:u=>bigCz(u,"SAMAJH NAHI AATA?","₹0",Q.r,"EK RUPAYA BHI NAHI",Q.y,360),
+  jdDel:u=>{phn(300,900,.85,1,()=>{rr(-270,-230,540,100,20,Q.gd);A_("ORDER",0,-158,70,"#fff",480);["SNACKS","COFFEE","CAKE"].forEach((a,i)=>{rr(-260,-100+i*120,520,100,20,"#ECE9DE");A_(a,0,-28+i*120,60,Q.k,460);});},600,640);N_("10",790,930,300,Q.y,400);A_("MINUTE",790,1050,110,Q.w,420);},
+  jd365:u=>{A_("₹100 x 365 DIN",540,730,110,Q.w,900);N_("₹"+(Math.round(36500*eo(qi(u,.2,1.3))/100)*100).toLocaleString("en-IN"),540,1020,280,Q.r,940);tag("SAAL KA KHARCH",540,1186,62,Q.y,qb(u,1.4));},
+  jdDin:u=>{"SMTWTFS".split("").forEach((a,i)=>grp(150+i*130,760,qb(u,i*.07-.1),0,()=>{const o=i===3||i===6;rr(-56,-76,112,152,22,o?Q.y:"#33332e");A_(a,0,26,80,o?Q.k:Q.m);}));N_("₹26,000",540,1040,230,Q.g,920);tag("BACH JAAYENGE!",540,1186,62,Q.y,qb(u,1.7));},
+  jd4Q:u=>{["PEHLE BACHAT","6 MAHINE FUND","SEEKHNA","ROZ DELIVERY"].forEach((a,i)=>grp(540,700+i*116,qb(u,i*.13-.1),0,()=>{const c=[Q.gd,Q.b,Q.p,Q.r][i];rr(-400,-50,800,100,26,c);A_((i+1)+". "+a,0,28,74,ink(c),740);}));tag("KAUN SI CHHOOTTI HAI?",540,1186,58,Q.y,qb(u,.6));},
+  jdCom:u=>comCz(u,"1, 2, 3 YA 4?"),
+  je4H:u=>{[["NHAI",Q.b],["PARIVESH",Q.gd],["GAZETTE",Q.o],["AKHBAAR",Q.w]].forEach(([a,c],i)=>grp(300+(i%2)*480,760+Math.floor(i/2)*215,1,0,()=>{rr(-220,-92,440,184,30,c);A_(a,0,34,90,ink(c),390);}));tag("4 SARKARI KAAGAZ",540,1182,60,Q.y,1);},
+  jeFrH:u=>{N_("FREE",540,1000,400,Q.g,920);tag("CHAARON MILTE HAIN",540,1180,62,Q.w,1);},
+  jePlH:u=>{plG(u,5);rdC(540,870,960,34,-.16);tag("PLOT LENE SE PEHLE",540,1186,62,Q.y,1);},
+  jeGaH:u=>{ppC(540,900,1.05,1,"GAZETTE",Q.o,[["GAON KA NAAM",Q.y],"SURVEY NUMBER","ZAMEEN"]);},
+  jeNha:u=>{ppC(310,900,1,1,"NHAI",Q.b,["ROAD 1","ROAD 2","ROAD 3"],-.03);A_("BALANCE",790,800,110,Q.w,440);A_("FOR AWARD",790,920,100,Q.y,440);A_("LIST",790,1050,120,Q.w,440);tag("KAAGAZ NO. 1",540,1188,58,Q.g,qb(u,.4));},
+  jeThe:u=>{ppC(310,900,1,1,"PROJECT",Q.b,["ROAD 1",["ROAD 2",Q.y],"ROAD 3"],-.03);A_("THEKA DENA",800,840,100,Q.w,440);A_("BAAKI",800,980,160,Q.y,440);tag("ABHI BANNA SHURU NAHI",540,1188,56,Q.r,qb(u,1));},
+  jePar:u=>{for(const[X,Y,r]of[[300,800,130],[200,880,100],[400,880,100]])ci(X,Y,r,Q.gd);rr(278,930,44,160,8,"#8a5427");A_("PARIVESH",790,850,120,Q.g,460);A_("PORTAL",790,980,120,Q.w,460);tag("KAAGAZ NO. 2",540,1188,58,Q.g,qb(u,.3));},
+  jeMan:u=>{["ARZI","JAANCH","MANZOORI"].forEach((a,i)=>grp(540,720+i*140,qb(u,i*.4-.1),0,()=>{const c=[Q.b,Q.y,Q.gd][i];rr(-360,-58,720,116,28,c);A_(a,20,32,84,ink(c),560);i<2?chk(-300,0,36,1,1):(ci(-300,0,36,Q.y),A_("?",-300,20,58,Q.k));}));tag("ENVIRONMENT KI MANZOORI",540,1186,54,Q.w,qb(u,.5));},
+  jeGaz:u=>{ppC(300,900,1,1,"GAZETTE",Q.o,[["GAON",u>4?Q.y:null],["SURVEY NO.",u>5?Q.y:null],"ZAMEEN"],-.03);A_("ZAMEEN LENE",790,820,100,Q.w,440);A_("SE PEHLE",790,930,100,Q.w,440);A_("CHHAPTA HAI",790,1050,100,Q.y,440);tag("KAAGAZ NO. 3",540,1188,58,Q.g,qb(u,.3));},
+  jeAkh:u=>{npC(540,900,1.02,qb(u,-.1),"NOTICE");tag("KAAGAZ NO. 4",540,1192,56,Q.g,qb(u,.5));},
+  jeDo:u=>{npC(300,880,.84,1,"NOTICE");npC(790,880,.84,qb(u,.9),"SOOCHNA");tag("2 LOCAL AKHBAAR, KANOON HAI",540,1186,54,Q.y,qb(u,1.2));},
+  jeGal:u=>bigCz(u,"PAR EK","GALTI",Q.r,"MAT KARNA!",Q.y,320),
+  jeMua:u=>{plG(u,5);rdC(540,870,960,70*eo(qi(u,.1,.7)),0);tag(u<2.4?"TUMHARA PLOT RAASTE MEIN":"MILEGA SIRF MUAAVZA",540,1186,56,u<2.4?Q.y:Q.r,1);},
+  jeTim:u=>{calF(290,880,1.3,1,["2027","2028","2029"][Math.min(2,Math.floor(u/.8))],"SAAL");A_("TIME PAR",790,850,120,Q.w,440);A_("PAKKA NAHI",790,1000,110,Q.r,440);tag("DERI HO SAKTI HAI",540,1186,58,Q.y,qb(u,.9));},
+  jeVak:u=>{ppC(300,900,1,1,"PLOT PAPER",Q.b,["MAALIK","NAKSHA","ROK / CASE"],-.03);A_("VAKEEL SE",790,850,120,Q.w,440);A_("CHECK",790,1000,150,Q.g,440);tag("ZAROOR KARAANA",540,1188,58,Q.y,qb(u,.9));},
+  jeSha:u=>{rdC(540,900,960,210);grp(540,780,qb(u,-.1),0,()=>{rr(-330,-100,660,200,26,Q.gd);A_("NH - ? ?",0,46,140,"#fff",600);});tag("TUMHARE SHAHAR KE PAAS?",540,1182,56,Q.y,qb(u,.4));},
+  jeCom:u=>comCz(u,"SHAHAR KA NAAM?"),
 };
 
 return function (g, p, t, conv) { const [nm, ts] = g; let u = Math.max(0, t - conv(ts)) + .01; if (!SC[nm]) throw Error("sc " + nm); x.save(); x.globalAlpha *= Math.min(1, p * 2.5); if (/^(a[xh]|p[ab][A-Z0-9])/.test(nm)) { const z = 1 + .035 * Math.min(1, u / 3.2); u += .1; x.translate(540, 912); x.scale(z, z); x.translate(-540, -930); } SC[nm](u, t); x.restore(); };

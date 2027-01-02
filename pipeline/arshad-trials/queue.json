@@ -1855,6 +1855,15 @@
         "note": "Two different bodies: M and A (the new attack, what oil, Nifty and petrol did last time), B (cinematic film clips: 4 calm things to do). Replaces the older Iran reel 2027-01-02-arshad-iran-dhamake-tel, whose M and A are out of date. Covers in covers/. Captions in captions/.",
         "trials_status": "ready: M, A and B, use video/arshad_iran_jang_petrol_<M,A,B>_kw.mp4",
         "status": "ALL SCHEDULED, do not schedule again: M Sat 2 Jan 8 PM (main), A Sun 3 Jan 9 PM, B Wed 6 Jan 9 AM (Trials)"
+      },
+      {
+        "folder": "reels/2027-01-02-arshad-broker-target-banking",
+        "account": "arshad_76__",
+        "page_version": "M",
+        "trial_versions": "A,B",
+        "timely": "Best in January 2027.",
+        "note": "Two different bodies: M and A (banking and the missed 2026 targets), B (cinematic film clips: 3 questions to ask of any target). Covers in covers/. Captions in captions/.",
+        "trials_status": "ready: M, A and B, use video/arshad_broker_target_banking_<M,A,B>_kw.mp4"
       }
     ]
   },
