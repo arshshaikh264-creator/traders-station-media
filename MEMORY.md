@@ -966,6 +966,15 @@ User: "Generate a full 3D version with high quality and 60FPS … best for insta
 "For Arshad We have To create the Carusal Image Post and source will be our Reel only. In a Atleast one with same rule as Traders station": understood as one a day. SOURCE changed by the user on 28 Dec 2026 ("ok shift 2 to arshad for carousels"): the creator aismmarkets first, and our own Arshad reels when it has nothing new that fits. Own style, never the Traders Station theme or course slide. How: `pipeline/arshad-carousel/README.md`. Sets: `carousels/<date>-arshad-<topic>/`. READY: `carousels/2026-12-26-arshad-six-websites`, `carousels/2026-12-27-arshad-lok-adalat-challan` (timely: before 4 January, never after 7 January). The manager schedules.
 - 28 Dec 2026: carousels/2026-12-28-arshad-demat-5-cheezein (READY, evergreen), from our reel r89.
 
+## r130 · Gold from mercury, claim against proof (@arshad_76__, 2 Jan 2027)
+Folder `reels/2027-01-02-arshad-paara-se-sona` (M, A, B). From https://www.instagram.com/reel/DhqhRm_KZ2U/ (never its creator or title).
+- Any day in January; search for a new lab result first.
+- It is a claim, not a proof. If a new lab report comes, check before posting.
+- Traders Station has its own older reel on this topic; keep them some days apart.
+- M is in the animated cartoon look with emotion effects. A this page's usual look. B (the former C) is the cinematic B-roll look; its clips are in clips_used.json.
+- Music: creators' own songs, voice removed: M Dhk8 (the reference's own), A Dhjl, B DgZY.
+- Sources: build/SOURCES.md.
+
 ## r129 · Blasts in Iran on New Year night, oil and your pocket (@arshad_76__, 2 Jan 2027)
 Folder `reels/2027-01-02-arshad-iran-dhamake-tel` (M, A, B). From https://www.instagram.com/reel/DhqeOydsYMW/ (never its creator, title or the watermarked clip).
 - M and A: news, post within 3 to 4 days (2 to 5 January). B any time in January.
