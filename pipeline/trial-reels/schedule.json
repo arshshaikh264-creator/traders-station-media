@@ -287,7 +287,13 @@
     "2027-01-02-trading-ek-joote-se-a": "2027-01-07T19:00:00+05:30",
     "2027-01-02-trading-ek-joote-se-b": "2027-01-05T15:30:00+05:30",
     "2027-01-02-5-candle-rang-ka-dhokha-a": "2027-01-07T13:00:00+05:30",
-    "2027-01-02-5-candle-rang-ka-dhokha-b": "2027-01-05T20:00:00+05:30"
+    "2027-01-02-5-candle-rang-ka-dhokha-b": "2027-01-05T20:00:00+05:30",
+    "2027-01-02-pani-puri-stall-se-share-b": "2027-01-05T11:00:00+05:30",
+    "2027-01-02-highway-4-sarkari-kaagaz-b": "2027-01-05T22:30:00+05:30",
+    "2027-01-02-2027-ki-4-paisa-aadatein-b": "2027-01-07T14:00:00+05:30",
+    "2027-01-02-pani-puri-stall-se-share-a": "2027-01-07T11:00:00+05:30",
+    "2027-01-02-highway-4-sarkari-kaagaz-a": "2027-01-07T20:00:00+05:30",
+    "2027-01-02-2027-ki-4-paisa-aadatein-a": "2027-01-09T19:30:00+05:30"
   },
   "main_slots": {
     "2026-12-22-31-december-15-kaam-m": "2026-12-25T12:00:00+05:30",
@@ -315,7 +321,6 @@
     "2026-12-23-etf-vs-index-fund-m": "2027-01-12T18:00:00+05:30",
     "2026-12-21-whatsapp-cta-traders-station-m": "2027-01-03T21:00:00+05:30",
     "2026-12-26-sona-1-lakh-ke-neeche-m": "2026-12-30T09:00:00+05:30",
-    "2026-12-26-hallmark-asli-ya-nakli-m": "2027-01-05T18:00:00+05:30",
     "2026-12-26-trading-seekho-10-steps-m": "2027-01-11T09:00:00+05:30",
     "2026-12-27-whatsapp-sim-binding-rule-m": "2026-12-28T09:00:00+05:30",
     "2026-12-27-70-off-naye-shopping-niyam-m": "2026-12-29T09:00:00+05:30",
@@ -365,7 +370,11 @@
     "2026-12-21-ghar-lene-se-pehle-5-words-m": "2027-01-14T18:00:00+05:30",
     "2026-12-30-candle-se-aage-delta-footprint-m": "2027-01-14T21:00:00+05:30",
     "2027-01-02-trading-ek-joote-se-m": "2027-01-15T18:00:00+05:30",
-    "2027-01-02-5-candle-rang-ka-dhokha-m": "2027-01-15T21:00:00+05:30"
+    "2027-01-02-5-candle-rang-ka-dhokha-m": "2027-01-15T21:00:00+05:30",
+    "2026-12-26-hallmark-asli-ya-nakli-m": "2027-01-16T18:00:00+05:30",
+    "2027-01-02-2027-ki-4-paisa-aadatein-m": "2027-01-05T18:00:00+05:30",
+    "2027-01-02-pani-puri-stall-se-share-m": "2027-01-15T09:00:00+05:30",
+    "2027-01-02-highway-4-sarkari-kaagaz-m": "2027-01-16T09:00:00+05:30"
   },
   "_times": "User 31 Dec 2026: \"i want a decent gap on each post\" and \"for both page 18 Trail is must\" (in a day). Quote 7 AM, mains 9 AM, 6 PM, 9 PM, carousel 12 PM, 3 PM kept free for the performance post; 18 Trials a day at 8, 10, 10:30, 11, 13, 13:30, 14, 14:30, 15:30, 16, 16:30, 17, 19, 19:30, 20, 22, 22:30, 23."
 }
