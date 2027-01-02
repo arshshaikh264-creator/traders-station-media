@@ -1873,7 +1873,8 @@
         "trial_versions": "A,B",
         "timely": "Best in January 2027.",
         "note": "Two different bodies: M and A (banking and the missed 2026 targets), B (cinematic film clips: 3 questions to ask of any target). Covers in covers/. Captions in captions/.",
-        "trials_status": "ready: M, A and B, use video/arshad_broker_target_banking_<M,A,B>_kw.mp4"
+        "trials_status": "ready: M, A and B, use video/arshad_broker_target_banking_<M,A,B>_kw.mp4",
+        "status": "ALL SCHEDULED, do not schedule again: M Wed 6 Jan 2 PM (main), B Thu 7 Jan 4 PM, A Fri 8 Jan 7 PM (Trials)"
       }
     ]
   },
@@ -2178,7 +2179,7 @@
         "967b3780-f864-4ebe-a697-f99b041df246"
       ],
       "2026-12-29-ema-kya-hai-M": [
-        "Wed 6 Jan 2:00 PM",
+        "Sun 17 Jan 8:00 PM",
         "a18bb01e-d26d-4f4f-95fa-d444f64be52b"
       ],
       "2026-12-28-mutual-fund-rapid-fire-M": [
@@ -2352,6 +2353,10 @@
       "2027-01-02-iran-jang-petrol-M": [
         "Sat 2 Jan 8:00 PM",
         "e47974d0-85c0-49ec-96ce-1d4834785a39"
+      ],
+      "2027-01-02-broker-target-banking-M": [
+        "Wed 6 Jan 2:00 PM",
+        "d8786afb-2037-4b27-bc51-663eb23d4c04"
       ]
     },
     "trials": {
@@ -3266,6 +3271,14 @@
       "2027-01-02-iran-jang-petrol-B": [
         "Wed 6 Jan 9:00 AM",
         "4efb1f57-8177-4340-9412-33d9f5f4b6df"
+      ],
+      "2027-01-02-broker-target-banking-B": [
+        "Thu 7 Jan 4:00 PM",
+        "9bce93ef-8949-457b-9225-e525e237d6cb"
+      ],
+      "2027-01-02-broker-target-banking-A": [
+        "Fri 8 Jan 7:00 PM",
+        "74f78b51-e3d5-4ffd-9535-70ab737089cc"
       ]
     },
     "old_b_cancelled": {
