@@ -23,7 +23,9 @@ for k,f,s,d,cx,sp,*zz in L:
 from concurrent.futures import ThreadPoolExecutor as P
 with P(3) as p: list(p.map(lambda c:subprocess.run(c,check=True),J))
 miss=[i for i in range(n) if not os.path.exists(f'{R}/web/wf/{i:04d}.jpg')]
-json.dump(O,open(R+'/web/clips.json','w')); print(len(L),'shots',n,'frames','MISSING' if miss else 'ok',miss[:5],miss[-3:])
+json.dump(O,open(R+'/web/clips.json','w'))
+if miss: sys.exit(f'CLIP TOO SHORT, {len(miss)} FRAMES MISSING from {miss[0]}: '+str([k for k,(a,m) in O.items() if any(a<=i<a+m for i in miss)])+' - start earlier or lower the speed')
+print(len(L),'shots',n,'frames','MISSING' if miss else 'ok',miss[:5],miss[-3:])
 e={'video':NAME,'clips':ids}
 if pos<len(U): U[pos]=e
 else: U.append(e)
