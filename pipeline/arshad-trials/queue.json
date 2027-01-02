@@ -1904,6 +1904,15 @@
         "timely": "M and A: first half of January, check the rupee rate on the day (the reel says about 94). B until the end of January.",
         "note": "Two different bodies: M and A (can a dollar cross 100 rupees, what moves it), B (cinematic film clips: the dollar in one normal day). Covers in covers/. Captions in captions/.",
         "trials_status": "ready: M, A and B, use video/arshad_dollar_100_rupaye_<M,A,B>_kw.mp4"
+      },
+      {
+        "folder": "reels/2027-01-03-arshad-internet-lpg-sach",
+        "account": "arshad_76__",
+        "page_version": "M",
+        "trial_versions": "A,B",
+        "timely": "Best in the next 10 days (by 13 January). Recheck the LPG and Hormuz news before each post; do not post if a real LPG shortage has been announced.",
+        "note": "Two different bodies: M and A (claim against proof: internet and LPG), B (cinematic film clips: a morning when the cylinder runs out, three things to do). M and B are ready; A (premium 3D) follows in the same folder. Covers in covers/. Captions in captions/.",
+        "trials_status": "ready: M and B, use video/arshad_internet_lpg_sach_<M,B>_kw.mp4; A (3D) follows, do not book it before its file is there"
       }
     ]
   },

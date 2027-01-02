@@ -1,0 +1,45 @@
+src=open('/home/user/arshad/mkrC12.py').read(); import sys; i=src.index("if '"); exec(src[:i])
+for i,x,s in [('7947488',.5,1),('5281602',.5,1),('7924953',.5,1),('7955161',.5,4),('8540545',.5,1),('15645011',.5,1),('13107027',.55,1),('19498134',.5,1),('7698463',.5,1),('6120119',.5,1),('9218130',.5,1),('4625286',.5,1),('3252649',.55,1),
+('7646757',.65,0),('7646747',.5,1),('7646693',.55,1),('1188938',.5,2),('4112783',.3,1),('9870659',.5,1),('6774646',.5,1),('7591947',.55,1),('8865777',.6,1),('7817162',.5,1),('8061370',.5,1),('8208981',.5,1),('8293504',.45,1),
+('6831466',.42,1),('ref136iran',.5,0),('ref136fire',.5,0),('14807918',.5,1),('10451891',.5,1),('8295360',.5,1),('7924462',.5,1),('8626677',.35,1),('ref136shelf',.5,0),('19043388',.5,1),('8051377',.5,1),('6748093',.35,1)]: at(i,x,s)
+if 't139c' in sys.argv: goT('t139c','Ye bas samjhane ki kahani hai. Education only.',[
+('hC','7947488','SCREEN PAR DEKHA ₹100','RAVI NE BUY DABAYA','YL','buy',(D,0,.35),k('daba',.4,'click')),
+('hC','5281602','SHARE MILA','₹104 MEIN!','RR','104',k('mila,',.4,'riser')),
+('bC','7924953','₹4 GAYE','KAHAN?','RR','kahan?',k('kahan?',.4,'cash_register')),
+('bC','7955161','JO SCREEN PAR DIKHTA HAI','WO PICHHLA SAUDA HAI','YL','pichhla',k('pichhla',.4,'deep_whoosh')),
+('bC','8540545','KHAREEDNE KA DAAM ALAG','BECHNE KA ALAG','YL','bechne',k('2',.4,'pop')),
+('bC','15645011','DONO KE BEECH KA FARK','SPREAD','GL','spread',k('spread',.45,'magic_reveal')),
+('bC','13107027','BADE SHARE MEIN','BAS KUCHH PAISE','GL','kuch',k('kuch',.4,'pop')),
+('bC','19498134','CHHOTE SHARE MEIN','KAI RUPAYE!','RR','kai',(V,'kai',.35)),
+('bC','7698463','MARKET ORDER BOLTA HAI','JO BHI DAAM, ABHI DO','RR','abhi',k('abhi',.4,'swish_zoom')),
+('bC','6120119','BUY SE PEHLE DEKHO','BID AUR ASK','YL','bid',k('bid',.4,'click')),
+('bC','9218130','LIMIT ORDER LAGAO','APNA DAAM KHUD','GL','khud',(M,'khud',.35)),
+('bC','4625286','BINA DEKHE BUY','DABANE WAALE KO BHEJO','YL','use',k('bhej',.4,'pop')),
+],'3252649')
+if 't140c' in sys.argv: goT('t140c','Ye bas samjhane ki kahani hai. Niyam: RBI, 1 January 2027 se. Education only.',[
+('hC','7646757','POOJA KA HOME LOAN','₹30 LAKH PAAS HUA','GL','30',(D,0,.35),k('paas',.4,'magic_reveal')),
+('hC','7646747','PAR KAAGAZ PAR LIKHA THA','₹31.2 LAKH!','RR','₹31.2',k('₹31.2',.4,'riser')),
+('bC','7646693','₹1.2 LAKH INSURANCE','MAANGA HI NAHI THA','RR','maanga',k('maanga',.4,'deep_whoosh')),
+('bC','1188938','WO BHI LOAN MEIN JUDA','20 SAAL TAK BYAAJ','YL','20',k('byaaj.',.4,'cash_register')),
+('bC','4112783','8.5% PAR BANE','QAREEB ₹2.5 LAKH!','RR','₹2.5',(V,'₹2.5',.4)),
+('bC','9870659','SIGN KARNE SE PEHLE','3 SAWAAL POOCHHO','YL','3',k('3',.4,'pop')),
+('bC','6774646','1. KITNA PAAS HUA?','KAAGAZ PAR KITNA?','YL','kaagaz',k('kaagaz',.4,'click')),
+('bC','7591947','2. INSURANCE KA PAISA','LOAN MEIN JUDA HAI?','RR','juda',k('juda',.4,'click')),
+('bC','8865777','3. INSURANCE KISI AUR','COMPANY SE LE SAKTA HOON?','YL','doosri',k('doosri',.4,'click')),
+('bC','7817162','1 JANUARY SE','YE AAPKA HAQ HAI','GL','haq',(M,'haq',.35)),
+('bC','8061370','JAWAAB HAMESHA','LIKHKAR LO','GL','likhkar',k('likhkar',.4,'keyboard_typing')),
+('bC','8208981','LOAN LENE WAALE','DOST KO BHEJO','YL','use',k('bhej',.4,'pop')),
+],'8293504')
+if 'r136c' in sys.argv: go('r136c','Stock ke aankde: petroleum mantri, Nov 2026. File photos. Education only.',[
+('hC','6831466','SUBAH 7 BAJE, CHAI CHADHI','GAS KHATAM!','RR','gas',(D,0,.35),k('khatam.',.4,'deep_whoosh')),
+('hC','ref136iran','TV PAR KHABAR','JUNG KI','RR','jang',k('jang',.4,'riser')),
+('bC','ref136fire','PICHHLE SAAL LPG STOCK','25 DIN TAK GIRA THA','RR','25',(V,'25',.4)),
+('bC','14807918','DOORI KA FARK','DEKHO','YL','fark',k('fark',.4,'swish_zoom')),
+('bC','10451891','GULF SE 5-7 DIN','AMERICA SE 45 DIN','YL','america',k('5',.35,'pop'),k('45',.4,'deep_whoosh')),
+('bC','8295360','GHABRAO MAT','THODA PEHLE SOCHO','GL','thoda',k('thoda',.4,'right')),
+('bC','7924462','1. CYLINDER KHAALI?','AGLA TURANT BOOK','YL','agla',k('book',.4,'click')),
+('bC','8626677','2. GHAR MEIN EK','INDUCTION RAKHO','GL','induction',k('induction',.4,'pop')),
+('bC','ref136shelf','3. DARR KE MAARE','BLACK MEIN MAT KHAREEDO','RR','black',(X,'mat',.35)),
+('bC','19043388','JUNG HAATH MEIN NAHI','RASOI KA PLAN HAI','GL','rasoi',(M,'rasoi',.35)),
+('bC','8051377','YE VIDEO','GHAR KE GROUP MEIN BHEJO','YL','group',k('bhej',.4,'pop')),
+],'6748093')
