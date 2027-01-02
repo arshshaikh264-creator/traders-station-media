@@ -14,3 +14,5 @@ Facts (checked 28 Dec 2026 through web search results, not the full articles):
 - 1930 is the national cyber fraud helpline.
 
 MUSIC (changed 30 Dec 2026, user: "Music needs to continued with each slide and not to get it restart"): post slide-1-music.mp4 to slide-8-music.mp4, all 8, in order, as video items. One song ("Arpent", CC0 library, a different part on every slide) now runs on from slide to slide; it replaces what is said about music above.
+
+SLIDES 1 AND 2 CORRECTED 2 Jan 2027: now past tense ("On 27 Dec, as a precaution", "were paused", "said services would return shortly"), because no report after 29 Dec confirms whether the app is back.
