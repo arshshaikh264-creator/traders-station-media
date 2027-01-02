@@ -1,0 +1,96 @@
+src=open('/home/user/arshad/mkrC7.py').read(); exec(src[:src.index("goT('t128c'")])
+import sys
+def at(i,x,s=.6): P[i]=['x',s,x,1]
+for i,x,s in [('5738517',.48,.5),('3226072',.5,1),('9581893',.6,1),('18872865',.68,.5),('7687569',.5,1),('6618031',.72,1),('6964246',.5,1),('5266051',.5,1),('13850345',.62,.5),('14614813',.72,1),('856199',.5,.5),('6263193',.5,1),('6964253',.5,1),('7204579',.5,1),('2943126',.35,1),
+('9160921',.45,1),('5716223',.5,1),('7579576',.5,1),('7989703',.5,1),('8627673',.82,1),('4507988',.55,1),('6037432',.5,1),('9613985',.5,.5),('11099870',.45,1),('6634798',.5,1.5),('6263189',.5,1),('6611949',.5,1),('5799104',.5,.5)]: at(i,x,s)
+if 't133c' in sys.argv: goT('t133c','Khabar 2 January 2027 tak ki hai. Education only.',[
+('hC','5738517','$90 KA TEL, TUMHARI','RASOI TAK KAISE?','YL','rasoi',(D,0,.35),k('rasoi',.45,'riser')),
+('hC','3226072','CHALO, EK JAHAAZ','KE SAATH','GL','jahaaz',k('jahaaz',.4,'swish_zoom')),
+('bC','9581893','TEL LEKAR NIKLA','KHAADI SE','YL','khaadi',k('khaadi',.35,'pop')),
+('bC','18872865','WAHAN JUNG HAI','INSURANCE MEHNGA!','RR','insurance,',(V,'jung',.35),k('mehnga!',.4,'cash_register')),
+('bC','7687569','KUCHH JAHAAZ BOLE','HUM NAHI JAAYENGE','RR','mana',(X,'mana',.3)),
+('bC','6618031','JAHAAZ KAM','TOH KIRAAYA MEHNGA','RR','kiraaya',k('mehnga.',.4,'cash_register')),
+('bC','11099870','DOLLAR MEHNGA','TOH BILL AUR BADA!','RR','bill',k('bill',.4,'sad')),
+('bC','5266051','WAHI TEL','AB TRUCK MEIN','YL','truck',k('truck',.4,'deep_whoosh')),
+('bC','14614813','TRUCK MEIN KYA HAI?','TUMHARI SABZI!','GL','tumhari',k('tumhari',.4,'pop')),
+('bC','856199','PAR YE SAB','EK DIN MEIN NAHI HOTA','YL','ek',k('nahi',.35,'click')),
+('bC','6263193','NA GHABRAO','NA SAAMAAN BHARO','GL','na',k('bharo.',.35,'right')),
+('bC','6964253','MAHINE KA BUDGET','THODA DHEELA RAKHO','GL','thoda',k('dheela',.4,'pop')),
+('bC','7204579','GHAR KA KHARCH JO SAMBHAALE','USE BHEJO','YL','use',k('bhej',.4,'pop')),
+],'2943126')
+if 't134c' in sys.argv: goT('t134c','Ye bas samjhane ki kahani hai. Education only.',[
+('hC','9160921','9:16! AMIT NE','SAB BECH DIYA!','RR','sab',(D,0,.35),(V,'bech',.4)),
+('hC','5716223','AUR 10 BAJE','WO PACHHTA RAHA THA','YL','wo',k('pachhta',.4,'sad')),
+('bC','7579576','MARKET NEECHE KHULA','PEHLI CANDLE LAAL!','RR','pehli',k('laal!',.4,'wrong')),
+('bC','7989703','AMIT DAR GAYA','EK BUTTON DABAYA','YL','ek',k('button',.45,'click')),
+('bC','8627673','PAR GALTI','BECHNA NAHI THI','RR','bechna',(X,'nahi',.3)),
+('bC','4507988','GALTI THI','BINA PLAN BECHNA','RR','bina',k('plan',.4,'pop')),
+('bC','6037432','PLAN RAAT KO BANAO','3 LINE MEIN','GL','3',k('3',.4,'magic_reveal')),
+('bC','9613985','1. ISSE NEECHE GAYA','TOH MAIN NIKLUNGA','YL','main',k('niklunga.',.4,'deep_whoosh')),
+('bC','13850345','2. ZYADA SE ZYADA','ITNA HI KHO SAKTA HOON','YL','itna',k('itna',.4,'cash_register')),
+('bC','6634798','3. PEHLE 15 MINUTE','HAATH NAHI LAGAUNGA','RR','haath',k('15',.4,'click')),
+('bC','6263189','AB SUBAH DAR NAHI','KAAGAZ FAISLA KAREGA','GL','kaagaz',k('kaagaz',.4,'right')),
+('bC','6611949','MARKET SE PEHLE','SAVE KAR LO','GL','save',k('save',.4,'pop')),
+],'5799104')
+for i,x,s in [('12570193',.5,1),('6608789',.5,.5),('4671883',.62,.5),('11989531',.3,1),('6312479',.3,1),('2711294',.5,1),('8627027',.5,.5),('7560581',.5,.5),('5438883',.5,.5),('5716235',.5,.5),('7791992',.5,.5),('7489513',.5,.5),('13687405',.5,.5),
+('4292580',.62,1),('1196530',.5,.5),('5890235',.5,.5),('7400102',.68,1),('8164343',.5,.5),('8141345',.5,.5),('9737847',.3,1),('7126451',.5,1),('855019',.5,1),('7196309',.5,.5),('6624500',.5,.5),('7647255',.5,.5),('5688960',.5,1),
+('11122340',.25,1),('7841608',.5,1),('7065827',.5,.5),('9174926',.45,1),('7579664',.5,.5),('5923956',.55,.5),('8134314',.5,.5),('7414173',.5,.5),('6782216',.5,.5),('7255747',.5,.5),('6100896',.5,.5),('6608792',.5,.5),('5966258',.5,1),
+('5923579',.5,.5),('15490884',.5,1),('4426528',.4,1),('7942761',.5,.5),('3602474',.5,1),('856186',.5,1),('13722700',.5,1),('5637947',.5,.5),('6688372',.5,.5),('7945684',.5,1),('8439245',.5,1),('856178',.5,1),('7735908',.5,.5),('5927764',.55,1)]: at(i,x,s)
+F0='Ye bas samjhane ka udaharan hai. Education only.'
+if 't135c' in sys.argv: goT('t135c','Bank ki apni limit alag ho sakti hai. Education only.',[
+('hC','12570193','RAAT KE 11 BAJE','₹3 LAKH BHEJNE HAIN!','RR','3',(D,0,.35),k('3',.4,'cash_register')),
+('hC','6608789','KAUN SA BUTTON','DABAOGE?','YL','dabaoge?',k('button',.45,'click')),
+('bC','4671883','UPI? AAM LIMIT ₹1 LAKH','NAHI HOGA','RR','nahi',(X,'nahi',.3)),
+('bC','11989531','NEFT? JAAYEGA','PAR AGLI BATCH MEIN','YL','agli',k('batch',.4,'deep_whoosh')),
+('bC','6312479','IMPS? ₹5 LAKH TAK','TURANT. YAHI SAHI!','GL','turant.',k('sahi',.4,'right')),
+('bC','2711294','₹8 LAKH HOTE?','TAB RTGS','YL','rtgs.',k('rtgs.',.4,'deep_whoosh')),
+('bC','8627027','PAR RUKO!','POORI RAQAM MAT BHEJO','RR','poori',k('mat',.4,'pop')),
+('bC','7560581','PEHLE BHEJO','SIRF ₹1','GL','ek',k('rupaya',.4,'cash_register')),
+('bC','5438883','SAAMNE WAALE SE','POOCHHO: AAYA KYA?','YL','poochho,',k('aaya',.35,'pop')),
+('bC','5716235','AA GAYA?','TAB BAAKI BHEJO','GL','tab',k('bhejo.',.4,'click')),
+('bC','7791992','GALAT ACCOUNT MEIN GAYA','WAAPAS AASAAN NAHI','RR','waapas',k('waapas',.4,'sad')),
+('bC','7489513','BADI RAQAM SE PEHLE','YE SAVE KAR LO','GL','save',k('save',.4,'pop')),
+],'13687405')
+if 't136c' in sys.argv: goT('t136c',F0,[
+('hC','4292580','3 DIBBE, EK PAR LIKHA','MAT CHHOONA!','RR','mat',(D,0,.35),k('mat',.4,'wrong')),
+('hC','1196530','YAHI DIBBA','SABSE ZYADA KAAM KA','YL','sabse',k('sabse',.4,'pop')),
+('bC','5890235','1. CHHOTE KHARCH','PHONE, GHOOMNA','YL','phone,',k('phone,',.4,'pop')),
+('bC','7400102','2. 3 SE 7 SAAL','GAADI, SHAADI, GHAR','YL','gaadi,',k('gaadi,',.4,'deep_whoosh')),
+('bC','8164343','3. BUDHAPE KA','IS PAR TAALA!','GL','is',k('taala!',.45,'click')),
+('bC','8141345','AB HISAAB','₹6,000 x 20 SAAL','YL','6,000',k('20',.4,'pop')),
+('bC','9737847','SIRF JAMA KIYA','₹14.4 LAKH!','GL','14',k('14',.45,'cash_register')),
+('bC','7126451','ISMEIN RETURNS','JODE HI NAHI','YL','jode',k('jode',.35,'pop')),
+('bC','855019','TAALA NA HO','TOH 3 SAAL MEIN TOOTA','RR','3',k('toot',.4,'sad')),
+('bC','7196309','TEENON KO','ALAG NAAM DO','GL','alag',k('naam',.4,'pop')),
+('bC','6624500','NAAM LIKHA HO','TOH HAATH RUKTA HAI','GL','haath',k('ruk',.4,'right')),
+('bC','7647255','JISKI SIP TOOT-TI HAI','USE BHEJO','YL','use',k('bhej',.4,'pop')),
+],'5688960')
+if 't137c' in sys.argv: goT('t137c','60 se kam umar ka udaharan. Education only.',[
+('hC','11122340','MUMMY KI FD SE','₹6,000 KAT GAYE!','RR','₹6,000',(D,0,.35),k('₹6,000',.4,'cash_register')),
+('hC','7841608','JABKI TAX','BANTA HI NAHI THA','YL','banta',(X,'nahi',.3)),
+('bC','7065827','FD KA SAAL KA BYAAJ','₹60,000','GL','₹60,000.',k('₹60,000.',.4,'pop')),
+('bC','9174926','₹50,000 SE OOPAR','BANK 10% KAATTA HAI','RR','bank',k('10',.4,'wrong')),
+('bC','7579664','BAS EK FORM DIYA HOTA','TOH NAHI KATTA','GL','toh',k('form',.4,'pop')),
+('bC','5923956','NAAM HAI','FORM 121','YL','form',k('form',.45,'magic_reveal')),
+('bC','8134314','PEHLE 15G AUR 15H','UMAR SE ALAG THE','YL','buzurgon',k('alag',.35,'pop')),
+('bC','7414173','AB SABKA','EK HI FORM','GL','ek.',k('sabka',.4,'right')),
+('bC','6782216','HAR SAAL DENA HAI','SAAL KI SHURUAAT MEIN','YL','shuruaat',k('saal',.4,'click')),
+('bC','7255747','JO KAT GAYA?','ITR SE WAAPAS','GL','itr',k('waapas',.4,'cash_register')),
+('bC','6100896','FORM TABHI DO','JAB TAX NA BANTA HO','RR','tax',k('tabhi',.4,'pop')),
+('bC','6608792','JISKE GHAR MEIN FD HAI','USE BHEJO','YL','use',k('bhej',.4,'pop')),
+],'5966258')
+if 't138c' in sys.argv: goT('t138c','Ye bas samjhane ki kahani hai. Education only.',[
+('hC','5923579','SUBAH 9:15','RAVI KI DHADKAN TEZ!','RR','dhadkan',(D,0,.35),k('dhadkan',.45,'riser')),
+('hC','4426528','DONO KA PAISA','MARKET MEIN LAGA HAI','YL','market',k('market',.4,'cash_register')),
+('bC','7942761','RAVI TRADER HAI','AAJ HI FAISLA','RR','aaj',k('aaj',.4,'click')),
+('bC','856186','EK GALAT BUTTON','POORA DIN KHARAAB','RR','poora',(X,'galat',.3)),
+('bC','3602474','MEENA INVESTOR HAI','10 SAAL KA SOCHA','GL','10',k('10',.4,'pop')),
+('bC','15490884','MARKET GIRA?','CHAI THANDI NAHI HUI','GL','thandi',k('gira?',.4,'sad')),
+('bC','6688372','SAHI KAUN HAI?','DONO!','YL','dono!',k('dono!',.45,'magic_reveal')),
+('bC','7945684','PAR KHUD SE POOCHHO','3 SAWAAL','YL','3',k('3',.4,'pop')),
+('bC','5637947','1. ROZ SCREEN KA','TIME HAI?','YL','time',k('time',.4,'click')),
+('bC','8439245','2. NUKSAAN HUA','TOH PLAN HAI?','YL','plan',k('plan',.4,'click')),
+('bC','7735908','3. YE PAISA','KIRAAYE KA TOH NAHI?','RR','kiraaye',k('kiraaye',.4,'pop')),
+('bC','856178','EK BHI JAWAAB NA?','PEHLE MEENA BANO','GL','meena',k('meena',.4,'right')),
+('bC','5927764','JO TRADING SHURU KARNE','WAALA HAI, USE BHEJO','YL','use',k('bhej',.4,'pop')),
+],'13722700')

@@ -1,0 +1,50 @@
+src=open('/home/user/arshad/mkrC7.py').read(); exec(src[:src.index("go0=mk")])
+for i,x,s in [('6943536',.5,1),('7534960',.45,1),('3842236',.5,1),('9669145',.5,1),('9836174',.5,1),('4718410',.48,1),('18323869',.5,1),('6245719',.5,1),('854549',.28,1),('7263095',.53,1),('7594018',.5,.5),('2980638',.3,1),('5983643',.62,1),('5963649',.55,1),
+('4684101',.55,1),('17551136',.5,1),('8479276',.57,1),('14936149',.5,1),('9511658',.43,2),('6831201',.5,1),('6539958',.5,1),('6472912',.6,1),('14918326',.5,1),('7841586',.6,1),('7841874',.35,1),('7423657',.5,1),('5101347',.62,1),('1660911',.58,1),
+('6326935',.5,1),('7164569',.45,1),('3580077',.5,1),('4057917',.5,1),('3010208',.55,1),('8199335',.65,1),('8284319',.68,1),('7945128',.5,1),('7944932',.5,1),('6964247',.6,1),('4818232',.45,1),('992683',.35,1),('4912879',.15,1),('856694',.5,1)]: at(i,x,s)
+import sys
+if 'r133c' in sys.argv: go('r133c','Nuclear hathiyaar ka koi sarkari ailaan nahi mila (2 Jan 2027 tak). Education only.',[
+('hC','6943536','RAAT KO MESSAGE AAYA','NUCLEAR WAR SHURU!','RR','message',(D,0,.35),k('shuru!',.4,'riser')),
+('hC','7534960','SUBAH USNE','SAB BECH DIYA','YL','sab',k('bech',.4,'sad')),
+('bC','3842236','AISA MESSAGE','HAR JUNG MEIN AATA HAI','YL','har',k('har',.35,'pop')),
+('bC','9669145','BOMB SE PEHLE','AFWAAH NUKSAAN KARTI HAI','RR','afwaah',k('afwaah',.4,'deep_whoosh')),
+('bC','9836174','MARCH 2026 MEIN','NIFTY 11% GIRA','RR','nifty',k('gira',.4,'sad')),
+('bC','4718410','US DIN BECHA?','NUKSAAN PAKKA!','RR','becha,',(X,'pakka',.3)),
+('bC','18323869','SAAL KE END TAK','NIFTY WAAPAS WAHIN!','GL','waapas',(M,'waapas',.35)),
+('bC','6245719','AGLI BAAR','3 CHEEZEIN CHECK KARO','YL','3',k('3',.4,'pop')),
+('bC','854549','1. YE KAHA KISNE?','NAAM HAI?','YL','kaha',k('naam',.4,'pop')),
+('bC','7263095','2. DO BADE AKHBAAR','MEIN HAI?','YL','2',k('akhbaar',.4,'swish_zoom')),
+('bC','7594018','3. VIDEO KI TAAREEKH','PURAANA TOH NAHI?','YL','video',k('taareekh.',.4,'click')),
+('bC','2980638','PHIR BHI DAR LAGE?','EK RAAT RUKO','GL','ek',k('ruko.',.4,'right')),
+('bC','5983643','FAMILY GROUP MEIN','YE VIDEO BHEJ DO','GL','bhej',k('bhej',.4,'pop')),
+],'5963649')
+if 'r134c' in sys.argv: go('r134c','Niyam har airline aur policy mein alag ho sakte hain. Education only.',[
+('hC','4684101','RAAT 2 BAJE. AIRPORT','FLIGHT CANCEL!','RR','flight',(D,0,.35),(V,'cancel!',.35)),
+('hC','17551136','GHABRAHAT MEIN USNE','KHUD CANCEL DABA DIYA','YL','khud',k('daba',.4,'click')),
+('bC','8479276','YAHI EK GALTI','HAZAARON KI PADI','RR','hazaaron',k('hazaaron',.4,'cash_register')),
+('bC','14936149','KHUD CANCEL KARO','TOH CHARGE KAT SAKTA HAI','RR','charge',(X,'charge',.3)),
+('bC','9511658','AIRLINE CANCEL KARE','TOH POORA PAISA!','GL','poora',(M,'poora',.35)),
+('bC','6831201','MESSAGE AATE HI','PEHLE SCREENSHOT LO','YL','screenshot',k('screenshot',.45,'camera_shutter')),
+('bC','6539958','AIRLINE KI WEBSITE PAR','STATUS DEKHO','YL','status',k('status',.35,'keyboard_typing')),
+('bC','6472912','TAB REFUND MAANGO','YA NAYI TAAREEKH','GL','refund',k('refund',.4,'pop')),
+('bC','14918326','HOTEL ALAG SE LIYA?','AAJ HI CALL KARO','YL','aaj',k('call',.4,'pop')),
+('bC','7841586','INSURANCE KE KAAGAZ MEIN','WAR SHABD DHOONDHO','YL','war',k('war',.4,'riser')),
+('bC','7841874','JUNG COVER NAHI?','CLAIM SHAAYAD NA MILE','RR','claim',(X,'nahi?',.3)),
+('bC','7423657','AIRPORT JAANE SE PEHLE','STATUS DOBAARA DEKHO','GL','status',k('dobaara',.4,'pop')),
+('bC','5101347','GULF KI TICKET WAALE','DOST KO BHEJO','GL','bhej',k('bhej',.4,'pop')),
+],'1660911')
+if 'r135c' in sys.argv: go('r135c','Dollar ke daam Yahoo Finance se, 2 Jan 2027 tak. Education only.',[
+('hC','6326935','DOLLAR TUMHARI JEB','ROZ KAAT-TA HAI!','RR','jeb',(D,0,.35),k('kaatta',.4,'cash_register')),
+('hC','7164569','CHALO, EK DIN','GINTE HAIN','YL','ek',k('ginte',.4,'pop')),
+('bC','3580077','SUBAH KA ALARM','PHONE KE PURZE DOLLAR MEIN','YL','phone',k('alarm.',.35,'click')),
+('bC','4057917','NAASHTE KA TEL','AADHE SE ZYADA BAAHAR SE','YL','aadhe',k('aadhe',.35,'pop')),
+('bC','3010208','OFFICE KI GAADI','KACHCHA TEL BHI DOLLAR MEIN','YL','kachcha',k('kachcha',.35,'swish_zoom')),
+('bC','8199335','BACHCHE KI','VIDESH KI FEES','YL','videsh',k('fees.',.4,'pop')),
+('bC','8284319','$1,000 KI FEES','FEBRUARY MEIN ₹91,000','GL','₹91,000',k('₹91,000',.4,'pop')),
+('bC','7945128','JULY MEIN?','KAREEB ₹97,000!','RR','₹97,000!',k('₹97,000!',.45,'cash_register')),
+('bC','7944932','WAHI PADHAAI','₹6,000 ZYADA','RR','₹6,000',k('₹6,000',.4,'sad')),
+('bC','6964247','AAJ EK KAAM KARO','LIKHO','GL','likho.',k('likho.',.4,'keyboard_typing')),
+('bC','4818232','GHAR KA KAUN SA KHARCH','DOLLAR SE JUDA HAI?','YL','dollar',k('dollar',.4,'pop')),
+('bC','992683','JO ZAROORI NAHI','USE ABHI TAAL DO','GL','abhi',k('taal',.4,'right')),
+('bC','4912879','GHAR KA BUDGET','DEKHNE WAALE KO BHEJO','GL','bhej',k('bhej',.4,'pop')),
+],'856694')
