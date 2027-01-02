@@ -1834,7 +1834,8 @@
         "trial_versions": "A,B",
         "timely": "M and A: news, post within 3 to 4 days (2 to 5 January). B any time in January.",
         "note": "Two different bodies: M and A (the blasts, the tanker, oil and the bill for India), B (cinematic film clips: how a narrow sea route reaches your pocket). Covers in covers/. Captions in captions/.",
-        "trials_status": "SCHEDULED 2 Jan 2027 in vidIQ, see _moves_2026_12_26_e"
+        "trials_status": "SCHEDULED 2 Jan 2027 in vidIQ, see _moves_2026_12_26_e",
+        "status": "TAKEN OFF 2 Jan 2027, out of date: never post"
       },
       {
         "folder": "reels/2027-01-02-arshad-paara-se-sona",
@@ -1852,7 +1853,8 @@
         "trial_versions": "A,B",
         "timely": "M and A: news, best 2 to 5 January. B until about 15 January.",
         "note": "Two different bodies: M and A (the new attack, what oil, Nifty and petrol did last time), B (cinematic film clips: 4 calm things to do). Replaces the older Iran reel 2027-01-02-arshad-iran-dhamake-tel, whose M and A are out of date. Covers in covers/. Captions in captions/.",
-        "trials_status": "ready: M, A and B, use video/arshad_iran_jang_petrol_<M,A,B>_kw.mp4"
+        "trials_status": "ready: M, A and B, use video/arshad_iran_jang_petrol_<M,A,B>_kw.mp4",
+        "status": "ALL SCHEDULED, do not schedule again: M Sat 2 Jan 8 PM (main), A Sun 3 Jan 9 PM, B Wed 6 Jan 9 AM (Trials)"
       }
     ]
   },
@@ -2327,6 +2329,10 @@
       "2027-01-02-paara-se-sona-M": [
         "Tue 5 Jan 2:00 PM",
         "f4163663-e2b1-4fa8-9f3e-ac67ef187def"
+      ],
+      "2027-01-02-iran-jang-petrol-M": [
+        "Sat 2 Jan 8:00 PM",
+        "e47974d0-85c0-49ec-96ce-1d4834785a39"
       ]
     },
     "trials": {
@@ -3233,6 +3239,14 @@
       "2027-01-02-paara-se-sona-B": [
         "Thu 7 Jan 9:00 AM",
         "41340c54-75e8-48f4-82b7-7574bcc87bb2"
+      ],
+      "2027-01-02-iran-jang-petrol-A": [
+        "Sun 3 Jan 9:00 PM",
+        "7708dff7-d8da-4e06-8fab-71fb211c3927"
+      ],
+      "2027-01-02-iran-jang-petrol-B": [
+        "Wed 6 Jan 9:00 AM",
+        "4efb1f57-8177-4340-9412-33d9f5f4b6df"
       ]
     },
     "old_b_cancelled": {
