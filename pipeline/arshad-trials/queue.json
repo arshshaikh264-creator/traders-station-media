@@ -1894,7 +1894,7 @@
         "trial_versions": "A,B",
         "timely": "M and A: only while Gulf flights are disrupted, best 2 to 4 January. B (what to do when a flight is cancelled) is evergreen.",
         "note": "Two different bodies: M and A (Gulf flights stopped, refund and insurance), B (cinematic film clips: do not cancel yourself). Covers in covers/. Captions in captions/.",
-        "trials_status": "ready: M and A, use video/arshad_gulf_flight_ticket_<M,A>_kw.mp4. B follows later tonight."
+        "trials_status": "ready: M, A and B, use video/arshad_gulf_flight_ticket_<M,A,B>_kw.mp4"
       },
       {
         "folder": "reels/2027-01-02-arshad-dollar-100-rupaye",
