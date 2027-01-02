@@ -2307,10 +2307,6 @@
         "Sat 16 Jan 8:00 PM",
         "c4832797-76c7-471f-9b40-87d6793a2515"
       ],
-      "2027-01-02-iran-dhamake-tel-M": [
-        "Sat 2 Jan 8:00 PM",
-        "793372a7-e5e1-4b31-a951-5b1a41ba6f38"
-      ],
       "2027-01-02-6-naye-niyam-2027-M": [
         "Mon 4 Jan 2:00 PM",
         "cf61a88c-64f1-45af-930d-6bbe478af9f0"
@@ -3205,14 +3201,6 @@
         "Thu 21 Jan 12:00 PM",
         "ab841795-1a47-4605-8fde-fa6cb39f92bc"
       ],
-      "2027-01-02-iran-dhamake-tel-A": [
-        "Sun 3 Jan 9:00 PM",
-        "7fba64ac-b681-4abf-9a10-a32c575784c9"
-      ],
-      "2027-01-02-iran-dhamake-tel-B": [
-        "Wed 6 Jan 9:00 AM",
-        "aa5cba43-eb00-4972-b5af-d5b87f4e81fd"
-      ],
       "2027-01-02-6-naye-niyam-2027-A": [
         "Thu 7 Jan 7:00 PM",
         "c5e1d739-bd75-4d81-8377-0ce32da7e73c"
@@ -3394,6 +3382,23 @@
       "2027-01-01-fibonacci-extension-B": [
         "Mon 18 Jan 12:00 PM",
         "ccfe236f-9867-4520-ac45-a739f51f9d1b"
+      ]
+    },
+    "held": {
+      "2027-01-02-iran-dhamake-tel-M": [
+        "Sat 2 Jan 8:00 PM",
+        "793372a7-e5e1-4b31-a951-5b1a41ba6f38",
+        "taken off 2 Jan 12:05 PM: US and Israel announced the strikes, reel out of date; drafts only, do not publish"
+      ],
+      "2027-01-02-iran-dhamake-tel-A": [
+        "Sun 3 Jan 9:00 PM",
+        "7fba64ac-b681-4abf-9a10-a32c575784c9",
+        "taken off 2 Jan 12:05 PM: US and Israel announced the strikes, reel out of date; drafts only, do not publish"
+      ],
+      "2027-01-02-iran-dhamake-tel-B": [
+        "Wed 6 Jan 9:00 AM",
+        "aa5cba43-eb00-4972-b5af-d5b87f4e81fd",
+        "taken off 2 Jan 12:05 PM: US and Israel announced the strikes, reel out of date; drafts only, do not publish"
       ]
     }
   },
