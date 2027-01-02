@@ -1877,6 +1877,24 @@
         "note": "Two different bodies: M and A (banking and the missed 2026 targets), B (cinematic film clips: 3 questions to ask of any target). Covers in covers/. Captions in captions/.",
         "trials_status": "ready: M, A and B, use video/arshad_broker_target_banking_<M,A,B>_kw.mp4",
         "status": "ALL SCHEDULED, do not schedule again: M Wed 6 Jan 2 PM (main), B Thu 7 Jan 4 PM, A Fri 8 Jan 7 PM (Trials)"
+      },
+      {
+        "folder": "reels/2027-01-02-arshad-nuclear-bomb-sach",
+        "account": "arshad_76__",
+        "page_version": "M",
+        "trial_versions": "A,B",
+        "timely": "M and A: post by 4 January, after reading the latest news. B (3 checks before you believe a message) is usable while the war is in the news.",
+        "note": "Two different bodies: M and A (the viral nuclear claim against proof, and what gold and Nifty did last year), B (cinematic film clips: 3 checks before you believe a message). Covers in covers/. Captions in captions/.",
+        "trials_status": "ready: M, A and B, use video/arshad_nuclear_bomb_sach_<M,A,B>_kw.mp4"
+      },
+      {
+        "folder": "reels/2027-01-02-arshad-gulf-flight-ticket",
+        "account": "arshad_76__",
+        "page_version": "M",
+        "trial_versions": "A,B",
+        "timely": "M and A: only while Gulf flights are disrupted, best 2 to 4 January. B (what to do when a flight is cancelled) is evergreen.",
+        "note": "Two different bodies: M and A (Gulf flights stopped, refund and insurance), B (cinematic film clips: do not cancel yourself). Covers in covers/. Captions in captions/.",
+        "trials_status": "ready: M and A, use video/arshad_gulf_flight_ticket_<M,A>_kw.mp4. B follows later tonight."
       }
     ]
   },
