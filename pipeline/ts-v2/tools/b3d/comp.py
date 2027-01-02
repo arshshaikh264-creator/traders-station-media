@@ -1,40 +1,70 @@
-import re,subprocess,sys
-import numpy as np
+"""comp.py <frames dir> <tl.json> <words.json|-> <out.mp4> <page ts|ar> <titles.json> [list of test frames]
+3D frames -> finished picture: light grade, soft glow, opening title, word-by-word captions, handle. Safe zone x 35-1045, y 220-1470."""
+import sys,json,re,subprocess,numpy as np
 from PIL import Image,ImageDraw,ImageFont,ImageFilter
-FPS=30; A0,A1,B0=1.98,4.96,4.96; B1=B0+3.67; HIT=B1+1.25; E=B1+4.5; N=int(E*FPS)
-only=eval(sys.argv[1]) if len(sys.argv)>1 else None
-F=lambda s,w='Bold':ImageFont.truetype(f'/home/user/arshad/r133/web/fonts/Inter-{w}.otf',s)
-P={int(m[0]):(float(m[1]),float(m[2])) for m in re.findall(r'^F (\d+) \S+ (\S+) (\S+)',open('v2/fr.log').read(),re.M)}
-yy,xx=np.mgrid[0:1920,0:1080]; VG=(1-.30*np.clip((((xx-540)/760)**2+((yy-900)/1250)**2),0,1)**1.6)[...,None].astype(np.float32)
-rg=np.random.default_rng(3); GR=[rg.normal(0,2.0,(1920,1080,1)).astype(np.float32) for _ in range(6)]
-def grade(im):
-    a=np.asarray(im,np.float32).copy(); r,g,b_=a[...,0],a[...,1],a[...,2]; m=np.clip((r-np.maximum(g,b_)-45)/50,0,1)*np.clip(1-(np.abs(g-b_)-10)/16,0,1); k=1-.55*m; a[...,1]*=k; a[...,2]*=k; hi=np.clip(a-188,0,255)*3.2; s=Image.fromarray(np.clip(hi,0,255).astype(np.uint8)).resize((270,480),Image.BILINEAR)
-    b=sum(np.asarray(s.filter(ImageFilter.GaussianBlur(r)).resize((1080,1920),Image.BICUBIC),np.float32)*w for r,w in((4,.16),(14,.15)))
-    return 255-(255-a)*(255-np.clip(b,0,255))/255
-def pill(im,cx,cy,t,sub=None,a=1,size=50,col='#ffffff',dy=0):
-    if a<=0: return
-    cy+=int(18*(1-a)); L=Image.new('RGBA',im.size,(0,0,0,0)); d=ImageDraw.Draw(L); f=F(size); g=F(int(size*.60),'SemiBold'); w=max(d.textlength(t,font=f),d.textlength(sub,font=g) if sub else 0)+size*1.15; h=size*1.72+(size*.72 if sub else 0)
-    sh=Image.new('L',im.size,0); ImageDraw.Draw(sh).rounded_rectangle((cx-w/2,cy-h/2+12,cx+w/2,cy+h/2+12),22,fill=150); box=(int(max(0,cx-w/2-60)),int(cy-h/2-60),int(min(1080,cx+w/2+60)),int(cy+h/2+80)); shc=sh.crop(box).filter(ImageFilter.GaussianBlur(20)); S=Image.new('RGBA',im.size,(0,0,0,0)); S.paste(Image.new('RGBA',shc.size,(0,0,0,255)),box[:2],shc)
-    d.rounded_rectangle((cx-w/2,cy-h/2,cx+w/2,cy+h/2),20,fill=(8,11,20,214),outline=(255,255,255,38),width=2)
-    d.text((cx,cy-(size*.38 if sub else 0)),t,font=f,fill=col,anchor='mm')
-    if sub: d.text((cx,cy+size*.62),sub,font=g,fill='#b9c3d3',anchor='mm')
-    L=Image.alpha_composite(S,L); L.putalpha(L.getchannel('A').point(lambda v:int(v*a))); im.alpha_composite(L)
-io=lambda t,a,b,d=.18:(lambda q:1-(1-q)**2)(max(0,min(1,(t-a)/d,(b-t)/d)))
-if not only: p=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s','1080x1920','-framerate','30','-i','-','-c:v','libx264','-crf','13','-preset','medium','-pix_fmt','yuv420p','v2/pic.mp4'],stdin=subprocess.PIPE)
-for i in(only or range(N)):
-    t=i/FPS; im=Image.open(f'v2/fr/{i:04d}.png').convert('RGB').resize((1080,1920),Image.LANCZOS).filter(ImageFilter.UnsharpMask(1.6,55,2))
-    a=grade(im)*VG+GR[i%6]; im=Image.fromarray(np.clip(a,0,255).astype(np.uint8)).convert('RGBA')
-    d=ImageDraw.Draw(im,'RGBA'); d.text((540,250),'@arshad_76__',font=F(27,'SemiBold'),fill=(255,255,255,120),anchor='mm')
-    pill(im,540,395,'Jung mein sona badhta hai?',a=1 if t<A0-.2 else io(t,-1,A0),size=56)
-    pill(im,540,395,'Is jung mein sona gira',a=io(t,2.75,A1),size=52)
-    pill(im,858,400,'Jung se pehle','February 2026',a=io(t,B0+.3,B1),size=44)
-    pill(im,858,400,'Saal ke end mein','December 2026',a=io(t,B1+.05,HIT-.38),size=44)
-    pill(im,540,370,'Saal ke end mein','December 2026',a=io(t,HIT+.9,E+1),size=44)
-    if t>=B0+.3 and i in P:
-        px,py=P[i]; up=(lambda q:q*q*(3-2*q))(max(0,min(1,(t-B0-.3)/1.7))); dd=t-HIT; dn=(lambda q:q*q*(3-2*q))(max(0,min(1,(dd-.1)/.9))); v=5200*up-1600*dn; s='$'+format(int(round(v/10)*10),',d'); f=F(54,'ExtraBold'); w=d.textlength(s,font=f); y=max(330,py*1920-52); x=max(42+w,px*1080+w/2)
-        G=Image.new('RGBA',im.size,(0,0,0,0)); g=ImageDraw.Draw(G); g.text((x,y+4),s,font=f,fill=(0,0,0,190),anchor='rm'); G=G.filter(ImageFilter.GaussianBlur(5)); im.alpha_composite(G); ImageDraw.Draw(im).text((x,y),s,font=f,fill='#ff5a4f' if dd>.1 else '#ffffff',anchor='rm')
-    im=im.convert('RGB')
-    if only: im.save(f'v2/c{i:04d}.jpg',quality=93)
-    else: p.stdin.write(im.tobytes())
-if not only: p.stdin.close(); p.wait()
-print('COMP',N)
+from concurrent.futures import ProcessPoolExecutor
+FRD,TLF,WF,OUT,PG,TT=sys.argv[1:7]; only=eval(sys.argv[7]) if len(sys.argv)>7 else None
+FPS=30; TL=json.load(open(TLF)); N=int(TL['duration']*FPS+.999); TI=json.load(open(TT))
+FD='/home/user/arshad/r133/web/fonts/Inter-%s.otf'; F=lambda s,w='ExtraBold':ImageFont.truetype(FD%w,s)
+ACC={'ts':(46,227,108),'ar':(255,210,31)}[PG]; HD={'ts':'@traders_station____','ar':'@arshad_76__'}[PG]
+# captions: [{s,e,w:[(word,start,hi)]}], chunks of at most 4 words / 2 lines
+def chunks():
+    C=[]
+    for c in TI['caps']:
+        W=c['w']; i=0
+        while i<len(W):
+            j=i+1
+            while j<len(W) and j-i<5 and len(' '.join(w[0] for w in W[i:j+1]))<=26 and not re.search(r'[.?!,]$',W[j-1][0]): j+=1
+            C.append(W[i:j]); i=j
+    for a,b in zip(C,C[1:]+[None]):
+        yield dict(w=a,s=a[0][1],e=(b[0][1] if b else TL['duration']))
+CP=list(chunks())
+yy,xx=np.mgrid[0:1920,0:1080]; VG=(1-.26*np.clip((((xx-540)/760)**2+((yy-860)/1250)**2),0,1)**1.6)[...,None].astype(np.float32)
+bt=np.clip((yy-1120)/260,0,1)*np.clip((1760-yy)/260,0,1); tp=np.clip((560-yy)/330,0,1)
+SH=(1-.42*bt)[...,None].astype(np.float32); ST=(1-.38*tp)[...,None].astype(np.float32); rg=np.random.default_rng(3); GR=[rg.normal(0,1.8,(1920,1080,1)).astype(np.float32) for _ in range(6)]
+def glow(a):
+    hi=np.clip(a-196,0,255)*2.6; s=Image.fromarray(np.clip(hi,0,255).astype(np.uint8)).resize((270,480),Image.BILINEAR)
+    b=sum(np.asarray(s.filter(ImageFilter.GaussianBlur(r)).resize((1080,1920),Image.BICUBIC),np.float32)*w for r,w in((4,.14),(14,.14))); return 255-(255-a)*(255-np.clip(b,0,255))/255
+def txt(im,lines,cy,a=1,sc=1,lh=1.16):
+    """lines: [[(text,font,colour),...],...] centred, thick soft shadow"""
+    L=Image.new('RGBA',im.size,(0,0,0,0)); d=ImageDraw.Draw(L); S=Image.new('L',im.size,0); ds=ImageDraw.Draw(S); hs=[max(f.size for _,f,_ in l) for l in lines]; y=cy-sum(h*lh for h in hs)/2
+    for l,h in zip(lines,hs):
+        sp=h*.27; w=sum(d.textlength(t,font=f) for t,f,_ in l)+sp*(len(l)-1); x=540-w/2; y+=h*lh/2
+        for t,f,c in l: ds.text((x,y+5),t,font=f,fill=235,anchor='lm',stroke_width=7); d.text((x,y),t,font=f,fill=c,anchor='lm',stroke_width=3,stroke_fill=(6,8,12,255)); x+=d.textlength(t,font=f)+sp
+        y+=h*lh/2
+    im.paste((0,0,0),(0,0),S.filter(ImageFilter.GaussianBlur(9)).point(lambda v:int(v*.75*a)))
+    if a<1: L.putalpha(L.getchannel('A').point(lambda v:int(v*a)))
+    im.paste(L,(0,0),L)
+def fit(s,mx,w=960):
+    while F(mx,'Black' if HASB else 'ExtraBold').getlength(s)>w: mx-=2
+    return F(mx,'Black' if HASB else 'ExtraBold')
+import os; HASB=os.path.exists(FD%'Black')
+W_=(255,255,255,255)
+_d=np.clip(1-yy/1500,0,1)[...,None]; WT=(np.array([.62,.92,1.12])).astype(np.float32); WA=(_d*np.array([2,30,52])+np.array([0,7,15])).astype(np.float32)
+def frame(i):
+    t=i/FPS; im=Image.open(f'{FRD}/{i:04d}.jpg').convert('RGB'); 
+    if im.size[0]!=1080: im=im.resize((1080,1920),Image.LANCZOS).filter(ImageFilter.UnsharpMask(1.6,85,2))
+    title=next((x for x in TI['titles'] if x['s']<=t<x['e']),None); a=np.asarray(im,np.float32); a=(a*WT+WA if any(x<=t<y for x,y in TI.get('water',[])) else a); a=glow(a)*VG*SH*(ST if title else 1)+GR[i%6]; im=Image.fromarray(np.clip(a,0,255).astype(np.uint8))
+    d=ImageDraw.Draw(im,'RGBA'); d.text((540,238),HD,font=F(26,'SemiBold'),fill=(255,255,255,150),anchor='mm')
+    if title:
+        q=min(1,(title['e']-t)/.16); k=min(1,(t-title['s'])/.2) if title['s']>0 else 1; f=fit(title['a'],88); g=fit(title['b'],104); txt(im,[[(title['a'],f,W_)],[(title['b'],g,tuple(title.get('c',ACC))+(255,))]],int(372-22*(1-k)),min(q,k))
+    c=next((c for c in CP if c['s']<=t<c['e']),None)
+    if c:
+        ws=c['w']; f=F(70); ln=[[]]; 
+        for w in ws:
+            if ln[-1] and F(70).getlength(' '.join(x[0] for x in ln[-1]+[w]))>930: ln.append([])
+            ln[-1].append(w)
+        k=min(1,(t-c['s'])/.10); txt(im,[[(w[0],f,(ACC+(255,)) if w[2] else ((255,255,255,255) if w[1]<=t+.02 else (255,255,255,150))) for w in l] for l in ln],1345+int(14*(1-k)),.35+.65*k,lh=1.2)
+    if TI.get('note') and t<TL['duration']: ImageDraw.Draw(im,'RGBA').text((540,1492),TI['note'],font=F(22,'SemiBold'),fill=(255,255,255,120),anchor='mm') if TI.get('note_y') else ImageDraw.Draw(im,'RGBA').text((540,1456),TI['note'],font=F(22,'SemiBold'),fill=(255,255,255,130),anchor='mm')
+    return im
+def job(r):
+    a,b,o=r; p=subprocess.Popen(['ffmpeg','-nostdin','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s','1080x1920','-framerate','30','-i','-','-c:v','libx264','-crf','16','-preset','medium','-threads','2','-pix_fmt','yuv420p','-color_primaries','bt709','-color_trc','bt709','-colorspace','bt709',o],stdin=subprocess.PIPE) if 0 else subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s','1080x1920','-framerate','30','-i','-','-c:v','libx264','-crf','16','-preset','medium','-threads','2','-pix_fmt','yuv420p',o],stdin=subprocess.PIPE)
+    for i in range(a,b): p.stdin.write(frame(i).tobytes())
+    p.stdin.close(); return p.wait()
+if __name__=='__main__':
+    if only is not None:
+        for i in only: frame(i).save(f'{OUT}_{i:04d}.jpg',quality=92)
+    else:
+        M=4; J=[(N*k//M,N*(k+1)//M,f'{OUT}.p{k}.mp4') for k in range(M)]
+        with ProcessPoolExecutor(M) as e: print(list(e.map(job,J)))
+        open(OUT+'.l','w').write(''.join(f"file '{os.path.basename(j[2])}'\n" for j in J)); subprocess.run(['ffmpeg','-nostdin','-v','error','-y','-f','concat','-safe','0','-i',OUT+'.l','-c','copy',OUT],check=True); [os.unlink(j[2]) for j in J]; os.unlink(OUT+'.l'); print('COMP',N)
